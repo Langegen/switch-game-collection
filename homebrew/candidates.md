@@ -17,6 +17,7 @@
 | [AshrafHanyy/maxpayne2_nx](https://github.com/AshrafHanyy/maxpayne2_nx) | 0 | v0.1.0 | 2026-10-28 | maxpayne.nro |
 | [BanhMi93P/asura-nx](https://github.com/BanhMi93P/asura-nx) | 8 | v1.0.2 | 2026-11-23 | asura-nx-v1.0.2.zip |
 | [BanhMi93P/deadpool-nx](https://github.com/BanhMi93P/deadpool-nx) | 23 | v1.0.2 | 2026-11-25 | deadpool-nx-v1.0.2.zip |
+| [BanhMi93P/sleeping-dogs-nx](https://github.com/BanhMi93P/sleeping-dogs-nx) | 7 | v1.0.3 | 2026-11-28 | sleeping-dogs-nx-v1.0.3.zip |
 | [Berny23/slingshot-animals-recomp](https://github.com/Berny23/slingshot-animals-recomp) | 60 | v1.3.2 | 2026-11-26 | slingshot-builder-linux-x86_64.tar.xz, slingshot-builder-macos-universal.zip, slingshot-builder-windows-x86_64.exe, slin |
 | [Bium23/NxLibrary](https://github.com/Bium23/NxLibrary) | 213 | v0.2.1 | 2026-11-20 | NXLibrary-0.2.1.dmg, NXLibrary-0.2.1.zip |
 | [BladesawStudios/WiiXLaunch](https://github.com/BladesawStudios/WiiXLaunch) | 6 | 1.0-rc1 | 2026-09-16 | wxl-sdk-1.0-rc1.zip |
@@ -43,11 +44,12 @@
 | [ImYourBoyRoy/switch-sd-mgr](https://github.com/ImYourBoyRoy/switch-sd-mgr) | 1 | v7.0.0 | 2026-05-31 | Switch-SD-Manager_Windows_Portable.zip, Switch.SD.Updater_7.0.0_amd64.AppImage, Switch.SD.Updater_7.0.0_amd64.deb, Switc |
 | [Insektaure/CheatShelf](https://github.com/Insektaure/CheatShelf) | 1 | 0.1.2 | 2026-10-23 | cheatshelf.ovl |
 | [Jack-The-Yoshi/One-Click-Game-Manager-OCGM-](https://github.com/Jack-The-Yoshi/One-Click-Game-Manager-OCGM-) | 1 | v1.0.1 | 2026-02-16 | OCGM.nro |
-| [JhondyDario/Greeny](https://github.com/JhondyDario/Greeny) | 11 | v1.0.1 | 2026-11-25 | greeny-1.0.1.zip, greeny-overlay-source-1.0.1.zip, greeny.nro |
+| [JhondyDario/Greeny](https://github.com/JhondyDario/Greeny) | 11 | v1.0.2 | 2026-11-28 | greeny-1.0.2.zip, greeny-overlay-source-1.0.2.zip, greeny.nro |
 | [JigSawFr/boreale-ha](https://github.com/JigSawFr/boreale-ha) | 0 | v0.10.0 | 2026-10-31 | boreale.zip, SHA256SUMS.txt |
 | [KakarottoCake/gcadapter-oc-nx](https://github.com/KakarottoCake/gcadapter-oc-nx) | 0 | v0.1.5-alpha | 2026-07-29 | gcadapter-oc-nx.zip |
 | [KoHaku743/horizon-nx-companion](https://github.com/KoHaku743/horizon-nx-companion) | 0 | v0.4.0 | 2026-11-25 | horizon-nx-companion-linux-x86_64.tar.gz, horizon-nx-companion-macos.zip, horizon-nx-companion-windows.zip |
 | [LaLemniscata/ben10-nx](https://github.com/LaLemniscata/ben10-nx) | 0 | v1.1.4 | 2026-11-06 | Ben10-NX-Installer.zip |
+| [Leon-Ning-san/SirenMusicPlayer](https://github.com/Leon-Ning-san/SirenMusicPlayer) | 3 | v1.2.10 | 2026-11-25 | Sirene-v1.2.10-Homebrew-Full.zip, Sirene-v1.2.10-Linux-x86_64.tar.gz, Sirene-v1.2.10-macOS-arm64.zip, Sirene-v1.2.10-Swi |
 | [LuckyHiro/PyPCK](https://github.com/LuckyHiro/PyPCK) | 0 | pypckv01 | 2026-11-25 | PyPCK.zip |
 | [MeoWDev-MOD/Control-PS-5](https://github.com/MeoWDev-MOD/Control-PS-5) | 1 | v1.1.0 | 2026-11-04 | Control-PS-5.zip |
 | [NX-Family/NX-Translation](https://github.com/NX-Family/NX-Translation) | 34 | FW22.5.0-TR2.01 | 2026-09-11 | NX-Translation_arabic.zip, NX-Translation_basque.zip, NX-Translation_bulgarian.zip, NX-Translation_catalan.zip, NX-Trans |
@@ -174,12 +176,12 @@
 | [ppkantorski/HOC-Toolkit](https://github.com/ppkantorski/HOC-Toolkit) | 24 | v2.0.7 | 2026-11-01 | hoc-toolkit.zip |
 | [ppkantorski/Memory-Kit](https://github.com/ppkantorski/Memory-Kit) | 28 | v1.0.2 | 2026-05-20 | Memory.Kit.zip |
 | [ppkantorski/UltraGB-Overlay](https://github.com/ppkantorski/UltraGB-Overlay) | 13 | v1.0.2 | 2026-07-13 | sdout.zip, ultragb.ovl |
-| [ppkantorski/libultrahand](https://github.com/ppkantorski/libultrahand) | 71 | v2.5.4 | 2026-11-09 | libultrahand.zip |
+| [ppkantorski/libultrahand](https://github.com/ppkantorski/libultrahand) | 72 | v2.6.0 | 2026-11-28 | libultrahand.zip |
 | [proconsule/libusbdvd](https://github.com/proconsule/libusbdvd) | ? | 0.1.3 | 2026-08-21 | libusbdvd-0.1.3.zip, libusbdvd-example-c.nro |
 | [pugmatt/bedrockconnect](https://github.com/pugmatt/bedrockconnect) | ? | 1.72.1 | 2026-10-27 | BedrockConnect-1.0-SNAPSHOT.jar, BedrockConnect-setup.zip |
 | [rajkosto/nx-hbloader](https://github.com/rajkosto/nx-hbloader) | ? | v1.1 | 2018-07-30 | nx-hbloader_with_debug.zip |
 | [rajkosto/sys-ftpd](https://github.com/rajkosto/sys-ftpd) | ? | b2 | 2018-08-14 | sys-ftpd.zip |
-| [ramonDias07/Budokai3-nx](https://github.com/ramonDias07/Budokai3-nx) | 3 | v0.1.62-installer | 2026-11-26 | B3deko-0.1.62.zip |
+| [ramonDias07/Budokai3-nx](https://github.com/ramonDias07/Budokai3-nx) | 4 | v0.1.62-installer | 2026-11-26 | B3deko-0.1.62.zip |
 | [ramonDias07/XMOW-nx](https://github.com/ramonDias07/XMOW-nx) | 3 | v0.1.34f | 2026-11-27 | XMOW-nx-installer-v0.1.34f.zip, XMOW-nx-v0.1.34f.zip |
 | [rashevskyv/4ifir](https://github.com/rashevskyv/4ifir) | ? | 25.07.27.11 | 2025-07-27 | 4IFIR-Wizard-update-25.07.27.11.zip |
 | [rashevskyv/dbi](https://github.com/rashevskyv/dbi) | ? | 912ru | 2026-09-18 | dbi.config, DBI.nro, dbibackend-qt.exe, dbibackend.exe, dbibackend.tar.xz, latest.zip |
@@ -216,12 +218,12 @@
 | [willv678/WarpPoint](https://github.com/willv678/WarpPoint) | 0 | v1.12.1 | 2026-11-26 | SHA256SUMS.txt, WarpPoint-1.12.1.dmg, WarpPoint-Switch-1.12.1.zip |
 | [xhu96/Switch7zip](https://github.com/xhu96/Switch7zip) | 0 | v0.9.11-pre | 2026-05-09 | Switch7zip.nro |
 | [xiefengdaxia/UURemote-ns-switch](https://github.com/xiefengdaxia/UURemote-ns-switch) | 0 | v0.1.64 | 2026-11-14 | UURemote-ns-0.1.64-switch.zip |
-| [yassinsolim/aw-nx](https://github.com/yassinsolim/aw-nx) | 1 | v0.1.0 | 2026-11-28 | aw-nx.nro |
 | [ybx77/switch-cloud-sync](https://github.com/ybx77/switch-cloud-sync) | 1 | new | 2026-11-03 | switch-cloud-sync.nro |
 | [yorha59/swagent](https://github.com/yorha59/swagent) | 1 | v1.35.0 | 2026-11-18 | swagent-atmosphere-sd.zip, swagent.nsp |
 | [yukinsnow/Lite-Link](https://github.com/yukinsnow/Lite-Link) | 6 | v0.3.1 | 2026-10-26 | Lite-Link-v0.3.1-Icons.zip, Lite-Link-v0.3.1-macOS-experimental.zip, Lite-Link-v0.3.1-Switch.nro, Lite-Link-v0.3.1-Switc |
 | [yyoossk/Atmosphere-with-Hekate](https://github.com/yyoossk/Atmosphere-with-Hekate) | 16 | 2.0 | 2025-11-25 | Atmosphere-with-Hekate.zip |
 | [zhongyang219/musicplayer2](https://github.com/zhongyang219/musicplayer2) | ? | V2.78 | 2025-12-27 | MusicPlayer2_V2.78_x64.zip, MusicPlayer2_V2.78_x86.zip |
+| [zhtipu/Bourne-NX](https://github.com/zhtipu/Bourne-NX) | 3 | v0.1.0 | 2026-11-28 | bourne.nro, nsp-loader.zip |
 | [zhtipu/nx-porting-kit](https://github.com/zhtipu/nx-porting-kit) | 0 | v1.1.0 | 2026-11-28 | NXPortingKit.zip, NXPortingKit.zip.sha256 |
 | [zhtipu/shank2-nx](https://github.com/zhtipu/shank2-nx) | 3 | v1.0.1 | 2026-11-14 | nsp-loader.zip, shank2-nx-1.0.1.nsp, shank2.nro |
 | [zofo007/NFS-Carbon-NX](https://github.com/zofo007/NFS-Carbon-NX) | 18 | v1.1.0 | 2026-10-30 | nfscarbon-1.1.0-src.zip, nfscarbon-1.1.0.zip, SHA256SUMS.txt |
