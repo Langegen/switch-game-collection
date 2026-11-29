@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-11-28T20:06:09Z",
+ "generated": "2026-11-29T07:30:26Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -2685,16 +2685,16 @@
    "name": "aw-nx",
    "title": "Call of Duty: Advanced Warfare",
    "author": "aw-nx",
-   "version": "0.2.0",
+   "version": "0.3.0",
    "category": "tool",
    "description": "Call of Duty: Advanced Warfare on the Nintendo Switch: a native static recompilation built from your own discs (campaign, multiplayer, title update 17, Exo Zombies, crossplay with Android)",
-   "changelog": "Faster, steadier and closer to the console: the campaign's heaviest scene\ntested and Sideshow with 6 bots at 54.6 fps on average (were 49.5 and about\n45), the buttons by their letters, rumble on in new profiles, and no more\nfreezes when the console's network stalls.\n\n**To update**, build the programs again from your discs, the same way as the\nfirst time (`git pull` and `switch/setup.sh` on a PC, or your builder's\nworkflow again), and copy the new files over the old ones on the SD card. On\nthe first start after updating, the screen stays black for two to three\nminutes while the shaders are made again, once. **A** now confirms; the\nlauncher's **Settings, Buttons: Xbox positions** brings back the old layout.\n\n- **The Android port's runtime up to aw-recomp 0.1.6** merged: the field of\n  view kept through spawns, the pipeline cache's rules, the kernel's hash\n  functions and the release announcement for Discord.\n- **Multiplayer on Venus**: 57.3 fps on average with 6 bots over 150 s of a\n  match (53.2 in the same run before the merge), the graphics chip at 13.7 ms\n  a frame (was 15.1).\n- A rewritten texture is still read at the end of a segment on the Switch\n  (`MW2_TEXTURES_AT_BIND=1` reads it at the bind, as the other ports do): read\n  at the bind it costs the campaign opening 0.7 fps.\n- **Vertices copied in host byte order** on the Switch, so the vertex shaders\n  no longer exchange each dword's bytes: the campaign opening 49.0 to 50.3\n  fps, the graphics chip 1.3 ms and the renderer's thread 3.3 ms lighter a\n  frame; a match on Venus 57.3 to 58.1 fps, the graphics chip 13.7 to 12.6 ms\n  (`MW2_HOST_ORDER=0` keeps the guest order).\n- **A vertex shader's float constants as a uniform block** on the Switch, a\n  window of the frame arena the GPU reads as a constant bank instead of\n  fetching each constant: the campaign opening 50.3 to 52.7 fps, the graphics\n  chip 19.5 to 17.0 ms and the renderer's thread 17.4 to 14.9 ms a frame\n  (`MW2_VERTEX_UNIFORMS=0` fetches them as befo",
+   "changelog": "Smoother: sound without gaps, no freezes where something new comes into view\non a new player's first visit, a frame rate counter, and a little faster\neverywhere.\n\n**To update**, build the programs again from your discs, as for 0.2.0 (`git\npull` and `switch/setup.sh` on a PC, or your builder's workflow again), and copy\nthe new files over the old ones on the SD card.\n\n- **Sound without gaps.** audout is handed each of the title's 5.333 ms frames\n  as a buffer of its own and kept a few frames ahead, more for a while after\n  the game has been busy, as the Android port's output is; the mixer, the\n  XMA decoder's threads and the title's own sound thread run above the rest\n  of the game (the title's thread priorities are honoured on the Switch, where\n  a thread keeps its core until it waits). The title's sound callback took 3.2\n  ms of every 5.333 and the output ran dry 1568 times in six minutes of the\n  campaign; now 0.6 ms and a handful of times, and recordings of the campaign\n  and a match have no audible gaps.\n- **No freezes on a first visit.** A shader the game had not compiled before\n  was compiled on the renderer's thread at its first draw: 119 ms each, 516 of\n  them in Seoul's first minutes on an empty cache, frames at 1 to 16 a second\n  wherever the player turned to something new. Now the shader workers compile\n  them, ahead of their other work, while the draws that need them wait a\n  moment (61 s of the renderer's time to 0.07 s in that run).\n- **Shaders compiled during a level's load.** The game's shaders are handed to\n  the workers as the level loads them (6152 in Seoul), as the other ports do;\n  they run under the game's threads, so they compile in the time it leaves.\n- **Frame rate counter**: the launcher's **Settings, Frame rate counter** shows\n  the frames of the last second, the longest of them and a graph of the last\n  hundred at the top left.\n- **Faster**: texture signing and vertex copies in NEON (the renderer's\n  largest costs in a level; signing 37% q",
    "url": "https://github.com/yassinsolim/aw-nx",
    "repo": "yassinsolim/aw-nx",
    "updated": "2026-11-28",
-   "download_url": "https://github.com/yassinsolim/aw-nx/releases/download/v0.2.0/aw-nx.nro",
+   "download_url": "https://github.com/yassinsolim/aw-nx/releases/download/v0.3.0/aw-nx.nro",
    "download_type": "file",
-   "sha256": "5d4f7c142718be7e054bb24356c3e60fbf97d5e7c2971610281b5a04a9fa9749",
+   "sha256": "ae60c0d3432ee0104a0d94c2c2cbcbecf1d3e74b11ff2c10f3bcc1cd41566bab",
    "filesize": 481477,
    "extracted": 481477,
    "files": [

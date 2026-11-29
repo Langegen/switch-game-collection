@@ -1333,16 +1333,16 @@
    "zip_root": ""
   },
   "yassinsolim/aw-nx": {
-   "asset_key": "804407833:2026-11-28T12:01:29Z",
+   "asset_key": "806254577:2026-11-28T22:44:09Z",
    "extracted": 481477,
    "files": [],
    "icon_url": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/homebrew/icons/aw-nx.jpg",
    "nacp": {
     "author": "aw-nx",
     "title": "Call of Duty: Advanced Warfare",
-    "version": "0.2.0"
+    "version": "0.3.0"
    },
-   "sha256": "5d4f7c142718be7e054bb24356c3e60fbf97d5e7c2971610281b5a04a9fa9749",
+   "sha256": "ae60c0d3432ee0104a0d94c2c2cbcbecf1d3e74b11ff2c10f3bcc1cd41566bab",
    "size": 481477,
    "type": "file",
    "zip_root": ""
@@ -7553,6 +7553,11 @@
    "checked": "2026-11-28",
    "pushed_at": "2026-11-27T23:58:50Z"
   },
+  "angle-brackets/uprisingrecompiled": {
+   "candidate": "| [Angle-Brackets/UprisingRecompiled](https://github.com/Angle-Brackets/UprisingRecompiled) | 8 | v0.2.0 | 2026-11-29 | uprising-recompiled-linux-x64.tar.gz, uprising-recompiled-macos-arm64.dmg, uprising-recompiled-windows-x64.exe, Uprising |",
+   "checked": "2026-11-29",
+   "pushed_at": "2026-11-29T07:04:45Z"
+  },
   "anonymoususer98/mii-creator": {
    "checked": "2026-11-26",
    "pushed_at": ""
@@ -7586,8 +7591,8 @@
    "pushed_at": "2026-11-28T11:53:03Z"
   },
   "aryan2371/yuzu-emulator-enhancer": {
-   "checked": "2026-11-28",
-   "pushed_at": "2026-11-28T19:49:43Z"
+   "checked": "2026-11-29",
+   "pushed_at": "2026-11-29T01:08:27Z"
   },
   "ashrafhanyy/maxpayne2_nx": {
    "candidate": "| [AshrafHanyy/maxpayne2_nx](https://github.com/AshrafHanyy/maxpayne2_nx) | 0 | v0.1.0 | 2026-10-28 | maxpayne.nro |",
@@ -7885,6 +7890,15 @@
    "checked": "2026-11-09",
    "pushed_at": "2026-09-16T16:58:32Z"
   },
+  "crrapi/sys-nxctl": {
+   "checked": "2026-11-29",
+   "pushed_at": "2026-11-29T03:36:28Z"
+  },
+  "crrapi/sys-speaker": {
+   "candidate": "| [crrapi/sys-speaker](https://github.com/crrapi/sys-speaker) | 0 | v1.0.0 | 2026-11-29 | sys-speaker-1.0.0.zip |",
+   "checked": "2026-11-29",
+   "pushed_at": "2026-11-29T03:14:03Z"
+  },
   "ctj01/switch2pc": {
    "checked": "2026-11-28",
    "pushed_at": "2026-11-28T11:25:49Z"
@@ -8060,8 +8074,8 @@
    "pushed_at": ""
   },
   "eduquisehuayra-collab/yuzu-switch-emulator-tutorial": {
-   "checked": "2026-11-28",
-   "pushed_at": "2026-11-28T19:24:48Z"
+   "checked": "2026-11-29",
+   "pushed_at": "2026-11-29T00:59:25Z"
   },
   "elijahxb/switch-playlogtool": {
    "checked": "2026-11-09",
@@ -8378,14 +8392,13 @@
    "pushed_at": ""
   },
   "imyourboyroy/switch-sd-mgr": {
-   "candidate": "| [ImYourBoyRoy/switch-sd-mgr](https://github.com/ImYourBoyRoy/switch-sd-mgr) | 1 | v7.0.0 | 2026-05-31 | Switch-SD-Manager_Windows_Portable.zip, Switch.SD.Updater_7.0.0_amd64.AppImage, Switch.SD.Updater_7.0.0_amd64.deb, Switc |",
-   "checked": "2026-11-28",
-   "pushed_at": "2026-11-28T19:45:00Z"
+   "candidate": "| [ImYourBoyRoy/switch-sd-mgr](https://github.com/ImYourBoyRoy/switch-sd-mgr) | 2 | v7.0.0 | 2026-05-31 | Switch-SD-Manager_Windows_Portable.zip, Switch.SD.Updater_7.0.0_amd64.AppImage, Switch.SD.Updater_7.0.0_amd64.deb, Switc |",
+   "checked": "2026-11-29",
+   "pushed_at": "2026-11-29T07:06:06Z"
   },
   "incuryou/pijava": {
-   "candidate": "| [incuryou/PiJava](https://github.com/incuryou/PiJava) | 10 | v0.2.114-keyui7-gpuf5-fit41-menu7 | 2026-11-02 | FIT41-RELEASE-NOTES-CN.md, J2me-vm-0.2.114-keyui7-gpuf5-fit41-menu7.nro, J2me-vm-0.2.114-keyui7-gpuf5-fit41-menu7.nsp, P |",
-   "checked": "2026-11-09",
-   "pushed_at": "2026-11-02T04:55:38Z"
+   "checked": "2026-11-29",
+   "pushed_at": "2026-11-29T05:10:13Z"
   },
   "insektaure/cheatshelf": {
    "candidate": "| [Insektaure/CheatShelf](https://github.com/Insektaure/CheatShelf) | 1 | 0.1.2 | 2026-10-23 | cheatshelf.ovl |",
@@ -8442,8 +8455,8 @@
    "pushed_at": "2026-02-16T23:25:56Z"
   },
   "jacquesdupontd/port0r": {
-   "checked": "2026-11-28",
-   "pushed_at": "2026-11-28T19:36:16Z"
+   "checked": "2026-11-29",
+   "pushed_at": "2026-11-29T07:06:07Z"
   },
   "jakibaki/hid-mitm": {
    "candidate": "| [jakibaki/hid-mitm](https://github.com/jakibaki/hid-mitm) | ? | 0.1.2 | 2019-07-22 | companion_apps.zip, hid-mitm.zip |",
@@ -8480,6 +8493,11 @@
   "jiraiya78/nyx-rescue-mod": {
    "checked": "2026-11-27",
    "pushed_at": ""
+  },
+  "joaodavi-201000/dmc4-refrain-switch": {
+   "candidate": "| [JoaoDavi-201000/DMC4-Refrain-Switch](https://github.com/JoaoDavi-201000/DMC4-Refrain-Switch) | 0 | Release | 2026-11-29 | Devil.May.Cry.4.Refrain.Switch.Port.v2.0.0.zip, DMC4_Refrain_2.0.0_Recovery_Resources.zip, DMC4_Refrain_2.0.0_Source.zip |",
+   "checked": "2026-11-29",
+   "pushed_at": "2026-11-29T03:33:41Z"
   },
   "johnuzoka/bevy-horizon": {
    "checked": "2026-11-27",
@@ -8688,8 +8706,8 @@
    "pushed_at": "2026-11-13T15:39:50Z"
   },
   "micleachristian/gt4-switch-native-port": {
-   "checked": "2026-11-28",
-   "pushed_at": "2026-11-28T03:30:01Z"
+   "checked": "2026-11-29",
+   "pushed_at": "2026-11-29T02:43:02Z"
   },
   "migushthe2nd/ebrowser": {
    "checked": "2026-11-25",
@@ -8721,8 +8739,8 @@
    "pushed_at": ""
   },
   "mohamedsaid5363-star/miiverse-archipelago": {
-   "checked": "2026-11-28",
-   "pushed_at": "2026-11-28T18:46:00Z"
+   "checked": "2026-11-29",
+   "pushed_at": "2026-11-29T00:22:06Z"
   },
   "mohit2096/yuzu-emulator-toolkit": {
    "checked": "2026-11-23",
@@ -9009,9 +9027,9 @@
    "pushed_at": "2026-11-25T10:45:45Z"
   },
   "ramondias07/xmow-nx": {
-   "candidate": "| [ramonDias07/XMOW-nx](https://github.com/ramonDias07/XMOW-nx) | 3 | v0.1.34f | 2026-11-27 | XMOW-nx-installer-v0.1.34f.zip, XMOW-nx-v0.1.34f.zip |",
-   "checked": "2026-11-27",
-   "pushed_at": "2026-11-27T00:25:32Z"
+   "candidate": "| [ramonDias07/XMOW-nx](https://github.com/ramonDias07/XMOW-nx) | 8 | v0.1.34s | 2026-11-29 | XMOW-nx-installer-v0.1.34s.zip, XMOW-nx-v0.1.34s.zip |",
+   "checked": "2026-11-29",
+   "pushed_at": "2026-11-29T04:50:32Z"
   },
   "rashevskyv/4ifir": {
    "candidate": "| [rashevskyv/4ifir](https://github.com/rashevskyv/4ifir) | ? | 25.07.27.11 | 2025-07-27 | 4IFIR-Wizard-update-25.07.27.11.zip |",
