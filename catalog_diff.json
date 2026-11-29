@@ -1,10 +1,36 @@
 {
   "version": 1,
-  "generated_at": 1795902290,
+  "generated_at": 1795921345,
   "window_hours": 72,
   "deleted_topic_ids": [],
   "added_or_updated": {
     "ru": [
+      {
+        "title": "Prototype (порт) [NRO][RUS/ENG]",
+        "size": "6.91 GB",
+        "magnet": "magnet:?xt=urn:btih:0E3135295850BED1EB6F1CE2AF718D934DA2CC42&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6923419",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6923419",
+        "year": "2009",
+        "genre": "Action, Homebrew",
+        "developer": "Radical Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Русский, Английский [RUS/ENG]",
+        "voice_lang": "Английская",
+        "performance": "Да (на 22.5.0, Atmosphere 1.11.2)",
+        "multiplayer": "нет",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6923419.jpg",
+        "screenshots": [
+          "https://i128.fastpic.org/thumb/2026/1015/12/82d7bb4bb89d9fde1fdcea43797ecc12.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/db/991a50fd1f045e2ad32f9057388479db.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/3c/8349b52a999ff82826134e056070823c.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/b9/e596532d2114dc7a3b8f90503510b6b9.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/0a/b660f0fb58de214b61712ac5847d900a.jpeg"
+        ],
+        "description": "Манхэттен охвачен вирусом. Алекс Мерсер приходит в себя в морге корпорации «Гентек» без памяти о прошлом — и с телом, способным поглощать людей, перенимать их облик, воспоминания и навыки. Пока улицы захватывают заражённые, а военные из «Чёрного дозора» зачищают город вместе с жителями, Алекс собирает по кусочкам правду о том, кто он такой и кто выпустил заразу. Бегайте по стенам небоскрёбов, прыгайте через кварталы, превращайте руки в когти, клинки и щиты, угоняйте танки и вертолёты — Нью-Йорк целиком становится полем боя.",
+        "title_id": null
+      },
       {
         "title": "Time Shift (порт) [NRO][RUS]",
         "size": "4.05 GB",
@@ -129,6 +155,32 @@
     ],
     "en": [
       {
+        "title": "Prototype (port ) [NRO][RUS/ENG]",
+        "size": "6.91 GB",
+        "magnet": "magnet:?xt=urn:btih:0E3135295850BED1EB6F1CE2AF718D934DA2CC42&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6923419",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6923419",
+        "year": "2009",
+        "genre": "Action, Homebrew",
+        "developer": "Radical Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Russian, English [RUS/ENG]",
+        "voice_lang": "English",
+        "performance": "Yes (on 22.5.0, Atmosphere 1.11.2)",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6923419.jpg",
+        "screenshots": [
+          "https://i128.fastpic.org/thumb/2026/1015/12/82d7bb4bb89d9fde1fdcea43797ecc12.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/db/991a50fd1f045e2ad32f9057388479db.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/3c/8349b52a999ff82826134e056070823c.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/b9/e596532d2114dc7a3b8f90503510b6b9.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/0a/b660f0fb58de214b61712ac5847d900a.jpeg"
+        ],
+        "description": "Манхэттен охвачен вирусом. Алекс Мерсер приходит в себя в морге корпорации «Гентек» без памяти о прошлом — и с телом, способным поглощать людей, перенимать их облик, воспоминания и навыки. Пока улицы захватывают заражённые, а военные из «Чёрного дозора» зачищают город вместе с жителями, Алекс собирает по кусочкам правду о том, кто он такой и кто выпустил заразу. Бегайте по стенам небоскрёбов, прыгайте через кварталы, превращайте руки в когти, клинки и щиты, угоняйте танки и вертолёты — Нью-Йорк целиком становится полем боя.",
+        "title_id": null
+      },
+      {
         "title": "Time Shift (port ) [NRO][RUS]",
         "size": "4.05 GB",
         "magnet": "magnet:?xt=urn:btih:FB4603E30E971134057C588A9F73292DB9A2F909&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
@@ -251,6 +303,32 @@
       }
     ],
     "es": [
+      {
+        "title": "Prototype (port ) [NRO][RUS/ENG]",
+        "size": "6.91 GB",
+        "magnet": "magnet:?xt=urn:btih:0E3135295850BED1EB6F1CE2AF718D934DA2CC42&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6923419",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6923419",
+        "year": "2009",
+        "genre": "Action, Homebrew",
+        "developer": "Radical Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Ruso, Inglés [RUS/ENG]",
+        "voice_lang": "Inglés",
+        "performance": "Sí (en 22.5.0, Atmosphere 1.11.2)",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6923419.jpg",
+        "screenshots": [
+          "https://i128.fastpic.org/thumb/2026/1015/12/82d7bb4bb89d9fde1fdcea43797ecc12.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/db/991a50fd1f045e2ad32f9057388479db.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/3c/8349b52a999ff82826134e056070823c.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/b9/e596532d2114dc7a3b8f90503510b6b9.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/0a/b660f0fb58de214b61712ac5847d900a.jpeg"
+        ],
+        "description": "Манхэттен охвачен вирусом. Алекс Мерсер приходит в себя в морге корпорации «Гентек» без памяти о прошлом — и с телом, способным поглощать людей, перенимать их облик, воспоминания и навыки. Пока улицы захватывают заражённые, а военные из «Чёрного дозора» зачищают город вместе с жителями, Алекс собирает по кусочкам правду о том, кто он такой и кто выпустил заразу. Бегайте по стенам небоскрёбов, прыгайте через кварталы, превращайте руки в когти, клинки и щиты, угоняйте танки и вертолёты — Нью-Йорк целиком становится полем боя.",
+        "title_id": null
+      },
       {
         "title": "Time Shift (port ) [NRO][RUS]",
         "size": "4.05 GB",
@@ -375,6 +453,32 @@
     ],
     "fr": [
       {
+        "title": "Prototype (portage ) [NRO][RUS/ENG]",
+        "size": "6.91 GB",
+        "magnet": "magnet:?xt=urn:btih:0E3135295850BED1EB6F1CE2AF718D934DA2CC42&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6923419",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6923419",
+        "year": "2009",
+        "genre": "Action, Homebrew",
+        "developer": "Radical Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Russe, Anglais [RUS/ENG]",
+        "voice_lang": "Anglais",
+        "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
+        "multiplayer": "Non",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6923419.jpg",
+        "screenshots": [
+          "https://i128.fastpic.org/thumb/2026/1015/12/82d7bb4bb89d9fde1fdcea43797ecc12.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/db/991a50fd1f045e2ad32f9057388479db.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/3c/8349b52a999ff82826134e056070823c.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/b9/e596532d2114dc7a3b8f90503510b6b9.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/0a/b660f0fb58de214b61712ac5847d900a.jpeg"
+        ],
+        "description": "Манхэттен охвачен вирусом. Алекс Мерсер приходит в себя в морге корпорации «Гентек» без памяти о прошлом — и с телом, способным поглощать людей, перенимать их облик, воспоминания и навыки. Пока улицы захватывают заражённые, а военные из «Чёрного дозора» зачищают город вместе с жителями, Алекс собирает по кусочкам правду о том, кто он такой и кто выпустил заразу. Бегайте по стенам небоскрёбов, прыгайте через кварталы, превращайте руки в когти, клинки и щиты, угоняйте танки и вертолёты — Нью-Йорк целиком становится полем боя.",
+        "title_id": null
+      },
+      {
         "title": "Time Shift (portage ) [NRO][RUS]",
         "size": "4.05 GB",
         "magnet": "magnet:?xt=urn:btih:FB4603E30E971134057C588A9F73292DB9A2F909&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
@@ -497,6 +601,32 @@
       }
     ],
     "de": [
+      {
+        "title": "Prototype (Port ) [NRO][RUS/ENG]",
+        "size": "6.91 GB",
+        "magnet": "magnet:?xt=urn:btih:0E3135295850BED1EB6F1CE2AF718D934DA2CC42&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6923419",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6923419",
+        "year": "2009",
+        "genre": "Action, Homebrew",
+        "developer": "Radical Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Russisch, Englisch [RUS/ENG]",
+        "voice_lang": "Englisch",
+        "performance": "Ja (auf 22.5.0, Atmosphere 1.11.2)",
+        "multiplayer": "Nein",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6923419.jpg",
+        "screenshots": [
+          "https://i128.fastpic.org/thumb/2026/1015/12/82d7bb4bb89d9fde1fdcea43797ecc12.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/db/991a50fd1f045e2ad32f9057388479db.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/3c/8349b52a999ff82826134e056070823c.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/b9/e596532d2114dc7a3b8f90503510b6b9.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/0a/b660f0fb58de214b61712ac5847d900a.jpeg"
+        ],
+        "description": "Манхэттен охвачен вирусом. Алекс Мерсер приходит в себя в морге корпорации «Гентек» без памяти о прошлом — и с телом, способным поглощать людей, перенимать их облик, воспоминания и навыки. Пока улицы захватывают заражённые, а военные из «Чёрного дозора» зачищают город вместе с жителями, Алекс собирает по кусочкам правду о том, кто он такой и кто выпустил заразу. Бегайте по стенам небоскрёбов, прыгайте через кварталы, превращайте руки в когти, клинки и щиты, угоняйте танки и вертолёты — Нью-Йорк целиком становится полем боя.",
+        "title_id": null
+      },
       {
         "title": "Time Shift (Port ) [NRO][RUS]",
         "size": "4.05 GB",
@@ -621,6 +751,32 @@
     ],
     "it": [
       {
+        "title": "Prototype (port ) [NRO][RUS/ENG]",
+        "size": "6.91 GB",
+        "magnet": "magnet:?xt=urn:btih:0E3135295850BED1EB6F1CE2AF718D934DA2CC42&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6923419",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6923419",
+        "year": "2009",
+        "genre": "Action, Homebrew",
+        "developer": "Radical Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Russo, Inglese [RUS/ENG]",
+        "voice_lang": "Inglese",
+        "performance": "Sì (su 22.5.0, Atmosphere 1.11.2)",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6923419.jpg",
+        "screenshots": [
+          "https://i128.fastpic.org/thumb/2026/1015/12/82d7bb4bb89d9fde1fdcea43797ecc12.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/db/991a50fd1f045e2ad32f9057388479db.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/3c/8349b52a999ff82826134e056070823c.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/b9/e596532d2114dc7a3b8f90503510b6b9.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/0a/b660f0fb58de214b61712ac5847d900a.jpeg"
+        ],
+        "description": "Манхэттен охвачен вирусом. Алекс Мерсер приходит в себя в морге корпорации «Гентек» без памяти о прошлом — и с телом, способным поглощать людей, перенимать их облик, воспоминания и навыки. Пока улицы захватывают заражённые, а военные из «Чёрного дозора» зачищают город вместе с жителями, Алекс собирает по кусочкам правду о том, кто он такой и кто выпустил заразу. Бегайте по стенам небоскрёбов, прыгайте через кварталы, превращайте руки в когти, клинки и щиты, угоняйте танки и вертолёты — Нью-Йорк целиком становится полем боя.",
+        "title_id": null
+      },
+      {
         "title": "Time Shift (port ) [NRO][RUS]",
         "size": "4.05 GB",
         "magnet": "magnet:?xt=urn:btih:FB4603E30E971134057C588A9F73292DB9A2F909&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
@@ -744,6 +900,32 @@
     ],
     "pt_br": [
       {
+        "title": "Prototype (port ) [NRO][RUS/ENG]",
+        "size": "6.91 GB",
+        "magnet": "magnet:?xt=urn:btih:0E3135295850BED1EB6F1CE2AF718D934DA2CC42&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6923419",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6923419",
+        "year": "2009",
+        "genre": "Action, Homebrew",
+        "developer": "Radical Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Russo, Inglês [RUS/ENG]",
+        "voice_lang": "Inglês",
+        "performance": "Sim (no 22.5.0, Atmosphere 1.11.2)",
+        "multiplayer": "Não",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6923419.jpg",
+        "screenshots": [
+          "https://i128.fastpic.org/thumb/2026/1015/12/82d7bb4bb89d9fde1fdcea43797ecc12.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/db/991a50fd1f045e2ad32f9057388479db.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/3c/8349b52a999ff82826134e056070823c.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/b9/e596532d2114dc7a3b8f90503510b6b9.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/0a/b660f0fb58de214b61712ac5847d900a.jpeg"
+        ],
+        "description": "Манхэттен охвачен вирусом. Алекс Мерсер приходит в себя в морге корпорации «Гентек» без памяти о прошлом — и с телом, способным поглощать людей, перенимать их облик, воспоминания и навыки. Пока улицы захватывают заражённые, а военные из «Чёрного дозора» зачищают город вместе с жителями, Алекс собирает по кусочкам правду о том, кто он такой и кто выпустил заразу. Бегайте по стенам небоскрёбов, прыгайте через кварталы, превращайте руки в когти, клинки и щиты, угоняйте танки и вертолёты — Нью-Йорк целиком становится полем боя.",
+        "title_id": null
+      },
+      {
         "title": "Time Shift (port ) [NRO][RUS]",
         "size": "4.05 GB",
         "magnet": "magnet:?xt=urn:btih:FB4603E30E971134057C588A9F73292DB9A2F909&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
@@ -866,6 +1048,32 @@
       }
     ],
     "zh_hans": [
+      {
+        "title": "Prototype (移植版 ) [NRO][RUS/ENG]",
+        "size": "6.91 GB",
+        "magnet": "magnet:?xt=urn:btih:0E3135295850BED1EB6F1CE2AF718D934DA2CC42&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6923419",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6923419",
+        "year": "2009",
+        "genre": "Action, Homebrew",
+        "developer": "Radical Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "俄语, 英语 [RUS/ENG]",
+        "voice_lang": "英语",
+        "performance": "是 (在 22.5.0, Atmosphere 1.11.2)",
+        "multiplayer": "无",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6923419.jpg",
+        "screenshots": [
+          "https://i128.fastpic.org/thumb/2026/1015/12/82d7bb4bb89d9fde1fdcea43797ecc12.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/db/991a50fd1f045e2ad32f9057388479db.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/3c/8349b52a999ff82826134e056070823c.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/b9/e596532d2114dc7a3b8f90503510b6b9.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1015/0a/b660f0fb58de214b61712ac5847d900a.jpeg"
+        ],
+        "description": "Манхэттен охвачен вирусом. Алекс Мерсер приходит в себя в морге корпорации «Гентек» без памяти о прошлом — и с телом, способным поглощать людей, перенимать их облик, воспоминания и навыки. Пока улицы захватывают заражённые, а военные из «Чёрного дозора» зачищают город вместе с жителями, Алекс собирает по кусочкам правду о том, кто он такой и кто выпустил заразу. Бегайте по стенам небоскрёбов, прыгайте через кварталы, превращайте руки в когти, клинки и щиты, угоняйте танки и вертолёты — Нью-Йорк целиком становится полем боя.",
+        "title_id": null
+      },
       {
         "title": "Time Shift (移植版 ) [NRO][RUS]",
         "size": "4.05 GB",
