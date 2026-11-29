@@ -1,5 +1,31 @@
 [
     {
+        "title": "Infinity Blade III (3, хоумбрю) [NRO][RUS]",
+        "size": "2.82 GB",
+        "magnet": "magnet:?xt=urn:btih:ADBA1A1F0BB61B7585A80BD6F05CD43F0FA9311C&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6944911",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6944911",
+        "year": "2013",
+        "genre": "Action, Role-Playing, Fighting, Homebrew",
+        "developer": "ChAIR Entertainment, Epic Games",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Русский [RUS]",
+        "voice_lang": "английская",
+        "performance": "Да, HOS 22.5.0, Atmosphère 1.11.2",
+        "multiplayer": "Нет",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6944911.jpg",
+        "screenshots": [
+            "https://i7.imageban.ru/thumbs/2026.11.29/684b31d069d8510d69464d8ba595f905.jpg",
+            "https://i1.imageban.ru/thumbs/2026.11.29/002edf961b19992db831af5af4eda823.jpg",
+            "https://i1.imageban.ru/thumbs/2026.11.29/b8ae1640759a34828157e43fb777cd69.jpg",
+            "https://i3.imageban.ru/thumbs/2026.11.29/6dfe8561961d51c481d6a857c028e0f9.jpg"
+        ],
+        "description": "Ролевой экшен-слэшер заточенный по управление тачем.\nДействие разворачивается в постапокалиптическом мире, где остатки человечества противостоят тирании Бессмертных. Главный герой Сирис (в прошлом Осар) вместе с союзниками пытается остановить Хранителя Тайн (Галата), найти Оружия Бесконечности и освободить Кузнеца. Сюжет написан при участии Брэндона Сандерсона, а всего в игре заявлено 8 локаций и база-Убежище с союзниками и торговцами",
+        "title_id": null,
+        "version": "1.0.0"
+    },
+    {
         "title": "Time Shift (порт) [NRO][RUS]",
         "size": "4.05 GB",
         "magnet": "magnet:?xt=urn:btih:FB4603E30E971134057C588A9F73292DB9A2F909&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
@@ -6236,8 +6262,8 @@
     },
     {
         "title": "EA Sports FC 27 [NSP][RUS/Multi11]",
-        "size": "36.33 GB",
-        "magnet": "magnet:?xt=urn:btih:EDE74FB2A052FEEB976CFFE9DE0A1C5E7F6B6233&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "size": "37.26 GB",
+        "magnet": "magnet:?xt=urn:btih:8F0E807F7F454ACCEC6605E585FFDF44FF0BDB84&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6913970",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6913970",
         "year": "25.09.2026",
@@ -6259,7 +6285,7 @@
         ],
         "description": "Добро пожаловать в The World's Game в EA SPORTS FC™ 27.",
         "title_id": "0100C49025D3E000",
-        "version": "1.8e",
+        "version": "1.8f",
         "update_version": 589824,
         "titles": "0100C49025D3E000:589824:1.8e"
     },
