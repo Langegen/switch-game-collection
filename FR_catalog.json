@@ -277,8 +277,8 @@
         "developer": "Treyarch, Activision",
         "publisher": "Unknown",
         "image_format": "NRO",
-        "interface_lang": "Russe (официальный лицензионный traduction «Новый Диск»), Anglais [RUS/ENG]",
-        "voice_lang": "Russe («Новый Диск»), Anglais",
+        "interface_lang": "Russe (traduction officielle sous licence « New Disc »), Anglais [RUS/ENG]",
+        "voice_lang": "Russe (\"Nouveau Disque\"), Anglais",
         "performance": "Oui (sur 19.0.1, ultra 2.7)",
         "multiplayer": "Jusqu'à 18 joueurs",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6939455.jpg",
@@ -910,7 +910,7 @@
         "developer": "Maxis, Electronic Arts",
         "publisher": "Zumoly",
         "image_format": "NRO",
-        "interface_lang": "Russe (официальный par Софт-Клаб), Anglais [RUS / ENG]",
+        "interface_lang": "Russe (officiel par Soft Club), Anglais [RUS / ENG]",
         "voice_lang": "симлиш",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
@@ -1243,7 +1243,7 @@
         "publisher": "Atash41",
         "image_format": "NRO",
         "interface_lang": "Russe, Anglais [RUS / ENG] (смешанный), Anglais [ENG]",
-        "voice_lang": "Russe / Anglais (смешанная), Anglais",
+        "voice_lang": "Russe / Anglais (mixte), Anglais",
         "performance": "Oui 19.0.1|AMS 1.8.0|S",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6937844.jpg",
@@ -1409,7 +1409,7 @@
             "https://i128.fastpic.org/thumb/2026/1011/3a/a68f227f7ff388eacd33bda983f84e3a.jpeg",
             "https://i128.fastpic.org/thumb/2026/1011/bc/30ab38c3c56c353b543d5052394a68bc.jpeg"
         ],
-        "description": "Mercenaries 2: World in Flames, она же Mercenaries 2; с англ. — «Наёмники 2: Мир в огне» — шутер от третьего лица с открытым миром, разработанный Pandemic Studios и изданный Electronic Arts. Вторая часть серии и продолжение Mercenaries: Playground of Destruction. Анонсирована на E3 2006, вышла 31 августа 2008 года в Северной Америке и 5 сентября в Европе на PC, PlayStation 2, PlayStation 3 и Xbox 360. Пресса оценила игру средне, но коммерчески она была успешна: продано свыше 1,9 млн копий, по некоторым данным — более 2 млн.\nСюжет разворачивается в вымышленной охваченной войной Венесуэле. Игрок с самого начала выбирает одного из трёх наёмников: Криса Джейкобса — тяжеловооружённого бойца с большим запасом боеприпасов; Дженнифер Муи — быструю и скрытную убийцу; Маттиаса Нильссона — неуравновешенного шведа с ускоренным восстановлением здоровья. После предательства оружейного барона Рамона Солано, не заплатившего за работу и попытавшегося убить героя, тот решает мстить и развязывает войну, чтобы вернуть деньги и установить порядок в стране. Открытый мир Венесуэлы делится между фракциями: Союзниками, Китайцами, Пиратами, Освободительной армией Венесуэлы и силами Солано.",
+        "description": "Mercenaires 2 : Monde en flammes, alias Mercenaires 2 ; de l'anglais - Mercenaries 2: World on Fire est un jeu vidéo de tir à la troisième personne en monde ouvert développé par Pandemic Studios et publié par Electronic Arts. La deuxième partie de la série et suite de Mercenaries : Playground of Destruction. Annoncé à l'E3 2006, il est sorti le 31 août 2008 en Amérique du Nord et le 5 septembre en Europe sur PC, PlayStation 2, PlayStation 3 et Xbox 360. La presse a évalué le jeu dans la moyenne, mais il a connu un succès commercial : plus de 1,9 million d'exemplaires ont été vendus, selon certaines sources - plus de 2 millions.\nL'histoire se déroule dans un Venezuela fictif déchiré par la guerre. Dès le début, le joueur choisit l'un des trois mercenaires : Chris Jacobs, un combattant lourdement armé et doté d'une grande réserve de munitions ; Jennifer Mui - une assassine rapide et secrète ; Mattias Nilsson - un Suédois déséquilibré avec une récupération de santé accélérée. Après la trahison du baron d'armes Ramon Solano, qui n'a pas payé le travail et a tenté de tuer le héros, il décide de se venger et déclenche une guerre pour restituer l'argent et rétablir l'ordre dans le pays. Le monde ouvert du Venezuela est divisé entre factions : Alliés, Chinois, Pirates, Armée de libération vénézuélienne et forces Solano.",
         "title_id": null,
         "version": "0.2.0"
     },
@@ -1480,8 +1480,8 @@
         "developer": "American McGee, Rogue Entertainment, Electronic Arts",
         "publisher": "Looking Glass Project",
         "image_format": "NRO",
-        "interface_lang": "Russe (par 1С-СофтКлаб с улучшениями Cheshire28), Anglais [RUS / ENG]",
-        "voice_lang": "Russe (par 1С-СофтКлаб), Anglais",
+        "interface_lang": "Russe (par 1C-SoftClub avec améliorations Cheshire28), Anglais [RUS / ENG]",
+        "voice_lang": "Russe (par 1C-SoftClub), Anglais",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6936783.jpg",
@@ -1566,7 +1566,7 @@
         "developer": "Arkane Studios",
         "publisher": "Ryder978",
         "image_format": "NRO",
-        "interface_lang": "Russe (официальный par 1С-СофтКлаб), Anglais [RUS / ENG]",
+        "interface_lang": "Russe (officiel par 1C-SoftClub), Anglais [RUS / ENG]",
         "voice_lang": "Anglais",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
@@ -1998,7 +1998,7 @@
         "developer": "Spicy Horse, Electronic Arts",
         "publisher": "adumah",
         "image_format": "NRO",
-        "interface_lang": "Russe (официальный traduction par «1C-СофтКлаб») [RUS]",
+        "interface_lang": "Russe (traduction officielle par « 1C-SoftClub ») [RUS]",
         "voice_lang": "Russe, любительская par ElikaStudio",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
@@ -2888,7 +2888,7 @@
         "developer": "Infinity Ward, Activision",
         "publisher": "Araphik",
         "image_format": "NRO",
-        "interface_lang": "Russe (машинный нейроперевод), Anglais [RUS / ENG]",
+        "interface_lang": "Russe (traduction neuronale automatique), Anglais [RUS/ENG]",
         "voice_lang": "Anglais",
         "performance": "Oui",
         "multiplayer": "Non",
@@ -3026,7 +3026,7 @@
         "developer": "Epic Games",
         "publisher": "nikatin71",
         "image_format": "NRO",
-        "interface_lang": "Russe (официальный par СофтКлаб), Anglais [RUS / ENG / Multi 12]",
+        "interface_lang": "Russe (officiel par SoftClub), Anglais [RUS / ENG / Multi 12]",
         "voice_lang": "Anglais",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
@@ -3211,7 +3211,7 @@
         "developer": "Visceral Games, Electronic Arts",
         "publisher": "nikatin71",
         "image_format": "NRO",
-        "interface_lang": "Russe (любительский par PetkaBy), Anglais [RUS / ENG]",
+        "interface_lang": "Russe (amateur par PetkaBy), Anglais [RUS/ENG]",
         "voice_lang": "Anglais",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
@@ -3242,7 +3242,7 @@
         "developer": "Visceral Games, Electronic Arts",
         "publisher": "nikatin71",
         "image_format": "NRO",
-        "interface_lang": "Russe (официальный traduction), Anglais [RUS / ENG]",
+        "interface_lang": "Russe (traduction officielle), Anglais [RUS/ENG]",
         "voice_lang": "Anglais",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
@@ -3643,7 +3643,7 @@
         "developer": "Миро 'orange~' Хаверинен, Happy Paintings",
         "publisher": "r4lix",
         "image_format": "NRO",
-        "interface_lang": "Russe (любительский par Rotten Cabbage Team), Anglais [RUS / ENG]",
+        "interface_lang": "Russe (amateur par Rotten Cabbage Team), Anglais [RUS/ENG]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
@@ -3877,7 +3877,7 @@
         "titles": "01003EC027CC8000:196608:"
     },
     {
-        "title": "Prototype и Prototype 2 — хоумбрю-порты для Nintendo Switch (Xbox 360, рекомпиляция)",
+        "title": "Prototype et Prototype 2 - ports homebrew pour Nintendo Switch (Xbox 360, recompilation)",
         "size": "14.46 GB",
         "magnet": "magnet:?xt=urn:btih:B0CE8B054106028F3651E105C5E9E6B634A7FBD9&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6923320",
@@ -3886,9 +3886,9 @@
         "genre": "Homebrew",
         "developer": "Radical Entertainment (игра), fungalspores (порт для Switch)",
         "publisher": "Unknown",
-        "image_format": "NRO + NSP-форвардер",
+        "image_format": "NRO + NSP-transitaire",
         "interface_lang": "Russe, Anglais [RUS / ENG] — зависит par вашей копии",
-        "voice_lang": "Russe (в русском издании)",
+        "voice_lang": "Russe (en édition russe)",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6923320.jpg",
@@ -3950,8 +3950,8 @@
         "developer": "Avalanche Software, Digital Eclipse",
         "publisher": "Atari",
         "image_format": ".NSZ (compressé ~8%, taille installée 13.94 GB)",
-        "interface_lang": "Russe (только у «Toy Story 3»), Anglais [RUS / ENG / Multi 19]",
-        "voice_lang": "Russe (только у «Toy Story 3»), Anglais, Français, Allemand, Italien, Espagnol, шведская, норвежская, Polonais, чешская, датская, Portugais, финская",
+        "interface_lang": "Russe (uniquement pour Toy Story 3), Anglais [RUS / ENG / Multi 19]",
+        "voice_lang": "Russe (Toy Story 3 uniquement), Anglais, Français, Allemand, Italien, Espagnol, Suédois, Norvégien, Polonais, Tchèque, Danois, Portugais, Finnois",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Jusqu'à 2 joueurs",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6923106.jpg",
@@ -4189,7 +4189,7 @@
         "version": "1.0.0"
     },
     {
-        "title": "Prey 2006 (хоумбрю openPrey) [NRO][ENG,RUS (Voice Mod.)]",
+        "title": "Prey 2006 (homebrew openPrey) [NRO][ENG,RUS (Voice Mod.)]",
         "size": "1.7 GB",
         "magnet": "magnet:?xt=urn:btih:4FD418F7E5AE96076B0D24EBBF32D0B1356D6705&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6922682",
@@ -4262,7 +4262,7 @@
         "developer": "Bugbear Entertainment",
         "publisher": "antoxa2584x",
         "image_format": "NRO",
-        "interface_lang": "Russe (неизвестный пиратский traduction), Anglais [ENG]",
+        "interface_lang": "Russe (traduction pirate inconnue), Anglais [ENG]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
@@ -4720,7 +4720,7 @@
         "developer": "Infinity Ward",
         "publisher": "Lizarddav",
         "image_format": "NRO",
-        "interface_lang": "Russe (любительский из JTAGRip), Anglais [RUS / ENG]",
+        "interface_lang": "Russe (amateur de JTAGRip), Anglais [RUS/ENG]",
         "voice_lang": "Russe, portage с ПК par Новый Диск; Anglais",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
@@ -4832,7 +4832,7 @@
         "version": "1.0.4"
     },
     {
-        "title": "Need For Speed Underground (хоумбрю NFS:U) [NRO][RUS (Mod.)/ENG]",
+        "title": "Need For Speed ​​Underground (хоумбрю NFS:U) [NRO][RUS (Mod.)/ENG]",
         "size": "3.26 GB",
         "magnet": "magnet:?xt=urn:btih:EBEF7A6CD44D30C7AF1E39E960F27A4755015C8B&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6920408",
@@ -5019,7 +5019,7 @@
         "titles": "0100FD501F95A000:131072:"
     },
     {
-        "title": "Kingdom Hearts HD 1.5+2.5 Remix, 4 игры [NSP][ENG]",
+        "title": "Kingdom Hearts HD 1.5+2.5 Remix, 4 jeux [NSP][ENG]",
         "size": "53.76 GB",
         "magnet": "magnet:?xt=urn:btih:EEF15AB1AE324614B569045CA53CE2613BBACD3F&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6919586",
@@ -5082,7 +5082,7 @@
         "version": "1.0.0"
     },
     {
-        "title": "Need For Speed Carbon (хоумбрю NFS:C) [NRO][RUS]",
+        "title": "Need For Speed ​​Carbon (хоумбрю NFS:C) [NRO][RUS]",
         "size": "3.1 GB",
         "magnet": "magnet:?xt=urn:btih:1ACA0CF87119C659B0E13E87AE15021D04C9FF58&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6919329",
@@ -5188,7 +5188,7 @@
         "publisher": "nebadasSwifty",
         "image_format": "NRO",
         "interface_lang": "Russe, Anglais [RUS / ENG]",
-        "voice_lang": "Russe (par 1С-Софтклаб), или Anglais",
+        "voice_lang": "Russe (par 1S-Softklab), ou Anglais",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6918585.jpg",
@@ -5575,7 +5575,7 @@
         "version": "core v37.02"
     },
     {
-        "title": "Need For Speed Underground 2 (хоумбрю NFS:U2) [NRO][RUS/ENG]",
+        "title": "Need For Speed ​​Underground 2 (хоумбрю NFS:U2) [NRO][RUS/ENG]",
         "size": "3.56 GB",
         "magnet": "magnet:?xt=urn:btih:4E29F461DDEBA03DF220933997A763F4FB6B158D&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6916744",
@@ -5586,7 +5586,7 @@
         "publisher": "antoxa2584x",
         "image_format": "NRO",
         "interface_lang": "Russe, Anglais [RUS / ENG]",
-        "voice_lang": "Russe (par СофтКлаб), Anglais",
+        "voice_lang": "Russe (par SoftClub), Anglais",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6916744.jpg",
@@ -5771,7 +5771,7 @@
         "developer": "Tensori Oy, XenoXeno, Playstige Interactive",
         "publisher": "Tensori",
         "image_format": ".NSZ (compressé ~59%, taille installée 6.58 GB)",
-        "interface_lang": "Russe (только Pools), Anglais [RUS / ENG / Multi 11]",
+        "interface_lang": "Russe (piscines uniquement), Anglais [RUS/ENG/Multi 11]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
@@ -6063,7 +6063,7 @@
         "titles": "01000BC021FF2000:0:"
     },
     {
-        "title": "Need For Speed Most Wanted (хоумбрю NFS:MW) [NRO][RUS]",
+        "title": "Need For Speed ​​Most Wanted (хоумбрю NFS:MW) [NRO][RUS]",
         "size": "5.92 GB",
         "magnet": "magnet:?xt=urn:btih:20E2E644F0D793D2AEA560B988B0E3F6EC1FA7A3&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6915309",
@@ -8425,7 +8425,7 @@
         "developer": "Mages Inc.",
         "publisher": "Spike Chunsoft Co., Ltd.",
         "image_format": "NSP, repack",
-        "interface_lang": "Russe [RUS] par Самец Апельсина",
+        "interface_lang": "Russe [RUS] par Male Orange",
         "voice_lang": "Japonais",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
@@ -10017,7 +10017,7 @@
         "genre": "Adventure, Simulator",
         "developer": "Gameloft",
         "publisher": "Gameloft",
-        "image_format": "NSP + custom save для разблокировки DLC",
+        "image_format": "NSP + sauvegarde personnalisée pour débloquer le DLC",
         "interface_lang": "Anglais [ENG]",
         "voice_lang": "Anglais",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
@@ -10161,7 +10161,7 @@
             "https://i128.fastpic.org/thumb/2026/0805/b7/c0dc81725543d835953d23b6a36001b7.jpeg",
             "https://i128.fastpic.org/thumb/2026/0805/99/b198daaa20bc7e8d3c487da8a3561099.jpeg"
         ],
-        "description": "Pokémon Red Version и Blue Version (яп. ポケットモンスター 赤・緑 покэтто монсута: ака мидори, «Покемон: Красная версия» и «Синяя версия», в Японии «Красная» и «Зелёная версия») — японские ролевые видеоигры, разработанные Game Freak и выпущенные Nintendo на портативной игровой консоли Game Boy. Они являются первыми играми в серии Pokémon. Продажи начались 27 февраля 1996 года в Японии, а в течение трёх следующих лет и в Америке, Европе и Австралии. Pokémon Yellow, дополнение игр, вышла примерно через год после североамериканского релиза.\nИгрок путешествует как тренер покемонов по вымышленному региону Канто, общаясь и сражаясь с другими тренерами. Цель игры — стать величайшим тренером покемонов в регионе, победив других лучших тренеров региона — Элитную Четвёрку. Другая цель заключается в том, чтобы поймать всех 151 покемона и заполнить информацией о них Покедекс — электронную энциклопедию о покемонах. Игры практически ничем не отличаются друг от друга, кроме покемонов для ловли — в каждой игре для полной коллекции не хватает примерно двадцати видов, и, чтобы собрать полную коллекцию, игроку одной версии придётся обмениваться с обладателем другой версии.\nИгры получили хорошие оценки у критиков; они хвалили их возможность многопользовательской игры, особенно концепцию обмена покемонами. Red и Blue получили 89% от GameRankings и удерживали постоянное место в рейтинге «Топ 100 лучших игр всех времён» по версии IGN. Релиз игры положил начало многомиллионному франчайзу «Покемон» и продаже миллионов копий игры по всему миру, поэтому в 2009 году игра попала в Книгу рекордов Гиннесса в разделе «Самая продаваемая RPG на Game Boy» и «Самая продаваемая RPG всех времён».",
+        "description": "Pokémon Version Rouge et Version Bleue (japonais : ポケットモンスター 赤・緑 poketto monsuta : alias midori, « Pokémon : Version Rouge » et « Version Bleue », au Japon « Version Rouge » et « Version Verte ») sont des jeux vidéo de rôle japonais développés par Game Freak et publiés par Nintendo sur console de jeu portable Game Boy. Ce sont les premiers jeux de la série Pokémon. Les ventes ont débuté le 27 février 1996 au Japon et au cours des trois années suivantes en Amérique, en Europe et en Australie. Pokémon Jaune, un pack d'extension pour les jeux, est sorti environ un an après sa sortie nord-américaine.\nLe joueur voyage en tant qu'entraîneur Pokémon dans la région fictive de Kanto, interagissant et combattant d'autres entraîneurs. Le but du jeu est de devenir le plus grand entraîneur de Pokémon de la région en battant les autres meilleurs entraîneurs de la région, les Elite Four. Un autre objectif est d'attraper les 151 Pokémon et de remplir le Pokédex, une encyclopédie électronique sur les Pokémon, avec des informations à leur sujet. Les jeux ne sont pratiquement pas différents les uns des autres, à l'exception de Pokémon à attraper - dans chaque jeu, il n'y a pas assez d'espèces pour une collection complète, et afin de collecter une collection complète, un joueur d'une version devra échanger avec le propriétaire d'une autre version.\nLes jeux ont reçu de bonnes critiques de la part des critiques ; ils ont loué leurs capacités multijoueurs, notamment le concept d'échange de Pokémon. Rouge et Bleu ont reçu une note de 89 % du GameRankings et ont conservé une place constante dans le Top 100 des jeux de tous les temps d'IGN. La sortie du jeu a marqué le début de la franchise Pokémon de plusieurs millions de dollars et la vente de millions d'exemplaires du jeu à travers le monde. Ainsi, en 2009, le jeu a été inclus dans le Livre Guinness des records dans les sections « RPG le plus vendu sur Game Boy » et « RPG le plus vendu de tous les temps ».",
         "title_id": null,
         "version": "0.3.50"
     },
@@ -10508,7 +10508,7 @@
         "publisher": "Blizzard Entertainment",
         "image_format": "NSP",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 10]",
-        "voice_lang": "Russe / или американский Anglais / или британский Anglais",
+        "voice_lang": "Russe / ou Anglais américain / ou Anglais britannique",
         "performance": "Oui (sur 16.0.3, Atmosphere 1.5.4)",
         "multiplayer": "Jusqu'à 4 joueurs",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5758071.jpg",
@@ -11030,7 +11030,7 @@
             "https://i128.fastpic.org/thumb/2026/0717/a6/15e58472fe271421614189f337e50ea6.jpeg",
             "https://i128.fastpic.org/thumb/2026/0717/a3/fb266ee413512c759959a662c9121ea3.jpeg"
         ],
-        "description": "Nintendo 3DS (яп. ニンテンドー3DS нинтэндо: сури: ди: эсу, nɪnˈtɛndoʊ ˈθriˈdiɛs) — портативная игровая система производства Nintendo, выпущенная в конце марта 2011 года.",
+        "description": "Nintendo 3DS (japonais : ニンテンドー3DS nintendo : suri : di : esu, nɪnˈtɛndoʊ ˈθriˈdiɛs) est une console de jeu portable fabriquée par Nintendo, sortie fin mars 2011.",
         "title_id": null,
         "version": "2.2.1"
     },
@@ -14032,7 +14032,7 @@
         "genre": "Music, Party, Fitness",
         "developer": "Ubisoft Paris",
         "publisher": "Ubisoft",
-        "image_format": "NSP + custom offline cache от jecboom (RamaJD)",
+        "image_format": "NSP + cache hors ligne personnalisé de jecboom (RamaJD)",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 13]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 18.1.0, Atmosphere 1.7.1)",
@@ -15783,7 +15783,7 @@
         "genre": "Online Multiplayer, Shooter, Action",
         "developer": "People Can Fly, Epic Games, Inc.",
         "publisher": "Epic Games",
-        "image_format": "NSP + custom байпасс интернет-серверов Nintendo tagNX",
+        "image_format": "NSP + serveurs Internet de contournement personnalisé Nintendo tagNX",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 14]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 20.5.0)",
@@ -16169,7 +16169,7 @@
         "publisher": "ZenoArrows, Svxy TnyavnToツ゚",
         "image_format": "NRO",
         "interface_lang": "Russe (traduction par Gordon CMB, portage PG Team), Anglais [RUS / ENG]",
-        "voice_lang": "Russe (два варианта: par PS2 Vector или par PC Bkmz), или Anglais",
+        "voice_lang": "Russe (deux options : par PS2 Vector ou par PC Bkmz), ou Anglais",
         "performance": "Oui (sur 16.1.0, Atmosphere 1.5.5)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6418807.jpg",
@@ -16587,7 +16587,7 @@
         "publisher": "2K",
         "image_format": "NSP, repack",
         "interface_lang": "Russe [RUS] traduction par 1С и др.",
-        "voice_lang": "Russe (только Borderlands 1) par 1С и GamesVoice, Anglais",
+        "voice_lang": "Russe (Borderlands 1 uniquement) par 1C et GamesVoice, Anglais",
         "performance": "Oui (sur 13.0.0, Atmosphere 1.1.1)",
         "multiplayer": "Jusqu'à 4 joueurs",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6123790.jpg",
@@ -18433,7 +18433,7 @@
         "titles": "01006C5015E84000:851968:"
     },
     {
-        "title": "NAMCO Museum Arcade Pac / Archive Vol. 1-2 / Namcot Collection + 30 DLC (Pacman, Battle City, Tank Force, Galaga, Galaxian, Splatterhouse и пр.) [NSZ][ENG]",
+        "title": "Musée NAMCO Arcade Pac / Archive Vol. 1-2 / Namcot Collection + 30 DLC (Pacman, Battle City, Tank Force, Galaga, Galaxian, Splatterhouse et par.) [NSZ][ENG]",
         "size": "1.22 GB",
         "magnet": "magnet:?xt=urn:btih:8763E753D3079D537B81ECE9563C4053F7EE9091&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "5681352",
@@ -19171,7 +19171,7 @@
             "https://i127.fastpic.org/thumb/2026/0707/c1/3c0d364ec36b033e1b3758660270aec1.jpeg",
             "https://i127.fastpic.org/thumb/2026/0707/61/d02b808af37be1d29dc90e63f4f32e61.jpeg"
         ],
-        "description": "LEGO Ninjago: Shadow of Ronin («Тень Ронина») — видеоигра по мотивам LEGO Ninjago: Masters of Spinjitzu, изначально выпущенная на Nintendo 3DS и PlayStation Vita. Позднее она была выпущена как приложение для iOS и Android. События этой игры происходят между сезонами №4 и №5.\nВ Ниндзяго новая угроза, и имя ей — Ронин. Он возглавляет армию злых самураев и с помощью древнего оружия, известного как Обсидиановая Глефа, крадет у ниндзя воспоминания. Вам предстоит помочь ниндзя вернуть украденные воспоминания и силы, помешав Ронину исполнить коварный замысел, который навлечет на Ниндзяго еще большую беду. Вас ждут знакомые по сериалу пейзажи, включая Храм льда и Ядовитую топь, загадочный новый остров, а также визит в Спиндзяго, где ниндзя тренируются под надзором великого сэнсэя Дарета и сэнсэя Ву.",
+        "description": "LEGO Ninjago : Shadow of Ronin est un jeu vidéo basé sur LEGO Ninjago : Masters of Spinjitzu, initialement sorti sur Nintendo 3DS et PlayStation Vita. Il a ensuite été publié sous forme d'application pour iOS et Android. Ce jeu se déroule entre les saisons #4 et #5.\nIl y a une nouvelle menace dans Ninjago, et son nom est Ronin. Il dirige une armée de samouraïs maléfiques et utilise une arme ancienne connue sous le nom d'Obsidian Glaive pour voler les souvenirs des ninjas. Vous devrez aider le ninja à retrouver ses souvenirs et ses pouvoirs volés, empêchant Ronin de mettre en œuvre un plan insidieux qui entraînera un désastre encore plus grand pour Ninjago. Attendez-vous à des paysages familiers de la série, notamment le Temple de Glace et le Marais Poison, une nouvelle île mystérieuse et une visite à Spinjago, où les ninjas s'entraînent sous la supervision des grands Sensei Dareth et Sensei Wu.",
         "title_id": null,
         "version": "1.0.1"
     },
@@ -19365,7 +19365,7 @@
         "publisher": "CAPCOM",
         "image_format": "NSP",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 7]",
-        "voice_lang": "Japonais, Anglais, и язык Monster Hunter",
+        "voice_lang": "Le japonais, l'anglais et la langue Monster Hunter",
         "performance": "Oui (sur 15.0.1, Atmosphere 1.4.1)",
         "multiplayer": "Jusqu'à 4 joueurs",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5993911.jpg",
@@ -20795,7 +20795,7 @@
         "developer": "Dolphin Emulator Project",
         "publisher": "tico",
         "image_format": "NRO",
-        "interface_lang": "Russe (2 игры), Anglais [RUS / ENG]",
+        "interface_lang": "Russe (2 jeux), Anglais [RUS/ENG]",
         "voice_lang": "Anglais",
         "performance": "Oui (sur 21.2.0, Atmosphere 1.11.1)",
         "multiplayer": "Non",
@@ -20811,7 +20811,7 @@
             "https://i127.fastpic.org/thumb/2026/0527/3b/42b774f83fbf4a1d2d6373967a2c533b.jpeg",
             "https://i127.fastpic.org/thumb/2026/0527/dd/1f83199381e6698c450bf31d794700dd.jpeg"
         ],
-        "description": "Nintendo GameCube (яп. ニンテンドーゲームキューブ Нинтэндо: Гэ:мукю:бу); официально названная GCN на Западе и NGC в Японии — четвёртая домашняя игровая консоль, разработанная японской корпорацией Nintendo. Относится к шестому поколению игровых систем. Преемник Nintendo 64 и предшественник Nintendo Wii.\nDolphin — open-source эмулятор консолей Wii, GameCube и игровых автоматов Triforce. Является первым эмулятором, способным запускать коммерческие игры, выпущенные для платформ GameCube и Wii. Название эмулятора является отсылкой к кодовому имени консоли GameCube — Nintendo Dolphin.\nКроме того, включены следующие игры вместе с обложками:",
+        "description": "Nintendo GameCube (japonais : ニンテンドーゲームキューブ Nintendo : Ge:mukyu:bu) ; Officiellement nommée GCN en Occident et NGC au Japon, il s'agit de la quatrième console de jeu vidéo domestique développée par la société japonaise Nintendo. Appartient à la sixième génération de systèmes de jeu. Successeur de la Nintendo 64 et prédécesseur de la Nintendo Wii.\nDolphin est un émulateur open source pour les consoles Wii, GameCube et les machines à sous Triforce. Il s'agit du premier émulateur capable d'exécuter des jeux commerciaux sortis sur les plateformes GameCube et Wii. Le nom de l'émulateur fait référence au nom de code de la console GameCube - Nintendo Dolphin.\nDe plus, les jeux suivants sont inclus avec leurs couvertures :",
         "title_id": null,
         "version": "0.7.1"
     },
@@ -21907,7 +21907,7 @@
         "publisher": "Aspyr",
         "image_format": ".NSZ (compressé ~13%, taille installée 12,13 Go), reconditionner avec des vidéos compressées",
         "interface_lang": "Russe, Anglais [RUS / ENG]",
-        "voice_lang": "Russe («1С-СофтКлаб»), Anglais",
+        "voice_lang": "Russe (« 1C-SoftClub »), Anglais",
         "performance": "Oui (sur 20.5.0, Atmosphere 1.9.5)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6776270.jpg",
@@ -22339,7 +22339,7 @@
         "titles": "0100BA8001DC6000:131072:;010086300486E000:0:;01009CE00AFAE000:65536:;01004C000AFDC000:0:;0100EBE002B3E000:131072:;01008FD004DB6000:0:"
     },
     {
-        "title": "Neo Geo Pocket Color + 90 jeux — NeoGeo Sonic The Hedgehog Pocket Adventure, SNK vs. Capcom, King of Fighters, Samurai Shodown, Metal Slug, Pac-Man, Rockman Battle и др. (NeoPop, Retroarch) [ENG/JAP][NSP]",
+        "title": "Neo Geo Pocket Color + 90 jeux — NeoGeo Sonic The Hedgehog Pocket Adventure, SNK vs. Capcom, King of Fighters, Samurai Shodown, Metal Slug, Pac-Man, Rockman Battle et autres. (NeoPop, Retroarch) [ENG/JAP][NSP]",
         "size": "181.7 MB",
         "magnet": "magnet:?xt=urn:btih:0EEACACB2CF76CC81F39FB3938836B547C99ABD5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "5916309",
@@ -23331,7 +23331,7 @@
         "titles": "0100582026010000:327680:"
     },
     {
-        "title": "NetherSX2 (бывш. AetherSX2) плюс ARMSX2 NX PS2: эмуляторы Sony PlayStation 2 PCSX2 для HOS + Deus Ex the Conspiracy [NRO][ENG]",
+        "title": "NetherSX2 (anciennement AetherSX2) plus ARMSX2 NX PS2 : émulateurs Sony PlayStation 2 PCSX2 pour HOS + Deus Ex the Conspiracy [NRO][ENG]",
         "size": "1.41 GB",
         "magnet": "magnet:?xt=urn:btih:2307C5D5EF14D14D0AA6FF706141F74DA1984B27&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6875806",
@@ -23357,7 +23357,7 @@
             "https://i127.fastpic.org/thumb/2026/0712/38/5dd912d3cf20ebcc7ac897d521fd5b38.jpeg",
             "https://i127.fastpic.org/thumb/2026/0712/09/298938751a7a486486432f97aad07309.jpeg"
         ],
-        "description": "PlayStation 2 (яп. プレイステーション2 Пурэйсутэ:сён Цу:, официально PS2) — вторая игровая приставка, выпущенная компанией Sony, наследница PlayStation 1 и предшественница PlayStation 3. О начале разработки было объявлено в марте 1999 года, продажи в Японии началась 4 марта 2000-го.\nЭта домашняя игровая приставка стала наиболее быстро продаваемой и самой популярной игровой консолью в истории, на третий квартал 2011 года в мире продано почти 155 миллионов экземпляров PS2. Отцом PlayStation называют Кэна Кутараги, который стоял во главе группы, занятой разработкой и выпуском на рынок сначала PlayStation в 1994 году, а затем PlayStation 2, PlayStation Portable и PlayStation 3. PlayStation 2 получила огромное признание критиков и игроков после своего выхода. Обзоры хвалили её аппаратные и графические возможности. Журнал PC Magazine в 2001 году назвал консоль выдающейся, высоко оценив её примечательные компоненты, такие как процессор Emotion Engine и 32 МБ оперативной памяти.\nNetherSX2 — быстрый open-source эмулятор Sony PlayStation 2 для Android, представляет собой обновляемую и улучшенную версию закрытого AetherSX2.\nARMSX2 — open-source эмулятор с полностью открытым исходным кодом по лицензии GPLv3, предназначенный для запуска на ARM-устройствах. Проект использует в качестве основы эмулятор PCSX2 для ПК; PCSX2 использует трансляцию x86-to-Arm64.\nТакже включены следующие две PS2-игры:",
+        "description": "PlayStation 2 (japonais : プレイステーション2 Pureisute : syon Tsu :, officiellement PS2) est la deuxième console de jeu lancée par Sony, successeur de la PlayStation 1 et prédécesseur de la PlayStation 3. Le début du développement a été annoncé en mars 1999, les ventes au Japon ont commencé le 4 mars 2000.\nLa console de jeu vidéo domestique est devenue la console de jeu la plus vendue et la plus populaire de l'histoire, avec près de 155 millions d'unités PS2 vendues dans le monde au troisième trimestre 2011. Le père de la PlayStation est connu sous le nom de Ken Kutaragi, qui a dirigé l'équipe qui a développé et lancé d'abord la PlayStation en 1994, puis la PlayStation 2, la PlayStation Portable et la PlayStation 3. La PlayStation 2 a reçu un énorme succès de la part des critiques et des joueurs lors de sa sortie. Les critiques ont loué ses capacités matérielles et graphiques. PC Magazine a qualifié la console d'exceptionnelle en 2001, louant ses composants notables tels que le processeur Emotion Engine et 32 ​​Mo de RAM.\nNetherSX2 est un émulateur Sony PlayStation 2 open source rapide pour Android, qui est une version mise à jour et améliorée de l'AetherSX2 fermé.\nARMSX2 est un émulateur open source avec un code source entièrement ouvert sous licence GPLv3, conçu pour fonctionner sur les appareils ARM. Le projet utilise l'émulateur PCSX2 pour PC comme base ; PCSX2 utilise la traduction x86 vers Arm64.\nSont également inclus les deux jeux PS2 suivants :",
         "title_id": null
     },
     {
@@ -24263,7 +24263,7 @@
             "https://i125.fastpic.org/thumb/2025/0622/ac/879c8c275028a8c1082e3373987eb9ac.jpeg",
             "https://i125.fastpic.org/thumb/2025/0622/18/9729fb254e7f4f336f38b28b840c6b18.jpeg"
         ],
-        "description": "Mario Kart 64 (яп. マリオカート64 Марио Ка:то Рокудзю:ён) — гоночная видеоигра, разработанная подразделением Nintendo Entertainment Analysis and Development и выпущенная Nintendo эксклюзивно для консоли Nintendo 64 в 1996-ом году. Игра включает в себя 4 кубка, по четыре трассы в каждом. Пройдя соревнование на максимальной сложности, игрок открывает для себя новый экстра-уровень, в котором можно было пройти те же самые трассы, но в зеркальном отображении.\nКроме стандартного состязания, присутствуют режимы одиночной гонки и битвы. Для битвы отводится 4 специальных арены. Целью этого режима является уничтожение трёх воздушных шариков у каждого противника. Лишившийся всех шариков игрок превращается в боб-омб, которая также может передвигаться по арене, и подрывать оставшихся на ней игроков.\nМожно играть одним из восьми любимых персонажей, на ваш выбор:",
+        "description": "Mario Kart 64 (マ リ オ カ ー ト 64 Mario Kato Rokujuyon) est un jeu vidéo de course développé par Nintendo Entertainment Analysis and Development et publié par Nintendo exclusivement pour la console Nintendo 64 en 1996. Le jeu comprend 4 tasses, avec quatre pistes chacune. Après avoir terminé la compétition en difficulté maximale, le joueur découvre un nouveau niveau supplémentaire, dans lequel il était possible de parcourir les mêmes pistes, mais en image miroir.\nEn plus de la compétition standard, il existe des modes de course unique et de combat. Il y a 4 arènes spéciales pour la bataille. Le but de ce mode est de détruire trois ballons de chaque adversaire. Un joueur qui a perdu toutes les balles se transforme en bob-omb, qui peut également se déplacer dans l'arène et saper les joueurs restants.\nVous pouvez incarner l'un des huit personnages préférés de votre choix :",
         "title_id": null,
         "version": "Bolognese Alfa 1.0.0"
     },
@@ -24427,7 +24427,7 @@
         "developer": "BBG Entertainment",
         "publisher": "BBG Entertainment",
         "image_format": ".NSZ (compressé ~60%, taille installée 1.78 GB)",
-        "interface_lang": "Russe (только Deluxe), Anglais [RUS / ENG / Multi 11] + кастомный Russe LFS-mod pour 30th Anniversary",
+        "interface_lang": "Russe (Deluxe uniquement), Anglais [RUS / ENG / Multi 11] + mod Russe LFS personnalisé pour 30th Anniversary",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 20.5.0, Atmosphere 1.9.5)",
         "multiplayer": "Non",
@@ -24951,7 +24951,7 @@
         "titles": "0100EB100AB42000:65536:"
     },
     {
-        "title": "Professor Layton and the Curious Village HD / Diabolical Box (Pandora's Box) / Unwound Future (Lost Future) / Layton Brothers Mystery Room, порты [NSP][ENG,RUS (Mod.)]",
+        "title": "Professeur Layton et l'étrange village HD / Diabolical Box (Pandora's Box) / Unwound Future (Lost Future) / Layton Brothers Mystery Room, порты [NSP][ENG,RUS (Mod.)]",
         "size": "3.21 GB",
         "magnet": "magnet:?xt=urn:btih:FDF20DE675E5AD44222CBEE9490879A0CF3DA950&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6870317",
@@ -25022,7 +25022,7 @@
         "developer": "Lucas Pope",
         "publisher": "ChanseyIsTheBest, Rinnegatamante, Andy Nguyen, fgsfds",
         "image_format": "NRO",
-        "interface_lang": "Russe (официальный par Lazy Games), Anglais [RUS / ENG / Multi 16]",
+        "interface_lang": "Russe (officiel par Lazy Games), Anglais [RUS/ENG/Multi 16]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
@@ -25143,7 +25143,7 @@
         "developer": "Nintendo EAD",
         "publisher": "Dima353",
         "image_format": "NRO",
-        "interface_lang": "Russe [RUS] par Zelda64Rus/Шедевр",
+        "interface_lang": "Russe [RUS] par Zelda64Rus/Masterpiece",
         "voice_lang": "Anglais",
         "performance": "Oui (sur 15.0.1, Atmosphere 1.4.1)",
         "multiplayer": "Non",
@@ -25383,7 +25383,7 @@
         "developer": "Storytaco 스토리타코",
         "publisher": "StoryTaco",
         "image_format": "NSP",
-        "interface_lang": "Russe (только 1-ая часть), Anglais [RUS / ENG / Multi 12]",
+        "interface_lang": "Russe (1ère partie seulement), Anglais [RUS / ENG / Multi 12]",
         "voice_lang": "Coréen",
         "performance": "Oui (sur 21.2.0, Atmosphere 1.10.2)",
         "multiplayer": "Non",
@@ -28548,7 +28548,7 @@
         "developer": "Chucklefish, OpenStarbound",
         "publisher": "RohanBhattacharyya",
         "image_format": "NRO",
-        "interface_lang": "Russe (неофициальный mod), Anglais [RUS / ENG]",
+        "interface_lang": "Russe (mod non officiel), Anglais [RUS/ENG]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
@@ -31256,7 +31256,7 @@
         "publisher": "Aeternum Game Studios",
         "image_format": ".NSP",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 8]",
-        "voice_lang": "Langue fictive (Russe в заставке)",
+        "voice_lang": "Langue fictive (Russe dans l'intro)",
         "performance": "Oui (sur 15.0.1, Atmosphere 1.4.0)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6279483.jpg",
@@ -31362,7 +31362,7 @@
         "titles": "010029B0118E8000:196608:"
     },
     {
-        "title": "Paprium (на Retroarch) [NSP][ENG]",
+        "title": "Paprium (sur Retroarch) [NSP][ENG]",
         "size": "549.5 MB",
         "magnet": "magnet:?xt=urn:btih:67E181A18588793A8E22FA11A6009713F9FD351D&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6727760",
@@ -31388,7 +31388,7 @@
             "https://i125.fastpic.org/thumb/2025/0803/8c/25ffb9c0a4d3f4f59b1690ea343afb8c.jpeg",
             "https://i125.fastpic.org/thumb/2025/0803/c0/dca478c7bdd09e0eab231fd6a69f0ec0.jpeg"
         ],
-        "description": "Paprium — это homebrew-видеоигра в жанре beat 'em up, разработанная и изданная инди-студией WaterMelon для Sega Mega Drive в 2020-ом году; начальная разработка началась в ~2013-2014 годах. Перед выпуском Paprium прошёл восьмилетний цикл разработки, во время которой WaterMelon и какие-либо отдельные разработчики практически не общались с прессой и не говорили ничего о разработке игры. Из-за этого до первых поставок игры в конце 2020 года игра считалась отменённой.\nПроект походит по стилю на другие игры beat 'em up, которые выходили на Sega Mega Drive в конце 80-х и начале 90-х, такие как Golden Axe и Streets of Rage, с визуальными эффектами, стилизованными под различные медиа в жанре киберпанк. Игра предлагает три режима: «оригинальный», «аркадный» и «арена», изначально недоступная для запуска. Оригинальный и аркадный режимы доступны при первом запуске игры, их не требуется открывать в процессе прохождения, при этом в оригинальном режиме есть кат-сцены и выбранный игроком ход игры (дальнейшее развитие сюжета и смена локаций), в то время как в аркадном режиме игра идёт в строго установленном разработчиками маршруте повествования. Режим арены открывается после прохождения оригинального режима, представляет собой режим выживания.\nСюжет начинается с трёх игровых персонажей: Тага, Алекса и Дайса, каждый со своей силой и скоростью, а также с несколькими другими игровыми персонажами, которых игрок может разблокировать по ходу игры. Игра следует за тремя персонажами в Паприуме, вымышленном городе, построенном после масштабной ядерной войны, расположенном «где-то в равноудалённой точке между Шанхаем, Токио и Пхеньяном» в 8А2 году, шестнадцатеричном значении для 2210 года.\nАппаратное обеспечение картриджа Paprium уникально как среди коммерчески выпущенных игр Sega Mega Drive, так и среди самодельных выпусков. Картридж содержит специальный набор микросхем под названием «DATENMEISTER» или упоминаемый WaterMelon как набор микросхем «DT128M16VA1LT». Это не первый раз, когда игра для Sega Mega Drive выпускается с дополнительным оборудованием для улучшения графических возможностей аппаратного обеспечения консоли, однако это первый раз, когда чипсет Sega Virtua Processor (SVP), созданный для версии Virtua Racing на Sega Mega Drive используется для выпуска картриджа для homebrew игры с собственным чипсетом. Этот набор микросхем находится под металлическим радиатором на печатной плате картриджа (PCB). Пользователи, снявшие радиатор, обнаружили эпоксидную смолу, покрывающую чипсет DATENMEISTER, нанесённую туда компанией WaterMelon для предотвращения обратной разработки чипсета. Удаление эпоксидной смолы показывает несколько дополнительных микросхем, таких как Altera FPGA (10M02SCU169C8G), микроконтроллер STMicroelectronics (STM32F446ZEJ6), микроконтроллер Spansion (GL064N90FFIS2), полупроводниковое ОЗУ ISSI (IS42S16100H) и два логических элемента от ON Semiconductor (74LCX245 и 74LCX257), который используется для обработки дополнительных аудиоканалов, а также для помощи консоли в различных игровых задачах (управление VRAM, создание таблицы спрайтов и проч.). Картридж использует флэш-память для сохранения данных, ему не нужно полагаться на функцию сохранения пароля или экономить заряд батареи, как во многих играх Sega Mega Drive, выпущенных в течение срока службы консоли. Он имеет 64 мегабита памяти = 8 мегабайт, что делает его одним из самых больших картриджей Sega Mega Drive, когда-либо выпущенных в продажу.",
+        "description": "Paprium est un jeu vidéo homebrew beat'em up développé et publié par le studio indépendant WaterMelon pour la Sega Mega Drive en 2020 ; le développement initial a commencé en 2013-2014. Paprium a traversé un cycle de développement de huit ans avant sa sortie, au cours duquel WaterMelon et les développeurs individuels n'ont pratiquement eu aucun contact avec la presse ni quoi que ce soit à dire sur le développement du jeu. Pour cette raison, le jeu a été considéré comme annulé jusqu'aux premières expéditions du jeu fin 2020.\nLe projet est similaire dans son style à d'autres beat'em ups sortis sur Sega Mega Drive à la fin des années 80 et au début des années 90, tels que Golden Axe et Streets of Rage, avec des visuels stylisés d'après divers médias cyberpunk. Le jeu propose trois modes : « original », « arcade » et « arène », initialement indisponible au lancement. Les modes original et arcade sont disponibles au premier démarrage du jeu, ils n'ont pas besoin d'être ouverts pendant le passage, tandis que dans le mode original il y a des scènes coupées et le déroulement du jeu choisi par le joueur (poursuite du développement de l'intrigue et changement de lieux), tandis que dans le mode arcade le jeu suit un parcours narratif strictement établi par les développeurs. Le mode arène s'ouvre après avoir terminé le mode original et est un mode survie.\nL'histoire commence avec trois personnages jouables : Tug, Alex et Dice, chacun avec sa propre force et sa propre vitesse, ainsi que plusieurs autres personnages jouables que le joueur peut débloquer au fur et à mesure de la progression du jeu. Le jeu suit trois personnages de Paprium, une ville fictive construite après une guerre nucléaire massive, située \"quelque part à égale distance entre Shanghai, Tokyo et Pyongyang\" en l'an 8A2, la valeur hexadécimale de l'année 2210.\nLe matériel de la cartouche Paprium est unique parmi les jeux Sega Mega Drive commercialisés et les versions maison. La cartouche contient un chipset spécial appelé \"DATENMEISTER\" ou appelé par WaterMelon le chipset \"DT128M16VA1LT\". Ce n'est pas la première fois qu'un jeu Sega Mega Drive est publié avec du matériel supplémentaire pour améliorer les capacités graphiques du matériel de la console, mais c'est la première fois que le chipset Sega Virtua Processor (SVP) créé pour la version Sega Mega Drive de Virtua Racing est utilisé pour sortir une cartouche de jeu homebrew avec son propre chipset. Ce chipset est situé sous un dissipateur thermique métallique sur le circuit imprimé (PCB) de la cartouche. Les utilisateurs qui ont retiré le dissipateur thermique ont trouvé de la résine époxy recouvrant le chipset DATENMEISTER, appliquée par WaterMelon pour empêcher l'ingénierie inverse du chipset. Le retrait de l'époxy révèle plusieurs puces supplémentaires telles qu'un FPGA Altera (10M02SCU169C8G), un microcontrôleur STMicroelectronics (STM32F446ZEJ6), un microcontrôleur Spansion (GL064N90FFIS2), une RAM semi-conductrice ISSI (IS42S16100H) et deux portes logiques d'ON Semiconductor (74LCX245 et 74LCX257), qui sert à traiter des canaux audio supplémentaires, ainsi qu'à assister la console dans diverses tâches de jeu (gestion de la VRAM, création de table de sprites, etc.). La cartouche utilise la mémoire flash pour sauvegarder les données et ne nécessite pas de fonction de sauvegarde de mot de passe ni d'économie de batterie comme de nombreux jeux Sega Mega Drive sortis pendant la durée de vie de la console. Elle dispose de 64 mégabits de mémoire = 8 mégaoctets, ce qui en fait l'une des plus grandes cartouches Sega Mega Drive jamais commercialisées.",
         "title_id": null,
         "version": "PAP 1.7.4"
     },
@@ -32501,7 +32501,7 @@
         "titles": "0100F9F00C696000:983040:"
     },
     {
-        "title": "Rocks 'n' Diamonds / Mirror Magic (с уровнями Boulder Dash, Supaplex, Emerald Mine, хоумбрю) [NSP][ENG]",
+        "title": "Rocks 'n' Diamonds / Mirror Magic (avec niveaux Boulder Dash, Supaplex, Emerald Mine, Homebrew) [NSP][ENG]",
         "size": "72.4 MB",
         "magnet": "magnet:?xt=urn:btih:51A4FC9B440B99FF026197CD76A3B1061CB035E8&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6232384",
@@ -32525,7 +32525,7 @@
             "https://i120.fastpic.org/thumb/2022/0704/dc/a302a32004430fb0d7202624861840dc.jpeg",
             "https://i120.fastpic.org/thumb/2022/0704/3b/0d8ff8343371b9343fa5e8faf660ea3b.jpeg"
         ],
-        "description": "Rocks’n’Diamonds — аркадная скроллинг Tile-based логическая видеоигра с элементами экшен. Поддерживает уровни из других аналогичных игр, в том числе Boulder Dash, Supaplex, Emerald Mine и Sokoban. Создана компанией Artsoft Entertainment и дизайнером Хольгером Шемелем. Персонаж, управляемый игроком должен пройти «пещеры», собирая алмазы и стараясь избежать встречи с опасными существами, не попадать под падающий камень и не оказаться в безвыходном тупике.\nПервый релиз вышел в 1995 году. Игра написана на языке C++, использует графическую библиотеку SDL / Xlib, работает под разными операционными системами, включая: Linux, *BSD, MS-DOS, Windows, Mac OS X, PalmOS, подробнее.",
+        "description": "Rocks'n'Diamonds est un jeu vidéo logique basé sur des tuiles à défilement d'arcade avec des éléments d'action. Prend en charge les niveaux d'autres jeux similaires, notamment Boulder Dash, Supaplex, Emerald Mine et Sokoban. Créé par Artsoft Entertainment et le designer Holger Schemel. Le personnage contrôlé par le joueur doit traverser des « grottes », collecter des diamants et essayer d'éviter de rencontrer des créatures dangereuses, de ne pas se faire toucher par une chute de pierre et de ne pas se retrouver dans une impasse désespérée.\nLa première version est sortie en 1995. Le jeu est écrit en C++, utilise la bibliothèque graphique SDL/Xlib, fonctionne sous différents systèmes d'exploitation, notamment : Linux, *BSD, MS-DOS, Windows, Mac OS X, PalmOS, plus de détails.",
         "title_id": null,
         "version": "1.15"
     },
@@ -32791,7 +32791,7 @@
             "https://i127.fastpic.org/thumb/2026/0625/d5/7548464fbf6d53a53f9a9ed6f26504d5.jpeg",
             "https://i127.fastpic.org/thumb/2026/0625/e4/af27028ea23cd8b921d788335bb188e4.jpeg"
         ],
-        "description": "Medal of Honor: Allied Assault (с англ. — «Медаль Почета: Второй Фронт») — изначально компьютерная игра жанра трёхмерный шутер от первого лица, разработанная американской компанией 2015, Inc. и изданная компанией EA. Игра является третьей в серии Medal of Honor и первой, вышедшей на PC. Игра повествует о событиях Второй мировой войны.\nИгра начинается на территории Северной Африки 7 ноября 1942 года. Сразу после высадки в Алжире спецгруппа под командованием капитана Ричардса захватывает два грузовика и направляется в береговую деревню, но по прибытии, засада врагов убивает всю команду, кроме Пауэлла. Пауэлл продолжает путь на базу Рейха, где он спасает майора Джека Грилло и забирает его снаряжение. Майор и лейтенант Пауэлл расстались, Грилло захватывает транспорт, а Пауэлл устраивает диверсию в автопарке..\nИгра Allied Assault получила награды PC Gamer US «Лучшая экшен-игра 2002 года» и Computer Gaming World «Экшен-игра года». Редакторы последнего журнала назвали её «лучшим шутером для одиночного прохождения со времён Half-Life», получила ежегодную награду GameSpot «Лучший звук на ПК» и была номинирована в категориях «Лучшая экшен-игра на ПК». На 6-й ежегодной церемонии вручения наград Interactive Achievement Awards Академия интерактивных искусств и наук наградила Allied Assault наградой «Компьютерная экшен-игра от первого лица года»; также была номинирована на награды «Компьютерная игра года» и «Инновации в компьютерных играх».",
+        "description": "Medal of Honor: Allied Assault (de l'anglais - «Medal of Honor: Second Front») est à l'origine un jeu informatique du genre jeu de tir à la première personne en 3D, développé par la société américaine 2015, Inc. et publié par EA. Le jeu est le troisième de la série Medal of Honor et le premier à sortir sur PC. Le jeu raconte l'histoire des événements de la Seconde Guerre mondiale.\nLe jeu commence en Afrique du Nord le 7 novembre 1942. Immédiatement après son débarquement à Alger, un groupe spécial sous le commandement du capitaine Richards s'empare de deux camions et se dirige vers un village côtier, mais à son arrivée, une embuscade ennemie tue toute l'équipe sauf Powell. Powell continue vers la base du Reich, où il sauve le major Jack Grillo et prend son équipement. Le major et le lieutenant Powell se séparent, Grillo s'empare du transport, et Powell sabote le dépôt de véhicules...\nAllied Assault a reçu les prix PC Gamer US « Meilleur jeu d'action de 2002 » et Computer Gaming World « Jeu d'action de l'année ». Les éditeurs de ce dernier magazine l'ont qualifié de \"meilleur jeu de tir solo depuis Half-Life\", a remporté le prix annuel \"Meilleur son PC\" de GameSpot et a été nominé dans les catégories \"Meilleur jeu d'action PC\". Lors de la 6e édition des Interactive Achievement Awards, l'Académie des arts et des sciences interactifs a décerné à Allied Assault le prix du jeu informatique d'action à la première personne de l'année ; Il a également été nominé pour les prix du jeu vidéo de l'année et de l'innovation dans les jeux informatiques.",
         "title_id": null,
         "version": "0.83.0.3"
     },
@@ -32866,7 +32866,7 @@
         "developer": "CyberConnect2",
         "publisher": "Unknown",
         "image_format": "NSP",
-        "interface_lang": "Multi [MULTI] (Russe имеется)",
+        "interface_lang": "Multi [MULTI] (Russe disponible)",
         "voice_lang": "Anglais, Japonais",
         "performance": "Oui (10.0.1 | AMS 0.12.0)",
         "multiplayer": "2x",
@@ -33133,7 +33133,7 @@
         "publisher": "Epopeia Games",
         "image_format": ".NSZ (compressé ~38%, taille installée 3.83 GB)",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 12]",
-        "voice_lang": "Portugais бразильская, Anglais",
+        "voice_lang": "Portugais brasiliensis, Anglais",
         "performance": "Oui (sur 22.1.0, Atmosphere 1.11.1)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6852377.jpg",
@@ -33313,7 +33313,7 @@
         "developer": "Capcom",
         "publisher": "CAPCOM",
         "image_format": ".NSP / .XCI",
-        "interface_lang": "Russe [RUS] любительский par Alliance, portage vitgil",
+        "interface_lang": "Russe [RUS] amateur par Alliance, portage vitgil",
         "voice_lang": "Anglais",
         "performance": "Oui (sur 10.2.0, Atmosphere 0.15.0)",
         "multiplayer": "Non",
@@ -34288,7 +34288,7 @@
         "publisher": "ryandeering, Alexander Batalov",
         "image_format": "NRO",
         "interface_lang": "Russe, Anglais [RUS / ENG]",
-        "voice_lang": "Russe (par 1С, пример озвучки), либо Anglais",
+        "voice_lang": "Russe (par 1C, exemple de doublage), ou Anglais",
         "performance": "Oui (sur 18.1.0, Atmosphere 1.7.1)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5727438.jpg",
@@ -34319,7 +34319,7 @@
         "publisher": "ryandeering, Alexander Batalov",
         "image_format": "NRO",
         "interface_lang": "Russe (par 1С) или Anglais [RUS / ENG]",
-        "voice_lang": "Russe (par 1С, пример озвучки), либо Anglais",
+        "voice_lang": "Russe (par 1C, exemple de doublage), ou Anglais",
         "performance": "Oui (sur 17.0.1, Atmosphere 1.6.2)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6558987.jpg",
@@ -35114,7 +35114,7 @@
             "https://i128.fastpic.org/thumb/2026/0723/2b/2fc767154bbd4f0985d4a35ea11bb22b.jpeg",
             "https://i128.fastpic.org/thumb/2026/0723/72/b7875441e892037338235551ad2a5872.jpeg"
         ],
-        "description": "Nintendo DS (яп. ニンテンドーDS Нинтэндо: DS, сокращённо NDS или DS) — следующее поколение карманных игровых консолей японской компании Nintendo после Game Boy Advance SP. Консоль была выпущена в 2004 году в Канаде, США и Японии.\nNew Super Mario Bros. (яп. New スーパーマリオブラザーズ Ню: Су:па: Марио Бурадза:дзу) — видеоигра в жанре платформер, разработанная и выпущенная компанией Nintendo для портативной консоли Nintendo DS. Игра была выпущена в Северной Америке и Японии в мае 2006 года, а также в Австралии и Европе в июне того же года; сайд-скроллер.",
+        "description": "Nintendo DS (japonais : ニンテンドーDS Nintendo : DS, en abrégé NDS ou DS) est la prochaine génération de consoles de jeux portables de la société japonaise Nintendo après la Game Boy Advance SP. La console est sortie en 2004 au Canada, aux États-Unis et au Japon.\nNew Super Mario Bros. (Japonais : New スーパーマリオブラザーズ Nu : Supa : Mario Buradzazu) est un jeu vidéo de plateforme développé et publié par Nintendo pour la console portable Nintendo DS. Le jeu est sorti en Amérique du Nord et au Japon en mai 2006, et en Australie et en Europe en juin de la même année ; défilement latéral.",
         "title_id": null,
         "version": "1.1.0"
     },
@@ -36619,7 +36619,7 @@
         "developer": "Milton Guasti, Никита 'tijesef' Крапивин, Nintendo, DN@Jits",
         "publisher": "GameMaker Studio 2",
         "image_format": ".NSZ (compressé ~23%, taille installée 0.22 GB)",
-        "interface_lang": "Russe (только в версии 1.5.2-nx_fix 4 tijesef), Anglais [RUS / ENG / Multi 6]",
+        "interface_lang": "Russe (uniquement dans la version 1.5.2-nx_fix 4 tijesef), Anglais [RUS / ENG / Multi 6]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 18.1.0, Atmosphere 1.7.1)",
         "multiplayer": "Non",
@@ -38349,7 +38349,7 @@
         "developer": "CyberConnect2",
         "publisher": "BANDAI NAMCO Entertainment",
         "image_format": "NSP",
-        "interface_lang": "Russe (3 часть), Anglais (1-ая, 2-ая части) [RUS / ENG / Multi 6]",
+        "interface_lang": "Russe (3ème partie), Anglais (1ère, 2ème parties) [RUS / ENG / Multi 6]",
         "voice_lang": "Anglais",
         "performance": "Oui (sur 6.2 Atmosphere)",
         "multiplayer": "Jusqu'à 8 joueurs",
@@ -39289,7 +39289,7 @@
         "titles": "0100C5E01BB2C000:262144:"
     },
     {
-        "title": "Lego Star Wars: The Complete Saga (хоумбрю lswtcs) [NSP][ENG]",
+        "title": "Lego Star Wars : La Saga Complète (homebrew lswtcs) [NSP][ENG]",
         "size": "1.31 GB",
         "magnet": "magnet:?xt=urn:btih:E64397DFC2BB50C3F8923E166587510B1929A5A1&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6869986",
@@ -41972,7 +41972,7 @@
         "publisher": "Liron Barzilai",
         "image_format": "NSP",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 7]",
-        "voice_lang": "Russe (любительская «Фаргус»), Anglais, Allemand, Français",
+        "voice_lang": "Russe (amateur \"Fargus\"), Anglais, Allemand, Français",
         "performance": "Oui (sur 16.0.1, Atmosphere 1.5.1)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6350641.jpg",
@@ -45532,7 +45532,7 @@
         "titles": "0100512010728000:524288:"
     },
     {
-        "title": "Mother 3 (на mGBA) [NSP][RUS/ENG/JAP]",
+        "title": "Mère 3 (avec mGBA) [NSP][END/ENG/JAP]",
         "size": "52.5 MB",
         "magnet": "magnet:?xt=urn:btih:B90BCDF14FF6763542101D927AEF0210EC9FBEAD&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6125044",
@@ -48327,7 +48327,7 @@
         "titles": "0100A78021ADE000:524288:"
     },
     {
-        "title": "Lakka Linux L4T с Dolphin под Retroarch + 40 jeux [ENG,RUS]",
+        "title": "Lakka Linux L4T avec Dolphin sous Retroarch + 40 jeux [ENG,RUS]",
         "size": "38.43 GB",
         "magnet": "magnet:?xt=urn:btih:5A2004BE1B492894F8AA103B58190482F3884790&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "5895044",
@@ -48353,7 +48353,7 @@
             "https://i111.fastpic.org/thumb/2020/0513/a9/a18ab9742b631e3995cc2fa83fcecda9.jpeg",
             "https://i111.fastpic.org/thumb/2020/0513/0a/a1e1691859cad948af813cae7be43b0a.jpeg"
         ],
-        "description": "Nintendo GameCube (ニンテンドーゲームキューブ Нинтэндо: Гэ:мукю:бу); официальное сокращение GCN или NGC — четвёртая домашняя игровая консоль от Nintendo, относится к шестому поколению игровых систем.\nСердцем системы был 485 MHz IBM Gekko PowerPC CPU на основе 750CXe, техпроцесс 180 нм, размер 43 mm², 4.9 W,",
+        "description": "Nintendo GameCube (ニンテンドーゲームキューブ Nintendo : Ge:mukyu:bu); L'abréviation officielle GCN ou NGC est la quatrième console de jeu vidéo domestique de Nintendo et appartient à la sixième génération de systèmes de jeu.\nLe cœur du système était un processeur IBM Gekko PowerPC 485 MHz basé sur 750CXe, technologie de traitement 180 nm, taille 43 mm², 4,9 W,",
         "title_id": null,
         "version": "1.01"
     },
@@ -50623,7 +50623,7 @@
             "https://i122.fastpic.org/thumb/2023/1124/ef/2e8cc6354bd731345ffbea8986d7e8ef.jpeg",
             "https://i122.fastpic.org/thumb/2023/1124/ac/ac2257bd86e303a62927a966aa411eac.jpeg"
         ],
-        "description": "Miel (ミエル) — японский бренд эроге-визуальных новелл, управляемый Zoo Corporation, Ltd. с 2009-го года. Компания разрабатывает в основном кинетические новеллы c контентом для взрослых, подробнее.\nВключены 4 новеллы этого разработчика:",
+        "description": "Miel (ミエル) est une marque japonaise de romans visuels eroge gérée par Zoo Corporation, Ltd. depuis 2009. La société développe principalement des romans cinétiques avec un contenu destiné aux adultes, plus de détails.\nSont inclus 4 romans de ce développeur :",
         "title_id": null,
         "version": "1.0.0"
     },
@@ -52914,7 +52914,7 @@
         "image_format": "NSP",
         "interface_lang": "Anglais [ENG] + instructions en russe",
         "voice_lang": "Anglais",
-        "performance": "Oui (sur 6.2 Atmosphere) с игнорированием версий",
+        "performance": "Oui (sur 6.2 Ambiance) avec versions ignorées",
         "multiplayer": "Jusqu'à 4 joueurs",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5679370.jpg",
         "screenshots": [
@@ -53525,7 +53525,7 @@
             "https://i114.fastpic.org/thumb/2021/0226/64/8620e0bc00eb3b6ed162109e5e806f64.jpeg",
             "https://i114.fastpic.org/thumb/2021/0226/61/a8807055d0586e9895787ccac8695f61.jpeg"
         ],
-        "description": "Max Payne — видеоигра в жанре шутера от третьего лица, разработанная финской компанией Remedy Entertainment, спродюсированная 3D Realms и изданная Gathering of Developers в 2001 году. Это первая часть в серии Max Payne. Повествование игры охватывает годы из жизни Макса Пэйна, агента управления по борьбе с наркотиками, которого подставили, обвинив в убийстве коллеги и лучшего друга.",
+        "description": "Max Payne est un jeu vidéo de tir à la troisième personne développé par la société finlandaise Remedy Entertainment, produit par 3D Realms et publié par Gathering of Developers en 2001. Il s'agit du premier volet de la série Max Payne. Le récit du jeu couvre des années de la vie de Max Payne, un agent de la DEA accusé du meurtre de son collègue et meilleur ami.",
         "title_id": null,
         "version": "r1, a48f2dd"
     },
@@ -53600,7 +53600,7 @@
         "developer": "VA",
         "publisher": "Nacon",
         "image_format": ".NSZ (compressé ~43%, taille installée 25.57 GB)",
-        "interface_lang": "Russe (2 игры), Anglais [RUS / ENG / Multi]",
+        "interface_lang": "Russe (2 jeux), Anglais [RUS/ENG/Multi]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 19.0.1, Atmosphere 1.9.3)",
         "multiplayer": "VA",
@@ -53800,7 +53800,7 @@
         "titles": "0100ED400EEC2000:327680:"
     },
     {
-        "title": "Lego Star Wars: The Force Awakens (хоумбрю lswtfa) [NRO][RUS/Multi15]",
+        "title": "Lego Star Wars : Le Réveil de la Force (хоумбрю lswtfa) [NRO][RUS/Multi15]",
         "size": "1.26 GB",
         "magnet": "magnet:?xt=urn:btih:743C8305D414B9AE72E09C4EFE68A30A7D7845B8&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6874781",
@@ -54557,7 +54557,7 @@
         "developer": "ZeptoLab, Koukoi Games Oy",
         "publisher": "QubicGames",
         "image_format": ".NSZ (compressé ~54%, taille installée 0.86 GB)",
-        "interface_lang": "Russe (только 1-ая часть), Anglais [RUS / ENG / Multi 9]",
+        "interface_lang": "Russe (1ère partie seulement), Anglais [RUS / ENG / Multi 9]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 18.1.0, Atmosphere 1.7.1)",
         "multiplayer": "Jusqu'à 8 joueurs",
@@ -54794,7 +54794,7 @@
         "developer": "Sonic Team, SEGA",
         "publisher": "hedge-dev, givethesourceplox",
         "image_format": "NRO",
-        "interface_lang": "Russe (только частичный traduction интерфейса), Anglais [RUS / ENG / Multi 6]",
+        "interface_lang": "Russe (interface de traduction partielle uniquement), Anglais [RUS / ENG / Multi 6]",
         "voice_lang": "Japonais, Anglais",
         "performance": "Oui (sur 21.2.0, Atmosphere 1.11.1)",
         "multiplayer": "Non",
@@ -54815,7 +54815,7 @@
         "version": "0.0.1"
     },
     {
-        "title": "PICO-8 (pico8) для Nintendo Switch + 10 000 картриджей [NSP][ENG]",
+        "title": "PICO-8 (pico8) pour Nintendo Switch + 10 000 cartouches [NSP][ENG]",
         "size": "159 MB",
         "magnet": "magnet:?xt=urn:btih:73A91A4233380EB67B2575506C81FB3B6821CC90&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6026001",
@@ -54841,7 +54841,7 @@
             "https://i114.fastpic.org/thumb/2021/0315/e5/3b37a80bfb553f7c8157f24144d28de5.jpeg",
             "https://i114.fastpic.org/thumb/2021/0315/70/cd213145af840d28a36dc61ec826ff70.jpeg"
         ],
-        "description": "PICO-8 — это ностальгическая ретро-«виртуальная машина» несуществующего компьютера (на самом деле, современный стилизованный игровой движок), для создания, обмена и запуска небольших, но красочных увлекательных игр, предоставляя простые инструменты для создания ваших собственных картриджей. Прототип «Celeste» первоначально был сделан именно здесь!\nКак и у каждого компьютера (даже целиком выдуманного, как PICO-8), у него есть свои системные характеристики. Вот они:\nДисплей: 128x128 пикселей, 16 цветов.",
+        "description": "PICO-8 est une \"machine virtuelle\" rétro nostalgique d'un ordinateur défunt (en fait un moteur de jeu stylisé moderne) pour créer, partager et exécuter des jeux amusants petits mais colorés, fournissant des outils simples pour créer vos propres cartouches. Le prototype Celeste a été fabriqué ici à l'origine !\nComme tout ordinateur (même complètement fictif, comme le PICO-8), il possède ses propres caractéristiques système. Les voici :\nAffichage : 128x128 pixels, 16 couleurs.",
         "title_id": null,
         "version": "0.0.2.20"
     },
@@ -55035,7 +55035,7 @@
         "developer": "Mangled Maw Games, Jp Game Design",
         "publisher": "Dread XP",
         "image_format": ".NSZ (compressé ~26%, taille installée 12.26 GB)",
-        "interface_lang": "Russe (1-ая часть), Anglais [RUS / ENG / Multi 10]",
+        "interface_lang": "Russe (1ère partie), Anglais [RUS / ENG / Multi 10]",
         "voice_lang": "Anglais",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
@@ -57176,7 +57176,7 @@
             "https://i111.fastpic.org/thumb/2019/1121/d9/7db5ee66bb06010927b10c9049bfbad9.jpeg",
             "https://i111.fastpic.org/thumb/2019/1121/32/af1e2e275a62b23c0f7061963d100032.jpeg"
         ],
-        "description": "Nintendo DS (яп. ニンテンドーDS Нинтэндо: DS, сокращённо NDS либо DS) — новое поколение карманных игровых консолей компании Nintendo после Game Boy Advance SP. Ультрапортативная консоль была выпущена в 2004 году в Канаде, США и Японии. До своего выпуска Nintendo DS позиционировался как экспериментальный «третий столп» в линейке консолей Nintendo, призванный дополнить Game Boy Advance и GameCube, но обратная совместимость с играми Game Boy Advance и высокие продажи в конечном итоге сделали его полноправным преемником серии Game Boy.",
+        "description": "Nintendo DS (japonais : ニンテンドーDS Nintendo : DS, en abrégé NDS ou DS) est une nouvelle génération de consoles de jeux portables de Nintendo après la Game Boy Advance SP. La console ultraportable est sortie en 2004 au Canada, aux États-Unis et au Japon. Avant sa sortie, la Nintendo DS se positionnait comme un « troisième pilier » expérimental dans la gamme de consoles de Nintendo, destinée à compléter la Game Boy Advance et la GameCube, mais sa rétrocompatibilité avec les jeux Game Boy Advance et ses fortes ventes l'ont finalement établie comme le successeur légitime de la série Game Boy.",
         "title_id": null,
         "version": "r6 b7a5937"
     },
@@ -58603,7 +58603,7 @@
         "genre": "Racing, Arcade",
         "developer": "Gameloft Barcelona",
         "publisher": "Gameloft",
-        "image_format": "NSP + custom save для CFW",
+        "image_format": "NSP + sauvegarde personnalisée pour CFW",
         "interface_lang": "Anglais [ENG]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 17.0.1, Atmosphere 1.6.2)",
@@ -58769,7 +58769,7 @@
             "https://i128.fastpic.org/thumb/2026/0717/47/956572f677ba48c36b5f8387a3b76847.jpeg",
             "https://i128.fastpic.org/thumb/2026/0717/9d/22abd0b7416aea219ebde54a0ed0179d.jpeg"
         ],
-        "description": "Kingdom Hearts Dark Road — двенадцатая игра в серии Kingdom Hearts. Игра посвящена тому, почему Зеанорт стал искателем тьмы, и повествует о днях его обучения на пути становления Мастером Ключ-Клинка.\nДействие разворачивается примерно за 70 лет до событий Kingdom Hearts Birth by Sleep. Во время игры Ксеханорт посещает несколько миров, основанных на диснеевских фильмах, все из которых ранее появлялись в Kingdom Hearts χ, включая Аграбу (из «Аладдина»); Страну Чудес; Гномьи Леса («Белоснежка и семь гномов»); Замок Чудовища (из «Красавицы и Чудовища»); Олимпский Колизей из «Геркулеса».\nЗеанорт, подросток, скучающий на Островах Судьбы, встречает Ансема, бессердечного из будущего, и переносится в Скала ад Каэлум, мир, где обучаются обладатели Ключей-мечей. Два года спустя Зеанорт — теперь уже обладатель Ключа-меча — и его одноклассники Эракус, Хермод, Браги, Урд и Вор узнают от своего учителя, Одина, что семь старшеклассников пропали без вести перед экзаменом на Знак Мастерства. Их одноклассник, Бальдр, также отправился на поиски своей сестры Ходер, которая является одной из пропавших старшеклассниц. Один поручает юношам исследовать множество миров и найти пропавших учеников, напоминая им не вмешиваться в дела других миров..",
+        "description": "Kingdom Hearts Dark Road est le douzième jeu de la série Kingdom Hearts. Le jeu explore pourquoi Xehanort est devenu un chercheur des ténèbres et raconte ses journées d'entraînement pour devenir un Keyblade Master.\nL'action se déroule environ 70 ans avant les événements de Kingdom Hearts Birth by Sleep. Pendant le jeu, Xehanort visite plusieurs mondes basés sur des films Disney, tous apparus auparavant dans Kingdom Hearts χ, dont Agrabah (d'Aladdin) ; Pays des merveilles; Forêts naines (Blanche-Neige et les Sept Nains) ; Le Château de la Bête (de La Belle et la Bête) ; Colisée olympique d'Hercule.\nXehanort, un adolescent qui s'ennuie sur les Îles du Destin, rencontre Ansem, un sans-cœur du futur, et est transporté à Skala Hell Caelum, un monde où sont formés les porteurs de Keysword. Deux ans plus tard, Xehanort - désormais détenteur de la clé de l'épée - et ses camarades de classe Eraqus, Hermod, Bragi, Urd et Vor apprennent de leur professeur, Odin, que sept lycéens ont disparu avant l'examen de marque de maîtrise. Leur camarade de classe, Balder, est également parti à la recherche de sa sœur Hoder, qui fait partie des lycéennes disparues. Odin demande aux jeunes hommes d'explorer les nombreux mondes et de retrouver les étudiants disparus, leur rappelant de ne pas s'immiscer dans les affaires des autres mondes.",
         "title_id": null,
         "version": "1.0.0"
     },
@@ -61322,7 +61322,7 @@
         "titles": "01001D00152BE000:393216:"
     },
     {
-        "title": "JellyCar (от Walaber) [NSP][ENG]",
+        "title": "JellyCar (de Walaber) [NSP][ENG]",
         "size": "43.4 MB",
         "magnet": "magnet:?xt=urn:btih:68C13E6D57F35DE1098F0D58E0BB76E07353EB50&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "5989106",
@@ -61348,7 +61348,7 @@
             "https://i114.fastpic.org/thumb/2020/1226/5c/b2ab68636b6a057a32a9046fe9e9bd5c.jpeg",
             "https://i114.fastpic.org/thumb/2020/1227/f0/61f1c5486eb863bf09e4649be70e71f0.jpeg"
         ],
-        "description": "JellyCar (изначально известная как JelloCar) — это физический 2D-платформер на изменяющей свои размеры машинке, разработанный Тимом «Walaber» Фитцрандольфом; изначально выпущенный независимо через Xbox Live Indie Games, а затем перенесенный на другие устройства.\nВ игре присутствует проработанная физика мягкого тела, что придает ей узнаваемый характерный игровой стиль и геймплей. В дальнейшем, серия была подхвачена работодателем Фитцрандольфа, Disney Interactive Studios, которая позже выпустила сиквелы этой игры.Официальную Switch-игру JellyCar Worlds см. здесь.",
+        "description": "JellyCar (à l'origine connu sous le nom de JelloCar) est un jeu de plateforme de redimensionnement de voiture basé sur la physique 2D développé par Tim \"Walaber\" Fitzrandolph ; initialement publié indépendamment via Xbox Live Indie Games, puis porté sur d'autres appareils.\nLe jeu présente une physique sophistiquée du corps mou, ce qui lui confère un style de jeu et un gameplay distinctifs reconnaissables. La série a ensuite été reprise par l'employeur de Fitzrandolph, Disney Interactive Studios, qui a ensuite publié des suites au jeu. Pour le jeu Switch officiel de JellyCar Worlds, voir ici.",
         "title_id": null,
         "version": "1.1"
     },
@@ -62169,7 +62169,7 @@
             "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/d3646a5a147255597c446c9c9d1522feda76213f46a3e30301bb66e3eda15d1c.jpg&output=jpg",
             "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/1dea0ac9b273bdfdee65ff23c9c0d520375eebbb332b2325322852e0472911f4.jpg&output=jpg"
         ],
-        "description": "Perfect Gold: The Alchemy of Happiness — это короткометражный визуальный роман о двух бывших подругах, которые сбежали с занятий, чтобы отпраздновать праздник Подсолнуха. Действие происходит в волшебном городе Каслкоаст, где читатели знакомятся с Одри Клери, студенткой алхимии и наследницей, которая тайно мечтает о другой жизни, а также с ученицей элементарной магии Мерион Лару. Эта бунтарка ищет того, кого когда-то любила.\n\n♡ История о двух девушках. Следуйте за душераздирающей историей о жизни двух девушек, которые получают второй шанс на любовь и дружбу.\n\n♡ Короткая и милая история. Около 30 000 слов и 2–4 часов игрового процесса. Perfect Gold — это просто игра для тех, кто любит визуальные романы, в основе которых лежит персонаж.\n\n♡ 2 игровых персонажа. Смотрите, как разворачивается история, глазами Одри и Мерион.\n\n♡ Полная озвучка. В игре задействован актерский состав, состоящий из талантливых профессиональных английских актеров, которые помогают воплотить в жизнь персонажей.\n\n♡ Живые и Анимированные визуальные эффекты. Погрузитесь в волшебный город Каслкоаст с анимированными персонажами, фонами и иллюстрациями.\n\n♡ Выбор интерактивного диалога. Ваш выбор влияет на действия персонажей и повлияет на окончание истории.\n\n♡ Оригинальный саундтрек. Слушайте красивые музыкальные треки, которые подчеркивают самые эмоциональные сцены истории.",
+        "description": "Perfect Gold : L'Alchimie du Bonheur est un court roman visuel sur deux ex-petites amies qui sortent furtivement de la classe pour célébrer la Fête du Tournesol. Situé dans la ville magique de Castlecoast, les lecteurs rencontrent Audrey Clery, une étudiante en alchimie et héritière qui rêve secrètement d'une vie différente, et une étudiante en magie élémentaire, Merion LaRue. Cette rebelle est à la recherche de celui qu'elle a aimé autrefois.\n\n♡ Une histoire sur deux filles. Suivez l'histoire déchirante de deux filles qui ont une seconde chance en matière d'amour et d'amitié.\n\n♡ Histoire courte et douce. Environ 30 000 mots et 2 à 4 heures de jeu. Perfect Gold est simplement un jeu pour ceux qui aiment les romans visuels axés sur les personnages.\n\n♡ 2 personnages jouables. Regardez l'histoire se dérouler à travers les yeux d'Audrey et Merion.\n\n♡ Doublage complet. Le jeu présente un casting d'acteurs anglais professionnels talentueux qui contribuent à donner vie aux personnages.\n\n♡ Effets visuels en direct et animés. Plongez-vous dans la ville magique de Castlecoast avec des personnages animés, des arrière-plans et des illustrations.\n\n♡ Sélection de dialogue interactif. Vos choix affectent les actions des personnages et affecteront la fin de l'histoire.\n\n♡ Bande originale. Écoutez de magnifiques morceaux de musique qui mettent en valeur les scènes les plus émouvantes de l'histoire.",
         "title_id": "0100B2B015598000",
         "version": "1.0.0",
         "titles": "0100B2B015598000:0:"
@@ -63233,7 +63233,7 @@
         "publisher": "ChaykaDed",
         "image_format": "NRO",
         "interface_lang": "Russe (par ViT Co Metallist + Team Raccoon), Anglais [RUS / ENG]",
-        "voice_lang": "Russe (озв. Андрей Маслов, Анна Чинцова, Ангелина Гундорина, Екатерина Дмитрова, Рута Няттиева и др.), Anglais",
+        "voice_lang": "Russe (voix : Andrey Maslov, Anna Chintsova, Angelina Gundorina, Ekaterina Dmitrova, Ruta Nyattieva, etc.), Anglais",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6877358.jpg",
@@ -63432,7 +63432,7 @@
             "https://i114.fastpic.org/thumb/2020/1120/79/a06a71b6d1238d999ffc32c6988bf579.jpeg",
             "https://i114.fastpic.org/thumb/2020/1120/a0/7f369eb4291e8df7bb9f229c079a6ba0.jpeg"
         ],
-        "description": "Return to Castle Wolfenstein, или «Возвращение в замок Вольфенштайн» — видеоигра из серии Wolfenstein в жанре шутера от первого лица; Id Software выполняла руководство над разработкой игры, а в 2010 году её исходный код был опубликован под открытой GPL-лицензией.\nСтаньте Агентом-2 из организации Office of Secret Actions (OSA) по имени Уильям «Би-Джей» Бласковиц, который также был главным героем Wolfenstein 3D.",
+        "description": "Return to Castle Wolfenstein, ou « Return to Castle Wolfenstein » est un jeu vidéo de tir à la première personne de la série Wolfenstein ; Id Software a dirigé le développement du jeu et, en 2010, son code source a été publié sous licence GPL ouverte.\nDevenez l'agent 2 du Bureau des actions secrètes (OSA) nommé William \"BJ\" Blaskowitz, qui était également le protagoniste de Wolfenstein 3D.",
         "title_id": null,
         "version": "20.11.20"
     },
@@ -63804,8 +63804,8 @@
         "developer": "Stainless Games Software",
         "publisher": "alexart878, dethrace-labs",
         "image_format": "NRO",
-        "interface_lang": "Russe (par Седьмого волка) или Anglais [RUS / ENG]",
-        "voice_lang": "Russe (par Группы 29), либо Anglais",
+        "interface_lang": "Russe (par du Septième Loup) ou Anglais [RUS/ENG]",
+        "voice_lang": "Russe (par Groupe 29), ou Anglais",
         "performance": "Oui (sur 18.1.0, Atmosphere 1.7.1)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6684693.jpg",
@@ -63987,7 +63987,7 @@
         "developer": "Joey Drew Studios",
         "publisher": "Unknown",
         "image_format": ".NSZ (compressé ~66%, taille installée 4.09 GB), repack",
-        "interface_lang": "Russe [ENG] любительский par FaN&C Family's",
+        "interface_lang": "Russe [ENG] amateur par FaN&C Family's",
         "voice_lang": "Russe par DarkSonicYozhik",
         "performance": "Oui (sur 12.0.0, Atmosphere 1.5.0)",
         "multiplayer": "Non",
@@ -64296,7 +64296,7 @@
             "https://i110.fastpic.org/thumb/2019/0608/db/97a9d4e7b686fe69e94229d137016adb.jpeg",
             "https://i110.fastpic.org/thumb/2019/0608/8b/86dcda1e0f16e0bcb4192eba8458b48b.jpeg"
         ],
-        "description": "Ren'Py (от ren и Python) — это бесплатный, свободный и открытый проект для создания визуальных романов (графических квестов с диалоговой системой) в 2D-графике. Автором базового ПО является PyTom.\nВ раздаче представлены 165 игр, совместимые с портом движка на Switch, полностью переведённых на русский язык, и устанавливаемая каждая отдельно, по вашему желанию.",
+        "description": "Ren'Py (de ren et Python) est un projet open source gratuit permettant de créer des romans visuels (quêtes graphiques avec un système de dialogue) en graphiques 2D. L'auteur du logiciel de base est PyTom.\nLa distribution comprend 165 jeux compatibles avec le portage du moteur sur Switch, entièrement traduits en russe, et chacun peut être installé séparément, à votre demande.",
         "title_id": null,
         "version": "1.7.0"
     },
@@ -64374,7 +64374,7 @@
         "developer": "Sarepta Studio",
         "publisher": "Sarepta Studio",
         "image_format": ".NSZ (compressé ~73%, taille installée 1.37 GB)",
-        "interface_lang": "Russe (только в ремастере), Anglais [RUS / ENG / Multi 10]",
+        "interface_lang": "Russe (remasterisé uniquement), Anglais [RUS/ENG/Multi 10]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 17.0.1, Atmosphere 1.6.2)",
         "multiplayer": "Non",
@@ -64555,7 +64555,7 @@
         "image_format": "NSP",
         "interface_lang": "Anglais [ENG]",
         "voice_lang": "Aucun",
-        "performance": "Oui (sur 6.2 Atmosphere) с игнорированием версий",
+        "performance": "Oui (sur 6.2 Ambiance) avec versions ignorées",
         "multiplayer": "2 joueurs",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5696593.jpg",
         "screenshots": [
@@ -65211,7 +65211,7 @@
         "developer": "Kronos Digital Entertainment, Implicit Conversions",
         "publisher": "Limited Run Games",
         "image_format": ".NSZ (compressé ~31%, taille installée 1.89 GB), repack",
-        "interface_lang": "Russe [RUS] любительский Electronic Pirates + brill fix",
+        "interface_lang": "Russe [RUS] amateur Electronic Pirates + solution géniale",
         "voice_lang": "Russe, любительская двухголосая (пример озвучки)",
         "performance": "Oui (sur 19.0.1, Atmosphere 1.9.3)",
         "multiplayer": "Non",
@@ -65657,7 +65657,7 @@
         "developer": "Croteam",
         "publisher": "fgsfdsfgs",
         "image_format": "NRO",
-        "interface_lang": "Russe (официальный par Логрус), Anglais [RUS / ENG]",
+        "interface_lang": "Russe (officiel par Logrus), Anglais [RUS/ENG]",
         "voice_lang": "Russe (Н. Джигурда), Anglais (John J. Dick)",
         "performance": "Oui (sur 17.0.1, Atmosphere 1.6.2)",
         "multiplayer": "Jusqu'à 4 joueurs",
@@ -66409,7 +66409,7 @@
         "developer": "Westwood Studios",
         "publisher": "carstene1ns, Virgin Games",
         "image_format": "NRO",
-        "interface_lang": "Russe (частично), Anglais [RUS / ENG]",
+        "interface_lang": "Russe (partiellement), Anglais [RUS/ENG]",
         "voice_lang": "Russe (par AnyKey Entertainment Labs), Anglais",
         "performance": "Oui (sur 20.5.0, Atmosphere 1.9.5)",
         "multiplayer": "Jusqu'à 6 joueurs",
@@ -68575,7 +68575,7 @@
             "https://i110.fastpic.org/thumb/2019/0224/d6/86bab31935e85675b986675b68f837d6.jpeg",
             "https://i110.fastpic.org/thumb/2019/0224/74/e0c1630ffdbecee207bb8d62a50e3a74.jpeg"
         ],
-        "description": "Quake (/kweɪk/, с англ. — «дрожь») — культовая компьютерная игра в жанре шутера от первого лица, разработанная id Software и выпущенная 22 июля 1996 года. Она совершила прорыв в 3D технологиях, используя текстурированные полигональные модели вместо спрайтов, тем самым реализуя полностью трёхмерный мир, вместо двумерной карты с информацией о высоте (как было в Doom).\nБо́льшую часть движка Quake написал Джон Кармак. Игра также известна своим саундтреком, который написал Трент Резнор из Nine Inch Nails. Quake является родоначальником одной из самых успешных игровых серий: в сумме было продано более 4 миллионов копий Quake, Quake II и Quake III: Arena.\nС появлением первого Quake зародилось понятие «киберспорт», возникло обширное сообщество, стали проводиться крупные чемпионаты, а также возникло понятие трикинг в отношении компьютерных игр: применение некоторых багов игры в движении персонажа для достижения сверхвозможностей профессиональными игроками, специально отрегулированное в профессиональных модификациях (CPM и Defrag).\nТакже в раздаче находятся наборы дополнительных миссий к игре: Scourge of Armagon («Плеть Армагона») и Dissolution of Eternity («Растворение вечности») — запускаются в меню.\nОфициальный релиз игры QUAKE см. здесь.",
+        "description": "Quake (/kweɪk/, de l'anglais - « frissonner ») est un jeu vidéo culte du genre jeu de tir à la première personne, développé par id Software et sorti le 22 juillet 1996. Il a fait une percée dans la technologie 3D en utilisant des modèles polygonaux texturés au lieu de sprites, implémentant ainsi un monde entièrement en 3D, au lieu d'une carte 2D avec des informations de hauteur (comme c'était le cas dans Doom).\nLa majeure partie du moteur Quake a été écrite par John Carmack. Le jeu est également connu pour sa bande originale, composée par Trent Reznor de Nine Inch Nails. Quake est le fondateur de l'une des franchises de jeux les plus réussies, Quake, Quake II et Quake III : Arena s'étant vendus à plus de 4 millions d'exemplaires au total.\nAvec l'avènement du premier Quake, le concept de « e-sport » est né, une grande communauté est née, des championnats majeurs ont commencé à être organisés et le concept de tricking en relation avec les jeux informatiques est apparu : l'utilisation de certains bugs de jeu dans le mouvement des personnages pour obtenir des super pouvoirs par les joueurs professionnels, spécialement réglementés dans les modifications professionnelles (CPM et Defrag).\nLa distribution comprend également des ensembles de missions supplémentaires pour le jeu : Scourge of Armagon (« Armagon's Scourge ») et Dissolution of Eternity (« Dissolution of Eternity ») - lancées dans le menu.\nVoir la sortie officielle du jeu QUAKE ici.",
         "title_id": null,
         "version": "0.4.0"
     },
@@ -69457,7 +69457,7 @@
         "genre": "Puzzle, Arcade",
         "developer": "Алексей Пажитнов, Digital Eclipse",
         "publisher": "Digital Eclipse",
-        "image_format": "NSP + опциональный урезанный repack без видео и фото от Archargelod",
+        "image_format": "NSP + repack simplifié en option sans vidéo ni photos d'Archargelod",
         "interface_lang": "Anglais [ENG]",
         "voice_lang": "Anglais",
         "performance": "Oui (sur 21.2.0, Atmosphere 1.10.2)",
@@ -71608,7 +71608,7 @@
         "titles": "01006F7001D10000:327680:"
     },
     {
-        "title": "OpenBOR + 331 jeu (2D-файтинги и beatemup: Double Dragon, Beats of Rage, Golden Axe, Streets of Rage, Contra, Splatterhouse, Battletoads, Castlevania, Mortal Kombat и др.) [ENG][NSP]",
+        "title": "OpenBOR + 331 jeux (combats et beatemup 2D : Double Dragon, Beats of Rage, Golden Axe, Streets of Rage, Contra, Splatterhouse, Battletoads, Castlevania, Mortal Kombat, etc.) [ENG][NSP]",
         "size": "30.1 GB",
         "magnet": "magnet:?xt=urn:btih:E8E204ACB01AAAB40945D0DA9135406DC27749F7&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "5752921",
@@ -71817,7 +71817,7 @@
         "titles": "0100F900046C4000:65536:"
     },
     {
-        "title": "MarioBrosNX (от Lukasz Jakowski) [NSP][ENG]",
+        "title": "MarioBrosNX (de Lukasz Jakowski) [NSP][ENG]",
         "size": "18.8 MB",
         "magnet": "magnet:?xt=urn:btih:29AAD32B1271A608F88EBDD35858B738ADB909E1&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "5841752",
@@ -72187,7 +72187,7 @@
         "developer": "Electronic Arts Inc",
         "publisher": "Unknown",
         "image_format": "NSP",
-        "interface_lang": "Russe [RUS] Update 1.0.4 + Русские Комментаторы",
+        "interface_lang": "Russe [RUS] Mise à jour 1.0.4 + Commentateurs russes",
         "voice_lang": "Unknown",
         "performance": "Oui, SX os",
         "multiplayer": "8x",
@@ -72414,7 +72414,7 @@
         "titles": "010083600AE9E000:65536:"
     },
     {
-        "title": "Prince of Persia (нативный DOS-порт, 1989) [ENG][NSP]",
+        "title": "Prince of Persia (port DOS natif, 1989) [ENG][NSP]",
         "size": "8.5 MB",
         "magnet": "magnet:?xt=urn:btih:77A6D5E63B3DB1AA14F01A718782C3B0C0E921E6&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "5814249",
@@ -72900,7 +72900,7 @@
         "developer": "Studio Aurum",
         "publisher": "Studio Aurum",
         "image_format": ".NSZ (compressé ~77%, taille installée 4.99 GB)",
-        "interface_lang": "Russe (только 1-ая часть), Anglais [RUS / ENG / Multi 8]",
+        "interface_lang": "Russe (1ère partie seulement), Anglais [RUS / ENG / Multi 8]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 22.1.0, Atmosphere 1.11.1)",
         "multiplayer": "Jusqu'à 2 joueurs",
@@ -73919,7 +73919,7 @@
         "publisher": "CAPCOM",
         "image_format": ".NSZ (compressé ~51%, taille installée 10.24 GB)",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 12] + опциональный кастомный traduction par Акелла, Siberian Studio pour v0",
-        "voice_lang": "Japonais, Anglais + Russe любительская pour v0",
+        "voice_lang": "Japonais, Anglais + Russe amateur pour v0",
         "performance": "Oui (sur 18.1.0, Atmosphere 1.7.1)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5807141.jpg",
@@ -74029,7 +74029,7 @@
         "titles": "0100EBA01548E000:65536:"
     },
     {
-        "title": "OSU! + 1236 песен (portage mcOsu) [ENG][NRO]",
+        "title": "OSU! + 1236 chansons (portage mcOsu) [ENG][NRO]",
         "size": "10.91 GB",
         "magnet": "magnet:?xt=urn:btih:AEE7BC3BD597BF559C5BED83F21692FB8A1944D6&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "5730891",
@@ -74307,7 +74307,7 @@
         "developer": "Behold Studios, Kyy Games, Seaven Studios",
         "publisher": "Plug In Digital",
         "image_format": ".NSZ (compressé ~72%, taille installée 1.40 GB)",
-        "interface_lang": "Russe (2-ая игра), Anglais [ENG] + traduction fan ZoG, pour 1-ой игры",
+        "interface_lang": "Russe (2e jeu), Anglais [ENG] + traduction fan ZoG, pour 1er jeu",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 10.0.4, Atmosphere 0.13.0)",
         "multiplayer": "Non",
@@ -75440,7 +75440,7 @@
         "image_format": "NSP",
         "interface_lang": "Anglais [ENG]",
         "voice_lang": "Sans voix",
-        "performance": "Oui (sur 18.1.0, Atmosphere 1.7.1) + микрофон",
+        "performance": "Oui (sur 18.1.0, Ambiance 1.7.1) + micro",
         "multiplayer": "Jusqu'à 2 joueurs",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6596790.jpg",
         "screenshots": [
@@ -75451,7 +75451,7 @@
             "https://i124.fastpic.org/thumb/2024/1109/62/c8a4d21c44a03d1f49822b5c7f8d8d62.jpeg",
             "https://i124.fastpic.org/thumb/2024/1109/41/cd0cad53ccea72bcd9b36ebefe0a4341.jpeg"
         ],
-        "description": "Let's Sing 2025 — это крутое караоке прямо в вашей гостиной! Исполняйте вместе с семьей и друзьями новейшие хиты и золотую классику.\nИдите к славе в новом режиме карьеры, выступайте дома вместе с певцами со всего мира!..\nВсе предыдущие  игры серии тут.",
+        "description": "Let's Sing 2025 apporte du karaoké cool directement dans votre salon ! Jouez les derniers succès et classiques dorés avec votre famille et vos amis.\nDevenez une célébrité dans le nouveau mode carrière, jouez chez vous avec des chanteurs du monde entier !..\nTous les jeux précédents de la série sont ici.",
         "title_id": "01001C101ED11000",
         "version": "1.1",
         "update_version": 65536,
@@ -75693,7 +75693,7 @@
             "https://i122.fastpic.org/thumb/2023/0715/b1/ab68e841ca9d17d2563a40618b1973b1.jpeg",
             "https://i122.fastpic.org/thumb/2023/0715/9a/79b0228806ff50ec1d5ebaf3a640009a.jpeg"
         ],
-        "description": "Pinball FX — новая ступень эволюции виртуального пинбола. Побеждайте на столах, вдохновленных крупнейшими развлекательными франшизами. Мы регулярно добавляем новые столы!\nИграйте на новых столах, созданных эксклюзивно для Pinball FX, или выберите варианты себе по душе из более чем 100 столов, размещенных в обширной виртуальной библиотеке Zen. Каждый стол отличается анимацией. Воссоздайте культовые сцены из крупнейших развлекательных франшиз: вас ждут Indiana Jones, Star Wars, Marvel, Universal Studios и многое другое. Попробуйте свои силы за точными копиями известнейших пинбол-автоматов в истории от Williams Pinball или играйте на оригинальных автоматах Zen.\nВиртуальный пинбол во всей красе: Pinball FX — продвинутый симулятор пинбола с графикой в 1080p и реалистичной симуляцией физики.Другие пинбол-игры на Switch.",
+        "description": "Pinball FX est une nouvelle étape dans l'évolution du flipper virtuel. Gagnez sur des tables inspirées des plus grandes franchises de divertissement. Nous ajoutons régulièrement de nouvelles tables !\nJouez sur de nouvelles tables créées exclusivement pour Pinball FX, ou choisissez parmi plus de 100 tables dans la vaste bibliothèque virtuelle de Zen. Chaque table a des animations différentes. Recréez des scènes emblématiques des plus grandes franchises de divertissement : Indiana Jones, Star Wars, Marvel, Universal Studios et bien plus encore. Essayez-vous aux répliques de certains des flippers les plus célèbres de l'histoire de Williams Pinball, ou jouez aux machines Zen originales.\nLe flipper virtuel à son meilleur : Pinball FX est un simulateur de flipper avancé avec des graphismes 1080p et une simulation physique réaliste. Plus de jeux de flipper sur Switch.",
         "title_id": "0100DA70186D5000",
         "version": "1.0.6.0",
         "update_version": 393216,
@@ -76033,7 +76033,7 @@
         "genre": "Adventure, Horror",
         "developer": "Unknown",
         "publisher": "Bloober Team",
-        "image_format": "NSP (версия с русской озвучкой), .NSZ (compressé ~58%, taille installée 3.60 GB; версия с оригинальной озвучкой)",
+        "image_format": "NSP (version avec doublage russe), .NSZ (compressé ~58%, taille installée 3,60 Go ; version avec doublage original)",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 7]",
         "voice_lang": "Anglais + Russe amateur Team Raccoon en collaboration avec R. G. MVO",
         "performance": "Oui (sur 6.2 Atmosphere)",
@@ -76247,7 +76247,7 @@
         "publisher": "SEGA",
         "image_format": ".NSZ (compressé ~31%, taille installée 7.13 GB)",
         "interface_lang": "Anglais [ENG]",
-        "voice_lang": "Japonais, Anglais, тут mod перевода песен",
+        "voice_lang": "Japonais, Anglais, voici un mod de traduction de chanson",
         "performance": "Oui (sur 16.0.2, Atmosphere 1.5.2)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6311204.jpg",
@@ -76695,7 +76695,7 @@
         "developer": "Red Candle Games",
         "publisher": "RED CANDLE GAMES",
         "image_format": "NSP",
-        "interface_lang": "Russe (любительский par Tolma4 Team)",
+        "interface_lang": "Russe (amateur par Tolma4 Team)",
         "voice_lang": "Aucun",
         "performance": "Oui (sur 6.2 Atmosphere)",
         "multiplayer": "Non",
@@ -76932,7 +76932,7 @@
         "developer": "Efimov Max",
         "publisher": "Big Way",
         "image_format": ".NSZ (compressé ~17%, taille installée 0.30 GB)",
-        "interface_lang": "Russe (pour первой игры), Anglais [ENG, RUS]",
+        "interface_lang": "Russe (pour le premier jeu), Anglais [ENG, RUS]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 14.1.2, Atmosphere 1.3.2)",
         "multiplayer": "Non",
@@ -77023,7 +77023,7 @@
         "image_format": ".NSZ (compressé ~82%, taille installée 0.34 GB)",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 6]",
         "voice_lang": "Aucun",
-        "performance": "Oui (sur 6.2 Atmosphere) с игнорированием версий",
+        "performance": "Oui (sur 6.2 Ambiance) avec versions ignorées",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5694995.jpg",
         "screenshots": [
@@ -78163,7 +78163,7 @@
             "https://i87.fastpic.org/thumb/2019/1018/33/f5d1b787e42489362e2a8ec9e4805933.jpeg",
             "https://i87.fastpic.org/thumb/2019/1018/7a/f79734638664890c2af9258d8821c87a.jpeg"
         ],
-        "description": "Rabi-Ribi (сокр. от Rabbit-Ribbon) — игра в жанре метроидвания в аниме-стилистике с элементами RPG и платформера.\nИгра представляет из себя пиксельный двухмерный платформер и повествует о приключениях Эрины (англ. Erina) — кролика, таинственным образом превратившегося в человека — и Риббон (Ribbon) — феи, изначально пытавшейся найти в Эрине помощи в спасении её друзей, но впоследствии ставшей её верной напарницей и подругой — на острове Раби-Раби.\nВ процессе прохождения игрок может использовать как одного персонажа, так и другого, причём Эрина с молотом более ориентирована на ближний бой, тогда как Риббон с магией хороша на дальних дистанциях. Геймплей игры нелинеен, и игрок может исследовать любую локацию в любой из десяти зон, равно как и сражаться с любыми боссами в любое время, ограничиваясь лишь своим опытом и возможным отсутствием некоторых предметов помогающих в прохождении.\nВ эту обновлённую версию «Platinum Edition» для Nintendo Switch добавлен цифровой артбук, режимы Cocoa Mode и Before Next Adventure, оркестровую музыку Тайбэйского филармонического оркестра, костюмы для для Эрины и Риббон, и новый коллаб-костюм с Tevi!Ещё от этого разработчика: Last Command / Tevi.",
+        "description": "Rabi-Ribi (abréviation de Rabbit-Ribbon) est un jeu Metroidvania de style anime avec des éléments RPG et de plateforme.\nLe jeu est un jeu de plateforme en pixels 2D et raconte l'histoire des aventures d'Erina, un lapin qui s'est mystérieusement transformé en humain, et de Ribbon, une fée qui a d'abord essayé de retrouver Erina pour l'aider à sauver ses amis, mais qui est ensuite devenue son fidèle partenaire et ami - sur l'île de Rabi-Rabi.\nPendant le passage, le joueur peut utiliser à la fois un personnage et un autre, et Erina avec un marteau est plus axée sur le combat rapproché, tandis que Ribbon avec magie est bon sur de longues distances. Le gameplay du jeu n'est pas linéaire et le joueur peut explorer n'importe quel endroit dans l'une des dix zones, ainsi que combattre n'importe quel boss à tout moment, limité uniquement par son expérience et l'absence éventuelle de certains objets aidant au passage.\nCette \"Édition Platine\" mise à jour pour Nintendo Switch ajoute un livre d'art numérique, Cocoa Mode et Before Next Adventure, de la musique orchestrale de l'Orchestre philharmonique de Taipei, des costumes pour Erina et Ribbon, et un nouveau costume de collaboration avec Tevi ! Plus de ce développeur : Last Command / Tevi.",
         "title_id": "010045D01D622000",
         "version": "2.0.1",
         "titles": "010045D01D622000:0:"
@@ -79208,7 +79208,7 @@
             "https://i124.fastpic.org/thumb/2025/0324/9f/7c568b7bb7262e6a2c150bf7e4cce29f.jpeg",
             "https://i124.fastpic.org/thumb/2025/0324/75/9477db1853079392c5843c861a745975.jpeg"
         ],
-        "description": "Perfect Dark («Кромешная Тьма») — видеоигра в жанре экшен шутера от первого лица, разработанная британской компанией Rare и изданная Nintendo для консоли Nintendo 64; считается духовным преемником вышедшей ранее игры «GoldenEye 007» того же разработчика. Perfect Dark впервые выпущена в Северной Америке 22 мая 2000 года.\nИгрок берёт на себя роль Джоанны Дарк, агента Каррингтонского института, пытающейся остановить заговор конкурентов из корпорации dataDyne. С технической точки зрения Perfect Dark была одной из самых современных игр, разработанных для Nintendo 64, с высоким разрешением, поддержкой широкоэкранного режима и звуком системы Dolby Surround Sound.\n«Perfect Dark» разрабатывалась в течение трёх лет и использует модернизированную версию движка от GoldenEye 007; игра получила признание критиков, заслужив высокие оценки у многих изданий, и коммерческий успех, продажи по всему миру превысили три миллиона единиц. Критики высоко оценили её широко настраиваемые многопользовательские режимы и ценность переигровки, успех игры привёл к разработке целой серии игр.Goldeneye 007 с эмулятором N64 см. тут.",
+        "description": "Perfect Dark est un jeu vidéo d'action et de tir à la première personne développé par la société britannique Rare et édité par Nintendo pour la console Nintendo 64 ; est considéré comme un successeur spirituel du jeu \"GoldenEye 007\" précédemment publié par le même développeur. Perfect Dark est sorti pour la première fois en Amérique du Nord le 22 mai 2000.\nLe joueur incarne Joanna Dark, une agente du Carrington Institute, qui tente d'arrêter une conspiration des rivaux de la société dataDyne. Techniquement, Perfect Dark était l'un des jeux les plus avancés développés pour la Nintendo 64, offrant une haute résolution, une prise en charge des écrans larges et un son Dolby Surround.\n\"Perfect Dark\" a été développé sur trois ans et utilise une version améliorée du moteur de GoldenEye 007 ; Le jeu a été acclamé par la critique, obtenant des notes élevées dans de nombreuses publications, et a été un succès commercial, avec des ventes dépassant les trois millions d'unités dans le monde. Les critiques ont loué ses modes multijoueurs hautement personnalisables et sa valeur de rejouabilité, et le succès du jeu a conduit au développement de toute une série de jeux. Voir Goldeneye 007 avec un émulateur N64 ici.",
         "title_id": null,
         "version": "2ff8819 от 16.03.2025"
     },
@@ -80052,7 +80052,7 @@
         "developer": "Marble It Up! LLC",
         "publisher": "Marble It Up",
         "image_format": ".NSZ (compressé ~41%, taille installée 2.59 GB)",
-        "interface_lang": "Russe (у 2-ой части), Anglais [RUS / ENG / Multi 11]",
+        "interface_lang": "Russe (en 2ème partie), Anglais [RUS / ENG / Multi 11]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 16.0.3, Atmosphere 1.5.4)",
         "multiplayer": "Non",
@@ -81501,7 +81501,7 @@
         "image_format": "NSP",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 10]",
         "voice_lang": "Aucun",
-        "performance": "Oui (sur 6.2.0 Atmosphere) с игнорированием версий",
+        "performance": "Oui (sur 6.2.0 Atmosphère) avec versions ignorées",
         "multiplayer": "2 joueurs",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5714234.jpg",
         "screenshots": [
@@ -84834,7 +84834,7 @@
         "image_format": "NSP",
         "interface_lang": "Anglais [ENG]",
         "voice_lang": "Anglais",
-        "performance": "Oui (sur 6.2.0 Atmosphere), перед запуском войдите в Режим полёта",
+        "performance": "Oui (sur 6.2.0 Atmosphère), avant de décoller, passez en Mode Avion",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5722259.jpg",
         "screenshots": [
@@ -85811,7 +85811,7 @@
         "developer": "Rebellion Developments",
         "publisher": "m4xw",
         "image_format": "NRO",
-        "interface_lang": "Russe (любительский par Fargus), Anglais [ENG]",
+        "interface_lang": "Russe (amateur par Fargus), Anglais [ENG]",
         "voice_lang": "Anglais, ou amateur russe doublement par Fargus",
         "performance": "Oui (sur 6.2 Atmosphere)",
         "multiplayer": "Non",
@@ -87214,7 +87214,7 @@
         "developer": "Grizzly Games",
         "publisher": "Coatsink Software",
         "image_format": ".NSZ (compressé ~36%, taille installée 0.75 GB)",
-        "interface_lang": "Russe (2-ая часть), Anglais [RUS / ENG / Multi 10]",
+        "interface_lang": "Russe (2e partie), Anglais [RUS / ENG / Multi 10]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 19.0.1, Atmosphere 1.9.1)",
         "multiplayer": "Non",
@@ -87391,7 +87391,7 @@
         "developer": "M2H",
         "publisher": "M2H",
         "image_format": ".NSZ (compressé ~23%, taille installée 3.00 GB)",
-        "interface_lang": "Russe (только pour 3-ей части), Anglais [RUS / ENG / Multi 11]",
+        "interface_lang": "Russe (seulement pour la 3ème partie), Anglais [RUS / ENG / Multi 11]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 14.1.2, Atmosphere 1.4.0)",
         "multiplayer": "Jusqu'à 12 joueurs",
@@ -87774,7 +87774,7 @@
         "developer": "Sprakelsoft",
         "publisher": "Sprakelsoft GmbH",
         "image_format": ".NSZ (compressé ~82%, taille installée 2.97 GB)",
-        "interface_lang": "Russe (2 игры), Anglais [ENG / RUS]",
+        "interface_lang": "Russe (2 jeux), Anglais [ENG / RUS]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
@@ -87796,7 +87796,7 @@
         "titles": "0100248029FA8000:655356:;01004F800C4DA000:196608:;01009DB00DE12000:0:;010025200FC54000:0:;01006B301DF0A000:0:;0100EC400D712000:0:"
     },
     {
-        "title": "Jerry Wanker and the Quest to get Laid (Anker and the Quest to get Love, без цензуры 18+) [NSZ][RUS/Multi5]",
+        "title": "Jerry Wanker et la quête pour s'envoyer en l'air (Anker et la quête pour obtenir l'amour, без цензуры 18+) [NSZ][RUS/Multi5]",
         "size": "257 MB",
         "magnet": "magnet:?xt=urn:btih:0ABE3360C909FD43C68E9A4ED053409526D07FF0&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6808722",
@@ -89721,7 +89721,7 @@
         "image_format": ".NSZ (compressé ~58%, taille installée 0.61 GB)",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 9]",
         "voice_lang": "Anglais",
-        "performance": "Oui (sur 6.2 Atmosphere) с игнорированием версий",
+        "performance": "Oui (sur 6.2 Ambiance) avec versions ignorées",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5696626.jpg",
         "screenshots": [
@@ -89939,7 +89939,7 @@
             "https://i111.fastpic.org/thumb/2020/0414/76/121bd65623a2c1858cb0f6c50b7e1576.jpeg",
             "https://i111.fastpic.org/thumb/2020/0414/9d/7c59a88326c6e2ccac72a0e03df1549d.jpeg"
         ],
-        "description": "ResidualVM — открытая и свободная реимплементация игрового движка GrimE LucasArts, позволяющая запускать некоторые приключенческие 3D-игры на современных устройствах.",
+        "description": "ResidualVM est une réimplémentation ouverte et gratuite du moteur de jeu LucasArts GrimE, vous permettant d'exécuter des jeux d'aventure 3D sur des appareils modernes.",
         "title_id": null,
         "version": "0.4.0g"
     },
@@ -91734,7 +91734,7 @@
         "developer": "Trinity Team",
         "publisher": "ININ Games",
         "image_format": ".NSZ (compressé ~61%, taille installée 4.53 GB)",
-        "interface_lang": "Russe (только 1-ая игра), Anglais [RUS / ENG / Multi 9]",
+        "interface_lang": "Russe (1er jeu uniquement), Anglais [RUS / ENG / Multi 9]",
         "voice_lang": "Italien, Anglais, Allemand, Espagnol",
         "performance": "Oui (sur 16.1.0, Atmosphere 1.5.5)",
         "multiplayer": "Jusqu'à 4 joueurs",
@@ -93369,7 +93369,7 @@
         "titles": "0100126017B46000:131072:"
     },
     {
-        "title": "Ridge Racer 8 (прототип RRProto) [NSZ][ENG]",
+        "title": "Ridge Racer 8 (prototype RRProto) [NSZ][ENG]",
         "size": "2.76 GB",
         "magnet": "magnet:?xt=urn:btih:2942622CE9901B2830429143B8DA35F781852732&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6676710",
@@ -94699,7 +94699,7 @@
         "genre": "Visual Novel, Simulator",
         "developer": "ELF Corp. 株式会社エルフ, Shiravune",
         "publisher": "DMM Games",
-        "image_format": "NSP + LFS-анцензор mod",
+        "image_format": "Mod de censure NSP + LFS",
         "interface_lang": "Anglais [ENG]",
         "voice_lang": "Japonais",
         "performance": "Oui (sur 21.2.0, Atmosphere 1.10.2)",
@@ -94956,7 +94956,7 @@
         "titles": "01003C900EFF6000:393216:"
     },
     {
-        "title": "Okayu Nyumu / Окаю Нюму! / Okayunyumu [RePack][NSP][RUS (Mod.)]",
+        "title": "D'accord Nyumu / D'accord Nyumu ! / Océan [RePack][NSP][RUS (Mod.)]",
         "size": "3.05 GB",
         "magnet": "magnet:?xt=urn:btih:5CE305B5EBE4C5AA192B733E66D67916F9662B9F&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6872103",
@@ -94966,7 +94966,7 @@
         "developer": "Entergram",
         "publisher": "Hololive Production, CCMC Corp.",
         "image_format": "NSP, repack",
-        "interface_lang": "Russe (traduction fan par Курильня Маунти) [RUS]",
+        "interface_lang": "Russe (traduction fan par Mountain Censer) [RUS]",
         "voice_lang": "Japonais",
         "performance": "Oui (sur 21.2.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
@@ -95682,7 +95682,7 @@
         "image_format": "NSP",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 10]",
         "voice_lang": "Anglais",
-        "performance": "Oui (sur 6.2 Atmosphere) с игнорированием версий",
+        "performance": "Oui (sur 6.2 Ambiance) avec versions ignorées",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5684565.jpg",
         "screenshots": [
@@ -95699,7 +95699,7 @@
         "titles": "0100E2800C364000:131072:"
     },
     {
-        "title": "Roller Coaster Tycoon 2 / Магнат страны развлечений 2 (OpenRCT2) [RUS/ENG] [NSP]",
+        "title": "Roller Coaster Tycoon 2 / Funland Tycoon 2 (OpenRCT2) [RUS/ENG] [NSP]",
         "size": "734 MB",
         "magnet": "magnet:?xt=urn:btih:D4A1E7783AEED0B0E54A6B0217190ED0C495CFBD&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "5728798",
@@ -95723,7 +95723,7 @@
             "https://i109.fastpic.org/thumb/2019/0506/38/ccacdb133d978fa2aeef4af5d45bc138.jpeg",
             "https://i109.fastpic.org/thumb/2019/0506/aa/006bb8f12625467ea1583add1fb14faa.jpeg"
         ],
-        "description": "RollerCoaster Tycoon 2 — компьютерная игра в жанре экономической стратегии, про управление парком развлечений. Roller Coaster 2 родилась в кардинально другие времена: когда слово «Tycoon» не носило позабытой негативной коннотации, монетизационные схемы были немыслимы и вообще - стратегии походили на стратегии!\nЭта - самая удачная версия Tycoon посвящалась мечте каждого ребёнка до десяти лет: постройке своего парка развлечений. Мы обустраивали неухоженный участок: ставили клумбы, зеленые ограждения и нанимали штаты уборщиков - чтобы газон стригли. Среди зеленого массива петляли коричневые и иссиня-черные дорожки - по ним вышагивали довольные дети: они покупали в киосках еду, жаловались на высокую цену сахарной ваты и синхронно вытаскивали зонтики, когда лил дождь. Каждого посетителя можно было схватить за шкирку и узнать про все-все: сколько он денег оставил в вашем кармане, и сколько осталось в своем; почему он не пошел на «Смертельные горки 2» и что думает по поводу моей новой обзорной башни.\nНаладив минимально функционировавшую машину по добыванию счастья и денег, мы уходили строить свои горки. Уходили с головой - до ночи, до утра. Инструментарий позволял соорудить невероятные небоскребы из стали, троссов и пролетающих под лучами солнца вагонеток. На каждом спуске дети орали так, что уши закладывало, зато выходили все как на подбор: зеленые, бледные, но счастливые.",
+        "description": "RollerCoaster Tycoon 2 est un jeu informatique de stratégie économique sur la gestion d'un parc d'attractions. Roller Coaster 2 est né à une époque radicalement différente : lorsque le mot « Tycoon » n'avait pas la connotation négative oubliée, les projets de monétisation étaient impensables et en général, les stratégies étaient comme des stratégies !\nCette version, la plus réussie de Tycoon, était dédiée au rêve de tout enfant de moins de dix ans : construire son propre parc d'attractions. Nous avons aménagé la zone non entretenue : nous avons installé des parterres de fleurs, des clôtures vertes et embauché une équipe de nettoyeurs pour tondre la pelouse. Des sentiers bruns et bleu-noir serpentent parmi le massif verdoyant ; des enfants heureux les accompagnaient : ils achetaient de la nourriture aux kiosques, se plaignaient du prix élevé de la barbe à papa et sortaient simultanément des parapluies quand il pleuvait. Vous pouviez attraper chaque visiteur par la peau du cou et tout savoir : combien d'argent il avait laissé dans votre poche et combien il restait dans la sienne ; pourquoi il n'est pas allé à Deathcoaster 2 et ce qu'il pense de ma nouvelle tour d'observation.\nAprès avoir mis en place une machine fonctionnant au minimum pour produire du bonheur et de l’argent, nous sommes partis construire nos propres toboggans. Ils sont partis tête baissée - jusqu'à la nuit, jusqu'au matin. Les outils ont permis de construire d'incroyables gratte-ciel à partir d'acier, de câbles et de chariots volant sous les rayons du soleil. A chaque descente, les enfants criaient si fort qu'ils avaient les oreilles bouchées, mais ils ressortaient tous comme s'ils formaient une allumette : verts, pâles, mais heureux.",
         "title_id": null,
         "version": "1.06"
     },
@@ -95914,7 +95914,7 @@
         "genre": "Course",
         "developer": "Nintendo EAD",
         "publisher": "Unknown",
-        "image_format": "NSZ + MSP. taille installée вместе с модом 11.2 GB",
+        "image_format": "NSZ + MSP. Taille installée avec le mod 11,2 Go",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 11]",
         "voice_lang": "Aucun",
         "performance": "Oui (sur 20.5.0, Atmosphere 1.9.5)",
@@ -98255,7 +98255,7 @@
         "titles": "01001FD0040F4000:393216:"
     },
     {
-        "title": "Kanon-NX (RenPy-порт 18+ Standard edition) [NSZ][ENG]",
+        "title": "Kanon-NX (RenPy-port 18+ édition Standard) [NSZ][ENG]",
         "size": "557.3 MB",
         "magnet": "magnet:?xt=urn:btih:EC3278C0CD1880A39C9285D20135D1FD3A75568A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6756121",
@@ -98278,7 +98278,7 @@
             "https://i126.fastpic.org/thumb/2025/1011/1c/13c91e0bb510b14a067e5c07e5ad2b1c.jpeg",
             "https://i126.fastpic.org/thumb/2025/1011/84/6d856bdf80c83c417b3274fe9302ed84.jpeg"
         ],
-        "description": "Kanon (яп. カノン Канон) — японский визуальный роман, разработанный компанией Key и впервые выпущенный для ПК 4-го июня 1999 года VisualArts. Позже были выпущены версии игры, не содержавшие эротических сцен (тут содержатся), а также осуществлено портирование на другие платформы, например, на Dreamcast, PlayStation 2 и PlayStation Portable. «Kanon» стал первой игрой, выпущенной компанией Key. Визуальный роман стал одним из первых представителей особого поджанра подобных игр, получивших название «накигэ», на волне популярности которого компания Key продолжила выпуск аналогичной продукции.\n«Канон» посвящён нескольким девушкам, связанных прошлым с Юити Айдзавой, который спустя семь лет отсутствия возвращается в родной город. У него не сохранилось воспоминаний о том времени, когда он жил здесь.\nРодители далеко за границей, поэтому герой останавливается в доме своей тёти Акико Минасэ и двоюродной сестры, Наюки. Понемногу, день за днём, к Юити возвращается память о старых знакомых и о том, что произошло в его детстве..Официальная версия игры на Switch находится тут.",
+        "description": "Kanon (カノン Kanon) est un roman visuel japonais développé par Key et sorti pour la première fois sur PC le 4 juin 1999 par VisualArts. Plus tard, des versions du jeu ont été publiées qui ne contenaient pas de scènes érotiques (contenues ici) et ont également été portées sur d'autres plates-formes, par exemple sur Dreamcast, PlayStation 2 et PlayStation Portable. Kanon a été le premier jeu sorti par Key. Le roman visuel est devenu l'un des premiers représentants d'un sous-genre spécial de ces jeux, appelé \"nakige\", suite à la popularité duquel la société Key a continué à produire des produits similaires.\n\"Canon\" est dédié à plusieurs filles ayant un lien passé avec Yuichi Aizawa, qui revient dans sa ville natale après sept ans d'absence. Il n'avait aucun souvenir de l'époque où il vivait ici.\nSes parents sont loin à l'étranger, le héros vit donc chez sa tante Akiko Minase et son cousin Nayuki. Petit à petit, jour après jour, le souvenir d'anciennes connaissances et de ce qui s'est passé dans son enfance revient à Yuichi. La version officielle du jeu sur Switch est ici.",
         "title_id": null,
         "version": "10.11.2026"
     },
@@ -106671,7 +106671,7 @@
         "publisher": "ESDigital Games",
         "image_format": "NSP",
         "interface_lang": "Russe, Anglais [ENG, RUS]",
-        "voice_lang": "Russe (только третья часть)",
+        "voice_lang": "Russe (troisième partie seulement)",
         "performance": "Oui (sur 16.0.3, Atmosphere 1.5.4)",
         "multiplayer": "Jusqu'à 2 joueurs",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5959643.jpg",
@@ -110034,7 +110034,7 @@
         "developer": "Sushee",
         "publisher": "SQUARE ENIX",
         "image_format": ".NSZ (compressé ~43%, taille installée 7.32 GB)",
-        "interface_lang": "Russe (любительский), Anglais [RUS / ENG / Multi 3]",
+        "interface_lang": "Russe (amateur), Anglais [RUS/ENG/Multi 3]",
         "voice_lang": "Anglais",
         "performance": "Oui (sur 5.1.0, Atmosphere 0.9.1)",
         "multiplayer": "Non",
@@ -111711,7 +111711,7 @@
             "https://i121.fastpic.org/thumb/2023/0406/9b/7aedeaa922a72b967c8dba61aabb239b.jpeg",
             "https://i121.fastpic.org/thumb/2023/0406/ab/2544d7c7ffa4e57055b84e0b88d37cab.jpeg"
         ],
-        "description": "Pizza Tower («Башня пиццы») — видеоигра в жанре 2D экшн-платформера, разработанная независимой студией Tour De Pizza из двух человек и выпущенная в 2023 году; вдохновлена серий игр Nintendo про Варио и мультфильмами 90-х.\nПо признанию главного создателя игры, McPig (или Pizza Tower Guy), он заимствовал идеи из них из-за недостатка опыта, а само название отсылает к Пизанской башне.\nГлавный герой Пеппино Спаггетти, по уши в долгах, сидит на кресле своей забегаловки, но после приходит Пиццеликий, глава таинственной Башни Пиццы. Тот заявляет, что уничтожит ресторан итальянской кухни главного героя потехи ради. В ярости Пеппино вторгается в башню, чтобы её разрушить. На пути ему встречаются весьма высокого о себе мнения художник Пеппер-Мэн, сыр-ковбой Виджиланте, маскот Нойз — отсылка на Domino’s Pizza Нойда, и злой клон Пеппино — Лже-Пеппино...\nНе работает на FW 19.x и выше.Видеообзор.\nЭто — кастомная хоумбрю-версия игры. Официальная игра находится здесь.",
+        "description": "Pizza Tower est un jeu vidéo de plateforme d'action 2D développé par le studio indépendant Tour De Pizza et sorti en 2023 ; Inspiré de la série Wario de Nintendo et des dessins animés des années 90.\nSelon le créateur principal du jeu, McPig (ou Pizza Tower Guy), il leur a emprunté des idées par manque d'expérience, et le nom lui-même fait référence à la tour penchée de Pise.\nLe personnage principal Peppino Spaghetti, lourdement endetté, est assis sur la chaise de son restaurant, mais ensuite arrive Pizza Face, le chef de la mystérieuse Pizza Tower. Il déclare qu’il va détruire le restaurant italien du personnage principal pour s’amuser. Enragé, Peppino envahit la tour pour la détruire. Sur son chemin, il rencontre l'artiste Pepper-Man, qui a une très haute opinion de lui-même, le fromage cowboy Vigilante, la mascotte Noise - une référence à Domino's Pizza Noida, et le méchant clone de Peppino - False Peppino...\nNe fonctionne pas sur FW 19.x et versions ultérieures. Revue vidéo.\nIl s'agit d'une version homebrew personnalisée du jeu. Le jeu officiel est ici.",
         "title_id": null,
         "version": "1.1.063"
     },
@@ -113181,7 +113181,7 @@
         "developer": "Red Ego Games",
         "publisher": "GMG Publishing",
         "image_format": ".NSZ (compressé ~67%, taille installée 2.27 GB)",
-        "interface_lang": "Russe (официальный у второй части), Anglais [ENG / RUS] + mod любительского перевода par yuracher pour 1-ой и 2-ой игр",
+        "interface_lang": "Russe (officiel pour la deuxième partie), Anglais [ENG/RUS] + mod de traduction amateur par yuracher pour les 1er et 2ème jeux",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 10.2.0, Atmosphere 0.15.0)",
         "multiplayer": "Non",
@@ -113680,7 +113680,7 @@
         "titles": "010062900E610000:65536:"
     },
     {
-        "title": "Pinball M + 5 столов-DLC [NSP][ENG]",
+        "title": "Pinball M + 5 tables-DLC [NSP][ENG]",
         "size": "3.93 GB",
         "magnet": "magnet:?xt=urn:btih:F5F73F57C24153D56320A41517FB874CD2A52F8F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6462715",
@@ -114008,7 +114008,7 @@
             "https://i114.fastpic.org/thumb/2021/0117/1d/a6e76323007741e56e840c3a2f7e101d.jpeg",
             "https://i114.fastpic.org/thumb/2021/0117/67/c2cc04ea2146078e26cab2d86112ed67.jpeg"
         ],
-        "description": "PriPara (プ リ パ ラ, Puripara), сокращение от Prism Paradise, — это японская музыкальная аркадная игра, преемница серии аркадных игр Pretty Rhythm. Первая адаптация аниме-телесериала Tatsunoko Production и DongWoo A&E вышла в эфир 5 июля 2014 г., вторая анимационная адаптация, Idol Time PriPara, состоялась 4 апреля 2017 года.\nPriPara All Idol Perfect Stage — видеоигра, эксклюзивно разработанная Syn Sophia для Nintendo Switch на основе серии PriPara, и включает в себя песни как из аниме, так и эксклюзивные треки.\nСоздавайте собственных персонажей, которые будут танцевать под песни, если вы сможете вовремя нажимать на кнопки. Имеется 2 основных режима: режим свободной игры и сюжет. Сюжетный режим пересказывает три сезона Prisim Para на момент выхода игры вместе с оригинальной историей вместе с созданным и кастомизированным персонажем игрока в главной роли. Режим Free Play, в свою очередь, позволяет вам играть за каждого из персонажей этого шоу!..Ещё музыкальные ритм-игры.",
+        "description": "PriPara (プリパラ, Puripara), abréviation de Prism Paradise, est un jeu d'arcade musical japonais et le successeur de la série de jeux d'arcade Pretty Rhythm. La première adaptation d'une série télévisée animée par Tatsunoko Production et DongWoo A&E a été diffusée le 5 juillet 2014 et la deuxième adaptation animée, Idol Time PriPara, a été créée le 4 avril 2017.\nPriPara All Idol Perfect Stage est un jeu vidéo exclusivement développé par Syn Sophia pour la Nintendo Switch basé sur la série PriPara et propose des chansons de l'anime et des morceaux exclusifs.\nCréez vos propres personnages qui danseront sur des chansons si vous parvenez à appuyer sur les boutons à temps. Il existe 2 modes principaux : le mode jeu gratuit et le mode histoire. Le mode histoire raconte les trois saisons de Prisim Para au moment de la sortie du jeu avec l'histoire originale ainsi qu'un personnage de joueur créé et personnalisé. Le mode Free Play, à son tour, vous permet d'incarner chacun des personnages de ce spectacle !..Plus de jeux de rythme musical.",
         "title_id": "010007F00879E000",
         "version": "1.0.4",
         "update_version": 262144,
@@ -114812,7 +114812,7 @@
             "https://i127.fastpic.org/thumb/2026/0424/79/190a426f2d4594f6ed4733ccc4729279.jpeg",
             "https://i127.fastpic.org/thumb/2026/0424/1e/14f518c81247a6382bd62e2dad61d71e.jpeg"
         ],
-        "description": "Marathon — старинная серия научно-фантастических шутеров от первого лица, созданных компанией Bungie Software Products Corporation в середине 90-х, изначально для компьютеров Apple Macintosh Classic. Marathon стала одной из первых 3D-экшен игр, в которых полностью используются возможности мыши — с помощью неё игрок может свободно менять направление взгляда, и первой игрой, где встречается полноценный rocket jump. Серия часто считается духовным предшественником видеоигр Halo.\nСобытия разворачиваются в будущем, в 2794 году. Человечество начинает колонизацию дальнего космоса с помощью огромных космических кораблей. Семь лет назад, один из них, «UESC Marathon», достиг солнечной системы Тау Кита и начал колонизацию четвёртой планеты. Колония процветает, а корабль после высадки колонистов стал выполнять охранную функцию. Главный герой игры, безымянный офицер безопасности колонии, становится свидетелем нападения на колонию инопланетной расы, называющую себя Пфхор. Едва успев сесть в челнок и чудом избежав гибели после взрыва челнока, он возвращается на «Marathon».\nГлавный герой начинает долгий путь по освобождению колонии от инопланетных захватчиков. В этом ему помогают три ИИ корабля «Marathon», отвечающие за разные системы: Лила, Дурандаль и Тайхо. Все три ИИ были атакованы электромагнитным импульсом, после которого остаётся работоспособной только Лила, которая организует сопротивление захватчикам..\nВ раздачу включены следующие игры-сценарии:",
+        "description": "Marathon est une longue série de jeux de tir à la première personne de science-fiction créés par Bungie Software Products Corporation au milieu des années 90, à l'origine pour les ordinateurs Apple Macintosh Classic. Marathon a été l'un des premiers jeux d'action 3D à utiliser pleinement les capacités de la souris - avec l'aide de celle-ci, le joueur peut librement changer la direction de la vue, et le premier jeu à proposer un saut de fusée à part entière. La série est souvent considérée comme le prédécesseur spirituel des jeux vidéo Halo.\nLes événements se déroulent dans le futur, en 2794. L’humanité commence à coloniser l’espace lointain à l’aide d’énormes vaisseaux spatiaux. Il y a sept ans, l'un d'eux, \"UESC Marathon\", atteignait le système solaire de Tau Ceti et commençait la colonisation de la quatrième planète. La colonie est prospère et après le débarquement des colons, le navire a commencé à remplir une fonction de sécurité. Le protagoniste du jeu, un agent de sécurité de la colonie anonyme, est témoin d'une attaque contre une colonie par une race extraterrestre se faisant appeler les Pfhor. Ayant de justesse réussi à monter à bord de la navette et ayant miraculeusement évité la mort après l'explosion de la navette, il retourne au Marathon.\nLe personnage principal entame un long voyage pour libérer la colonie des envahisseurs extraterrestres. En cela, il est aidé par trois IA du vaisseau Marathon, responsables de différents systèmes : Leela, Durandal et Taiho. Les trois IA furent attaquées par une impulsion électromagnétique, après quoi seule Leela resta opérationnelle, organisant la résistance aux envahisseurs.\nLa distribution comprend les jeux de scénario suivants :",
         "title_id": null,
         "version": "0.1.0"
     },
@@ -115949,7 +115949,7 @@
         "developer": "Gemdrops",
         "publisher": "Gemdrops",
         "image_format": "NSP",
-        "interface_lang": "Russe [RUS] любительский ProjectmaN, djonmarvel",
+        "interface_lang": "Russe [RUS] amateur ProjectmaN, djonmarvel",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 9.0.0, Atmosphere 1.2.6)",
         "multiplayer": "Non",
@@ -116338,7 +116338,7 @@
         "image_format": ".NSZ (compressé ~40%, taille installée 5.93 GB)",
         "interface_lang": "Anglais [ENG]",
         "voice_lang": "Anglais",
-        "performance": "Oui (sur 16.1.0, Atmosphere 1.5.5) + микрофон",
+        "performance": "Oui (sur 16.1.0, Ambiance 1.5.5) + micro",
         "multiplayer": "Jusqu'à 2 joueurs",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5687952.jpg",
         "screenshots": [
@@ -117036,7 +117036,7 @@
             "https://i122.fastpic.org/thumb/2023/0916/e6/75cceb1d85708028afcb7e84e5637de6.jpeg",
             "https://i122.fastpic.org/thumb/2023/0916/08/35c750da4985bdd9ae9fe391ee982d08.jpeg"
         ],
-        "description": "One Piece: Pirate Warriors 4 — часть серии боевиков Pirate Warriors! Окажитесь на настоящем поле боя One Piece, где рушатся здания и атаки поднимают облака пыли, и почувствуйте себя частью мира One Piece!\nСерия Pirate Warriors — это результат успешного слияния популярного аниме ONE PIECE с захватывающим игровым процессом серии Warriors. На сегодняшний день продано уже более четырех миллионов копий игр серии!\nСражайтесь с ордами врагов и путешествуйте вместе с преданными союзниками по детально воссозданному миру аниме One Piece!\nНовые элементы, которые невозможно было реализовать в предыдущих играх серии, выводят бои в Pirate Warriors на качественно новый уровень!",
+        "description": "One Piece : Pirate Warriors 4 fait partie de la série d'action Pirate Warriors ! Entrez dans un véritable champ de bataille One Piece, où les bâtiments s'effondrent et les attaques soulèvent des nuages ​​de poussière, et sentez-vous comme si vous faisiez partie du monde One Piece !\nLa série Pirate Warriors est le résultat de la fusion réussie du populaire anime ONE PIECE avec le gameplay passionnant de la série Warriors. À ce jour, plus de quatre millions d’exemplaires des jeux de la série ont été vendus !\nCombattez des hordes d'ennemis et voyagez avec des alliés fidèles à travers le monde détaillé de l'anime One Piece !\nDe nouveaux éléments impossibles à implémenter dans les jeux précédents de la série font passer le combat dans Pirate Warriors à un tout autre niveau !",
         "title_id": "01008FE00E2F7000",
         "version": "1.8.7",
         "update_version": 1179648,
@@ -118405,7 +118405,7 @@
         "titles": "01006960155C4000:131072:"
     },
     {
-        "title": "NetHack, Angband, Tome, Rogue - сборник homebrew roguelike-игр под PPSSPP (PSP) Switch [NRO][ENG]",
+        "title": "NetHack, Angband, Tome, Rogue - une collection de jeux roguelike homebrew pour PPSSPP (PSP) Switch [NRO][ENG]",
         "size": "50.3 MB",
         "magnet": "magnet:?xt=urn:btih:FADFF492F5208360F44F189B996298F4DA8661D2&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6302215",
@@ -118710,7 +118710,7 @@
         "developer": "Mad Mimic",
         "publisher": "Mad Mimic",
         "image_format": ".NSZ (compressé ~45%, taille installée 1.05 GB)",
-        "interface_lang": "Russe (у второй части), Anglais [RUS / ENG / Multi 7]",
+        "interface_lang": "Russe (dans la deuxième partie), Anglais [RUS / ENG / Multi 7]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 19.0.1, Atmosphere 1.9.1)",
         "multiplayer": "Jusqu'à 4 joueurs",
@@ -122382,7 +122382,7 @@
         "developer": "Blowfish Studios, Cooking'n'Publishing, EntwicklerX, Silesia Games, Toastie Labs, Strudio, Soroka Game, SUCCESS",
         "publisher": "ToastieLabs",
         "image_format": ".NSZ (compressé ~70%, taille installée 5.42 GB)",
-        "interface_lang": "Russe (3 игры), Anglais [RUS / ENG / Multi]",
+        "interface_lang": "Russe (3 jeux), Anglais [RUS/ENG/Multi]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 21.2.0, Atmosphere 1.10.2)",
         "multiplayer": "Non",
@@ -122993,7 +122993,7 @@
         "titles": "0100F2800D46E000:0:"
     },
     {
-        "title": "Nora, The Princess and Stray Cat, Crying Cat and Matters of the Heart HD 1-2 (Noratoto / Nora to Ojo to Noraneko Heart / Нора, принцесса и бродячая кошка / ノラと皇女と野良猫ハート, патченные 18+) [NSZ][JAP]",
+        "title": "Nora, la princesse et le chat errant, le chat qui pleure et les questions de cœur HD 1-2 (Noratoto / Nora à Ojo à Noraneko Heart / Nora, la princesse et le chat errant / ノラと皇女と野良猫ハート, patch 18+) [NSZ][JAP]",
         "size": "8.58 GB",
         "magnet": "magnet:?xt=urn:btih:588E6232467788328FAA6A0FB904EB727AB171B7&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6294779",
@@ -130076,7 +130076,7 @@
         "developer": "Atypical",
         "publisher": "Atypical Games",
         "image_format": ".NSZ (compressé ~56%, taille installée 12.10 GB)",
-        "interface_lang": "Russe (3 игры), Anglais [RUS / ENG]",
+        "interface_lang": "Russe (3 jeux), Anglais [RUS/ENG]",
         "voice_lang": "Anglais",
         "performance": "Oui (sur 14.1.0, Atmosphere 1.3.1)",
         "multiplayer": "Jusqu'à 16 joueurs",
@@ -131672,7 +131672,7 @@
             "https://i115.fastpic.org/thumb/2021/0912/b6/2ded825007f67a8192e04f802b36b3b6.jpeg",
             "https://i115.fastpic.org/thumb/2021/0912/e6/0998957fd83b7d3fd6687d3bcbeccee6.jpeg"
         ],
-        "description": "NScripter — это японский движок для визуальных новелл, первоначально написанный Наоки Такахаси. Благодаря своей простоте и либеральности (хотя и не opensource, было разрешено коммерческое использование без лицензионных отчислений), он быстро стал популярным в Японии и использовался для ряда громких коммерческих тайтлов, таких как как Tsukihime или Narcissu.\nПозднее было написано несколько кроссплатформенных клонов, наиболее известным из которых является ONScripter, являющимся примером реализации ПО с открытым исходным кодом. Его популярность среди сообщества разработчиков визуальных новелл объясняется простотой модификации движка для поддержки языков, отличных от японского.\nВ раздаче находится нативный порт ONScripter-jh на Switch и 31 новелла для этого движка.\nНовеллы на RenPy (159 шт.) и список официальных новелл находится здесь.",
+        "description": "NScripter est un moteur de roman visuel japonais écrit à l'origine par Naoki Takahashi. En raison de sa simplicité et de sa libéralité (bien qu'il ne soit pas open source, son utilisation commerciale était autorisée sans frais de licence), il est rapidement devenu populaire au Japon et a été utilisé pour un certain nombre de titres commerciaux de grande envergure tels que Tsukihime ou Narcissu.\nPlusieurs clones multiplateformes ont ensuite été écrits, le plus célèbre étant ONScripter, qui est un exemple d'implémentation de logiciel open source. Sa popularité parmi la communauté des romans visuels est due à la facilité de modification du moteur pour prendre en charge des langues autres que le japonais.\nLa distribution comprend un portage natif d'ONScripter-jh sur Switch et 31 nouvelles pour ce moteur.\nDes romans sur RenPy (159 pièces) et une liste de romans officiels sont ici.",
         "title_id": null,
         "version": "2.0.2"
     },
@@ -133211,7 +133211,7 @@
         "titles": "0100F69022470000:0:"
     },
     {
-        "title": "Ken's Labyrinth (на lab 3d-sdl) [NSP][ENG]",
+        "title": "Ken's Labyrinth (на Lab 3D-SDL) [NSP][ENG]",
         "size": "12.1 MB",
         "magnet": "magnet:?xt=urn:btih:15E00882B8222DD8F683F406A5100A69488683AF&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "5930655",
@@ -134504,7 +134504,7 @@
         "genre": "FPS, Puzzle, Indie",
         "developer": "Pixel Maniacs",
         "publisher": "Unknown",
-        "image_format": "NSZ (ориг. size - 1.1 GB)",
+        "image_format": "NSZ (taille de la vidéo - 1,1 Go)",
         "interface_lang": "Anglais [ENG], Allemand [DEU]",
         "voice_lang": "Anglais",
         "performance": "Oui",
@@ -136586,7 +136586,7 @@
             "https://i116.fastpic.org/thumb/2022/0313/df/cd10510c7ccbc1cb2e406ea644c2d9df.jpeg",
             "https://i116.fastpic.org/thumb/2022/0313/c0/8a179141bd294da4aa9dc0cc5747e7c0.jpeg"
         ],
-        "description": "Monster World IV — приключенческий платформер, разработанный Westone и выпущенный эксклюзивно в Японии компанией Sega для 16-битной консоли MEGA DRIVE в апреле 1994 года. Это шестая игра в серии Wonder Boy/Monster World. Monster World IV была последней игрой Wonder Boy, изданной Sega и разработанной Westone Bit Entertainment.\nПеред вами заключительная часть серии Wonder Boy / Monster World, повествующая о приключении зеленоволосой девушки по имени Аша. Вместе со своим зверьком Пепелогу вы вместе с ней должны пройти через многие испытания, посетить странные земли и победить всех ужасных монстров!\nВ версии эмулятора для Nintendo Switch есть возможность выбора аспекта дисплея DAR 4:3, 1:1 PAR, pixel perfect; 3 вида скейлинга: Soft, Crispy, Razor; функция перемотки времени Fast Forward и настраиваемый CRT-шейдер.Другие игры серии Wonder Boy см. здесь.",
+        "description": "Monster World IV est un jeu de plateforme action-aventure développé par Westone et sorti exclusivement au Japon par Sega pour la console MEGA DRIVE 16 bits en avril 1994. Il s'agit du sixième jeu de la série Wonder Boy/Monster World. Monster World IV était le dernier jeu Wonder Boy publié par Sega et développé par Westone Bit Entertainment.\nVoici le dernier volet de la série Wonder Boy / Monster World, qui raconte l'aventure d'une jeune fille aux cheveux verts prénommée Asha. Avec votre animal de compagnie Pepelogu, vous et elle devez traverser de nombreuses épreuves, visiter des terres étranges et vaincre tous les terribles monstres !\nLa version de l'émulateur pour Nintendo Switch a la possibilité de sélectionner l'aspect d'affichage DAR 4:3, 1:1 PAR, pixel parfait ; 3 types de détartrage : Doux, Croustillant, Rasoir ; Fonction de rembobinage temporel Fast Forward et shader CRT personnalisé. Découvrez d'autres jeux de la série Wonder Boy ici.",
         "title_id": "01008CF014560000",
         "version": "1.0.1",
         "update_version": 65536,
@@ -136797,7 +136797,7 @@
         "titles": "010040401D564000:131072:"
     },
     {
-        "title": "OpenXcom (portage Open XCOM: X-Com Enemy Unknown UFO Defense и Terror From the Deep) [NSP][RUS/Multi35]",
+        "title": "OpenXcom (portage Open XCOM : X-Com Enemy Unknown UFO Defense и Terror From the Deep) [NSP][RUS/Multi35]",
         "size": "48.8 MB",
         "magnet": "magnet:?xt=urn:btih:A3958D9A882D605A39FA0C62B8352DE5413BAF43&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6604015",
@@ -138935,7 +138935,7 @@
         "developer": "Chris McFarland",
         "publisher": "Chris McFarland",
         "image_format": ".NSZ (compressé ~19%, taille installée 0.29 GB)",
-        "interface_lang": "Russe (pour 2-ой игры), Anglais [RUS / ENG / Multi 8]",
+        "interface_lang": "Russe (pour 2ème partie), Anglais [RUS / ENG / Multi 8]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 16.1.0, Atmosphere 1.5.5)",
         "multiplayer": "Jusqu'à 4 joueurs",
@@ -138994,7 +138994,7 @@
         "developer": "Lightwood Games",
         "publisher": "Funbox Media",
         "image_format": ".NSZ (compressé ~54%, taille installée 5.70 GB)",
-        "interface_lang": "Russe (1 игра), Anglais [ENG]",
+        "interface_lang": "Russe (1 jeu), Anglais [ENG]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Jusqu'à 4 joueurs",
@@ -142827,7 +142827,7 @@
         "image_format": "NSP",
         "interface_lang": "Anglais + traduction russe [ENG+RUS]",
         "voice_lang": "Aucun",
-        "performance": "Non (скачано с Гугл Диска по ссылкам из Switch&Bot Дискорда).",
+        "performance": "Non (téléchargé depuis Google Drive à l'aide des liens de Switch&Bot Discord).",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5786676.jpg",
         "screenshots": [
@@ -142985,7 +142985,7 @@
             "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/db5b47ff839f63115f96167bf0542cf0df1564a7be2afa0f64d87c0758aa5d34.jpg&output=jpg",
             "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/e2edb608da0582dacdd50f915405133a76086b8e5d7df7961bdafd9acd5c8090.jpg&output=jpg"
         ],
-        "description": "MofuMofu Sensen — безумно мрачный классический аркадный 2D-файтинг в тёмном стиле, полностью разработанный независимой японской студией BURNSOUCOU, в котором представлены антропоморфные персонажи в разных суперкостюмах, сражающихся в отчаянных боях за победу!\nИмеются пять типов основных атак плюс 5 особых: слабая атака, средняя атака, сильная атака, специальная атака и бросок, у каждого также есть 5 своих собственных спецприёмов. Auto Advancing Guard (AAG), система, автоматически разделяющая расстояние между противниками при защите в зависимости от величины шкалы AAG. Это позволяет использовать импровизированную тактику, которая предотвращает однообразие в спарринге, и предназначен для того, чтобы все, от новичков до продвинутых игроков, хотели сражаться честно и с азартом!\nДоступные бойцы:",
+        "description": "MofuMofu Sensen est un jeu de combat d'arcade classique en 2D incroyablement sombre avec un style sombre, entièrement développé par le studio japonais indépendant BURNSOUCOU, qui présente des personnages anthropomorphes vêtus de divers super costumes, combattant dans des batailles désespérées pour la victoire !\nIl existe cinq types d'attaques de base plus 5 spéciales : attaque faible, attaque moyenne, attaque forte, attaque spéciale et lancer, chacune possède également 5 de ses propres mouvements spéciaux. Auto Advancing Guard (AAG), un système qui divise automatiquement la distance entre les adversaires lors de la défense en fonction de la valeur de l'échelle AAG. Il permet des tactiques improvisées qui évitent la monotonie du combat et est conçu pour que tout le monde, des débutants aux joueurs avancés, souhaite se battre avec équité et passion !\nCombattants disponibles :",
         "title_id": "0100B46017500000",
         "version": "1.0.0",
         "titles": "0100B46017500000:0:"
@@ -143769,8 +143769,8 @@
         "developer": "Grasshopper Manufacture",
         "publisher": "Grasshopper Manufacture",
         "image_format": "NSP, repack",
-        "interface_lang": "Russe [RUS] любительский",
-        "voice_lang": "Russe (пример озвучки) par MVO и DualShock, Japonais",
+        "interface_lang": "Russe [RUS] amateur",
+        "voice_lang": "Russe (exemple de doublage) par MVO et DualShock, Japonais",
         "performance": "Oui (sur 18.1.0, Atmosphere 1.7.1)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6629168.jpg",
@@ -153310,7 +153310,7 @@
         "titles": "0100749013DCE000:131072:"
     },
     {
-        "title": "QSP (Quest Soft Player) + 164 текстовых квеста, Interactive Fiction под PPSSPP / URQ (Universal Rip Soft Quest, PSP) + 184 интерактивных книги под Retroarch Dosbox для Nintendo Switch [NSP][RUS]",
+        "title": "QSP (Quest Soft Player) + 164 quêtes textuelles, Fiction interactive sous PPSSPP / URQ (Universal Rip Soft Quest, PSP) + 184 livres interactifs sous Retroarch Dosbox pour Nintendo Switch [NSP][RUS]",
         "size": "1.04 GB",
         "magnet": "magnet:?xt=urn:btih:017EF85372A70738EB78207B4887966D298F489B&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "5829242",
@@ -154396,7 +154396,7 @@
         "developer": "PlayTogether Studio",
         "publisher": "Nejcraft",
         "image_format": ".NSZ (compressé ~50%, taille installée 3.32 GB)",
-        "interface_lang": "Russe (1-ая часть), Anglais [RUS / ENG / Multi 6]",
+        "interface_lang": "Russe (1ère partie), Anglais [RUS / ENG / Multi 6]",
         "voice_lang": "Aucun",
         "performance": "Oui (sur 18.1.0, Atmosphere 1.7.1)",
         "multiplayer": "Jusqu'à 6 joueurs",
@@ -159995,7 +159995,7 @@
         "titles": "0100D06016B7E000:65536:"
     },
     {
-        "title": "LibGDX: Flappy Bird, Bomberman, Ludum Dare 37 No Moore, A Square Stray, Jewel Thief, Shattered Pixel Dungeon и др. (portage ы с lib GDX, 13 шт.) [NSP][ENG]",
+        "title": "LibGDX : Flappy Bird, Bomberman, Ludum Dare 37 No Moore, A Square Stray, Jewel Thief, Shattered Pixel Dungeon et autres. (portage vers lib GDX, 13 pp.) [NSP][ENG]",
         "size": "244.9 MB",
         "magnet": "magnet:?xt=urn:btih:59F1A85C579935D8911443281C74222A52914800&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6222480",
@@ -172204,7 +172204,7 @@
         "developer": "Osmotic Studios",
         "publisher": "Daedalic Entertainment",
         "image_format": ".NSZ (compressé ~26%, taille installée 1.74 GB)",
-        "interface_lang": "Russe (у 1-ой игры), Anglais [RUS / ENG / Multi 8]",
+        "interface_lang": "Russe (au 1er jeu), Anglais [RUS / ENG / Multi 8]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 21.2.0, Atmosphere 1.10.2)",
         "multiplayer": "Non",
@@ -174818,7 +174818,7 @@
         "developer": "Moragami Co., Ltd",
         "publisher": "Funbox Media",
         "image_format": "NSP",
-        "interface_lang": "Russe (2/3-ая части), Anglais [ENG, RUS]",
+        "interface_lang": "Russe (2/3 parties), Anglais [ENG, RUS]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 16.0.3, Atmosphere 1.5.3)",
         "multiplayer": "Non",
@@ -175748,7 +175748,7 @@
             "https://i112.fastpic.org/thumb/2020/0808/e8/966817910f42c3290623ae82a07308e8.jpeg",
             "https://i112.fastpic.org/thumb/2020/0808/b7/a05a57ee7ffdb63edb1b070ece6f96b7.jpeg"
         ],
-        "description": "Lugaru («лугарý», фонетическое произношение французского словосочетания «loup-garou», «вервольф») The Rabbit’s Foot — тёмно-фентезийный жестокий и мрачный боевой 3D-экшн с элементами стелса: игрок управляет Тёрнером, антропоморфным кроликом, искусно владеющим боевыми навыками. Используя широкий спектр спецтехник, Тёрнер сражается с волками и враждебными кроликами на степных, заснеженных и пустынных территориях.",
+        "description": "Lugaru (« lugarý », une prononciation phonétique de l'expression française « loup-garou », « loup-garou ») The Rabbit's Foot est un jeu d'action 3D de combat brutal et sinistre de dark fantasy avec des éléments furtifs : le joueur contrôle Turner, un lapin anthropomorphe doté d'habiles compétences de combat. En utilisant un large éventail de techniques spéciales, Turner combat des loups et des lapins hostiles dans les zones de steppe, enneigées et désertiques.",
         "title_id": null,
         "version": "1.3d"
     },
@@ -178235,7 +178235,7 @@
         "developer": "PigeonDev",
         "publisher": "Sometimes You",
         "image_format": ".NSZ (compressé ~39%, taille installée 0.72 GB)",
-        "interface_lang": "Russe (2 и 3 части), Anglais [RUS / ENG / Multi 9]",
+        "interface_lang": "Russe (2 et 3 parties), Anglais [RUS / ENG / Multi 9]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 19.0.1, Atmosphere 1.9.4)",
         "multiplayer": "Non",
@@ -178314,7 +178314,7 @@
         "titles": "0100FB701AD6C000:131072:;0100D0401E54E000:0:;010024301F4AA000:65536:;01000E6022AA0000:0:"
     },
     {
-        "title": "Mighty Mike (Power Pete, хоумбрю) [NSP][ENG]",
+        "title": "Mighty Mike (Power Pete, homebrew) [NSP][ENG]",
         "size": "24.3 MB",
         "magnet": "magnet:?xt=urn:btih:E4A0F607EA95CD7AD74057D22C11D2EFCEF01CBF&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6763726",
@@ -178340,7 +178340,7 @@
             "https://i126.fastpic.org/thumb/2025/1027/c6/c6bcdee298ca535420782c9a2ba284c6.jpeg",
             "https://i126.fastpic.org/thumb/2025/1027/4b/9a51d2291e59720d4dc6426e40e1934b.jpeg"
         ],
-        "description": "Mighty Mike (также известная как Power Pete) — двухмерная 2D-экшн-видеоигра с видом сверху, разработанная компанией Pangea Software и изданная Interplay под брендом MacPlay в 1995-ом году; поставлялась в комплекте вместе с Mac OS System 7 Big Bang для компьютеров Macintosh Performa. Главный герой должен был спасать пушистых кроликов из отдела кукол от плохих игрушек, проходя пятнадцать насыщенных экшн-уровней.\nИгра получила награду «Лучшая аркадная игра года» от Macworld и заняла второе место в номинации «Лучшая экшн-игра» от MacUser.\nПосле закрытия магазина все игрушки оживают, и начинается хаос. Группа плюшевых кроликов сбегает из своего контейнера и разбредается по всему магазину, беспомощные перед ордами более опасных товарок. Спасти их может только самая популярная игрушка в магазине — фигурка Могучего Пита/Майка. Могучий Пит (Майк) начинает свой поход, чтобы спасти всех кроликов.\nВ издании «Библии Macintosh» от 1996 года Power Pete названа «по-настоящему увлекательной» и «очень весёлой». В своей статье для Computer Games Strategy Plus Питер Смит заметил: «У владельцев компьютеров Mac не так уж и много качественных, полноэкранных и динамичных аркадных экшн-игр, из которых можно выбирать, но даже если бы они были, я бы всё равно дал Power Pete свое самое горячее одобрение».",
+        "description": "Mighty Mike (également connu sous le nom de Power Pete) est un jeu vidéo d'action 2D descendant développé par Pangea Software et publié par Interplay sous la marque MacPlay en 1995 ; était fourni avec Mac OS System 7 Big Bang pour les ordinateurs Macintosh Performa. Le personnage principal devait sauver les lapins pelucheux du département des poupées des mauvais jouets, en passant par quinze niveaux bourrés d'action.\nLe jeu a reçu le prix du « Meilleur jeu d'arcade de l'année » décerné par Macworld et a pris la deuxième place dans la catégorie « Meilleur jeu d'action » décerné par MacUser.\nAprès la fermeture du magasin, tous les jouets prennent vie et le chaos s'ensuit. Un groupe de lapins en peluche s'échappe de leur conteneur et se disperse dans le magasin, impuissant face à des hordes de compagnons plus dangereux. Seul le jouet le plus populaire du magasin – la figurine Mighty Pete/Mike – peut les sauver. Le puissant Pete (Mike) commence sa quête pour sauver tous les lapins.\nL'édition 1996 de la Bible Macintosh a qualifié Power Pete de \"vraiment addictif\" et \"très amusant\". Écrivant pour Computer Games Strategy Plus, Peter Smith a noté : « Les propriétaires de Mac n'ont pas beaucoup de jeux d'action d'arcade de qualité, en plein écran et au rythme rapide, mais même s'il y en avait, je donnerais quand même à Power Pete mon plus chaleureux soutien.",
         "title_id": null,
         "version": "26.10.2025"
     },
@@ -178681,7 +178681,7 @@
         "image_format": ".NSZ (compressé ~85%, taille installée 0.41 GB)",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 10]",
         "voice_lang": "Aucun",
-        "performance": "Oui (sur 6.2 Atmosphere) с игнорированием версий",
+        "performance": "Oui (sur 6.2 Ambiance) avec versions ignorées",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5707892.jpg",
         "screenshots": [
@@ -186417,7 +186417,7 @@
         "version": "2.00"
     },
     {
-        "title": "Rit NX + 200 песен (хоумбрю Quaver / OSU / FNF) [NSP][ENG]",
+        "title": "Rit NX + 200 chansons (homebrew Quaver / OSU / FNF) [NSP][ENG]",
         "size": "951.5 MB",
         "magnet": "magnet:?xt=urn:btih:EF6E24C4E1CAD9986B62F7C25C01DD40736A3BA5&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6505034",
@@ -186438,7 +186438,7 @@
             "https://i123.fastpic.org/thumb/2024/0325/95/352e77a2767a215f3578101df9691295.jpeg",
             "https://i123.fastpic.org/thumb/2024/0325/53/4768bd40c15306d7959cd69ee0414253.jpeg"
         ],
-        "description": "Rit — это захватывающая музыкальная ритм-игра в стиле OSU!, созданная с помощью LÖVE2D, предназначенная для поддержки широкого спектра подключаемых форматов ресурсов популярнейших музыкальных ритм-игр, в том числе:",
+        "description": "Rit est un jeu de rythme musical addictif de style OSU!, optimisé par LÖVE2D, conçu pour prendre en charge un large éventail de formats de ressources plug-in provenant des jeux de rythme musical les plus populaires au monde, notamment :",
         "title_id": null,
         "version": "0.0.5"
     },
@@ -186483,7 +186483,7 @@
         "publisher": "Capcom",
         "image_format": "NSP [DEMO]",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 7]",
-        "voice_lang": "Japonais, Anglais, и язык Monster Hunter",
+        "voice_lang": "Le japonais, l'anglais et la langue Monster Hunter",
         "performance": "Oui (sur 14.1.2, Atmosphere 1.3.2)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6226013.jpg",
@@ -186634,7 +186634,7 @@
         "developer": "Firebeast",
         "publisher": "Silesia Games",
         "image_format": ".NSZ (compressé ~65%, taille installée 1.24 GB)",
-        "interface_lang": "Russe (только у игры Advance), Anglais [RUS / ENG / Multi 10]",
+        "interface_lang": "Russe (Avance uniquement), Anglais [RUS / ENG / Multi 10]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 19.0.1, Atmosphere 1.9.1)",
         "multiplayer": "Non",
@@ -187651,7 +187651,7 @@
         "titles": "0100C1E019BFE000:327680:"
     },
     {
-        "title": "LowRes NX для Nintendo Switch (на Retroarch) + 782 ROM [NSP][ENG]",
+        "title": "LowRes NX pour Nintendo Switch (pour Retroarch) + 782 ROM [NSP][ENG]",
         "size": "180.3 MB",
         "magnet": "magnet:?xt=urn:btih:DFA418734ED7C2DE1906BB9C7A358FE6B668ECC0&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6168767",
@@ -188775,7 +188775,7 @@
             "https://i116.fastpic.org/thumb/2022/0331/6d/7bc9585ff3aa7f73f8d8469c23e17d6d.jpeg",
             "https://i116.fastpic.org/thumb/2022/0331/72/3fe2596481b80dcb97c1e91cdf91b172.jpeg"
         ],
-        "description": "One Way: The Elevator — это творческая игра в жанре «point & click», где Вам нужно найти синюю сферу в каждой сцене, чтобы привести лифт в движение вверх! Внимательно смотрите и думайте, как решить все головоломки...\nКаждый раз, когда лифт поднимается, вы попадаете в совершенно новый мир. Игра отличается особым художественным стилем, дающим жизнь странным персонажам, такими как осьминог, слон, робот или цветок-людоед. Конечно же, вас ждет ещё множество интересных и интригующих задач!Игры Mr. Pumpkin 2: Walls of Kowloon (Walled City), сборник Isoland от этого разработчика.",
+        "description": "One Way : The Elevator est un jeu créatif pointer-cliquer dans lequel vous devez trouver l'orbe bleu dans chaque scène pour faire monter l'ascenseur ! Regardez attentivement et réfléchissez à la manière de résoudre toutes les énigmes...\nChaque fois que l’ascenseur monte, vous entrez dans un tout nouveau monde. Le jeu propose un style artistique spécial qui donne vie à des personnages étranges tels qu'une pieuvre, un éléphant, un robot ou une fleur mangeuse d'hommes. Bien sûr, de nombreuses autres tâches intéressantes et intrigantes vous attendent !M. Pumpkin 2 : Walls of Kowloon (Walled City), une compilation Isoland de ce développeur.",
         "title_id": "0100ED9017E0C000",
         "version": "1.0.0",
         "titles": "0100ED9017E0C000:0:"
@@ -189102,7 +189102,7 @@
             "https://i110.fastpic.org/thumb/2019/0305/e7/e3b5f64b4477be544674b7960ce8a7e7.jpeg",
             "https://i110.fastpic.org/thumb/2019/0305/53/a7bf68a6b83167ed87d1911afa272c53.jpeg"
         ],
-        "description": "OpenTTD — компьютерная игра, портированная версия известной игры Transport Tycoon Deluxe, является бесплатной и свободной программой, Transport Tycoon (сокр. TT, иногда TTO) (рус. Транспортный магнат) — компьютерная игра, экономическая стратегия в реальном времени, в которой игрок выступает в качестве управляющего транспортной компании и пытается получить максимальную прибыль за счёт перевозки пассажиров и разнообразных грузов по автодорогам, железным дорогам, монорельсовым дорогам, а также водным и воздушным транспортом. Разработчик игры — Крис Сойер (англ. Chris Sawyer).\nСуть игры в создании и успешном развитии транспортного предприятия, которым руководит игрок. Развитие происходит благодаря извлечению прибыли, которая получается от перевозок грузов и пассажиров разнообразным транспортом (железнодорожным, авто, авиа и водным).\nИгрок начинает игру в начале XX века с паровозами и самолётами типа «Кукурузник» или Юнкерс, продолжает играть с дизелями и «Боингами» и заканчивает играть в конце XXI века с маглевами, монорельсами и «Конкордами», можно прокладывать мосты и тоннели, строить дороги, железные дороги, станции, аэропорты, каналы и акведуки. В общем игровой процесс полностью повторяет оригинал — есть производственные цепочки, а также города, которые необходимо связать транспортом, не забывая его обслуживать, и при этом осуществлять конкурентную борьбу. В игре возможна покупка акций фирм-конкурентов.",
+        "description": "OpenTTD est un jeu informatique, une version portée du célèbre jeu Transport Tycoon Deluxe, est un programme gratuit et open source. Transport Tycoon (abbr. TT, parfois TTO) (Russe Transport Tycoon) est un jeu informatique, une stratégie économique en temps réel dans laquelle le joueur agit en tant que gestionnaire d'une entreprise de transport et tente d'obtenir un profit maximum en transportant des passagers et diverses marchandises sur les routes, les chemins de fer, les monorails, ainsi que l'eau et l'air. transport. Le développeur du jeu est Chris Sawyer.\nL'essence du jeu est la création et le développement réussi d'une entreprise de transport dirigée par le joueur. Le développement se produit grâce à l'extraction de bénéfices provenant du transport de marchandises et de passagers par divers moyens de transport (ferroviaire, routier, aérien et maritime).\nLe joueur commence le jeu au début du 20ème siècle avec des locomotives à vapeur et des avions comme \"Kukuruznik\" ou Junkers, continue de jouer avec des moteurs diesel et des \"Boeings\" et termine en jouant à la fin du 21ème siècle avec des maglevs, des monorails et des \"Concordes\", il peut construire des ponts et des tunnels, construire des routes, des voies ferrées, des gares, des aéroports, des canaux et des aqueducs. En général, le gameplay reprend complètement l'original - il existe des chaînes de production, ainsi que des villes qui doivent être reliées par les transports, sans oublier de les entretenir, et en même temps de rivaliser. Dans le jeu, il est possible d'acheter des actions de sociétés concurrentes.",
         "title_id": null,
         "version": "1.07"
     },
@@ -190793,7 +190793,7 @@
         "titles": "01001E200F2F8000:131072:"
     },
     {
-        "title": "Quintuplets, The Slipperyslabs, Pigs in Clover, The Queen Mary и др. (The Original Mobile Games, Perplexus / Superplexus / перплексус) [NSP][ENG]",
+        "title": "Quintuplés, The Slipperyslabs, Pigs in Clover, The Queen Mary et dr. (Les jeux mobiles originaux, Perplexus / Superplexus / перплексус) [NSP][ENG]",
         "size": "270 MB",
         "magnet": "magnet:?xt=urn:btih:A32F9C45973CAD7085DEB9F994DA599E5BDD3341&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6225235",
@@ -193453,7 +193453,7 @@
             "https://i112.fastpic.org/thumb/2020/0807/95/1b06963f424a2ab619a96eb424606b95.jpeg",
             "https://i112.fastpic.org/thumb/2020/0807/09/2ca12486bb2ce42ef025c5fc5d1fab09.jpeg"
         ],
-        "description": "Out Run (яп. アウトラン, Ауто Ран), также известная как OutRun и Outrun — автосимулятор 1986 года, разработанный Ю Судзуки и Sega AM2 изначально для рынка видеоаркад. Впоследствии игра была портирована на многие другие популярные платформы. В ретроспективных интервью Ю Судзуки называл Out Run «не гоночной, а водительской игрой».\nИгрок управляет водителем, сидящим за Ferrari Testarossa (прототип Testarossa Ferrari Mythos), который едет со своей любимой светловолосой подругой. Начиная поездку по Кокосовому пляжу, он должен проехать через четыре контрольных точки за заданное время.\nВ момент своего выпуска игра была уникальна возможностью выбора пути движения. Перед каждой контрольной точкой есть развилка, которая даёт возможность игроку выбрать один из двух путей (подобная ветвящаяся система также использовалась в игре TX-1 Atari/Tatsumi 1983 года, но в той игре выбор четвёртого пути определял и пятый путь).",
+        "description": "Out Run (japonais : アウトラン, Auto Run), également connu sous le nom d'OutRun et Outrun, est un simulateur de conduite de 1986 développé par Yu Suzuki et Sega AM2, à l'origine pour le marché de l'arcade vidéo. Le jeu a ensuite été porté sur de nombreuses autres plateformes populaires. Dans des interviews rétrospectives, Yu Suzuki a qualifié Out Run de « non pas un jeu de course, mais un jeu de conduite ».\nLe joueur contrôle un conducteur assis derrière une Ferrari Testarossa (un prototype de la Testarossa Ferrari Mythos), qui conduit avec sa petite amie blonde bien-aimée. Au début d'un voyage à Coconut Beach, il doit passer quatre points de contrôle dans un délai imparti.\nAu moment de sa sortie, le jeu était unique par la possibilité de choisir le chemin du mouvement. Avant chaque point de contrôle, il y a une bifurcation qui permet au joueur de choisir l'un des deux chemins (un système de branchement similaire a également été utilisé dans le jeu Atari/Tatsumi TX-1 de 1983, mais dans ce jeu, le choix du quatrième chemin déterminait également le cinquième chemin).",
         "title_id": null,
         "version": "nx-1.08"
     },
@@ -197474,7 +197474,7 @@
         "titles": "0100328013BCA000:131072:"
     },
     {
-        "title": "MegaZeux Game Creation System + 122 игры (хоумбрю Mega Zeux / MZX GCS) [NSP][ENG]",
+        "title": "Système de création de jeux MegaZeux + 122 jeux (homebrew Mega Zeux / MZX GCS) [NSP][ENG]",
         "size": "11.8 MB",
         "magnet": "magnet:?xt=urn:btih:E0E9319384E62778615AB31F8C38BE203BC2197E&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6504976",
@@ -197500,7 +197500,7 @@
             "https://i123.fastpic.org/thumb/2024/0325/58/28225ee72779fd1645c3047ee4ffdc58.jpeg",
             "https://i123.fastpic.org/thumb/2024/0325/17/decbbc53f649efbb924b2e7889f16617.jpeg"
         ],
-        "description": "MegaZeux — это GPL-2.0 система создания игр (GCS), написанная Эндрю Пойнтоном в 1994 году; виртуальная платформа для создания 2D-игр, аналогичная таким, например, как RPG Maker.\nОн даёт возможнсоть пользователям создавать свои собственные игры, используя простой язык программирования и визуальный редактор.\nИзначально в MegaZeux по умолчанию включена игра Caverns of Zeux, которая служит примером того, что можно создавать с помощью этой системы.",
+        "description": "MegaZeux est un système de création de jeux (GCS) GPL-2.0 écrit par Andrew Pointon en 1994 ; une plateforme virtuelle de création de jeux 2D, similaire par exemple à RPG Maker.\nIl permet aux utilisateurs de créer leurs propres jeux à l'aide d'un langage de programmation simple et d'un éditeur visuel.\nMegaZeux est livré avec le jeu Caverns of Zeux inclus par défaut comme exemple de ce qui peut être créé avec le système.",
         "title_id": null,
         "version": "2.93d"
     },
@@ -198037,7 +198037,7 @@
         "titles": "01004B201308A000:65536:"
     },
     {
-        "title": "Raptor: Call of the Shadows, Mercenary 2029 (1994, порт raptor-nx) [NSP][ENG]",
+        "title": "Raptor : Call of the Shadows, Mercenary 2029 (1994, port raptor-nx) [NSP][ENG]",
         "size": "35.2 MB",
         "magnet": "magnet:?xt=urn:btih:286BBE16AB53EF29A24256C22636122346CE58C9&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6372316",
@@ -200503,7 +200503,7 @@
         "image_format": "NSP",
         "interface_lang": "Japonais [JAP]",
         "voice_lang": "Japonais",
-        "performance": "Oui (9.0.1 + Атмосфера 0.9.4s)",
+        "performance": "Oui (9.0.1 + Ambiance 0.9.4s)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5866932.jpg",
         "screenshots": [
@@ -202588,7 +202588,7 @@
         "developer": "John Vanderhoef, Orebody Inc",
         "publisher": "Nami Tentou",
         "image_format": ".NSZ (compressé ~67%, taille installée 0.19 GB)",
-        "interface_lang": "Russe (частично), Anglais [RUS / ENG / Multi 13]",
+        "interface_lang": "Russe (partiellement), Anglais [RUS/ENG/Multi 13]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 17.0.1, Atmosphere 1.6.2)",
         "multiplayer": "Non",
@@ -204244,7 +204244,7 @@
         "image_format": "NSP",
         "interface_lang": "Anglais [ENG]",
         "voice_lang": "Aucun",
-        "performance": "Oui (sur 6.2.0 Atmosphere) с игнорированием версий",
+        "performance": "Oui (sur 6.2.0 Atmosphère) avec versions ignorées",
         "multiplayer": "Jusqu'à 6 joueurs",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5714355.jpg",
         "screenshots": [
@@ -205915,7 +205915,7 @@
         "developer": "Rebel Twins",
         "publisher": "Rebel Twins",
         "image_format": ".NSZ (compressé ~70%, taille installée 0.46 GB)",
-        "interface_lang": "Russe (только 2-ая часть), Anglais [RUS / ENG]",
+        "interface_lang": "Russe (2ème partie seulement), Anglais [RUS/ENG]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 13.1.0, Atmosphere 1.2.1)",
         "multiplayer": "Non",
@@ -213150,7 +213150,7 @@
         "image_format": ".NSZ (compressé ~57%, taille installée 0.41 GB)",
         "interface_lang": "Anglais [ENG]",
         "voice_lang": "Aucun",
-        "performance": "Oui (sur 6.2.0 Atmosphere) с игнорированием версий",
+        "performance": "Oui (sur 6.2.0 Atmosphère) avec versions ignorées",
         "multiplayer": "Jusqu'à 4 joueurs",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5708626.jpg",
         "screenshots": [
@@ -218457,7 +218457,7 @@
             "https://i114.fastpic.org/thumb/2020/1117/85/9a60b973f12d5817ecd32734fd8bc585.jpeg",
             "https://i114.fastpic.org/thumb/2020/1117/a4/f56fc097439b3907c59e53b9b4a493a4.jpeg"
         ],
-        "description": "Rogue («роуг») — видеоигра, написанная в 1980 году Майклом Тойем, Гленном Вичманом и Кеном Арнольдом. Её основной темой является исследование подземелий. Она была необычайно популярной на университетских Unix-системах в начале 1980-х годов и породила целый жанр, известный как «Roguelike» (Rogue-подобные игры, т.н. «рогалики»).\nBrogue — известная современная открытая, бесплатная и свободная игра в жанре рогалик, созданная Брайаном Уокером. Как и в его предшественнике, Rogue, цель Brogue состоит в том, чтобы игрок (представленный персонажем «@») спустился на 26-й этаж Dungeons of Doom, забрал Амулет Йендора и вернулся на поверхность. У игроков также есть возможность углубиться в подземелье, чтобы набрать больше очков. Эта задача усложняется наличием монстров и ловушек в процедурно генерируемом подземелье.\nРазработка игры началась в 2009 году, а её интерфейс, дизайн и графика персонажей получили высокую оценку за их одновременную гибкость, многочисленные возможности, простоту восприятия и красоту.",
+        "description": "Rogue est un jeu vidéo écrit en 1980 par Michael Toy, Glenn Wichman et Ken Arnold. Son thème principal est l'exploration des donjons. Il était extrêmement populaire sur les systèmes Unix universitaires au début des années 1980 et a donné naissance à tout un genre connu sous le nom de « Roguelikes ».\nBrogue est un célèbre jeu roguelike open source moderne et gratuit créé par Brian Walker. Comme son prédécesseur Rogue, le but de Brogue est que le joueur (représenté par le caractère \"@\") descende au 26ème étage de Dungeons of Doom, récupère l'Amulette de Yendor, et remonte à la surface. Les joueurs ont également la possibilité d'approfondir le donjon pour gagner plus de points. Cette tâche est rendue plus difficile par la présence de monstres et de pièges dans le donjon généré de manière procédurale.\nLe développement du jeu a commencé en 2009 et son interface, sa conception et les graphismes de ses personnages ont été salués pour leur flexibilité, leurs multiples fonctionnalités, leur facilité d'utilisation et leur beauté.",
         "title_id": null,
         "version": "1.9.2"
     },
