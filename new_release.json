@@ -1,8 +1,11 @@
 [
+  {"title": "Taxi Chaos 2", "title_id": "0100FDE0228C6000", "metacritic": 42.0},
+  {"title": "Hellbound Inc", "title_id": "010068D02A124000", "metacritic": null},
+  {"title": "Grime II (2)", "title_id": "010003402954C000", "metacritic": null},
+  {"title": "EA Sports FC 27", "title_id": "0100C49025D3E000", "metacritic": null},
   {"title": "Star Ores Inc + 2 DLC", "title_id": "01008ED024492000", "metacritic": null},
   {"title": "Small Saga", "title_id": "0100731029A0A000", "metacritic": null},
   {"title": "The Witch's Bakery", "title_id": "0100BCB025968000", "metacritic": null},
-  {"title": "EA Sports FC 27", "title_id": "0100C49025D3E000", "metacritic": null},
   {"title": "Acorn Avengers", "title_id": "0100BB8028D10000", "metacritic": null},
   {"title": "Idle Immortal + 2 DLC", "title_id": "010037D02742E000", "metacritic": null},
   {"title": "Sonic Racing Crossworlds + 12 DLC", "title_id": "01006E001823C000", "metacritic": 82.0},
@@ -18,9 +21,5 @@
   {"title": "Terrifier the Artcade Game", "title_id": "0100D2F023288000", "metacritic": null},
   {"title": "SpeedRunners / Speed Runners 2 King of Speed", "title_id": "01004CC023582000", "metacritic": 84.0},
   {"title": "Kowloon's Gate Suzaku", "title_id": "0100DC20244AE000", "metacritic": null},
-  {"title": "Dragon Quest Builders / Dragon Quest Builders 2", "title_id": "010042000A986000", "metacritic": 86.0},
-  {"title": "Ravenswatch + 10 DLC", "title_id": "0100E6701DF4E000", "metacritic": 84.0},
-  {"title": "Avatar Legends the Fighting Game", "title_id": "0100CBB027BA4000", "metacritic": null},
-  {"title": "Azure Striker Gunvolt 1-2-3 Trilogy Enhanced / Gunvolt Chronicles Luminous Avenger iX 1+2 Dual Collection", "title_id": "0100E40022CE2000", "metacritic": 81.0},
-  {"title": "Sacred 2 Remaster", "title_id": "010074402766A000", "metacritic": null}
+  {"title": "Dragon Quest Builders / Dragon Quest Builders 2", "title_id": "010042000A986000", "metacritic": 86.0}
 ]
