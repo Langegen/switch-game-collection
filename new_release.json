@@ -1,4 +1,5 @@
 [
+  {"title": "The Wolf Among Us Remastered", "title_id": "0100E000276F6000", "metacritic": 85.0},
   {"title": "Taxi Chaos 2", "title_id": "0100FDE0228C6000", "metacritic": 42.0},
   {"title": "Hellbound Inc", "title_id": "010068D02A124000", "metacritic": null},
   {"title": "Grime II (2)", "title_id": "010003402954C000", "metacritic": null},
@@ -16,10 +17,5 @@
   {"title": "Коллекция RPG от Kemco (80 шт.): Monochrome Order / Asdivine: Hearts 1-2, Dios, Menace, Kamura / Sephirothic Stories / Alphadia Genesis 1-2 / Revenant Dogma / Miden Tower / Seek Hearts / Ruinverse / Ghost Sync / Overrogue / Raging Bytes / Cross Tails и др.", "title_id": "010040E00C2D2000", "metacritic": 60.0},
   {"title": "Reverie in the Moonlight", "title_id": "0100BD1025E02000", "metacritic": 81.0},
   {"title": "Discounty", "title_id": "0100D7401D59A000", "metacritic": 79.0},
-  {"title": "Death Road to Canada", "title_id": "0100423009358000", "metacritic": 79.0},
-  {"title": "Village in the Shade", "title_id": "0100254027E50000", "metacritic": null},
-  {"title": "Terrifier the Artcade Game", "title_id": "0100D2F023288000", "metacritic": null},
-  {"title": "SpeedRunners / Speed Runners 2 King of Speed", "title_id": "01004CC023582000", "metacritic": 84.0},
-  {"title": "Kowloon's Gate Suzaku", "title_id": "0100DC20244AE000", "metacritic": null},
-  {"title": "Dragon Quest Builders / Dragon Quest Builders 2", "title_id": "010042000A986000", "metacritic": 86.0}
+  {"title": "Death Road to Canada", "title_id": "0100423009358000", "metacritic": 79.0}
 ]
