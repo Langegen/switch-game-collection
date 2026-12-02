@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-01T02:07:45Z",
+ "generated": "2026-12-02T02:34:57Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -1376,6 +1376,11 @@
    ]
   },
   "SwitchSlide": {
+   "kinds": [
+    "app"
+   ]
+  },
+  "SwitchTRManager": {
    "kinds": [
     "app"
    ]
