@@ -1,4 +1,5 @@
 [
+  {"title": "Mouthwashing", "title_id": "0100434022E6A000", "metacritic": 88.0},
   {"title": "The Wolf Among Us Remastered", "title_id": "0100E000276F6000", "metacritic": 85.0},
   {"title": "Taxi Chaos 2", "title_id": "0100FDE0228C6000", "metacritic": 42.0},
   {"title": "Hellbound Inc", "title_id": "010068D02A124000", "metacritic": null},
@@ -15,7 +16,5 @@
   {"title": "Absolum", "title_id": "0100A83022A22000", "metacritic": 86.0},
   {"title": "Lucky Tower Ultimate", "title_id": "0100B5B01AC50000", "metacritic": null},
   {"title": "Коллекция RPG от Kemco (80 шт.): Monochrome Order / Asdivine: Hearts 1-2, Dios, Menace, Kamura / Sephirothic Stories / Alphadia Genesis 1-2 / Revenant Dogma / Miden Tower / Seek Hearts / Ruinverse / Ghost Sync / Overrogue / Raging Bytes / Cross Tails и др.", "title_id": "010040E00C2D2000", "metacritic": 60.0},
-  {"title": "Reverie in the Moonlight", "title_id": "0100BD1025E02000", "metacritic": 81.0},
-  {"title": "Discounty", "title_id": "0100D7401D59A000", "metacritic": 79.0},
-  {"title": "Death Road to Canada", "title_id": "0100423009358000", "metacritic": 79.0}
+  {"title": "Reverie in the Moonlight", "title_id": "0100BD1025E02000", "metacritic": 81.0}
 ]
