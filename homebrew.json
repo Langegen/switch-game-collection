@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-03T07:26:02Z",
+ "generated": "2026-12-04T07:59:23Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -2830,7 +2830,7 @@
    "updated": "2026-11-18",
    "download_url": "https://github.com/ZiggyGoofy/ComicReaderSwitch/releases/download/v0.7.0/ComicReaderSwitch.nro",
    "download_type": "file",
-   "sha256": "a465bbcf4596f63d8a47c315f50eabbb983eac64b4ac0fe78c869e7d32a33cd5",
+   "sha256": "ca70b02778c0ce66544ea8644b556467e32d32f243b69ac0ead70175ab965c5f",
    "filesize": 9628572,
    "extracted": 9628572,
    "files": [
@@ -3494,7 +3494,7 @@
    "author": "azselim",
    "version": "0.1.3",
    "category": "tool",
-   "description": "Unofficial LocalSend client for Nintendo Switch homebrew. Send files and text between your Switch and phones or computers over Wi-Fi, no cloud needed.",
+   "description": "Unofficial LocalSend client for Nintendo Switch homebrew. \"Airdrop\" files and text between your Switch and phones or computers over Wi-Fi.",
    "changelog": "## Install\n\nNew: download `localsend-nx.nro` below and copy it to `sdmc:/switch/`.\n\nAlready installed: on 0.1.2, go to Settings > About > Software update. On older versions, send this `localsend-nx.nro` to your Switch with LocalSend and accept the update prompt.\n\n## Fixed\n\n- Software update no longer fails with \"connection timed out\" when the first GitHub download server it tries is slow or unreachable: every server address is tried in turn, with longer timeouts for downloads from the internet.\n\n## New in 0.1.2\n\n- **Software update in Settings.** Settings > About > Software update checks GitHub for the latest release, downloads it and offers to install it, then restarts. Downloads are checked against the release's SHA-256 checksum, and GitHub's certificate is verified, so nobody on your network can slip in a fake update.\n- **Update notifications.** When a newer version is out, a small card appears for a few seconds at launch and the Settings tab gets a dot until you update. Turn this off with \"Check for updates automatically\".\n\nFull history in [CHANGELOG.md](https://github.com/azselim/localsend-nx/blob/main/CHANGELOG.md).\n\nSHA-256 of `localsend-nx.nro`: `a9e367b7f43e53d6b0d236ea4c27dd0f8e249c8e5807c153902322756c1f15a2`",
    "url": "https://github.com/azselim/localsend-nx",
    "repo": "azselim/localsend-nx",
@@ -4273,6 +4273,30 @@
    "description_i18n": {
     "zh-Hans": "非官方 Stremio 客户端，提供媒体播放和账户同步等功能。"
    }
+  },
+  {
+   "name": "switch-playtime-tracker",
+   "title": "gowithme.club",
+   "author": "gowithme.club",
+   "version": "1.2.1",
+   "category": "game",
+   "description": "Open-source Nintendo Switch playtime tracker for Atmosphere. One installer app sets up the sysmodule and links your console to your gowithme.club profile by QR code.",
+   "changelog": "Playtime tracker for a Nintendo Switch running Atmosphere: play sessions and hours from the console's play journal, synced to your gowithme.club profile. One file, `gowithme.club.nro`: an app that installs the tracker and links the console by a QR code.\n\n**Install:**\n\n1. Put `gowithme.club.nro` in the `switch` folder on the SD card (card reader or FTP).\n2. Open the homebrew menu (the Album, or any game started while holding R) and launch **gowithme.club**. It installs the sysmodule, starts it without a reboot and shows a six-digit code with a QR code.\n3. Scan the QR code with your phone, or enter the code at [gowithme.club/switch](https://gowithme.club/switch). Sign in with Google, Telegram or Discord; a new account is created on first sign-in.\n\n**Updating from 1.2.0 or earlier:** open this installer; it replaces the sysmodule in place and keeps your link.\n\n**What's new:**\n\n- The installer shows whose profile the console reports to: your gowithme.club nickname, with a QR code that opens the profile on your phone.\n- A help screen on the − button: QR codes for support in Telegram and Discord, and for this repository.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club.nro` | `41ed35ae432318d1b0ab52eafc0105d17d72dbed6482afeffd3e4a39ee647ed5` |\n| `exefs.nsp` inside it (`atmosphere/contents/4200000000505341/`) | `68e436de5ee2ed2f396eb1e0715ef84623a198aa3c060fff9316216333807b21` |",
+   "url": "https://github.com/gowithme-club/switch-playtime-tracker",
+   "repo": "gowithme-club/switch-playtime-tracker",
+   "updated": "2026-12-03",
+   "download_url": "https://github.com/gowithme-club/switch-playtime-tracker/releases/download/v1.2.1/gowithme.club.nro",
+   "download_type": "file",
+   "sha256": "41ed35ae432318d1b0ab52eafc0105d17d72dbed6482afeffd3e4a39ee647ed5",
+   "filesize": 1756024,
+   "extracted": 1756024,
+   "files": [
+    "U: switch/switch-playtime-tracker/switch-playtime-tracker.nro"
+   ],
+   "icon_url": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/homebrew/icons/switch-playtime-tracker.jpg",
+   "license": "MIT",
+   "auto": true,
+   "first_seen": "2026-12-04"
   },
   {
    "name": "Switch-Super-Installer",
