@@ -1,19 +1,51 @@
 [
     {
+        "title": "Winx Club Moonlight Quest + DLC [NSZ][RUS/Multi18]",
+        "size": "1.93 GB",
+        "magnet": "magnet:?xt=urn:btih:DBDB3A21C1818EE45722A5EEA5504BF808823593&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6946314",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6946314",
+        "year": "2026",
+        "genre": "Action, Adventure",
+        "developer": "Balio Studio SRL",
+        "publisher": "Unknown",
+        "image_format": ".NSZ (compresso ~18%, dimensione installata 2,34 GB)",
+        "interface_lang": "Russo, Inglese [RUS / ENG / Multi 17]",
+        "voice_lang": "Russo, Inglese, Francese, Italiano",
+        "performance": "Sì (su 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "Fino a 4 giocatori",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6946314.jpg",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1203/6f/3e238bfd9fae9278c4d700b2984ac86f.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/a2/a56081f175460938699139d6427b17a2.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/cd/ef6c92d5c7a93c2d8cf0d2786d6a20cd.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/95/dadc65691fab442f2d49b12d86068395.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/a4/dd3eda50b0fbeb68d2629dc60760cea4.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/b2/1199367595144595a114f238d5685cb2.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/7a/24a224163aff39a21508e70ec6e61d7a.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/d7/fe5a57d7b0872ff529fb4a6cb79656d7.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/3f/272f15631dd7cfec7ab3eb81b399db3f.jpeg"
+        ],
+        "description": "Отправляйтесь в совершенно новое приключение во вселенной Winx Club!",
+        "title_id": "010052002750A000",
+        "update_version": 65536,
+        "titles": "010052002750A000:65536:"
+    },
+    {
         "title": "Mouthwashing [NSZ][RUS/Multi13]",
         "size": "1.12 GB",
         "magnet": "magnet:?xt=urn:btih:2158653E1D99A5A477E331280657A92BC91DFD22&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6946184",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6946184",
         "year": "2026",
-        "genre": "Horror",
+        "genre": "Horror, Adventure",
         "developer": "Wrong Organ",
         "publisher": "Unknown",
         "image_format": ".NSZ (compresso ~31%, dimensione installata 1,62 GB)",
-        "interface_lang": "Russo, Inglese [RUS / ENG / Multi 12]",
+        "interface_lang": "Russo, Inglese [RUS / ENG / Multi 13]",
         "voice_lang": "Inglese",
         "performance": "Sì (su 23.5.0, Atmosphere 1.12.2)",
-        "multiplayer": "No",
+        "multiplayer": "гет",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6946184.jpg",
         "screenshots": [
             "https://i129.fastpic.org/thumb/2026/1202/c7/e7163db643de249ecc7367c6ff3fcdc7.jpeg",
@@ -86,7 +118,7 @@
     {
         "title": "Forza Horizon (homebrew) [NRO][RUS/ENG]",
         "size": "7.51 GB",
-        "magnet": "magnet:?xt=urn:btih:594591FC8E05C98004CDCDCBE642FDEDE8042E1B&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "magnet": "magnet:?xt=urn:btih:B70114ABB3DF07124A0577481ABF5258148EA642&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945685",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
         "year": "2012",
@@ -322,7 +354,7 @@
     {
         "title": "Call of Duty Modern Warfare 2 (port CoD:MW2) [NRO][RUS]",
         "size": "7.72 GB",
-        "magnet": "magnet:?xt=urn:btih:A974BC62B7056F56C09A995D1F537784356FF184&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "magnet": "magnet:?xt=urn:btih:D63ED6B42209FCE42500FECBA9CFBA3A36249871&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6942227",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6942227",
         "year": "2009",
@@ -348,7 +380,7 @@
         ],
         "description": "Продолжение нашумевшего боевика Call of Duty 4: Modern Warfare, разошедшегося по всему миру тиражом 14 миллионов экземпляров и удостоившегося звания «Игра 2007 года» от большинства игровых изданий. Действие разворачивается спустя несколько лет после событий, произошедших в первой части блокбастера. В составе спецотряда по борьбе с терроризмом под командованием капитана Джона Мактавиша игрок примет участие в опаснейших операциях в самых разных уголках мира: в заснеженных горах Казахстана и трущобах Рио-де-Жанейро, в песках Афганистана и даже на бескрайних просторах России. В захватывающих дух перестрелках и рукопашных схватках с экстремистами бойцы элитного отряда будут использовать новейшее оружие, снаряжение и технику.",
         "title_id": null,
-        "version": "1.0.1"
+        "version": "1.0.3"
     },
     {
         "title": "Blood and Glory Legend (homebrew) [NRO][RUS]",
@@ -805,7 +837,7 @@
     {
         "title": "Call of Duty Black Ops I-II (porta ы CoD:BO 1-2) [NRO][RUS]",
         "size": "18.93 GB",
-        "magnet": "magnet:?xt=urn:btih:9D2DDDD4A6FAB40AC1DBB972E0178EE534D837EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "magnet": "magnet:?xt=urn:btih:A071EE5F3EB3F4600700C71CA0A2CCAA159E747F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6939615",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6939615",
         "year": "2010-2012",
@@ -831,7 +863,7 @@
         ],
         "description": "Duologia di Treyarch sul lato oscuro della Guerra Fredda. Nella prima parte, interpreti l'agente della CIA Alex Mason, che viene interrogato in una stanza misteriosa, e i ricordi del passato sono integrati in una trama piena di tradimenti e frammenti della memoria di qualcun altro. Il Golfo di Cuba, il campo di Vorkuta, le giungle del Vietnam e le operazioni segrete in tutto il mondo si aggiungono a un thriller di spionaggio. Si basa sul tema della coscienza lavata, delle missioni segrete e della figura di Viktor Reznov.\nBlack Ops II porta la storia in due epoche contemporaneamente: gli eventi degli anni '80 e del 2025. Lì, il figlio di Alex, David Mason, diventa l'eroe, e si oppone al carismatico Raul Menendez, uno degli antagonisti più memorabili della serie. Il gioco è stato il primo della serie a fornire una trama influenzata dalle decisioni del giocatore. Le missioni Strike Force cambiano il corso della guerra e hanno finali multipli. Armi futuristiche, droni e guerra informatica si affiancano alla classica azione cinematografica che ti aspetti dalla serie.\nEntrambi i port hanno una campagna, non solo multiplayer.\nCome installare:",
         "title_id": null,
-        "version": "1.1.0"
+        "version": "1.1.1"
     },
     {
         "title": "Kowloon's Gate Suzaku [XCI][ENG]",
@@ -1014,7 +1046,7 @@
     {
         "title": "Manhunt (port ) [NRO][RUS]",
         "size": "2.41 GB",
-        "magnet": "magnet:?xt=urn:btih:7BF1599B27B43A0F081CDDF8A6575BC9B3DBE98F&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+        "magnet": "magnet:?xt=urn:btih:55E0826252E162D256594CE9A357956542911BE7&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6938945",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6938945",
         "year": "2004",
@@ -1038,7 +1070,7 @@
         ],
         "description": "La crudeltà scioccante e le scene esplicite di violenza hanno reso questo gioco uno dei progetti più scandalosi nella storia dell'industria dell'intrattenimento e hanno causato una protesta pubblica senza precedenti.\nL’America è piena di cupe città industriali dove regna il permissivismo. A Carcer City apprezzano solo le emozioni, la più forte delle quali è giocare con la vita umana. Non c'è niente di più emozionante del desiderio di dare e prendere la vita per divertimento. Questa volta la vittima sei tu, James Earl Cash. Ti hanno dato la vita. Ora ricominceranno a darti la caccia.\nTi svegli in preda al panico, assordato dal tuo stesso respiro. Devi scappare, nasconderti, sopravvivere. Se riesci a resistere abbastanza a lungo, potresti scoprire chi c'è dietro tutto questo.\nQuesto è uno sport crudele e sanguinario.",
         "title_id": null,
-        "version": "1.0"
+        "version": "1.2"
     },
     {
         "title": "Yokai Landlord Monster Mystery [NSZ][ENG]",
@@ -2341,8 +2373,8 @@
     },
     {
         "title": "Коллекция Carafe/Wine-NX/Box64/FEX/Autorun-эмуляторов ПК игр для консоли Nintendo Switch [NRO][RUS]",
-        "size": "190.95 GB",
-        "magnet": "magnet:?xt=urn:btih:87E04BF1C3B926363AD2A1D9D4D11CDBF34935EA&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "size": "204.48 GB",
+        "magnet": "magnet:?xt=urn:btih:349F0686DEF1CB6AC8BA22B31185316773F186C3&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6933547",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6933547",
         "year": "2026",

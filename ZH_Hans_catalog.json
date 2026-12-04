@@ -1,19 +1,51 @@
 [
     {
+        "title": "Winx Club Moonlight Quest + DLC [NSZ][RUS/Multi18]",
+        "size": "1.93 GB",
+        "magnet": "magnet:?xt=urn:btih:DBDB3A21C1818EE45722A5EEA5504BF808823593&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6946314",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6946314",
+        "year": "2026",
+        "genre": "Action, Adventure",
+        "developer": "Balio Studio SRL",
+        "publisher": "Unknown",
+        "image_format": ".NSZ (已压缩 ~18%, 安装大小 2,34 GB)",
+        "interface_lang": "俄语, 英语 [RUS / ENG / Multi 17]",
+        "voice_lang": "俄语, 英语, 法语, 意大利语",
+        "performance": "是 (在 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "最多 4 人",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6946314.jpg",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1203/6f/3e238bfd9fae9278c4d700b2984ac86f.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/a2/a56081f175460938699139d6427b17a2.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/cd/ef6c92d5c7a93c2d8cf0d2786d6a20cd.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/95/dadc65691fab442f2d49b12d86068395.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/a4/dd3eda50b0fbeb68d2629dc60760cea4.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/b2/1199367595144595a114f238d5685cb2.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/7a/24a224163aff39a21508e70ec6e61d7a.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/d7/fe5a57d7b0872ff529fb4a6cb79656d7.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1203/3f/272f15631dd7cfec7ab3eb81b399db3f.jpeg"
+        ],
+        "description": "Отправляйтесь в совершенно новое приключение во вселенной Winx Club!",
+        "title_id": "010052002750A000",
+        "update_version": 65536,
+        "titles": "010052002750A000:65536:"
+    },
+    {
         "title": "Mouthwashing [NSZ][RUS/Multi13]",
         "size": "1.12 GB",
         "magnet": "magnet:?xt=urn:btih:2158653E1D99A5A477E331280657A92BC91DFD22&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6946184",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6946184",
         "year": "2026",
-        "genre": "Horror",
+        "genre": "Horror, Adventure",
         "developer": "Wrong Organ",
         "publisher": "Unknown",
         "image_format": ".NSZ (已压缩 ~31%, 安装大小 1,62 GB)",
-        "interface_lang": "俄语, 英语 [RUS / ENG / Multi 12]",
+        "interface_lang": "俄语, 英语 [RUS / ENG / Multi 13]",
         "voice_lang": "英语",
         "performance": "是 (在 23.5.0, Atmosphere 1.12.2)",
-        "multiplayer": "无",
+        "multiplayer": "гет",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6946184.jpg",
         "screenshots": [
             "https://i129.fastpic.org/thumb/2026/1202/c7/e7163db643de249ecc7367c6ff3fcdc7.jpeg",
@@ -86,7 +118,7 @@
     {
         "title": "Forza Horizon (自制程序) [NRO][RUS/ENG]",
         "size": "7.51 GB",
-        "magnet": "magnet:?xt=urn:btih:594591FC8E05C98004CDCDCBE642FDEDE8042E1B&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "magnet": "magnet:?xt=urn:btih:B70114ABB3DF07124A0577481ABF5258148EA642&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945685",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
         "year": "2012",
@@ -322,7 +354,7 @@
     {
         "title": "Call of Duty Modern Warfare 2 (移植版 CoD:MW2) [NRO][RUS]",
         "size": "7.72 GB",
-        "magnet": "magnet:?xt=urn:btih:A974BC62B7056F56C09A995D1F537784356FF184&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "magnet": "magnet:?xt=urn:btih:D63ED6B42209FCE42500FECBA9CFBA3A36249871&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6942227",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6942227",
         "year": "2009",
@@ -348,7 +380,7 @@
         ],
         "description": "Продолжение нашумевшего боевика Call of Duty 4: Modern Warfare, разошедшегося по всему миру тиражом 14 миллионов экземпляров и удостоившегося звания «Игра 2007 года» от большинства игровых изданий. Действие разворачивается спустя несколько лет после событий, произошедших в первой части блокбастера. В составе спецотряда по борьбе с терроризмом под командованием капитана Джона Мактавиша игрок примет участие в опаснейших операциях в самых разных уголках мира: в заснеженных горах Казахстана и трущобах Рио-де-Жанейро, в песках Афганистана и даже на бескрайних просторах России. В захватывающих дух перестрелках и рукопашных схватках с экстремистами бойцы элитного отряда будут использовать новейшее оружие, снаряжение и технику.",
         "title_id": null,
-        "version": "1.0.1"
+        "version": "1.0.3"
     },
     {
         "title": "Blood and Glory Legend (自制程序) [NRO][RUS]",
@@ -805,7 +837,7 @@
     {
         "title": "Call of Duty Black Ops I-II (移植版 ы CoD:BO 1-2) [NRO][RUS]",
         "size": "18.93 GB",
-        "magnet": "magnet:?xt=urn:btih:9D2DDDD4A6FAB40AC1DBB972E0178EE534D837EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "magnet": "magnet:?xt=urn:btih:A071EE5F3EB3F4600700C71CA0A2CCAA159E747F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6939615",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6939615",
         "year": "2010-2012",
@@ -831,7 +863,7 @@
         ],
         "description": "Treyarch 关于冷战阴暗面的二元论。在第一部分中，你扮演中央情报局特工亚历克斯·梅森，他在一个神秘的房间里接受审讯，过去的记忆被构建成一个充满背叛和别人记忆碎片的情节。古巴湾、沃尔库塔营地、越南丛林和世界各地的秘密行动构成了一部间谍惊悚片。它的主题是洗涤意识、秘密任务和维克多·雷泽诺夫的形象。\n《黑色行动 II》将故事同时带入两个时代：1980 年代和 2025 年。在那里，亚历克斯的儿子大卫·梅森 (David Mason) 成为英雄，他的对手是富有魅力的劳尔·梅南德斯 (Raul Menendez)，后者是该系列中最令人难忘的对手之一。该游戏是第一个提供受玩家决策影响的情节的游戏。打击部队的任务改变了战争的进程并有多种结局。未来武器、无人机和网络战争与您在该系列中期待的经典电影动作并存。\n两个端口都有战役模式，而不仅仅是多人游戏。\n如何安装：",
         "title_id": null,
-        "version": "1.1.0"
+        "version": "1.1.1"
     },
     {
         "title": "Kowloon's Gate Suzaku [XCI][ENG]",
@@ -1014,7 +1046,7 @@
     {
         "title": "Manhunt (移植版 ) [NRO][RUS]",
         "size": "2.41 GB",
-        "magnet": "magnet:?xt=urn:btih:7BF1599B27B43A0F081CDDF8A6575BC9B3DBE98F&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+        "magnet": "magnet:?xt=urn:btih:55E0826252E162D256594CE9A357956542911BE7&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6938945",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6938945",
         "year": "2004",
@@ -1038,7 +1070,7 @@
         ],
         "description": "令人震惊的残酷和露骨的暴力场面使这款游戏成为娱乐业历史上最丑闻的项目之一，并引起了前所未有的公众强烈抗议。\n美国到处都是阴暗的工业城镇，那里的放纵主义盛行。在卡瑟城，他们只看重刺激，其中最强烈的是玩弄人的生命。没有什么比为了乐趣而付出和夺取生活的愿望更令人兴奋的了。这次的受害者是你，詹姆斯·厄尔·卡什。他们给了你生命。现在他们将再次开始追捕你。\n你惊慌地醒来，自己的呼吸都震耳欲聋。你必须逃跑、隐藏、生存。如果你能坚持足够长的时间，你可能会发现这一切的幕后黑手。\n这是一项残酷、血腥的运动。",
         "title_id": null,
-        "version": "1.0"
+        "version": "1.2"
     },
     {
         "title": "Yokai Landlord Monster Mystery [NSZ][ENG]",
@@ -2340,8 +2372,8 @@
     },
     {
         "title": "Коллекция Carafe/Wine-NX/Box64/FEX/Autorun-эмуляторов ПК игр для консоли Nintendo Switch [NRO][RUS]",
-        "size": "190.95 GB",
-        "magnet": "magnet:?xt=urn:btih:87E04BF1C3B926363AD2A1D9D4D11CDBF34935EA&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "size": "204.48 GB",
+        "magnet": "magnet:?xt=urn:btih:349F0686DEF1CB6AC8BA22B31185316773F186C3&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6933547",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6933547",
         "year": "2026",
