@@ -26,7 +26,7 @@
             "https://i129.fastpic.org/thumb/2026/1203/d7/fe5a57d7b0872ff529fb4a6cb79656d7.jpeg",
             "https://i129.fastpic.org/thumb/2026/1203/3f/272f15631dd7cfec7ab3eb81b399db3f.jpeg"
         ],
-        "description": "Отправляйтесь в совершенно новое приключение во вселенной Winx Club!",
+        "description": "¡Embárcate en una aventura completamente nueva en el universo Winx Club!",
         "title_id": "010052002750A000",
         "update_version": 65536,
         "titles": "010052002750A000:65536:"
@@ -56,7 +56,7 @@
             "https://i129.fastpic.org/thumb/2026/1202/e9/923659e16ea77e98cad490fa2f9c28e9.jpeg",
             "https://i129.fastpic.org/thumb/2026/1202/fc/3bd016e2bbb2e7fa3561bffece448ffc.jpeg"
         ],
-        "description": "Пятеро членов экипажа \"Тулпара\" застряли в пустынных просторах космоса, окутанные вечным закатом. Бог не видит этого.",
+        "description": "Cinco miembros de la tripulación de Tulpara están atrapados en las desoladas extensiones del espacio, envueltos en una eterna puesta de sol. Dios no ve esto.",
         "title_id": "0100434022E6A000",
         "version": "1.0.3",
         "update_version": 131072,
@@ -85,7 +85,7 @@
             "https://i2.imageban.ru/thumbs/2026.12.01/6969bf153b09b3a2860cd16a657fc85b.jpg",
             "https://i8.imageban.ru/thumbs/2026.12.01/3bbd7dfbafafea63581c3c5afff6c0a8.jpg"
         ],
-        "description": "Two Happy Geese — двухмерный платформер в ретро-стилистике, вдохновлённый классическими играми 90-х.\nОтправьтесь в приключение в роли гуся, которому предстоит спасти своего брата. Преодолевайте препятствия, исследуйте уровни, используйте различное оружие и противостойте многочисленным врагам.\nДемоверсия включает 8 уровней, около 30 разновидностей врагов, различные виды оружия и поддержку четырёх языков, включая русский.",
+        "description": "Two Happy Geese es un juego de plataformas en 2D con estilo retro, inspirado en juegos clásicos de los años 90.\nEmbárcate en una aventura como un ganso que tiene que salvar a su hermano. Supera obstáculos, explora niveles, utiliza diferentes armas y enfréntate a numerosos enemigos.\nLa versión demo incluye 8 niveles, alrededor de 30 tipos de enemigos, varios tipos de armas y soporte para cuatro idiomas, incluido el ruso.",
         "title_id": null,
         "version": "1.0.0"
     },
@@ -126,8 +126,8 @@
         "developer": "Playground Games, Turn 10 Studios",
         "publisher": "Unknown",
         "image_format": "NRO",
-        "interface_lang": "Ruso (официальный лицензионный traducción Microsoft), Inglés [RUS/ENG]",
-        "voice_lang": "Ruso (официальный дубляж Microsoft), Inglés",
+        "interface_lang": "Ruso (traducción oficial con licencia de Microsoft), Inglés [RUS/ENG]",
+        "voice_lang": "Ruso (doblaje oficial de Microsoft), Inglés",
         "performance": "Sí (en 19.0.1, ultra 2.7)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
@@ -261,7 +261,7 @@
             "https://i129.fastpic.org/thumb/2026/1130/61/c44eec6f7000360b9ebc45303aa71561.jpeg",
             "https://i129.fastpic.org/thumb/2026/1130/cc/a8930c811a6ac4e2321110945169b7cc.jpeg"
         ],
-        "description": "Станьте похитителем форм в GRIME II, сюрреалистической приключенческой метроидвании.\nСтаньте похитителем форм в GRIME II, продолжении нашумевшей приключенческой метроидвании 2021 года. Вы — Бесформенный, мимикрирующий художник, поглощающий существ и призывающий формы, принимающие их облик.\nОтправляйтесь в новую и таинственную страну во вселенной GRIME, где опасность и чудеса ждут вас за каждым углом. Используйте окружающую среду в сочетании с призванными формами, чтобы победить смертоносных врагов и эпических боссов, исследуя при этом глубокий мир, полный разнообразных культур и персонажей.\nСоздайте свой собственный стиль игры, выбирая из множества способностей, оружия и призываемых форм. Изучайте особенности своих врагов, призывая их формы, чтобы они помогали вам как в бою, так и в исследовании различных секретных путей мира.\nОСОБЕННОСТИ:\nФормы — Поглощайте побежденных врагов, придавая им форму, которую затем можно использовать для специальных атак.",
+        "description": "Conviértete en un ladrón de moldes en GRIME II, una aventura metroidvania surrealista.\nConviértete en el ladrón de moho en GRIME II, la secuela de la aclamada aventura Metroidvania de 2021. Eres el Sin Forma, un imitador que absorbe seres e invoca formas para que adopten su apariencia.\nAventúrate en una tierra nueva y misteriosa en el universo GRIME, donde el peligro y las maravillas te esperan en cada esquina. Usa el entorno en combinación con formas convocadas para derrotar a enemigos mortales y jefes épicos mientras exploras un mundo profundo lleno de diversas culturas y personajes.\nCrea tu propio estilo de juego eligiendo entre una variedad de habilidades, armas e invocaciones. Aprende los rasgos de tus enemigos invocando sus formas para ayudarte tanto en el combate como en la exploración de los diversos caminos secretos del mundo.\nCARACTERÍSTICAS:\nFormas: absorbe a los enemigos derrotados, dándoles una forma que luego puede usarse para ataques especiales.",
         "title_id": "010003402954C000",
         "version": "1.0.0",
         "titles": "010003402954C000:0:"
@@ -1204,7 +1204,7 @@
         "publisher": "Zumoly",
         "image_format": "NRO",
         "interface_lang": "Ruso (oficial de Soft-Club), Inglés [RUS / ENG]",
-        "voice_lang": "симлиш",
+        "voice_lang": "simple",
         "performance": "Sí (en 22.5.0, Atmosphere 1.11.2)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6938765.jpg",
@@ -3258,7 +3258,7 @@
         "titles": "0100F2300A5DA000:65536:"
     },
     {
-        "title": "Петька и Василий Иванович 2: Судный день (port Red Comrades 2: For the Great Justice) [NRO][RUS]",
+        "title": "Petka y Vasily Ivanovich 2: El día del juicio final (puerto Camaradas rojos 2: Por la gran justicia) [NRO][RUS]",
         "size": "520.5 MB",
         "magnet": "magnet:?xt=urn:btih:F97ED889C9CF713F1B3603436373A7F425688DC5&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6928574",
@@ -4226,7 +4226,7 @@
             "https://i129.fastpic.org/thumb/2026/1113/22/baf73617746fc3f86a0024909d319222.jpeg",
             "https://i129.fastpic.org/thumb/2026/1113/8d/2d097e9fa115fe436613ded93fa9868d.jpeg"
         ],
-        "description": "Отправляйтесь в незабываемое путешествие по волшебному миру Терадеи, где спокойная фермерская жизнь встречается с захватывающими приключениями! Загадочный туман распространяется из Леса Эха, дикие звери бродят в ночной тьме, а странные бедствия угрожают деревням по всей земле.",
+        "description": "¡Embárcate en un viaje inolvidable por el mundo mágico de Teradea, donde la tranquila vida agrícola se combina con emocionantes aventuras! Una misteriosa niebla se extiende desde el Bosque de los Ecos, las bestias salvajes deambulan en la oscuridad de la noche y extraños desastres amenazan a las aldeas de todo el país.",
         "title_id": "0100839022642000",
         "version": "1.4.0",
         "update_version": 262144,
@@ -4349,7 +4349,7 @@
             "https://i128.fastpic.org/thumb/2026/1015/19/a31b22f14930049f62c94ed5921a9a19.jpeg",
             "https://i128.fastpic.org/thumb/2026/1015/78/7bdf1a87bd5f5ff47573c54207798978.jpeg"
         ],
-        "description": "Освойте мощные навыки, стратегически размещайте своих юнитов и покоряйте сложные подземелья.",
+        "description": "Domina poderosas habilidades, coloca estratégicamente tus unidades y conquista mazmorras desafiantes.",
         "title_id": "01004F302847E000",
         "version": "1.0.0",
         "titles": "01004F302847E000:0:"
@@ -4381,7 +4381,7 @@
             "https://i128.fastpic.org/thumb/2026/1015/08/016d1a0a5e43ef91a3c5a57ceed97508.jpeg",
             "https://i128.fastpic.org/thumb/2026/1015/98/d53f3c5d9404795e102adbd2bfe78998.jpeg"
         ],
-        "description": "Частный детектив Ред Уокер оказывается в «Серебряных Соснах» — наполовину заброшенном, наполовину забытом месте — с целью найти пропавшего музыканта Эдди Велвета. В ходе расследования открываются мрачные тайны, и Уокер вскоре оказывается в странной и кошмарной ситуации, которую он не может контролировать..",
+        "description": "El investigador privado Red Walker se encuentra en Silver Pines, un lugar medio abandonado y medio olvidado, para encontrar al músico desaparecido Eddie Velvet. A medida que se desarrolla la investigación, se revelan oscuros secretos y Walker pronto se encuentra en una situación extraña y de pesadilla que no puede controlar.",
         "title_id": "0100D5B026844000",
         "version": "1.0.2",
         "update_version": 131072,
@@ -5034,7 +5034,7 @@
         "version": "12.10.2026"
     },
     {
-        "title": "Трилогия Donkey Kong Country / 2 Diddy’s Kong Quest / 3 Dixie Kong’s Double Trouble (хоумбрю Super Donkey Kong) [NRO][ENG]",
+        "title": "Trilogía de Donkey Kong Country / 2 Diddy's Kong Quest / 3 El doble problema de Dixie Kong (Super Donkey Kong Homebrew) [NRO][ENG]",
         "size": "68.6 MB",
         "magnet": "magnet:?xt=urn:btih:5D64099D19BD16C049E3BC4383751BB45D81ABC4&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6921246",
@@ -5091,7 +5091,7 @@
             "https://i128.fastpic.org/thumb/2026/1011/69/f809869e36468104842fddf960463769.jpeg",
             "https://i128.fastpic.org/thumb/2026/1011/5a/6e10c90b0f740608dae37fe6df957b5a.jpeg"
         ],
-        "description": "Целью является продвижение в роли одноклеточного организма по ряду игровых уровней и выполнение определённых условий для победы в каждом из них. В общем случае победа достигается при увеличении «организма» игрока до заданных размеров.\nОсобенностью является наличие на карте организмов, обладающих теми же свойствами, что и сфера игрока — они могут выстреливать часть своей массы для продвижения, поглощать меньшие сферы, убегать, если им грозит опасность поглощения. На одном уровне может присутствовать как один, так и несколько таких организмов. Победа достигается либо достижением максимального размера, либо поглощением определённых организмов.\nОсновой геймплея игры является поглощение других организмов собственным. Организмы представлены в игре в виде сфер различного размера. Поглощение осуществляется путём столкновения сферы игрока с меньшими сферами. Столкновение с бо́льшими организмами ведёт к поглощению части сферы игрока, а впоследствии — к поражению. Перемещение игрока осуществляется по принципу реактивного движения, путём выброса собственной массы в сторону, противоположную желаемому направлению движения. Таким образом, перемещение влечёт за собой потерю массы и уменьшение сферы игрока. Также игрок имеет возможность ускорять или замедлять время в игре.\nКампания в игре разделена на три основные части, каждая из которых разделена на отдельные уровни. Любые части кампании можно проходить независимо от других.",
+        "description": "El objetivo es avanzar como un organismo unicelular a través de varios niveles del juego y cumplir ciertas condiciones para ganar en cada uno de ellos. En general, la victoria se logra cuando el \"organismo\" del jugador aumenta a un tamaño determinado.\nUna característica especial es la presencia en el mapa de organismos que tienen las mismas propiedades que la esfera del jugador: pueden disparar parte de su masa para avanzar, absorber esferas más pequeñas y huir si corren peligro de ser absorbidos. Uno o varios de estos organismos pueden estar presentes en un nivel. La victoria se logra alcanzando el tamaño máximo o consumiendo ciertos organismos.\nLa base de la jugabilidad del juego es la absorción de otros organismos por el propio. Los organismos están representados en el juego como esferas de varios tamaños. La absorción se logra haciendo chocar la esfera del jugador con esferas más pequeñas. Chocar con organismos más grandes resulta en la absorción de parte de la esfera del jugador y, posteriormente, en la derrota. El jugador se mueve según el principio de propulsión a chorro, lanzando su propia masa en la dirección opuesta a la dirección de movimiento deseada. Así, el movimiento conlleva una pérdida de masa y una disminución de la esfera del jugador. El jugador también tiene la capacidad de acelerar o ralentizar el tiempo en el juego.\nLa campaña del juego se divide en tres partes principales, cada una de las cuales se divide en niveles separados. Cualquier parte de la campaña se puede completar independientemente de las demás.",
         "title_id": null,
         "version": "1.0.0"
     },
@@ -8482,7 +8482,7 @@
         "interface_lang": "Inglés [ENG]",
         "voice_lang": "Sin voces",
         "performance": "Sí (en 15.0.0, Atmosphere 1.11.2)",
-        "multiplayer": "до 4 игроко",
+        "multiplayer": "hasta 4 jugadores",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6900146.jpg",
         "screenshots": [
             "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/a0e8712df0df6d1e27489f83c077cc48ffc6926d8cfb6091015b9f844f748038.jpg&output=jpg",
@@ -9604,7 +9604,7 @@
             "https://i128.fastpic.org/thumb/2026/0812/3b/3df63587f37b6cc50d539d0b778fa23b.jpeg",
             "https://i128.fastpic.org/thumb/2026/0812/ba/cc8f0d8ac6f075bc9c4de2e7939d32ba.jpeg"
         ],
-        "description": "Родители Тигра Тимбера отправились в отпуск и оставили остров на попечение своего сына, и он и его друзья организовали гонку. Их веселье прервано прибытием злого межгалактического свинтуса-волшебника по имени Визпиг, который решил захватить остров после захвата гоночных трасс на его собственной планете. Он превращает четырёх стражей острова — трицератопса Трики, осьминога Бабблера, моржа Блюи и дракона Смоки — в своих помощников. Единственным решением для обитателей острова остается победа над Визпигом в серии гонок на машинах, судах на воздушной подушке и самолётах. Лучший гонщик острова, петух Драмстик, провалил испытание и был превращён в лягушку магией Визпига.\nDiddy Kong Racing — гоночная видеоигра, разработанная и изданная компанией Rare на игровой приставке Nintendo 64. Игра была издана в Японии и Европе 21 ноября 1997 года, и 24 ноября — в Северной Америке. Действие игры происходит на «Острове Тимбера» и рассказывает о том, как Дидди Конг и его друзья соревнуются в гонках с антагонистом игры, межгалактической свиньёй-волшебником, Визпигом. Игрок во время игры может выбрать любого из представленных персонажей. Diddy Kong Racing включает пять миров с четырьмя гоночными трассами каждая, и позволяет управлять либо машиной, либо судном на воздушной подушке, либо самолётом.",
+        "description": "Los padres de Tiger Timber se fueron de vacaciones y dejaron la isla al cuidado de su hijo, y él y sus amigos organizaron una carrera. Su diversión se ve interrumpida por la llegada de un malvado cerdito mago intergaláctico llamado Wizpig, que ha decidido apoderarse de la isla después de hacerse cargo de las pistas de carreras de su propio planeta. Convierte a los cuatro guardianes de la isla: el triceratops Tricky, el pulpo Bubbler, la morsa Bluey y el dragón Smokey, en sus asistentes. La única solución para los habitantes de la isla es derrotar a Wizpig en una serie de carreras de coches, aerodeslizadores y aviones. El mejor corredor de la isla, Drumstick the Rooster, no pasó la prueba y la magia de Wizpig lo convirtió en una rana.\nDiddy Kong Racing es un videojuego de carreras desarrollado y publicado por Rare para Nintendo 64. El juego se lanzó en Japón y Europa el 21 de noviembre de 1997 y el 24 de noviembre en Norteamérica. El juego tiene lugar en \"Timber Island\" y sigue a Diddy Kong y sus amigos mientras compiten contra el antagonista del juego, el cerdo mago intergaláctico, Wizpig. Durante el juego, el jugador puede elegir cualquiera de los personajes presentados. Diddy Kong Racing presenta cinco mundos con cuatro pistas de carreras cada uno y te permite controlar un automóvil, un aerodeslizador o un avión.",
         "title_id": null,
         "version": "1.2.1"
     },
@@ -10357,7 +10357,7 @@
             "https://i122.fastpic.org/thumb/2023/0715/dd/09495281100b97dccc7a8e51adac3fdd.jpeg",
             "https://i122.fastpic.org/thumb/2023/0715/89/6943045c4ee6fd543fe72f0fcf63f789.jpeg"
         ],
-        "description": "Пачками косить порождений ночи и дожить до рассвета! Vampire Survivors — казуальная игра в стиле готического хоррора с элементами упрощённого рогалика. Здесь каждое ваше решение может вызвать лавину последствий для орд монстров, с которыми вам предстоит столкнуться.\nАд опустел, а все демоны пришли сюда, и теперь уже некуда бежать или прятаться. Вам остается только выживать, сколько сможете, но однажды смерть обязательно положит конец и вашим потугам. Собирайте золото в каждый заход, чтобы купить улучшения и помочь следующему выжившему. Инди-феномен со сверхъестественным миром, где вы и град пуль становитесь едины!\nВ версии для Nintendo Switch играйте вчетвером на одной консоли!.. Больше игроков > больше монстров > ещё больше веселья!..\nИгру Vampire Crawlers см. там.",
+        "description": "¡Derriba a las criaturas de la noche en tandas y vive hasta el amanecer! Vampire Survivors es un juego casual de estilo gótico con elementos de un roguelike simplificado. Aquí, cada decisión que tomes puede provocar una avalancha de consecuencias para las hordas de monstruos a los que te enfrentarás.\nEl infierno está vacío y todos los demonios han venido aquí y ahora no hay ningún lugar donde correr o esconderse. Todo lo que tienes que hacer es sobrevivir tanto como puedas, pero un día la muerte definitivamente pondrá fin a tus intentos. Recoge oro en cada carrera para comprar mejoras y ayudar al próximo superviviente. ¡Un fenómeno independiente con un mundo sobrenatural donde tú y una lluvia de balas os convertís en uno!\n¡En la versión de Nintendo Switch, juega con cuatro jugadores en una consola!... ¡Más jugadores > más monstruos > aún más diversión!...\nMira el juego Vampire Crawlers allí.",
         "title_id": "010089A0197E5000",
         "version": "1.16.105",
         "update_version": 1900544,
@@ -10603,7 +10603,7 @@
             "https://i128.fastpic.org/thumb/2026/0805/8d/8a150bec9ab2235aef07028adee5558d.jpeg",
             "https://i128.fastpic.org/thumb/2026/0805/26/3ad7059dad555dc345f7058faed4fb26.jpeg"
         ],
-        "description": "Фанатская хоумбрю-игра с новыми фичами и улучшениями, созданная по мотивам Dr. Mario ( «Доктора Марио») — видеоигры в жанре головоломки, разработанная Nintendo Research & Development 1 и выпущенная компанией Nintendo для 8-мибной платформы NES и портативной Game Boy в 1990 году.\nDr. Mario является игрой в жанре головоломки типа «три в ряд», в которой Марио берёт на себя роль врача, бросая двухцветные пилюли в бутылку, представляющую игровое поле. С помощью пилюль игроку необходимо обезвредить три разновидности вирусов, помещённые в сосуд. По манере и стилю Dr. Mario похожа на Тетрис. Каждая пилюля состоит из двух разноцветных половинок, итого в игре используются пилюли шести цветовых комбинаций, по три одноцветных и разноцветных. Вращая пилюли, игрок должен составлять ряды из вируса и трёх элементов одинакового с ним цвета.\nСоставленная конструкция исчезает, освобождая место для продолжения игры и уничтожения оставшихся вирусов. Уровень считается пройденным, если обезврежены все вирусы.",
+        "description": "Un juego casero hecho por fanáticos con nuevas características y mejoras, creado en base a Dr. Mario (Dr. Mario) es un videojuego de rompecabezas desarrollado por Nintendo Research & Development 1 y lanzado por Nintendo para la plataforma NES 8MB y la portátil Game Boy en 1990.\nDr. Mario es un juego de rompecabezas de combinaciones en el que Mario asume el papel de médico arrojando pastillas de dos colores en un frasco que representa el tablero de juego. Usando pastillas, el jugador necesita neutralizar tres tipos de virus colocados en un recipiente. En modales y estilo, el Dr. Mario es como el Tetris. Cada pastilla consta de dos mitades de diferentes colores; En total, el juego utiliza pastillas de seis combinaciones de colores, tres del mismo color y tres de colores diferentes. Al rotar las pastillas, el jugador debe formar filas del virus y tres elementos del mismo color.\nLa estructura completa desaparece, liberando espacio para continuar el juego y destruir los virus restantes. El nivel se considera superado si se neutralizan todos los virus.",
         "title_id": null,
         "version": "1.0.0"
     },
@@ -11472,7 +11472,7 @@
             "https://i115.fastpic.org/thumb/2021/0919/48/784d9b72f2374caa7ed113c8f4826b48.jpeg",
             "https://i115.fastpic.org/thumb/2021/0919/5e/c8313f1438016eb2a43ee98ba443655e.jpeg"
         ],
-        "description": "Отправьтесь в увлекательное путешествие и держите камеру наготове, чтобы раскрыть тайны TOEM в нарисованной от руки приключенческой игре.\nОбщайтесь с причудливыми персонажами, помогайте решить их проблемы с помощью фотографий и любуйтесь прекрасными пейзажами!",
+        "description": "Embárcate en un viaje emocionante y mantén tu cámara lista para descubrir los misterios de TOEM en este juego de aventuras dibujado a mano.\n¡Chatea con personajes extravagantes, ayúdalos a resolver sus problemas con fotos y admira el hermoso paisaje!",
         "title_id": "0100D4E02762A000",
         "version": "3.0.10",
         "update_version": 655360,
@@ -11626,7 +11626,7 @@
             "https://i127.fastpic.org/thumb/2026/0615/bd/17761a8750b7826a7105d3ca84fa2fbd.jpeg",
             "https://i127.fastpic.org/thumb/2026/0615/7c/0d2fbad9ff1c62aa0581246cb443a07c.jpeg"
         ],
-        "description": "После инопланетного вторжения в научно-исследовательский комплекс «Чёрная Меза» инопланетная цивилизация, известная как Альянс, захватила и подчинила себе Землю в ходе Семичасовой войны. Примерно через двадцать лет после событий первой части Half-Life Гордон Фримен пробуждается из стазиса от голоса G-Man’а, сообщающего Гордону, что его «час снова пробил». Гордон приходит в себя в пассажирском поезде, прибывшем в Сити-17. В этом городе расположена Цитадель, сооружение высотой в несколько километров, служащее штаб-квартирой Альянса на Земле. С помощью члена Сопротивления Барни Калхуна Гордон отправляется в лабораторию доктора Айзека Кляйнера, но по пути его задерживают и избивают солдаты Альянса..\n«Half-Life 2», с англ. период полураспада — видеоигра в жанре научно-фантастического шутера от первого лица, вторая игра серии, разработанная компанией Valve, издаваемая ими же и Sierra Entertainment. Игра была выпущена в 2004 году, получила всеобщее признание и собрала множество наград и более 45 титулов «Игра года 2004». В 2012 году Half-Life 2 была награждена на Spike VGA 10 (Spike Video Game Awards) как лучшая игра десятилетия.\nHalf-Life 2 получила всеобщее признание. Игра стала одной из самых успешных и получила 96 % из 100 возможных на GameRankings и Metacritic. По данным на 2008 год игра была продана в количестве более 6.5 миллионов, не учитывая продажи через сервис Steam. Летом 2018 года, благодаря уязвимости в защите Steam Web API, стало известно, что точное количество пользователей сервиса Steam, которые играли в игру хотя бы один раз, составляет 8 877 286 человек. В рецензии IGN было отмечено, что «Half-Life 2 отвоевала у DOOM 3 место самой красивой игры на ПК» и что игра геймплейно является «практически безупречной реализацией шутера от первого лица». В рецензии The New York Times была положительно воспринята атмосфера антиутопии, реализация мимики персонажей, детализированные и «почти фотореалистичные» визуальные эффекты. Рецензентом было отмечено, что Half-life 2 имеет «самый разнообразный геймплей среди всех шутеров со времен первой Half-Life». Подводя итоги, рецензент говорит, что ни в одной игре не было реализовано на качественном уровне столько разных элементов, как в Half-Life 2.",
+        "description": "Tras una invasión alienígena de las instalaciones de investigación de Black Mesa, la civilización alienígena conocida como la Alianza capturó y subyugó la Tierra en la Guerra de las Siete Horas. Aproximadamente veinte años después de los acontecimientos del primer Half-Life, Gordon Freeman es despertado del estancamiento por la voz del G-Man, informándole a Gordon que \"su hora ha vuelto a sonar\". Gordon se despierta en un tren de pasajeros que llega a la Ciudad 17. Esta ciudad alberga la Ciudadela, una estructura de varios kilómetros de altura que sirve como sede de la Alianza en la Tierra. Con la ayuda del miembro de la Resistencia Barney Calhoun, Gordon viaja al laboratorio del Dr. Isaac Kleiner, pero en el camino es detenido y golpeado por soldados de la Alianza.\n\"Half-Life 2\", del inglés. Half-Life es un videojuego de disparos en primera persona de ciencia ficción, el segundo juego de la serie, desarrollado por Valve y publicado por ellos y Sierra Entertainment. El juego fue lanzado en 2004 con gran éxito universal y obtuvo numerosos premios y más de 45 títulos de Juego del año 2004. En 2012, Half-Life 2 fue premiado en los Spike VGA 10 (Spike Video Game Awards) como el mejor juego de la década.\nHalf-Life 2 recibió elogios universales. El juego se convirtió en uno de los más exitosos y recibió el 96% de 100 posibles en GameRankings y Metacritic. En 2008, el juego vendió más de 6,5 millones, sin incluir las ventas a través del servicio Steam. En el verano de 2018, gracias a una vulnerabilidad en la protección de la API web de Steam, se supo que el número exacto de usuarios de Steam que jugaron al menos una vez fue de 8.877.286 personas. La reseña de IGN señaló que \"Half-Life 2 ha superado a DOOM 3 como el juego más atractivo para PC\" y que la jugabilidad del juego es \"una ejecución casi perfecta de un shooter en primera persona\". La reseña del New York Times elogió la atmósfera distópica, las expresiones faciales de los personajes y los efectos visuales detallados y \"casi fotorrealistas\". El crítico señaló que Half-Life 2 tiene \"la jugabilidad más variada de cualquier shooter desde el primer Half-Life\". En resumen, el crítico dice que ningún juego ha implementado tantos elementos diferentes con un nivel de calidad tan alto como Half-Life 2.",
         "title_id": null,
         "version": "1.0.3"
     },
@@ -15323,7 +15323,7 @@
         "titles": "0100EC8004762000:851968:"
     },
     {
-        "title": "Экономические симуляторы Kairosoft, 64 шт.: Game Dev Story, Cafeteria Nipponica, Mega Mall Story, Grand Prix Story, Hot Springs Story, Pocket Academy, Dungeon Village, Venture Towns, Sushi Spinnery, Epic Astro Story и др. [NSZ][ENG]",
+        "title": "Simuladores económicos de Kairosoft, 64 uds.: Game Dev Story, Cafeteria Nipponica, Mega Mall Story, Grand Prix Story, Hot Springs Story, Pocket Academy, Dungeon Village, Venture Towns, Sushi Spinnery, Epic Astro Story, etc. [NSZ][ENG]",
         "size": "4.26 GB",
         "magnet": "magnet:?xt=urn:btih:8A1F063D3F41EC0B4B589C021A99A8E190DF120A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "5780817",
@@ -17070,7 +17070,7 @@
             "https://i128.fastpic.org/thumb/2026/0720/df/ffdc178b4715dbdb7edc5c3cb91811df.jpeg",
             "https://i128.fastpic.org/thumb/2026/0720/09/d2f758607b71debe043e61979d5f4309.jpeg"
         ],
-        "description": "После спасения Грибного Королевства братья Марио и Луиджи отправляются в отпуск, в Страну Динозавров. Однако во время отдыха на пляже исчезает принцесса Пич. Когда Марио и Луиджи просыпаются, они отправляются на её поиски и вскоре находят в лесу гигантское яйцо. Из него вылупляется динозавр по имени Йоши, который рассказывает героям, что его друзья тоже были заключены в аналогичные ловушки. Вскоре Марио и Луиджи понимают, что все эти перипетии — дело рук злодея Боузера и его слуг. Вместе с Йоши они отправляются спасать принцессу и друзей динозаврика.\nSuper Mario World, в Японии известная как Super Mario World: Super Mario Bros. 4 (яп. スーパーマリオワールドスーパーマリオブラザーズ4 Су:па: Марио Ва:рудо: Су:па Марио Бурадза:дзу Фо:) — платформер, выпущенный компанией Nintendo для Super Nintendo Entertainment System SNES в 1990 году. Производством игры занималась студия Nintendo Entertainment Analysis and Development под руководством Сигэру Миямото и Такаси Тэдзуки. Super Mario World попала в стартовую линейку игр SNES.\nПо сюжету Марио и Йоши должны спасти Страну Динозавров от тирании Боузера — главного антагониста серии. Марио и его брату, Луиджи, предстоит путешествие через семь миров, в конце каждого из которых они должны победить босса. Игровой процесс Super Mario World схож с предыдущими играми франшизы. Однако появились новые, увеличивающие способности главного героя, бонусы, которые были перенесены в последующие игры серии. В Super Mario World впервые появился динозавр Йоши, спутник и скакун главного героя во многих последовавших играх с участием Марио.\nИгра была тепло встречена критиками и имела огромный успех среди игроков, став бестселлером — по всему миру было продано более 20 млн. экземпляров. Многие профильные издания называли её одной из лучших игр в истории. Согласно продажам, Super Mario World занимает первое место среди всех игр, выпущенных для SNES.",
+        "description": "Después de salvar el Reino Champiñón, los hermanos Mario y Luigi se van de vacaciones a la Tierra de los Dinosaurios. Sin embargo, mientras se relaja en la playa, la Princesa Peach desaparece. Cuando Mario y Luigi se despiertan, van a buscarla y pronto encuentran un huevo gigante en el bosque. Del cascarón nace un dinosaurio llamado Yoshi, quien les dice a los héroes que sus amigos también quedaron atrapados en trampas similares. Pronto, Mario y Luigi se dan cuenta de que todos estos giros y vueltas son obra del villano Bowser y sus sirvientes. Junto con Yoshi, van a salvar a la princesa y a los amigos del dinosaurio.\nSuper Mario World, conocido en Japón como Super Mario World: Super Mario Bros. 4 (japonés: スーパーマリオワールドスーパーマリオブラザーズ4 Su:pa: Mario Wa:rudo: Su:pa Mario Buradza:zu Fo:) es un juego de plataformas lanzado por Nintendo para Super Nintendo Entertainment System. SNES en 1990. El juego fue producido por el estudio Nintendo Entertainment Analysis and Development dirigido por Shigeru Miyamoto y Takashi Tezuka. Super Mario World se incluyó en la línea de lanzamiento de juegos de SNES.\nEn la historia, Mario y Yoshi deberán salvar la Tierra de los Dinosaurios de la tiranía de Bowser, el principal antagonista de la serie. Mario y su hermano Luigi tienen que viajar a través de siete mundos, al final de cada uno de los cuales deben derrotar a un jefe. La jugabilidad de Super Mario World es similar a la de juegos anteriores de la franquicia. Sin embargo, aparecieron nuevos bonos que aumentaron las habilidades del personaje principal, que fueron transferidos a juegos posteriores de la serie. Super Mario World presentó a Yoshi el dinosaurio, el compañero y montura del protagonista en muchos juegos posteriores de Mario.\nEl juego fue recibido calurosamente por la crítica y fue un gran éxito entre los jugadores, convirtiéndose en un éxito de ventas: se vendieron más de 20 millones de copias en todo el mundo. Muchas publicaciones especializadas lo calificaron como uno de los mejores juegos de la historia. Según las ventas, Super Mario World ocupa el primer lugar entre todos los juegos lanzados para SNES.",
         "title_id": null,
         "version": "1.0.1"
     },
@@ -17427,7 +17427,7 @@
             "https://i115.fastpic.org/thumb/2021/1010/66/7e4205c29dae16ddf16bc898336b8b66.jpeg",
             "https://i115.fastpic.org/thumb/2021/0912/78/606f37de134dca3407ea55fbf5539578.jpeg"
         ],
-        "description": "Юкито Кунисаки унаследовал от матери таинственную силу передвигать предметы, не касаясь их, и древнее предание о девушке, живущей в небе. В её поисках он странствует по стране, пока волей судьбы его не заносит в небольшой прибрежный городок.",
+        "description": "Yukito Kunisaki heredó de su madre el misterioso poder de mover objetos sin tocarlos y una antigua leyenda sobre una niña que vive en el cielo. En busca de ella, deambula por el país hasta que el destino lo lleva a un pequeño pueblo costero.",
         "title_id": "0100ADC014DA0000",
         "version": "2.0.1",
         "update_version": 196608,
@@ -19357,7 +19357,7 @@
         "publisher": "GSC Game World",
         "image_format": ".NSZ (comprimido ~34%, tamaño instalado 19.19 GB)",
         "interface_lang": "Ruso, Inglés [RUS / ENG / Multi 12]",
-        "voice_lang": "украинская, Inglés, Francés, Alemán, Italiano, Español, Polaco + mod русской озвучки, port с ПК",
+        "voice_lang": "Ucraniano, Inglés, Francés, Alemán, Italiano, Español, Polaco + mod de voz ruso, puerto desde PC",
         "performance": "Sí (en 18.1.0, Atmosphere 1.7.1)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6592855.jpg",
@@ -21848,7 +21848,7 @@
             "https://i127.fastpic.org/thumb/2026/0301/2b/277912ba8ca9643dc8f1d3983102bd2b.jpeg",
             "https://i127.fastpic.org/thumb/2026/0301/e6/90c6b5294409fa8cac42f4de1c4727e6.jpeg"
         ],
-        "description": "Путешествуйте по заброшенным подземным уровням детского сада Банбана в Garten of Banban 0, 1, 2, 3, 4, 6, 7, 8. Откройте правду, скрытую за красочными комнатами, чтобы найти своего пропавшего ребёнка. Сможете ли вы выжить в этом незнакомом месте?\nС друзьями жить легче:",
+        "description": "Viaja a través de los niveles subterráneos abandonados de Banban Kindergarten en Garten of Banban 0, 1, 2, 3, 4, 6, 7, 8. Descubre la verdad detrás de las coloridas habitaciones para encontrar a tu hijo desaparecido. ¿Podrás sobrevivir en este lugar desconocido?\nLa vida es más fácil con amigos:",
         "title_id": "0100B5B022D02000",
         "version": "1.0.1",
         "update_version": 262144,
@@ -24598,7 +24598,7 @@
         "publisher": "TakoStudio",
         "image_format": "NSP",
         "interface_lang": "Ruso, Inglés [RUS / ENG / Multi 10]",
-        "voice_lang": "выдуманная",
+        "voice_lang": "ficticio",
         "performance": "Sí (en 15.0.1, Atmosphere 1.4.0)",
         "multiplayer": "Hasta 2 jugadores",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6311976.jpg",
@@ -27712,7 +27712,7 @@
             "https://i128.fastpic.org/thumb/2026/0726/cf/29ba5cc0dbb8659cbafa33d05696cfcf.jpeg",
             "https://i128.fastpic.org/thumb/2026/0726/6a/82fe18847e7a088e8c3bb7bf0db8a46a.jpeg"
         ],
-        "description": "Фанатская игра от Винсента Жуйя, изначально разработана на C++ и выпущенная в 2006 году.\nПосле победы Линка над Ганоном никто не знает, какое желание он загадал Трифорсу. Его желание воссоединило Светлый и Тёмный миры, и воскресило потомков семи мудрецов — в Хайруле воцарился мир.\nК сожалению, это же желание также воскресило и Ганона с его приспешниками: он всегда готовился к мести, но ничего не мог сделать без Трифорса.\nОднажды ночью, знакомый голос заговорил с Линком во сне…",
+        "description": "Un juego para fans de Vincent Jouy, desarrollado originalmente en C++ y lanzado en 2006.\nDespués de la victoria de Link sobre Ganon, nadie sabe qué deseo pidió para la Trifuerza. Su deseo reunió los mundos de la Luz y la Oscuridad y resucitó a los descendientes de los siete sabios: la paz reinaba en Hyrule.\nDesafortunadamente, este mismo deseo también resucitó a Ganon y sus secuaces: siempre estaba preparándose para la venganza, pero no podía hacer nada sin la Trifuerza.\nUna noche, una voz familiar le habló a Link mientras dormía...",
         "title_id": null,
         "version": "1.1.3"
     },
@@ -29563,7 +29563,7 @@
             "https://i121.fastpic.org/thumb/2022/1230/04/1ec281fb2bccbbe43dd5cb1e3d79b304.jpeg",
             "https://i121.fastpic.org/thumb/2022/1230/e8/a9c38bcb88791811461ac3f7ee2c19e8.jpeg"
         ],
-        "description": "Первая игра, «Katawa Shoujo» (яп. かたわ少女 Катава Сё:дзё, литературный перевод «Девушки с ограниченными возможностями») — визуальный роман, разработанный студией Four Leaf Studios и выпущенный 4 января 2012 года под свободной лицензией Creative Commons CC-BY-NC-ND.\nСюжет повествует историю юноши и пяти девушек с различными травмами, как физическими, так и психологическими. Игровой интерфейс традиционен для визуальных романов — с текстовым полем и спрайтами персонажей.\nХисао Накай — ученик средней школы и учится в ней последний год. Однажды он находит в шкафчике письмо от неизвестного отправителя и приходит в указанное место встречи. Автором письма оказывается девушка, которая любит его, но при разговоре с ней он теряет сознание. Очнувшись в больнице, он узнает, что причиной его обморока является неожиданно проявившая себя болезнь сердца — аритмия. После долгого лечения в больнице от аритмии, он вынужденно переводится в школу Ямаку, где, несмотря на трудности, обретает друзей и любовь.\nВторая игра, «Katawa Shoujo Prealpha Repair Project» — это отдельная любительская фанатская модификация с несколько изменённым сюжетом, и рекомендуется к прочтению уже после прохождения оригинала.Ещё визуальных новелл на Switch (renpy).",
+        "description": "El primer juego, Katawa Shoujo (かたわ少女 Katawa Shoujo, traducido literalmente como \"Niñas con discapacidades\"), es una novela visual desarrollada por Four Leaf Studios y lanzada el 4 de enero de 2012 bajo una licencia gratuita Creative Commons CC-BY-NC-ND.\nLa trama cuenta la historia de un joven y cinco niñas con diversas lesiones, tanto físicas como psicológicas. La interfaz del juego es tradicional para las novelas visuales: con un campo de texto y sprites de personajes.\nHisao Nakai es un estudiante de secundaria y ha estado estudiando allí durante el último año. Un día encuentra en su taquilla una carta de un remitente desconocido y llega al lugar de encuentro indicado. El autor de la carta resulta ser una chica que lo ama, pero al hablar con ella pierde el conocimiento. Al despertar en el hospital, descubre que la causa de su desmayo es una enfermedad cardíaca que se manifiesta inesperadamente: la arritmia. Tras un largo tratamiento en el hospital por una arritmia, se ve obligado a trasladarse a la escuela Yamaku, donde, a pesar de las dificultades, encuentra amigos y amor.\nEl segundo juego, “Katawa Shoujo Prealpha Repair Project”, es una modificación independiente para aficionados con una trama ligeramente modificada y se recomienda leerlo después de completar el original. Más novelas visuales en Switch (renpy).",
         "title_id": null,
         "version": "1.1t"
     },
@@ -32725,7 +32725,7 @@
             "https://i122.fastpic.org/thumb/2023/1017/8e/9d8298cc1487fc517070ba3422e1ba8e.jpeg",
             "https://i122.fastpic.org/thumb/2023/1017/8b/26f13e2a03413a2f356ea15dacc6548b.jpeg"
         ],
-        "description": "Самые крутые мини-машинки снова с нами! Веселье выходит на новый уровень! Вас ждут свыше 130 машин с обновленной механикой управления, новые типы техники. Еще вы сможете создавать в разных игровых режимах, чтобы развлекаться как по сети, так и в одиночном режиме!\nВас ждут более 130 разнообразных машин, не только Hot Wheels Originals, но еще и Monster Trucks, и машины из мира развлечений. Гоняйте на мотоциклах и квадроциклах со своим стилем управления! Новая система делит технику по категориям, каждую категорию можно улучшать с помощью дерева умений. Сделайте вашу машину неудержимой!",
+        "description": "¡Los minicoches más geniales están de vuelta con nosotros! ¡La diversión lo lleva al siguiente nivel! Más de 130 coches con mecánicas de control actualizadas y nuevos tipos de equipamiento te están esperando. ¡También podrás crear en diferentes modos de juego para divertirte tanto en línea como en el modo para un jugador!\nTe esperan más de 130 coches diferentes, no sólo Hot Wheels Originals, sino también Monster Trucks y coches del mundo del entretenimiento. ¡Corre motocicletas y vehículos todo terreno con tu propio estilo de conducción! El nuevo sistema divide los vehículos en categorías, cada categoría se puede mejorar utilizando un árbol de habilidades. ¡Haz que tu coche sea imparable!",
         "title_id": "010095301AAEE000",
         "version": "1.0.12",
         "update_version": 786432,
@@ -34379,7 +34379,7 @@
             "https://i121.fastpic.org/thumb/2023/0409/ed/92e47963546e94c47b724e5deb2e48ed.jpeg",
             "https://i121.fastpic.org/thumb/2023/0409/79/a64946650996344a801761a45c425f79.jpeg"
         ],
-        "description": "Эта история разворачивается в далёком-далёком снежном городе, где по ночам улицы наполняются.. призраками. Но это не совсем «привидения» – не имея возможности умереть, они стали называть себя «обакэ».\nДевушка Саяко – единственная в городе, кто не принадлежит здешним по-настоящему. Больше всего на свете она жаждет вернуться домой, но отправиться за пределы непостижимо огромной снежной пустыни – туда, куда ещё никто не ступал очень сложно! «Ghostpia» сочетает в себе восхитительный художественный стиль иллюстрированной книги с мультипликационными эффектами присутствия, старого ТВ, аналоговых помех и шума, тёплые и нежные рисунки для создания странной ностальгической атмосферы.\nВспомнить всё то, что она забыла: то, что ей дороже всего. Это — её мечта.\nВ будущем планируется вторая часть игры, Season Two.Ещё визуальных новелл на Switch (renpy).",
+        "description": "Esta historia se desarrolla en una ciudad nevada muy, muy lejana, donde por las noches las calles se llenan de… fantasmas. Pero estos no son exactamente \"fantasmas\": al no poder morir, comenzaron a llamarse \"obake\".\nLa niña Sayako es la única en la ciudad que realmente no pertenece aquí. Lo que más anhela es volver a casa, pero es muy difícil ir más allá del incomprensiblemente vasto desierto nevado, ¡donde nadie ha ido antes! Ghostpia combina el delicioso estilo artístico de un libro ilustrado con dibujos animados inmersivos, televisores antiguos, estática y ruido analógicos y dibujos cálidos y suaves para crear una atmósfera extrañamente nostálgica.\nPara recordar todo lo que olvidó: lo que más ama. Este es su sueño.\nEstá prevista una segunda parte del juego, la segunda temporada, para el futuro. Más novelas visuales en Switch (renpy).",
         "title_id": "010054D01A89E000",
         "version": "1.1.1",
         "update_version": 131072,
@@ -34440,7 +34440,7 @@
             "https://i126.fastpic.org/thumb/2026/0127/10/30e30cf1ec10b1d2f2cb9563b324d710.jpeg",
             "https://i126.fastpic.org/thumb/2026/0127/ec/a520f4484415b0c210819580134a2bec.jpeg"
         ],
-        "description": "Приготовьтесь хорошенько подвигаться с игрой Fitness Boxing 3: Your Personal Trainer, откройте для себя индивидуальный подход к ежедневным тренировкам. Эта — последняя часть серии предлагает персональные тренировки с учетом вашего образа жизни с помощью контроллеров Joy-Con. Благодаря шести виртуальным тренерам и 30 новым инструментальным композициям вы сможете сочетать упражнения по боксу и уклонениям, не выходя из дома.\nВарианты тренировок разработаны с учетом различных потребностей и уровней. Прямо с титульного экрана игрок может запустить быструю тренировку, не проходя через меню. Для большей гибкости игроки могут выбрать интенсивность (низкая, нормальная или высокая), области тела, над которыми нужно работать, а также продолжительность и тип растяжки. Режим Free Training позволяет составить собственную программу, а новый режим Seated Boxing предлагает альтернативный способ тренировки в положении сидя.\nИгроки также смогут попробовать свои силы в режиме Glove Exercise, в котором нужно выполнять комбо, целясь в перчатки тренера. Шесть виртуальных тренеров, включая двух новых, имеют разблокируемые стили и наряды, что придает игре дополнительную мотивацию и индивидуальность. Fitness Boxing 3: Your Personal Trainer стремится адаптироваться к любому образу жизни, делая тренировки доступными и разнообразными.\nДоставайте свои джойконы!Ещё игр Fitness Boxing.",
+        "description": "Prepárate para ponerte en movimiento con Fitness Boxing 3: Tu entrenador personal y descubre un enfoque personalizado para tu rutina diaria de ejercicios. Esta última entrega de la serie ofrece entrenamientos personalizados adaptados a su estilo de vida utilizando controladores Joy-Con. Con seis entrenadores virtuales y 30 nuevas pistas instrumentales, podrás combinar ejercicios de boxeo y esquiva sin salir de casa.\nLas opciones de formación están diseñadas para adaptarse a diferentes necesidades y niveles. Directamente desde la pantalla de título, el jugador puede iniciar un entrenamiento rápido sin tener que pasar por el menú. Para una mayor flexibilidad, los jugadores pueden elegir la intensidad (baja, normal o alta), las zonas del cuerpo a trabajar y la duración y tipo de estiramiento. El modo de entrenamiento gratuito te permite crear tu propio programa, mientras que el nuevo modo de boxeo sentado ofrece una forma alternativa de entrenar en posición sentada.\nLos jugadores también podrán probar suerte en el modo Ejercicio con guantes, que implica realizar combos mientras apunta a los guantes del entrenador. Seis entrenadores virtuales, incluidos dos nuevos, tienen estilos y atuendos desbloqueables, lo que agrega motivación y personalidad adicionales al juego. Fitness Boxing 3: Tu Entrenador Personal se esfuerza por adaptarse a cualquier estilo de vida, haciendo que el entrenamiento sea accesible y variado.\n¡Saca tus joycons! Más juegos de Fitness Boxeo.",
         "title_id": "0100AC101BFA2000",
         "version": "2.0.1",
         "update_version": 655360,
@@ -34473,7 +34473,7 @@
             "https://i128.fastpic.org/thumb/2026/0726/7f/8d9a266d4a28235fbc40b049b8450d7f.jpeg",
             "https://i128.fastpic.org/thumb/2026/0726/88/829168c8bc230ea477238088c36d9588.jpeg"
         ],
-        "description": "Сюжет игры основан на скандинавской мифологии. Главная героиня — валькирия по имени Леннет, которая набирает и тренирует души погибших воинов-эйнхериев перед тем, как отправить их в Вальхаллу, где они ожидают Рагнарёка: последней битвы между Асами и Ванами. Кроме того, Леннет постепенно узнаёт события своей прошлой жизни.\nБольшую часть игры валькирия ищет души погибших воинов и видит последние часы их жизни, тренирует их перед отправкой в Асгард, где они ожидают Рагнарёка — последней битвы между асами и ванами. Последние часы жизни многих воинов описываются как отдельная, зачастую эмоциональная и трагичная история; в Асгарде эйнхерии общаются с богами и выполняют их задания самостоятельно — валькирия может периодически узнавать проверять прогресс их развития, но вернуть отправленного эйнхерия в свой отряд она не может. Каждый воин имеет свою Значимость героя, которая отображает степень их полезности. Леннет должна отправлять эйнхериев только с требуемой Значимостью, которую ей периодически сообщает богиня Фрейя — помощница верховного бога Одина и подруга Леннет.\nОбозреватели встретили Valkyrie Profile хорошо, игра получила 83,39% на GameRankings и 81% на Metacritic. Интернет-портал GameSpot дал игре 7 баллов из 10, назвав её «сложной, амбициозной и великолепной», отметив эстетичность сеттинга, интересную боевую систему, цепляющих персонажей, а также тщательно сбалансированные разветвления сценария, похвалив «фантастическую музыку» и «яркий сюжет». Японский журнал Famitsu присудил Valkyrie Profile 35 баллов из 40, в 2000 году включив её в список 120 величайших игр всех времён для приставки PlayStation. В том же году, в соответствии с голосованием обозревателей журнала, игра была помещена на 30-е место в списке 100 лучших игр консоли. В 2006 году Famitsu опросил читателей с целью выявить лучшую игру из всех когда-либо созданных — сказание о валькирии в итоговом списке закрепилось на 27-й позиции. Интернет-портал IGN в 2006 году назвал Lenneth лучшей ролевой игрой для системы PSP.",
+        "description": "La trama del juego se basa en la mitología escandinava. El personaje principal es una Valquiria llamada Lenneth, que recluta y entrena las almas de los guerreros Einherjar caídos antes de enviarlos al Valhalla, donde esperan el Ragnarok: la batalla final entre los Aesir y los Vanir. Además, Lenneth aprende gradualmente sobre los acontecimientos de su vida pasada.\nDurante la mayor parte del juego, la Valquiria busca las almas de los guerreros caídos y ve las últimas horas de sus vidas, entrenándolas antes de ser enviadas a Asgard, donde esperan el Ragnarok, la última batalla entre los Aesir y los Vanir. Las últimas horas de la vida de muchos guerreros se describen como una historia separada, a menudo emotiva y trágica; En Asgard, los Einherjar se comunican con los dioses y realizan sus tareas de forma independiente: la Valquiria puede comprobar periódicamente el progreso de su desarrollo, pero no puede devolver el Einherjar enviado a su escuadrón. Cada guerrero tiene su propio significado de héroe, que refleja el grado de su utilidad. Lenneth debe enviar einherjars sólo con el Significado requerido, que le comunica periódicamente la diosa Freya, asistente del dios supremo Odín y amiga de Lenneth.\nValkyrie Profile fue bien recibido por los críticos, y el juego recibió un 83,39% en GameRankings y un 81% en Metacritic. GameSpot le dio al juego una puntuación de 7 sobre 10, calificándolo de \"desafiante, ambicioso y brillante\", elogiando la estética del escenario, el interesante sistema de combate, los personajes convincentes y las ramificaciones del guión cuidadosamente equilibradas, elogiando la \"música fantástica\" y la \"historia vívida\". La revista japonesa Famitsu otorgó a Valkyrie Profile una puntuación de 35 sobre 40, incluyéndolo en su lista del año 2000 de los 120 mejores juegos de PlayStation de todos los tiempos. Ese mismo año, los críticos de la revista votaron el juego en el puesto 30 de su lista de los 100 mejores juegos de la consola. En 2006, Famitsu encuestó a los lectores para encontrar el mejor juego jamás creado, y Tale of the Valkyrie quedó en el puesto 27 de la lista final. El portal de Internet IGN nombró en 2006 a Lenneth como el mejor juego de rol para el sistema PSP.",
         "title_id": null,
         "version": "1.0.0"
     },
@@ -35003,7 +35003,7 @@
         "publisher": "EliasOenal",
         "image_format": "NRO",
         "interface_lang": "Inglés [ENG]",
-        "voice_lang": "до 4 игроков",
+        "voice_lang": "hasta 4 jugadores",
         "performance": "Sí (en 12.1.0, Atmosphere 0.19.5)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6026871.jpg",
@@ -35152,7 +35152,7 @@
         "publisher": "Nintendo",
         "image_format": ".NSZ (comprimido ~26%, tamaño instalado 6.53 GB)",
         "interface_lang": "Inglés [ENG]",
-        "voice_lang": "выдуманная",
+        "voice_lang": "ficticio",
         "performance": "Sí (en 19.0.1, Atmosphere 1.9.1)",
         "multiplayer": "Hasta 2 jugadores",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5952045.jpg",
@@ -38062,7 +38062,7 @@
         "publisher": "Kepler Interactive",
         "image_format": ".NSZ (comprimido ~67%, tamaño instalado 6.69 GB)",
         "interface_lang": "Ruso, Inglés [RUS / ENG / Multi 10]",
-        "voice_lang": "деху, Francés",
+        "voice_lang": "dehu, francés",
         "performance": "Sí (en 17.0.1, Atmosphere 1.6.2)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6545394.jpg",
@@ -40837,7 +40837,7 @@
         "publisher": "BANDAI NAMCO Entertainment",
         "image_format": "NSP",
         "interface_lang": "Inglés [ENG] + máquina para v262144",
-        "voice_lang": "вымышленный язык",
+        "voice_lang": "lenguaje ficticio",
         "performance": "Sí (en 19.0.1, Atmosphere 1.9.1)",
         "multiplayer": "Hasta 4 jugadores",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6717324.jpg",
@@ -41516,7 +41516,7 @@
         "publisher": "SOFT SOURCE",
         "image_format": ".NSZ (comprimido ~14%, tamaño instalado 5.71 GB)",
         "interface_lang": "Ruso, Inglés [RUS / ENG / Multi 12]",
-        "voice_lang": "индонезийская, Inglés",
+        "voice_lang": "Indonesio, Inglés",
         "performance": "Sí (en 18.1.0, Atmosphere 1.7.1)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6629610.jpg",
@@ -42475,7 +42475,7 @@
             "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/7f0785fd6e7c68d6d6abf4f4ff0bc5a3cf632ca1c3a95900dff775e3ace2e4dd.jpg&output=jpg",
             "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/2740bc30381cf064ff24e09d7fdf388b12b62574da12c4a5a0cd3ce9b8962d14.jpg&output=jpg"
         ],
-        "description": "Расследуйте свое собственное убийство в HD-версии этой экстравагантной классической игры с множеством загадок!\n\nБУМ! В городе прогремел один выстрел. Но конец одной жизни становится началом новой истории... Сиссел приходит в себя и понимает, что он стал призраком, а вместе с его жизнью пропала и память. «Кто я? Кто меня убил? Зачем?». У него есть всего пара часов до рассвета, чтобы разгадать тайну своего убийства, иначе он пропадет на веки вечные. Первая зацепка — детектив, который мог стать свидетелем... Используйте загробные силы, чтобы вселяться в объекты и контролировать их и даже управлять временем, решайте нетривиальные головоломки и наслаждайтесь необычной историей, полной харизматичных персонажей.\n\nДолгожданная обновленная версия Ghost Trick: Phantom Detective — классической головоломки от Сю Такуми, создателя серии игр Ace Attorney, теперь с улучшенной графикой и новой музыкой. Вас ждет новая музыка от легендарного композитора Great Ace Attorney Ясумасы Китагавы, которые были полностью синхронизированы с оригинальной дорожкой, поэтому у вас будет возможность переключаться между версиями в любое время. Также появится новая коллекция иллюстраций и музыки. Никакого подвоха: это лучшая версия таинственной классической игры-головоломки!",
+        "description": "¡Resuelve tu propio asesinato en la versión HD de este extravagante juego clásico con muchos misterios!\n\n¡AUGE! Se escuchó un disparo en la ciudad. Pero el final de una vida se convierte en el comienzo de una nueva historia... Sissel recupera el sentido y se da cuenta de que se ha convertido en un fantasma y, junto con su vida, su memoria ha desaparecido. \"¿Quién soy yo? ¿Quién me mató? ¿Para qué?\". Sólo tiene un par de horas antes del amanecer para desentrañar el misterio de su asesinato, de lo contrario desaparecerá para siempre. La primera pista es un detective que pudo haber presenciado... Usa poderes del más allá para poseer y controlar objetos e incluso manipular el tiempo, resuelve desafiantes acertijos y disfruta de una historia inusual llena de personajes carismáticos.\n\nLa muy esperada versión remasterizada de Ghost Trick: Phantom Detective, el clásico juego de rompecabezas de Shu Takumi, creador de la serie Ace Attorney, ahora presenta gráficos mejorados y nueva música. Incluye nueva música del legendario compositor de Great Ace Attorney, Yasumasa Kitagawa, que se ha sincronizado completamente con la pista original, para que puedas cambiar entre versiones en cualquier momento. También habrá una nueva colección de ilustraciones y música. No hay trampa: ¡esta es la mejor versión del clásico juego de rompecabezas de misterio!",
         "title_id": "010029B018433000",
         "version": "1.0.0",
         "titles": "010029B018432000:0:"
@@ -43330,7 +43330,7 @@
         "publisher": "Nintendo",
         "image_format": "NSP",
         "interface_lang": "Ruso, Inglés [RUS / ENG / Multi 10]",
-        "voice_lang": "выдуманная",
+        "voice_lang": "ficticio",
         "performance": "Sí (en 20.5.0, Atmosphere 1.9.5)",
         "multiplayer": "Hasta 8 jugadores",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5867126.jpg",
@@ -44233,7 +44233,7 @@
             "https://i116.fastpic.org/thumb/2022/0122/50/3ddba1ad7dd61a522db7882e4861b150.jpeg",
             "https://i116.fastpic.org/thumb/2022/0122/08/fb13798584507dcd15edb9445fdbbe08.jpeg"
         ],
-        "description": "Хотите проехаться по настоящей живописной Японии на роскошном байке, да в компании нескольких милейших 2D-девушек?.. Конечно хотите! Всё это возможно — именно здесь!..\nIV часть старейшей серии интерактивных, живых видеоигр «Фураики» (Ветер и Дождь), отметившей своё 20-летие в 2021 году, она приобрела большую популярность в Стране восходящего солнца как необычная приключенческая FMV, Full Motion Video игра, в которой вы путешествуете на мотоцикле по реально снятым красивейшим пейзажам страны с живыми подсъёмками, наслаждаясь общением и не только с прекрасными нарисованными барышнями..",
+        "description": "¿Quieres recorrer un Japón verdaderamente pintoresco en una bicicleta de lujo y en compañía de varias lindas chicas en 2D?... ¡Por supuesto que sí! Todo esto es posible - ¡aquí mismo!..\nLa cuarta parte de la serie más antigua de videojuegos interactivos en vivo “Furaiki” (Viento y Lluvia), que celebró su 20 aniversario en 2021, ha ganado gran popularidad en el País del Sol Naciente como una aventura inusual FMV, un videojuego Full Motion en el que viajas en una motocicleta a través de los hermosos paisajes del país filmados en vivo, disfrutando de la comunicación y no solo con bellas jóvenes dibujadas.",
         "title_id": "010046601125A000",
         "version": "1.12",
         "update_version": 262144,
@@ -48967,7 +48967,7 @@
             "https://i114.fastpic.org/thumb/2020/1119/f5/61d05aebb220a759b873df980175e8f5.jpeg",
             "https://i114.fastpic.org/thumb/2020/1119/bd/dcdc4b4ed7c7e39b08ac815409ac1dbd.jpeg"
         ],
-        "description": "Постройте карьеру водителя настоящего брутального грузовика! Перевозите разнообразные грузы и заслужите хорошую репутацию у местного населения. Начните с низов, берите заказы, покупайте новые грузовики и запчасти, становитесь уважаемым водителем — и будьте счастливы!\nВы получаете грузовик в наследство от своего отца и решаете попытать счастья в огнях большого города. Здесь вы сможете сделать себе имя и завоевать уважение местных жителей: разъезжайте по дорогам открытого мира, работайте с разными людьми, и достигайте успеха!",
+        "description": "¡Construye una carrera como un camionero realmente brutal! Transporta una variedad de carga y gana una buena reputación entre la población local. Comience desde abajo, tome pedidos, compre camiones nuevos y repuestos, conviértase en un conductor respetado y ¡sea feliz!\nHeredas una camioneta de tu padre y decides probar suerte bajo las luces de la gran ciudad. Aquí puedes hacerte un nombre y ganarte el respeto de los lugareños: conduce por las carreteras del mundo abierto, trabaja con diferentes personas y logra el éxito.",
         "title_id": "0100AAD01E04B000",
         "version": "1.35",
         "update_version": 524288,
@@ -51060,7 +51060,7 @@
             "https://i125.fastpic.org/thumb/2025/0827/8c/b32a09c45ace22054beaf4cadb82078c.jpeg",
             "https://i125.fastpic.org/thumb/2025/0827/12/c2eadf900fc40d7c6c1e6fed2e763c12.jpeg"
         ],
-        "description": "Принесите ветер перемен в город Зефир! Создайте свою ферму в городке Зефир и вдохните новую жизнь в некогда знаменитый базар. Организуйте торговую лавку, чтобы продавать урожай и товары с вашей фермы, знакомьтесь с очаровательными жителями и заводите дружеские или романтические отношения, помогая сплочённому сообществу процветать.",
+        "description": "¡Trae el viento del cambio a la ciudad de Zephyr! Crea tu propia granja en la ciudad de Zephyr y da nueva vida al otrora famoso bazar. Instale un puesto en el mercado para vender las cosechas y productos de su granja, conozca a aldeanos encantadores y desarrolle amistades o romances mientras ayuda a prosperar a su comunidad unida.",
         "title_id": "0100DAE01E4C8000",
         "version": "1.5.0",
         "update_version": 655360,
@@ -51954,7 +51954,7 @@
             "https://i127.fastpic.org/thumb/2026/0319/a2/6c26ad6844904666248bdee9fcb8d3a2.jpeg",
             "https://i127.fastpic.org/thumb/2026/0319/00/b6937f65a8bb08192081558acafac900.jpeg"
         ],
-        "description": "Стремительный, неповторимый и динамичный раннер теперь на Nintendo Switch!\nЕдинственная в своем роде игра, в которую можно играть любым способом, включая мотоцикл Toy-Con! Забудьте об ограничениях скорости и правилах дорожного движения, потому что в этих гонках правила устанавливаете вы!",
+        "description": "¡Un corredor trepidante, único y dinámico ahora está en Nintendo Switch!\nUn juego único que puedes jugar como quieras, ¡incluida la motocicleta Toy-Con! ¡Olvídate de los límites de velocidad y las normas de tráfico, porque en estas carreras las reglas las pones tú!",
         "title_id": "01003F200D0F3000",
         "version": "1.6.0",
         "update_version": 589824,
@@ -53419,7 +53419,7 @@
             "https://i111.fastpic.org/thumb/2020/0423/cb/bbc4f5e126a2c74c26f944481635d7cb.jpeg",
             "https://i111.fastpic.org/thumb/2020/0423/b3/a4f096eeb7d77f4f2b7d6f1cdf9daeb3.jpeg"
         ],
-        "description": "Так начинается история о секретах, женской любви и.. Разработке видеоигр!\nYumeutsutsu Re:Master — история о приключениях в маленькой геймстудии «Эврика-Cофт» в районе Коэндзи, Токио. Героиня игры Аи получает письмо от главы студии и приходит работать к своей сестре Кокоро.",
+        "description": "Así comienza una historia sobre secretos, amor de mujeres y… ¡Desarrollo de videojuegos!\nYumeutsutsu Re:Master es una historia sobre aventuras en un pequeño estudio de juegos \"Eureka-Soft\" en el área de Koenji, Tokio. La heroína del juego, Ai, recibe una carta del director del estudio y viene a trabajar para su hermana Kokoro.",
         "title_id": "010036A011302000",
         "version": "1.0.5",
         "update_version": 327680,
@@ -54376,7 +54376,7 @@
             "https://i115.fastpic.org/thumb/2021/0702/6d/4f798ca5078df8de84a06e38a2f4ba6d.jpeg",
             "https://i115.fastpic.org/thumb/2021/0702/b5/1e0d3069cf81af565ac2687746a5b1b5.jpeg"
         ],
-        "description": "Суперкрутейшая битва начинается! Обычный японский Хииро Рюгасаки спокойно учился себе в академии Тэнсэй, пока однажды в его руки не попал загадочный смартфон. А на нём была установлена популярная карточная игра «Поэзия теней»!\nТеперь впереди вас ждут новые соперники, крупные турниры и крепкая дружба!\nНовое поколение карточных боев: объединитесь с героями аниме и сразитесь в захватывающей карточной битве с потрясающей анимацией призыва и эксклюзивными картами! Подходит для новичков! Изучите правила и термины прямо во время игры, проходя увлекательный ролевой сюжет, написанный мастерами из Kabushiki gaisha Saigēmusu.",
+        "description": "¡Comienza la batalla súper genial! El japonés común y corriente Hiiro Ryugasaki estudió tranquilamente en la Academia Tensei, hasta que un día un misterioso teléfono inteligente cayó en sus manos. ¡Y tenía instalado el popular juego de cartas “Shadow Poetry”!\n¡Ahora te esperan nuevos rivales, grandes torneos y fuertes amistades!\nUna nueva generación de batallas de cartas: ¡únete a héroes del anime y lucha en una emocionante batalla de cartas con impresionantes animaciones de invocación y cartas exclusivas! ¡Adecuado para principiantes! Aprende las reglas y los términos mientras juegas en una apasionante historia de rol escrita por los maestros de Kabushiki gaisha Saigēmusu.",
         "title_id": "01003B90136DB000",
         "version": "1.3.0",
         "titles": "01003B90136DA000:0:"
@@ -54795,7 +54795,7 @@
             "https://i127.fastpic.org/thumb/2026/0709/67/b52bd5778b0d63ec65e28ee88ff97867.jpeg",
             "https://i127.fastpic.org/thumb/2026/0709/f9/751cbc77ed47ed2f759db185f9a646f9.jpeg"
         ],
-        "description": "Ощутите органичное сочетание 2D и 3D в завораживающем сюжетном приключении «Тридцать птиц» с нарисованной вручную графикой, вдохновлённой персидскими миниатюрами: прогуляйтесь по великолепным кварталам Города Фонарей под саундтрек в стиле ска-даб-регги и помогите Зигу собрать тридцать харизматичных и болтливых птиц, чтобы спасти Симург! Но будьте осторожны, на вашем пути возникнут запутанные испытания…\nСыграйте за Зига, молодого детектива, отправленного в шумный город, чтобы выследить учёного. Вместе с Хупом, талантливым удодом-комиком, встретите целую сумасшедшую компанию пернатых друзей и причудливых персонажей, исследуя ослепительный мир от начала до конца. Решайте головоломки, чтобы сорвать планы злодея, стоящего за похищением, и спасти богиню-птицу Симург.",
+        "description": "Experimenta la combinación perfecta de 2D y 3D en Thirty Birds, una fascinante aventura basada en una historia con gráficos dibujados a mano inspirados en miniaturas persas: pasea por los hermosos barrios de Lantern City con una banda sonora de ska-dub-reggae y ayuda a Zig a recolectar treinta pájaros carismáticos y parlanchines para salvar al Simurgh. Pero ten cuidado, habrá desafíos confusos en el camino...\nJuega como Sieg, un joven detective enviado a una bulliciosa ciudad para localizar a un científico. Únete a Hoop, la talentosa abubilla cómica, para conocer a un loco elenco de amigos emplumados y personajes extravagantes mientras exploras un mundo deslumbrante de principio a fin. Resuelve acertijos para frustrar al villano detrás del secuestro y salvar a la diosa pájaro Simurgh.",
         "title_id": "01001400209F0000",
         "version": "25.6.0",
         "update_version": 131072,
@@ -55094,7 +55094,7 @@
             "https://i127.fastpic.org/thumb/2026/0520/b7/1e1d2e4b63b3f2ddfbb460663aa2d7b7.jpeg",
             "https://i127.fastpic.org/thumb/2026/0520/cb/8fc4170e46296a71af253adfbb1b12cb.jpeg"
         ],
-        "description": "Разработка проекта под кодовым названием «Sonic World Adventure» началась в Sonic Team в 2005 году и длилась три года. Специально для данного проекта был создан новый движок Hedgehog Engine. Первоначально Sonic Unleashed планировали сделать продолжением Sonic Adventure 2, но разработчики, переосмыслив некоторые элементы игрового процесса решили создать независимую игру про Соника, оставив первоначальное название исключительно для японского рынка.\nВоздушный флот, управляемый доктором Эггманом, летит над планетой, похожей на Землю. На одном из кораблей находится ёж Соник, пытающийся остановить злодея. Благодаря роботу учёный смог схватить главного героя, но тот с помощью Изумрудов Хаоса перешёл в супер-форму и атаковал злодея. Ёж гонится за Эггманом, но в конечном итоге попадает в камеру-ловушку. С помощью изобретения доктора у главного героя высасывается энергия Изумрудов. Их сила используется для мощной пушки, которая раскалывает планету на семь частей, а из ядра появляется монстр, известный как Тёмный Гайя..\nИгровой процесс разделён на две части: в одной действие происходит в дневное время суток, за обычного Соника, а в другой — ночью, за оборотня. Если геймплей дневных уровней похож на предыдущие игры серии, то ночью ёж не обладает способностью быстро бегать, но становится гораздо сильнее и может растягивать руки на большую длину. Однако цель прохождения одинакова — Сонику нужно дойти до конца локации, собирая по пути кольца и уничтожая врагов. После выхода Sonic Unleashed получил коммерческий успех. Обозреватели хвалили неплохой игровой процесс дневных уровней, отличную музыку и новый графический движок, и к маю 2009 года было продано свыше 2,5 миллионов копий по всему миру.Другие игры про Sonic'а здесь.",
+        "description": "El desarrollo del proyecto, cuyo nombre en código es \"Sonic World Adventure\", comenzó en Sonic Team en 2005 y duró tres años. Se creó un nuevo motor Hedgehog especialmente para este proyecto. Inicialmente, se planeó que Sonic Unleashed fuera una continuación de Sonic Adventure 2, pero los desarrolladores, después de repensar algunos elementos del juego, decidieron crear un juego independiente sobre Sonic, dejando el título original exclusivamente para el mercado japonés.\nUna flota aérea controlada por el Dr. Eggman sobrevuela un planeta similar a la Tierra. En uno de los barcos está Sonic the Hedgehog, intentando detener al villano. Gracias al robot, el científico pudo agarrar al personaje principal, pero él, con la ayuda de las Chaos Emeralds, cambió a su súper forma y atacó al villano. Hedgehog persigue a Eggman pero termina atrapado en una cámara. Con la ayuda del invento del médico, la energía de las esmeraldas es succionada del personaje principal. Su poder se utiliza para impulsar un poderoso cañón que divide el planeta en siete pedazos, y del núcleo emerge un monstruo conocido como Dark Gaia.\nEl juego se divide en dos partes: en una, la acción se desarrolla durante el día, como un Sonic normal, y en la otra, de noche, como un hombre lobo. Si la jugabilidad de los niveles diurnos es similar a la de los juegos anteriores de la serie, entonces por la noche el erizo no tiene la capacidad de correr rápido, pero se vuelve mucho más fuerte y puede estirar los brazos a mayor longitud. Sin embargo, el objetivo del pasaje es el mismo: Sonic necesita llegar al final del lugar, recogiendo anillos en el camino y destruyendo enemigos. Tras su lanzamiento, Sonic Unleashed se convirtió en un éxito comercial. Los críticos elogiaron la buena jugabilidad de los niveles diurnos, la excelente música y el nuevo motor gráfico, y en mayo de 2009 había vendido más de 2,5 millones de copias en todo el mundo. Más juegos de Sonic aquí.",
         "title_id": null,
         "version": "0.0.1"
     },
@@ -55244,7 +55244,7 @@
             "https://i124.fastpic.org/thumb/2024/1115/29/02e4968ba419d6c1cc91aa850ef6c929.jpeg",
             "https://i124.fastpic.org/thumb/2024/1115/a9/9984a6bc0b28df8df2abc0c86bbc4fa9.jpeg"
         ],
-        "description": "Однажды ночью, когда весь город спал, злые духи, известные как «Миазмы», вышли из теней на пустые улицы, принося людям беду.",
+        "description": "Una noche, mientras toda la ciudad dormía, espíritus malignos conocidos como \"Miasma\" emergieron de las sombras a las calles vacías, trayendo desgracias a la gente.",
         "title_id": "010050E026B9E000",
         "version": "1.0.0",
         "titles": "010050E026B9E000:0:"
@@ -58298,7 +58298,7 @@
             "https://i111.fastpic.org/thumb/2020/0930/53/e96dba12eb8eadc2c8d03f67d5d17253.jpeg",
             "https://i111.fastpic.org/thumb/2020/0930/37/e975cbf4ee071e3be663f85365054b37.jpeg"
         ],
-        "description": "Херувим путешествует между мирами и помогает людям обрести немного любви, и на каждом уровне он собирает все нужные для этой цели предметы, применяя затем их на персонажах.\nДля примера, уровень «Школа Магии»: балбесы-студенты, пикантные студентки, горячие учительницы, хитрые эльфы и прочие фантастические существа — скучать в этом учебном заведении не приходится.. Расслабьтесь и отдохните, получая хорошее настроение — а также весёлые уровни, стёб и пасхалки.От русских разработчиков, создателей «Jerry Wanker and the Quest to get Laid (Jerry Anker and the Quest to get Love)» и «Metropolis Lux Obscura».",
+        "description": "Querubín viaja entre mundos y ayuda a las personas a encontrar un poco de amor, y en cada nivel recolecta todos los elementos necesarios para este propósito y luego los usa en los personajes.\nPor ejemplo, el nivel \"Escuela de Magia\": estudiantes tontos, estudiantes picantes, profesores atractivos, elfos astutos y otras criaturas fantásticas: no te aburrirás en esta institución educativa. para conseguir Amor)\" y \"Metropolis Lux Obscura\".",
         "title_id": "0100386014952000",
         "version": "1.0.0",
         "titles": "0100386014952000:0:"
@@ -58569,7 +58569,7 @@
             "https://i114.fastpic.org/thumb/2020/1029/47/9181164520da4181f373613e3d1b8e47.jpeg",
             "https://i114.fastpic.org/thumb/2020/1029/04/95816a888d39c1675a46bd33f1162504.jpeg"
         ],
-        "description": "Приключенческая игра, где вы играете за четырёх героев — Zero-One, OOO, Double и Joker в открытом мире. Вы можете свободно переключаться между ними в любое время! В игре используется боевая система, похожая на серию Battride War — цепные атаки создают силу, которая используется для выполнения более мощных комбо — и позволяет лучше уклоняться!\nСюжет разворачивается в Сектор-Сити, острове, наполненном неизвестной энергией. Когда-то это был известный туристический район, куда ежегодно приезжало много посетителей.. пока не случилось нечто!",
+        "description": "Un juego de aventuras en el que juegas como cuatro héroes: Zero-One, OOO, Double y Joker en un mundo abierto. ¡Puedes cambiar libremente entre ellos en cualquier momento! El juego utiliza un sistema de combate similar a la serie Battride War: los ataques en cadena crean fuerza que se utiliza para realizar combos más poderosos y permite esquivar mejor.\nLa historia tiene lugar en Sector City, una isla llena de energía desconocida. Alguna vez fue una famosa zona turística a la que acudían muchos visitantes cada año... ¡hasta que algo sucedió!",
         "title_id": "0100A9801180E000",
         "version": "1.0.2",
         "update_version": 196608,
@@ -59420,7 +59420,7 @@
         "titles": "0100F15020292000:0:"
     },
     {
-        "title": "Сборник 5-ти портов новелл Cherry Kiss (RenPy 18+) [NSP][ENG]",
+        "title": "Colección de 5 ports de novelas de Cherry Kiss (RenPy 18+) [NSP][ENG]",
         "size": "3.82 GB",
         "magnet": "magnet:?xt=urn:btih:34201771B419BFDE375A2834CC81B645D690D53D&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6516064",
@@ -60674,7 +60674,7 @@
             "https://i127.fastpic.org/thumb/2026/0711/c7/e541353307329846dbb66c99d47a44c7.jpeg",
             "https://i127.fastpic.org/thumb/2026/0711/29/8223540b92825f3c7e852cc26937c229.jpeg"
         ],
-        "description": "Эротический карточный рогалик-декбилдер — именно то, что вам нужно!.. Создайте колоду, которая спасет весь Токио: разрабатывайте стратегию, чтобы победить врагов, стоящих на вашем пути, и продвигайтесь по масштабной карте мира. Соберите свою колоду и используйте её, чтобы защитить город от вторжения Подземного мира!\nТолько избранные девушки могут противостоять разразившейся Аномалии. Днём они ведут обычную жизнь старшеклассниц; а ночью они отправляются в Подземный мир как воительницы, сражаясь с монстрами.\nЧтобы запечатать Подземный мир, необходимо вытащить Проклятый Меч, источник его силы, чтобы очистить скверну. Следуйте инструкциям Артезии, чтобы остановить вторжение сил зла.",
+        "description": "¡Un creador de mazos roguelike de cartas eróticas es justo lo que necesitas! Crea un mazo que salvará a todo Tokio: elabora estrategias para derrotar a los enemigos que se interponen en tu camino y avanza a través de un mapa mundial a gran escala. ¡Construye tu mazo y úsalo para defender la ciudad de la invasión del Inframundo!\nSólo las chicas seleccionadas pueden resistir el estallido de la Anomalía. Durante el día, llevan la vida normal de las chicas de secundaria; y por la noche van al Inframundo como guerreros, luchando contra monstruos.\nPara sellar el Inframundo, se debe sacar la Espada Maldita, la fuente de su poder, para limpiar la corrupción. Sigue las instrucciones de Artesia para detener la invasión de las fuerzas del mal.",
         "title_id": "01002D6020242000",
         "version": "1.0.2",
         "update_version": 131072,
@@ -62662,7 +62662,7 @@
             "https://i123.fastpic.org/thumb/2024/0601/6c/a0e390cc7c208f6c440d76f6063b966c.jpeg",
             "https://i123.fastpic.org/thumb/2024/0601/79/f5b96bba4b383ee5f0b0b9e1d0ea0f79.jpeg"
         ],
-        "description": "Откройте глаза. Прекрасное небо, верно? Коротая свои монотонные дни, вы неосознанно теряетесь в ядовитом цветнике. Давайте же попросим все красочные грандифлоры цвести здесь и сейчас!\nЭто визуальная новелла, в которой вы выбираете один из пяти видов цветков, чтобы завоевать любовь одной из 5 героинь с пышным букетом проблем психического здоровья разной степени тяжести.\nРоли озвучивают:",
+        "description": "Abre los ojos. Hermoso cielo, ¿verdad? Mientras pasas tus monótonos días, sin saberlo, te pierdes en un jardín de flores venenosas. ¡Pidamos a todas las coloridas grandifloras que florezcan aquí y ahora!\nEsta es una novela visual en la que eliges uno de los cinco tipos de flores para ganarte el amor de una de las cinco heroínas con un exuberante ramo de problemas de salud mental de diversa gravedad.\nLos roles son expresados ​​por:",
         "title_id": "01004B30171B8000",
         "version": "1.0.0",
         "titles": "01004B30171B8000:0:"
@@ -63054,7 +63054,7 @@
             "https://i123.fastpic.org/thumb/2024/0529/01/00cef1029a12a17caa753a48639b3501.jpeg",
             "https://i123.fastpic.org/thumb/2024/0529/a7/6086b98eecdad0ca3b1c0e69bcf258a7.jpeg"
         ],
-        "description": "Эта будоражащая история рассказывает о второкурснике старшей школы, Метару, находящемся в тюремной камере, где его сокамерник, неизвестный мужчина, просит заключить пари на игральных костях. Тот, у кого выпадет большее число, сбежит из клетки, а проигравший станет приманкой, которая поможет победителю смертельного пари сбежать. Сокамерник выбрасывает 6. Не имея другого выхода, кроме как тоже выбросить шесть и получить второй шанс на реванш, Метару метает свои кости...\nВыпавшее число кроме всего прочего определит, какая из 6 историй разных девушек будет разыграна. Каждую зовут «Сайко» (но на письме пишется по-разному, разными кандзи), что по-японски произносится так же и как «психо», и как «кости», сайкоро. Как и ожидалось, каждая Сайко — психопатка, но на каждом повороте рутов их безумие проявляется по-разному.\nКаждая барышня также ассоциируется со своим цветком, однако, именно игральные кости (а не как в MenheRafflesia, цветы) будут являться основным мотивом дерзкого побега..\nРоли озвучивают:",
+        "description": "Esta inquietante historia sigue a Metaru, estudiante de segundo año de secundaria, en una celda de prisión donde su compañero de celda, un hombre desconocido, le pide que haga una apuesta a los dados. Quien obtenga el número más alto escapará de la jaula, y el perdedor se convertirá en cebo para ayudar a escapar al ganador de la apuesta mortal. El compañero de celda saca un 6. Al no tener más remedio que sacar también un seis y tener una segunda oportunidad de venganza, Metaru lanza sus dados...\nEl número sorteado determinará, entre otras cosas, cuál de las 6 historias de chicas diferentes se reproducirá. Cada uno se llama \"Saiko\" (pero se escribe de manera diferente en diferentes kanji), que en japonés se pronuncia tanto \"psycho\" como \"bones\", saikoro. Como era de esperarse, cada Saiko es una psicópata, pero en cada curva del recorrido su locura se manifiesta de diferentes maneras.\nCada joven también está asociada con su propia flor, sin embargo, son los dados (y no, como en MenheRafflesia, las flores) los que serán el motivo principal de la atrevida fuga.\nLos roles son expresados por:",
         "title_id": "0100AEF01A264000",
         "version": "1.0.0",
         "titles": "0100AEF01A264000:0:"
@@ -63806,7 +63806,7 @@
             "https://i127.fastpic.org/thumb/2026/0617/32/3fdd8d26a8ccb409fef732c411fe6032.jpeg",
             "https://i127.fastpic.org/thumb/2026/0617/b7/bc5f8e2be543bb5355e9475c5aa2f7b7.jpeg"
         ],
-        "description": "Увлекательный финский приключенческий экшн-платформер: игра очень похожа одновременно на Zelda II: The Adventure of Link, Metroid и Castlevania: Symphony of the Night.\nМолодой человек, имя которого неизвестно просыпается ото сна про смерть своего учителя. Он покидает родной дом и отправляется в лес на поиски, где с ужасом обнаруживает того мертвым и читает записку на теле, в которой говорится о тёмных злых монстрах, известных как Развратители..\nSwordigo получила положительные отзывы и рейтинг на Metacritic 86/100. AppSpy оценил её на 5/5, высоко оценив невероятно захватывающий геймплей, а также великолепную графику и замечательный саундтрек. TouchArcade заключил, что Touch Foo делает всё с большим мастерством. Pocket Gamer оценил игру на 8/10, написав: «если вы поклонник Zelda от Nintendo, в частности, сайд-скроллинговой игры Adventure of Link для NES, то Swordigo «наверняка найдет место в вашем сердце». Gamezebo похвалили игру в целом, написав, что любой, кому нравится стиль Зельд здесь почувствуют себя как дома, если вы любите платформенные игры.",
+        "description": "Un emocionante juego de plataformas finlandés de acción y aventuras: el juego es muy similar a Zelda II: The Adventure of Link, Metroid y Castlevania: Symphony of the Night.\nUn joven, cuyo nombre se desconoce, se despierta de un sueño sobre la muerte de su maestro. Deja su casa y se adentra en el bosque en su búsqueda, donde se horroriza al encontrarlo muerto y lee una nota en el cuerpo, que habla de monstruos oscuros y malvados conocidos como Corruptores.\nSwordigo recibió críticas positivas y una calificación Metacritic de 86/100. AppSpy lo calificó con 5/5, elogiando la jugabilidad increíblemente adictiva, los impresionantes gráficos y la increíble banda sonora del juego. TouchArcade concluyó que Touch Foo hace todo con gran habilidad. Pocket Gamer calificó el juego con un 8/10 y escribió: \"Si eres fanático de Zelda de Nintendo, particularmente de Adventure of Link de desplazamiento lateral de NES, entonces Swordigo\" seguramente tendrá un lugar en tu corazón\". Gamezebo elogió el juego en general y escribió que cualquiera a quien le guste el estilo Zelda se sentirá como en casa aquí si le gustan los juegos de plataformas.",
         "title_id": null,
         "version": "1.0.1"
     },
@@ -65063,7 +65063,7 @@
             "https://i123.fastpic.org/thumb/2024/0405/7f/78763241968147ce84bb2f02932bd27f.jpeg",
             "https://i123.fastpic.org/thumb/2024/0405/40/68f7b69d8ce639879504899892ee8840.jpeg"
         ],
-        "description": "Хардкорная ритмическая roguelike игра, удостоенная множества наград! Перемещайтесь в такт музыке, чтобы продвигаться по постоянно меняющемуся подземелью, сражаясь с танцующими скелетами, зомби, драконами и другими монстрами. Рубитесь под эпичный саундтрек Дэнни Барановски или песни из собственной коллекции MP3!",
+        "description": "¡Un juego roguelike de ritmo intenso y galardonado! Muévete al ritmo de la música para avanzar a través de una mazmorra en constante cambio, luchando contra esqueletos danzantes, zombis, dragones y otros monstruos. ¡Salta a la épica banda sonora de Danny Baranowski o a canciones de tu propia colección MP3!",
         "title_id": "0100CEA007D09000",
         "version": "4.2.1",
         "update_version": 655360,
@@ -66375,7 +66375,7 @@
             "https://i121.fastpic.org/thumb/2023/0306/38/7c033e39ef4a2ccd00e1b3311a144b38.jpeg",
             "https://i121.fastpic.org/thumb/2023/0306/03/e6acfea7a7e9711b0370a2c3ca776d03.jpeg"
         ],
-        "description": "Переиздание шедевра серии с улучшенной графикой!\nВо время праздника на острове Рогецу таинственным образом исчезли несколько детей. Позже пропавших нашли, но те ничего не помнили. И вот уже подростками они возвращаются на остров. Исследуя разные места и защищаясь от призраков, они пытаются разобраться с тайнами прошлого. Но рассчитывать девочкам приходится только на камеру-обскура — фотоаппарат, способный обнаруживать и отгонять немыслимые ужасы, — и фонарик.",
+        "description": "¡Relanzamiento de la obra maestra de la serie con gráficos mejorados!\nDurante unas vacaciones en la isla Rogetsu, varios niños desaparecieron misteriosamente. Posteriormente fueron encontrados los desaparecidos, pero no recordaban nada. Y ahora, ya adolescentes, regresan a la isla. Explorando diferentes lugares y defendiéndose de los fantasmas, intentan comprender los secretos del pasado. Pero las chicas sólo tienen que contar con una cámara oscura -una cámara capaz de detectar y ahuyentar horrores inimaginables- y una linterna.",
         "title_id": "010091B01A438000",
         "version": "1.0.3",
         "update_version": 196608,
@@ -67655,7 +67655,7 @@
             "https://i125.fastpic.org/thumb/2025/0629/39/191ed1d28e83f45d869c4ddb00414339.jpeg",
             "https://i125.fastpic.org/thumb/2025/0629/49/06bda7c066eec47251cffa6e6c1f6249.jpeg"
         ],
-        "description": "Первый полноценный файтинг в серии известной манги HUNTER x HUNTER!\nКомандный бой 3 на 3 с применением телекинеза! Это игра в формате 3 на 3, в ней важны взаимодействие между персонажами и содержание командного состава! Стремитесь к победе со своей самой сильной командой!\nВы можете наслаждаться дайджестами известных сцен из Hunter x Hunter и матчами против ИИ в зависимости от ситуации! Некоторые этапы также служат в качестве обучающих, поэтому используйте этот режим, чтобы получить базовое представление о том, как играть!\nRush Combo — просто удерживайте кнопку и нажимайте кнопки в быстрой последовательности, чтобы выполнять мощные комбо! Наслаждайтесь захватывающими комбо с легкостью!\nПредставленные бойцы — 20 персонажей:",
+        "description": "¡El primer juego de lucha completo de la serie del famoso manga HUNTER x HUNTER!\n¡Batalla en equipo 3 contra 3 usando telequinesis! ¡Este es un juego de 3 contra 3 donde la interacción de los personajes y el contenido del equipo son importantes! ¡Lucha por la victoria con tu equipo más fuerte!\n¡Puedes disfrutar de resúmenes de escenas famosas de Hunter x Hunter y partidos contra la IA según la situación! Algunas etapas también sirven como tutoriales, ¡así que usa este modo para obtener una comprensión básica de cómo jugar!\nRush Combo: ¡simplemente mantén presionado el botón y presiona los botones en rápida sucesión para realizar poderosos combos! ¡Disfruta de combos emocionantes con facilidad!\nLuchadores destacados - 20 personajes:",
         "title_id": "010035E01A402000",
         "version": "1.4.1",
         "update_version": 1048576,
@@ -68137,7 +68137,7 @@
             "https://i127.fastpic.org/thumb/2026/0701/15/666fcf5d588eefc9420c0ce6ea453415.jpeg",
             "https://i127.fastpic.org/thumb/2026/0701/86/21582068a5fc60976dbea96adea16586.jpeg"
         ],
-        "description": "Эпоха Тайсё (1912-1926 гг). История одной гимназии для юных леди, которая притаилась на окраине городка. Ученицы данного заведения — «птицы в клетках», которым запрещено покидать территорию школы даже в выходные дни.\nГероини разделяют между собой всё: от одиночества и радости до подростковой меланхолии. В конце концов они создали систему «Псевдосестёр». Это особые отношения, в которых две девочки обменивались наиболее ценными вещами и заключали контракт с сёстрами до конца учёбы.\nНо однажды две девушки, которые заключили такой контракт, совершили двойное самоубийство. Эта парочка умерла с тем самым «ценным имуществом», которое служило символом договора «Псевдосестёр». Однако, учителя взяли эти вещи и вернули их изначальным владельцам. После этого несчастные преподаватели погибли при трагических обстоятельствах.\nЕсли мы умрём вместе — то сможем и остаться вместе, навсегда..\nРоли озвучивают:",
+        "description": "Era Taisho (1912-1926). La historia de un gimnasio para señoritas, que se encontraba escondido en las afueras del pueblo. Los estudiantes de esta institución son “pájaros enjaulados” a quienes se les prohíbe salir del recinto escolar incluso los fines de semana.\nLas heroínas comparten todo entre sí: desde la soledad y la alegría hasta la melancolía adolescente. Finalmente crearon el sistema Pseudo-Sisters. Se trata de una relación especial en la que dos niñas intercambiaron las cosas más valiosas y firmaron un contrato con sus hermanas hasta el final de sus estudios.\nPero un día, dos chicas que firmaron tal contrato se suicidaron dos veces. Esta pareja murió con la muy “valiosa propiedad” que sirvió como símbolo del acuerdo de las “Pseudo-hermanas”. Sin embargo, los profesores tomaron estos artículos y los devolvieron a sus dueños originales. Después de esto, los desafortunados maestros murieron en circunstancias trágicas.\nSi morimos juntos, entonces podremos permanecer juntos para siempre...\nLos roles son expresados por:",
         "title_id": "0100C2901153C000",
         "version": "1.0.0",
         "titles": "0100C2901153C000:0:"
@@ -71457,7 +71457,7 @@
             "https://i121.fastpic.org/thumb/2023/0129/01/a358ff706a9e83c9d9aecbb4fb09b101.jpeg",
             "https://i121.fastpic.org/thumb/2023/0129/e4/efb61d1f01b71e09b27bfdf085cc1be4.jpeg"
         ],
-        "description": "Получайте удовольствие от тренировки своих навыков мышления с Дораэмоном!",
+        "description": "¡Diviértete entrenando tus habilidades de pensamiento con Doraemon!",
         "title_id": "0100E6F018D10000",
         "version": "1.01",
         "update_version": 65536,
@@ -71520,7 +71520,7 @@
             "https://i123.fastpic.org/thumb/2024/0615/e9/3b18b3449d9e27c6cf32d0a54376e3e9.jpeg",
             "https://i123.fastpic.org/thumb/2024/0615/ed/0e4dc911729059df7cbf9a565f414aed.jpeg"
         ],
-        "description": "Приготовьтесь к д-д-д-дуэли! Это — пошаговая карточная игра в мире аниме Yu-Gi-Oh! SEVENS, которая следует правилу «Rush Duel», придуманному Югой Одо. Наслаждайтесь оригинальной историей игры, в которой участвуют все любимые персонажи из аниме. Приготовьтесь встретить знакомых лиц, таких как Люк, исследуйте мир Yu-Gi-Oh! SEVENS и вступайте в битвы с врагами, используя 350 карт, доступными в игре.\nДоступен и обучающий режим, в котором вы сможете узнать больше о том, как играть в игру, её правилах. Идеально подходит для новичков! Или переходите в локальную игру и сражайтесь с друзьями, если вы достаточно уверены, чтобы превзойти своих противников!\nВыходите на поле битвы, вытягивайте самые сильные карты, собирайте их все и побеждайте в увлекательных карточных сражениях!..Ещё карточные игры в серии Yu-Gi-Oh! см. здесь.",
+        "description": "¡Prepárate para un d-d-d-duelo! ¡Este es un juego de cartas por turnos ambientado en el mundo del anime Yu-Gi-Oh! SEVENS, que sigue la regla \"Rush Duel\" creada por Yuga Odo. Disfruta de la historia original del juego con todos tus personajes de anime favoritos. ¡Prepárate para conocer caras conocidas como Luke mientras exploras el mundo de Yu-Gi-Oh! SEVENS y participa en batallas con enemigos usando las 350 cartas disponibles en el juego.\nTambién está disponible un modo de entrenamiento en el que puedes aprender más sobre cómo jugar y sus reglas. ¡Ideal para principiantes! ¡O salta al juego local y lucha contra tus amigos si tienes la confianza suficiente para vencer a tus oponentes!\n¡Entra al campo de batalla, roba las cartas más fuertes, recógelas todas y gana emocionantes batallas de cartas!... ¡Más juegos de cartas en la serie Yu-Gi-Oh! ver aquí.",
         "title_id": "01002D60188DE000",
         "version": "1.1.3",
         "update_version": 327680,
@@ -72126,7 +72126,7 @@
             "https://i111.fastpic.org/thumb/2020/0127/bf/d12887099b3e5dd0d570baf62a1e88bf.jpeg",
             "https://i111.fastpic.org/thumb/2020/0127/d0/e3540e1d21690bb69db358463d778dd0.jpeg"
         ],
-        "description": "Полный клон Super Mario Bros. (яп. スーパーマリオブラザーズ су:па: марио бурадза:дзу, рус. Супербратья Марио) — видеоигры в жанре платформера, разработанной и выпущенной в 1985 году японской компанией Nintendo для платформы Famicom.",
+        "description": "Un clon completo de Super Mario Bros. (japonés: スーパーマリオブラザーズ su:pa: mario buradza:zu, ruso: Super Mario Brothers) es un videojuego de plataformas desarrollado y lanzado en 1985 por la empresa japonesa Nintendo para la plataforma Famicom.",
         "title_id": null,
         "version": "1.3.2"
     },
@@ -74425,7 +74425,7 @@
             "https://i116.fastpic.org/thumb/2021/1205/ad/bf19cd8420d127568b901f4e9905dbad.jpeg",
             "https://i116.fastpic.org/thumb/2021/1205/12/1273c5e713214cf5b1623f4cf3113612.jpeg"
         ],
-        "description": "Уклоняйся от врагов, захватывая как можно больше игрового поля, чтобы победить! Знакомые правила «захвата территории», популярные в японских аркадах, столь же просты, сколь и поощрительны, а благодаря изобилию красивых персонажей, ожидающих своего раскрытия, экшен-головоломки редко бывают столь захватывающими!\nПознакомьтесь с более чем 80 симпатичными девушками на 40 этапах! Выберите себе в спутницы Ю или Асахи, и прохождение этапов вместе с ними откроет для них новые наряды. После каждого пройденного испытания памятные фотографии спасенных девушек также будут добавляться в галерею. Сможете ли вы собрать все пикантные фотографии?..\nРаскройте девушек, спрятанных за ширмами, охраняемыми врагами, просматривайте разблокированные изображения в галерее, захватывайте зоны побольше, чтобы набирать больше очков! Познакомьтесь с девушками, мило щебечущими на японском языке, и наслаждайтесь неограниченной возможностью повторного прохождения!..Список включённых игр серии Pretty Girls:",
+        "description": "¡Esquiva a los enemigos mientras capturas la mayor parte posible del campo de juego para ganar! Las conocidas reglas de \"captura de territorio\" populares en las salas de juegos japonesas son tan simples como gratificantes, y con una gran cantidad de hermosos personajes esperando ser descubiertos, ¡los rompecabezas de acción rara vez han sido más emocionantes!\n¡Conoce a más de 80 chicas lindas en 40 etapas! Elige a Yu o Asahi como compañero y al completar etapas con ellos se desbloquearán nuevos atuendos. Después de cada prueba superada, también se agregarán a la galería fotografías memorables de las niñas rescatadas. ¿Puedes recopilar todas las fotos sexys?\n¡Descubre chicas escondidas detrás de pantallas custodiadas por enemigos, mira imágenes desbloqueadas en la galería, captura áreas más grandes para ganar más puntos! ¡Conoce chicas que cantan dulcemente en japonés y disfrutan de una rejugabilidad ilimitada! Lista de juegos de Pretty Girls incluidos:",
         "title_id": "01005FF017AB2000",
         "update_version": 65536,
         "titles": "01005FF017AB2000:0:;0100095018354000:0:;0100E8C017AB4000:0:;010011E017AB0000:0:;0100F50018350000:0:;0100AEF018352000:0:;010041A017AAE000:0:;010060801834E000:0:;0100498013F7E000:65536:;01005DD0149D0000:65536:;01003B9014D3E000:65536:;0100F7601AD58000:0:;0100DD2017994000:0:;0100B1901A44A000:0:;0100F5B019876000:0:;01006CD018D32000:0:;01004F90149D2000:65536:;0100EBF014D42000:0:;0100B55014D44000:0:;01008B7013F7C000:65536:;0100653013F7A000:65536:;01001E3014D46000:0:;01006C40179FC000:0:;01009E001803C000:0:;01004A401A44C000:0:"
@@ -76560,7 +76560,7 @@
         "publisher": "Gixer Entertainment",
         "image_format": "NSP",
         "interface_lang": "Inglés [ENG]",
-        "voice_lang": "бразильская Portugués, Inglés",
+        "voice_lang": "Portugués brasileño, inglés",
         "performance": "Sí (en 20.5.0, Atmosphere 1.9.5)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6770820.jpg",
@@ -79753,7 +79753,7 @@
             "https://i122.fastpic.org/thumb/2023/0726/2b/e21cbe386fcf40beece70d2079d9612b.jpeg",
             "https://i122.fastpic.org/thumb/2023/0726/3f/aafe3d1f9163f09738d3e24e7cb7623f.jpeg"
         ],
-        "description": "Ранее исключительно сетевая RPG «Dragon Quest X» была переработана с новой графикой и игровым балансом, чтобы вы смогли играть в неё самостоятельно и без подключения к онлайн интернет-серверам, плюс наслаждаясь голосами персонажей!..\nДобро пожаловать в Асторию, мир пяти континентов Dragon Quest X! Исследуя его, встречайте живущие там расы, и вместе со своими союзниками переживайте десятки замечательных приключений: путешествуйте по роскошным кораблям и легендарным летающим драконам, где ваше новое приключение вот-вот начнётся...\nЭто «Deluxe Edition» включает в себя:",
+        "description": "El RPG anteriormente exclusivamente en línea \"Dragon Quest X\" ha sido rediseñado con nuevos gráficos y equilibrio de juego para que puedas jugarlo de forma independiente y sin conectarte a servidores de Internet en línea, ¡además de disfrutar de las voces de los personajes!\n¡Bienvenido a Astoria, el mundo de los cinco continentes de Dragon Quest X! Mientras lo exploras, conoce a las razas que allí viven, y junto a tus aliados, vive decenas de maravillosas aventuras: viaja a través de lujosos barcos y legendarios dragones voladores, donde tu nueva aventura está a punto de comenzar...\nEsta \"Edición Deluxe\" incluye:",
         "title_id": "0100E2E0152E4000",
         "version": "2.0.1",
         "update_version": 262144,
@@ -83824,7 +83824,7 @@
             "https://i125.fastpic.org/thumb/2025/0914/d1/3e68c938065dc3aa3415d74af19e7bd1.jpeg",
             "https://i125.fastpic.org/thumb/2025/0914/f5/98fafc809a1b15da417a280bcb307df5.jpeg"
         ],
-        "description": "Очередной клон Vampire Survivors?\nВновь наступает зомби-кризис, охватывающий весь мир. Ямато, девушка, потерявшая своих родных, а также Роша, главный официант SPORT BOY приобрели подержанный военный автомобиль у военной оружейной компании и отправились в путь, чтобы зачистить всех зомби, потому что только так вы сможете защитить все, что у вас есть!",
+        "description": "¿Otro clon de Vampire Survivors?\nLa crisis zombie vuelve a arrasar el mundo. Yamato, una chica que perdió a su familia, y Rosha, el jefe de camareros de SPORT BOY, compraron un vehículo militar usado de una compañía de armas militares y emprendieron un viaje para eliminar a todos los zombies, ¡porque esta es la única manera de proteger todo lo que tienes!",
         "title_id": "01004D9023A42000",
         "version": "1.0.3",
         "titles": "01004D9023A42000:0:"
@@ -83853,7 +83853,7 @@
             "https://i110.fastpic.org/thumb/2019/0510/ee/5ddca7030a8a3a0780306a6555bf44ee.jpeg",
             "https://i110.fastpic.org/thumb/2019/0510/09/77abddf19b93b1107f1217b740878009.jpeg"
         ],
-        "description": "Оригинальный Doom был жестоким даже по меркам эпохи Жана-Клода Ван Дамма и Дольфа Лундгрена, в которую он появился на свет. Выстрел из ракетницы превращал врагов в кучи обугленной плоти, дробовик оставлял на полу залитые кровью трупы, а при низком уровне здоровья лицо главного героя напоминало изрядно помятый томат. id Software хотели пойти еще дальше, и позволить игроку отстреливать монстрам головы и конечности — но в 1993 году это было невозможно из-за общего уровня технологий. Brutal Doom приближает шутер к изначальному замыслу — первое, за что цепляется глаз при взгляде на мод, это резко выросшее количество крови-кишок-фарша.\nВ Brutal Doom можно пинать части тел поверженных врагов, пачкать стены и полы кровью, отстреливать зомби-солдатам головы, отрывать демонам лапы и много чего еще. Все это — чисто визуальные изменения, однако они сильно влияют на восприятие игры. Все эти литры бутафорской крови и красочная «чернуха» пришлись Doom очень к лицу. В конце концов, это игра, где супер-морпех единолично останавливает нашествие демонов на Марсе!\nВ раздаче находятся известный мод Brutal Doom (рецензия) на порте движка GZDoom на Nintendo Switch.",
+        "description": "El Doom original fue brutal incluso para los estándares de la era de Jean-Claude Van Damme y Dolph Lundgren en la que nació. Un disparo de lanzacohetes convertía a los enemigos en montones de carne carbonizada, una escopeta dejaba cadáveres cubiertos de sangre en el suelo y, con poca salud, el rostro del protagonista parecía un tomate muy magullado. id Software quería ir aún más lejos y permitir al jugador disparar a las cabezas y extremidades de los monstruos, pero en 1993 esto no era posible debido al estado general de la tecnología. Brutal Doom acerca el shooter a su concepto original: lo primero que llama la atención al mirar el mod es el gran aumento en la cantidad de sangre, tripas y carne picada.\nEn Brutal Doom, puedes patear partes del cuerpo de enemigos derrotados, manchar paredes y pisos con sangre, dispararles a las cabezas de soldados zombies, arrancarles las garras a los demonios y mucho más. Todos estos son cambios puramente visuales, pero afectan en gran medida la experiencia del juego. Todos estos litros de sangre falsa y \"chernukha\" colorida le sentaban muy bien a Doom. Después de todo, ¡este es un juego en el que un súper marino detiene por sí solo una invasión demoníaca en Marte!\nEn la distribución se encuentra el famoso mod Brutal Doom (revisión) en el puerto del motor GZDoom en Nintendo Switch.",
         "title_id": null
     },
     {
@@ -88914,7 +88914,7 @@
             "https://i125.fastpic.org/thumb/2025/0601/35/4f297191669e2ff0fcc47db586633935.jpeg",
             "https://i125.fastpic.org/thumb/2025/0601/a4/597615fabe2cf48ad000998e85fa79a4.jpeg"
         ],
-        "description": "Эпическая история о чудесах, приключениях и... рыбалке? Зло угрожает захватить Азерим, а все герои куда-то исчезли! Простой рыбак Бэйлин вынужден защищать Ханивуд по-своему! Но что-то изменилось... Бэйлин больше не NPC, а... герой! Справится ли он с такой ответственностью?! Сражайтесь с рыбами, используя точный расчет и магию, прокачивайте способности, победите зло и восстановите Ханивуд.\nУтречка! Отличный денёк для рыбалки!",
+        "description": "Una historia épica de maravillas, aventuras y... ¿pesca? ¡El mal amenaza con apoderarse de Azerim y todos los héroes han desaparecido en alguna parte! ¡Un simple pescador, Baylin, se ve obligado a defender Honeywood a su manera! Pero algo ha cambiado... Baylin ya no es un NPC, sino... ¡un héroe! ¿Podrá afrontar tal responsabilidad? Lucha contra los peces usando precisión y magia, mejora tus habilidades, derrota al mal y restaura Honeywood.\n¡Mañana! ¡Gran día para pescar!",
         "title_id": "010074C021210000",
         "version": "1.0.6",
         "update_version": 393216,
@@ -93531,7 +93531,7 @@
             "https://i110.fastpic.org/thumb/2019/0317/5a/08c116c0e96cb280fbc04f02a6c3925a.jpeg",
             "https://i110.fastpic.org/thumb/2019/0317/58/39f4e526c826247adfd8ada3906fd458.jpeg"
         ],
-        "description": "представляю вашему вниманию готовый образ виртуальной машины для игры в любые x86-совместимые ПК-игры на Switch (поддерживающие Windows и VMWare), через стриминг c ПК (пример технологии), плюс более десяти полностью установленных и готовых русифицированных классических шедевров игрового искусства, настроенных для стриминга на Switch!..",
+        "description": "Les presento una imagen lista para usar de una máquina virtual para jugar cualquier juego de PC compatible con x86 en Switch (compatible con Windows y VMWare), mediante transmisión desde una PC (ejemplo de tecnología), además de más de diez obras maestras clásicas rusificadas del arte de los juegos completamente instaladas y listas para usar, configuradas para transmitir en Switch.",
         "title_id": null,
         "version": "0.0.2"
     },
@@ -94249,7 +94249,7 @@
             "https://i126.fastpic.org/thumb/2025/1128/d0/f4f6807c3c7ee958677165b1a18f18d0.jpeg",
             "https://i126.fastpic.org/thumb/2025/1128/29/330ab4f307f8e48017134fcdeb796029.jpeg"
         ],
-        "description": "Симулятор нежной девичьей любви, основанный на фотографии и романтике. Вступив в фотоклуб, игроки будут укреплять связь с семью героинями, переживая школьные будни.",
+        "description": "Un simulador de tierno amor de niña basado en la fotografía y el romance. Al unirse al club de fotografía, los jugadores fortalecerán sus vínculos con siete heroínas mientras experimentan la vida cotidiana en la escuela.",
         "title_id": "010066F02441D000",
         "version": "1.8",
         "update_version": 524288,
@@ -94819,7 +94819,7 @@
             "https://i122.fastpic.org/thumb/2023/0710/e8/4b22e348a89ee9d45c2fbe6c800b12e8.jpeg",
             "https://i122.fastpic.org/thumb/2023/0710/f3/d689f929e306c0463f49e0a4d9ed97f3.jpeg"
         ],
-        "description": "Постапокалиптический ролевой платформер, разработанный и изданный независимой студией Dingaling Productions (ныне LoveBrad Games). Написанием сценария и музыки занимался Остин Йоргенсен, основным источником вдохновения для игры он называл игру EarthBound.\nВ детстве Брэд жил без матери, а его сестра страдала от насилия со стороны отца, Мартина Армстронга. Спустя некоторое время, таинственное событие, известное как «Белая вспышка», приводит к исчезновению почти всех представителей женского пола. Мужчина среднего возраста, Брэд в пустоши находит девочку младенческого возраста. Друзья упрашивают Брэда отдать ребёнка Рандо, известному военачальнику со многочисленной армией солдат, однако тот отказывается раскрывать секрет и решает растить её самостоятельно, дав ей имя «Бадди» (от англ. «дружок»). Он прячет её от мира, так как не хочет повторять свою старую ошибку, связанную с сестрой. Однако впоследствии её находят и похищают, вынуждая Брэда отправиться на поиски.\nВ сиквеле, «LISA: The Joyful» Бадди является протагонисткой второй части.",
+        "description": "Un juego de plataformas post-apocalíptico desarrollado y publicado por el estudio independiente Dingaling Productions (ahora LoveBrad Games). El guión y la música fueron escritos por Austin Jorgensen, quien citó el juego EarthBound como la principal fuente de inspiración para el juego.\nCuando era niño, Brad vivía sin madre y su hermana sufrió abusos por parte de su padre, Martin Armstrong. Algún tiempo después, un misterioso evento conocido como \"White Flash\" provoca la desaparición de casi todas las representantes femeninas. Brad, un hombre de mediana edad, encuentra una niña en el páramo. Los amigos le ruegan a Brad que le dé la niña a Rando, un famoso líder militar con un gran ejército de soldados, pero él se niega a revelar el secreto y decide criarla él mismo, dándole el nombre de \"Buddy\" (del inglés \"buddy\"). La esconde del mundo porque no quiere repetir su viejo error con su hermana. Sin embargo, posteriormente la encuentran y la secuestran, lo que obliga a Brad a emprender una búsqueda.\nEn la secuela, LISA: The Joyful, Buddy es el protagonista de la segunda parte.",
         "title_id": "01001A601BD0E000",
         "version": "1.8",
         "update_version": 196608,
@@ -96608,7 +96608,7 @@
             "https://i124.fastpic.org/thumb/2025/0317/1c/5c37f3656668bda34da172a8e39b701c.jpeg",
             "https://i124.fastpic.org/thumb/2025/0317/63/f41dfe74da2a3e906ee552a0a8b5c663.jpeg"
         ],
-        "description": "Рилаккума (яп. リラックマ Рираккума, от яп. リラックス риракусу — транслитерации слова «релакс» и яп. クマ кума — медведь) — персонаж, придуманный японской художницей Аки Кондо; впервые книги о Рилакумме выпущены компанией San-X в 2003 году. Рилаккума стал очень известным как и в самой Японии, так и за её пределами, имеет целую сеть магазинов «Rilakkuma Shop», под брендом Рилаккума выпускаются также канцтовары, посуда, рюкзаки и плюшевые игрушки.\nВымышленная история появления Рилаккумы начинается с того, что его внезапно обнаруживает у себя в квартире офисная работница Каору, видимо, медведь решил поселиться у неё. На спине у него есть молния, скрывающая белую ткань в голубой горошек. Со временем Рилаккума стал также пользоваться жёлтой подушкой Каору. Персонаж был впервые показан в серии иллюстрированных книг «Rilakkuma Seikatsu», выпущенной San-X, но внезапно стал также популярен как игрушка. В книгах он часто изображён в разных костюмах, таких как костюм каппы. Кроме того, подразумевается, что всё его туловище — это тоже костюм, который Рилаккума снимает, когда тот становится старым или грязным, его часто видели сидящим и наблюдающим за костюмами, пока те сушатся. Тем не менее, неизвестно, является ли его голова частью костюма.\nЕго любимая еда — митараси-данго, кексы, омурайсу, карамельный пудинг и виноград. В соответствии с именем (которое на японском означает дословно «релаксирующий медведь»), предпочитает всё время отдыхать — спать, валяться, смотреть телевизор, слушать музыку и купаться в горячих источниках. Живите спокойной жизнью с Рилаккумой!.. Не успеете оглянуться, как Рилаккума, Корилаккума и Кииройтори уже будут жить у вас дома.\nВ этой игре вы можете заботиться о них, кормить их лакомствами, играть в мини-игры и даже заниматься вместе весёлым фитнесом.\nПочему бы не отдохнуть дома вместе с Рилаккумой и друзьями, сделав перерыв в вашем плотном сложном рабочем графике?..",
+        "description": "Rilakkuma (リラックマ Rirakkuma, del japonés リラックス rirakusu - transliteración de la palabra \"relajación\" y japonés クマ kuma - oso) es un personaje creado por el artista japonés Aki Kondo; Los libros sobre Rilakumma fueron publicados por primera vez por San-X en 2003. Rilakkuma se ha hecho muy famoso tanto en Japón como en el extranjero, tiene toda una cadena de tiendas \"Rilakkuma Shop\", también se producen artículos de papelería, vajillas, mochilas y peluches bajo la marca Rilakkuma.\nLa historia ficticia de la aparición de Rilakkuma comienza con el hecho de que la oficinista Kaoru lo descubre de repente en su apartamento; Al parecer, el oso decidió mudarse con ella. Tiene una cremallera en la parte trasera que esconde tela blanca con lunares azules. Con el tiempo, Rilakkuma también empezó a utilizar la almohada amarilla de Kaoru. El personaje apareció por primera vez en la serie de libros ilustrados de Rilakkuma Seikatsu publicada por San-X, pero de repente también se hizo popular como juguete. En los libros, a menudo se le representa con varios disfraces, como un disfraz de kappa. También se da a entender que todo su torso es también un traje, que Rilakkuma se quita cuando se vuelve viejo o sucio, y a menudo se lo ve sentado y mirando los trajes mientras se secan. Sin embargo, se desconoce si su cabeza forma parte del disfraz.\nSus comidas favoritas son el mitarashi dango, los cupcakes, el omurice, el pudín de caramelo y las uvas. Como indica su nombre (que literalmente significa \"oso relajante\" en japonés), prefiere relajarse todo el tiempo: durmiendo, tumbado, mirando televisión, escuchando música y bañándose en aguas termales. ¡Vive una vida tranquila con Rilakkuma!... Antes de que te des cuenta, Rilakkuma, Korilakkuma y Kiiroitori ya estarán viviendo en tu casa.\nEn este juego podrás cuidarlos, darles golosinas, jugar minijuegos e incluso hacer divertidas actividades físicas juntos.\n¿Por qué no relajarte en casa con Rilakkuma y sus amigos, tomando un descanso de tu apretada agenda de trabajo?",
         "title_id": "010028201240A000",
         "version": "1.0.2",
         "update_version": 131072,
@@ -101432,7 +101432,7 @@
             "https://i125.fastpic.org/thumb/2025/0613/28/3dcb4948a5d6d690b70b2d6b08276c28.jpeg",
             "https://i125.fastpic.org/thumb/2025/0613/4c/60ba4f83747db06263cc16803862fe4c.jpeg"
         ],
-        "description": "Новый увлекательный 3D-платформер с хрустящим французским тостом, который может намазывать на себя сладости, чтобы получать забавные сверх-способности!.. Освойте около дюжины навыков, каждый из которых удивительнее предыдущих.",
+        "description": "¡Un nuevo y divertido juego de plataformas en 3D con crujientes tostadas francesas que pueden untar dulces sobre sí mismo para obtener divertidos superpoderes!... Domina casi una docena de habilidades, cada una más sorprendente que la anterior.",
         "title_id": "0100A5B022BCA000",
         "version": "1.0.1",
         "update_version": 65536,
@@ -101465,7 +101465,7 @@
             "https://i125.fastpic.org/thumb/2025/0526/dd/ef849b7bcf46ac58bffaa7bc49b296dd.jpeg",
             "https://i125.fastpic.org/thumb/2025/0526/55/19b01c3b169bb5c21a083a3f16d03f55.jpeg"
         ],
-        "description": "Уберите весь беспорядок дома до того, как вернётся ваш уставший папа! Только будьте осторожны, чтобы ничего случайно не сломать.\nПосле целого дня веселья дома вместе с братом и сестрой на кухне беспорядок, в комнатах беспорядок, и вы не развесили белье: обычный выходной день. ВНЕЗАПНО, вы видите на телефоне СМС о том, что папа вернется домой пораньше — и вы уже слышите, как скрипит и открывается гараж и..\nБатя идёт!..",
+        "description": "¡Limpia todo el desorden en casa antes de que tu papá cansado llegue a casa! Solo tenga cuidado de no romper nada accidentalmente.\nDespués de un día de diversión en casa con tu hermano y tu hermana, la cocina está hecha un desastre, las habitaciones están desordenadas y no has colgado la ropa: un típico día libre. DE REPENTE, ves un SMS en tu teléfono que dice que papá llegará temprano a casa y ya puedes escuchar el crujido del garaje, abriéndose y...\n¡Papá ya viene!..",
         "title_id": "0100CC60235E8000",
         "version": "1.0.0",
         "titles": "0100CC60235E8000:0:"
@@ -101709,7 +101709,7 @@
             "https://i127.fastpic.org/thumb/2026/0531/b9/abfe8c01a7e9f28394782300cebdbeb9.jpeg",
             "https://i127.fastpic.org/thumb/2026/0531/76/6c31db5a6ba3b28da5987569b676d176.jpeg"
         ],
-        "description": "Проведите милые игривые дни с витубершей Рикой Ханамией, вашей подругой детства и личной горничной. Насладитесь романтической визуальной новеллой с полной японской озвучкой! У неё длинные белые волосы, заплетённые в небольшую косичку с чёрными прядями по бокам, и прядь волос «ахоге». Радужки глаз тёмно-розовые, волосы украшены множеством аксессуаров, и пирсинг в ушах.\nБудучи единственным сыном богатейшей знатной семьи в Королевстве, вы наняли себе личную горничную — подругу детства, Рику. Рика всегда рядом, каждую минуту, постоянно дразнит вас, и ваше сердце не перестаёт биться ей в ответ! Надеемся, что такая жизнь будет длиться вечно.Ещё визуальных новелл на Switch (renpy).",
+        "description": "Pasa días lindos y divertidos con la YouTuber Rika Hanamiya, tu amiga de la infancia y sirvienta personal. ¡Disfruta de una novela visual romántica con doblaje japonés completo! Tiene el pelo largo y blanco, trenzado en una pequeña trenza con mechones negros a los lados y un mechón de pelo ahoge. Los iris son de color rosa oscuro, el cabello está decorado con muchos accesorios y tiene piercings en las orejas.\nSiendo el único hijo de la familia noble más rica del Reino, contrataste a tu sirvienta personal, tu amiga de la infancia, Rika. Rika siempre está ahí, cada minuto, burlándose constantemente de ti, ¡y tu corazón nunca deja de latir en respuesta a ella! Esperamos que esta vida dure para siempre. Más novelas visuales en Switch (renpy).",
         "title_id": "01001C9027FD8000",
         "version": "1.0.0",
         "titles": "01001C9027FD8000:0:"
@@ -101890,7 +101890,7 @@
             "https://i125.fastpic.org/thumb/2025/0713/c3/7e91876de91b72bfa2e0b45c482101c3.jpeg",
             "https://i125.fastpic.org/thumb/2025/0713/3c/d06eddb9f66676e10bd06956e362d33c.jpeg"
         ],
-        "description": "Очередной клон Vampire Survivors!\nСражайтесь с постоянно растущими полчищами врагов. Каждое прохождение будет открывать новые предметы, маршруты и сюжетные повороты, которые помогут вам раскрыть секреты Бермудского треугольника: «Bermuda Survivor» предлагает свежий взгляд на жанр «пулевого рая». Ваша главная цель — выжить и уничтожить полчища врагов, но также будет время для спокойного исследования мира, разгадывания загадок и сбора различных ресурсов.\nОткрывайте доступ к различным способностям и оружию по мере прохождения. Выбирайте, что подходит именно вам: смертоносные катаны, биты, револьверы, дробовики, винтовки и многое другое. Исследуйте синергии и создавайте мощные комбо, чтобы отбиваться от могущественных боссов и побеждать орды врагов ещё быстрее.\nПогрузитесь в тайну Бермудского треугольника и раскройте его секреты. Узнайте, как и почему вы оказались на этом острове. Ваша зацепка — одинокая сигнальная башня на горизонте, свет которой медленно угасает. Приготовьтесь стать жертвой его многочисленных опасностей; приключение ждёт вас!..",
+        "description": "¡Otro clon de Vampire Survivors!\nLucha contra hordas de enemigos cada vez mayores. Cada partida desbloqueará nuevos elementos, rutas y giros argumentales que te ayudarán a descubrir los secretos del Triángulo de las Bermudas: Bermuda Survivor ofrece una nueva versión del género del \"paraíso de las balas\". Tu objetivo principal es sobrevivir y destruir hordas de enemigos, pero también habrá tiempo para explorar tranquilamente el mundo, resolver acertijos y recolectar diversos recursos.\nDesbloquea el acceso a diferentes habilidades y armas a medida que avanzas. Elige lo que más te convenga: katanas mortales, murciélagos, revólveres, escopetas, rifles y mucho más. Explora sinergias y crea poderosos combos para defenderte de jefes poderosos y derrotar a hordas de enemigos aún más rápido.\nSumérgete en el misterio del Triángulo de las Bermudas y descubre sus secretos. Descubre cómo y por qué terminaste en esta isla. Tu pista es una torre de señales solitaria en el horizonte, cuya luz se está apagando lentamente. Prepárese para ser víctima de sus numerosos peligros; ¡La aventura te espera!..",
         "title_id": "010010102457E000",
         "version": "1.0.0",
         "titles": "010010102457E000:0:"
@@ -113992,7 +113992,7 @@
             "https://i122.fastpic.org/thumb/2023/1228/23/968fd4f7e1e1e0e424cac1565cfa0323.jpeg",
             "https://i122.fastpic.org/thumb/2023/1228/49/e1109d884f27a621f1c341b88a263249.jpeg"
         ],
-        "description": "Приготовьтесь погрузиться в настоящий кошмар с новой пинбол-игрой в жанре ужасов. Проявите своё мастерство и бесстрашие на самых жу-у-утких, омерзительнейших и суперкрутых столах в истории Zen Studios.\nЛеденящие кровь особенности:",
+        "description": "Prepárate para vivir una auténtica pesadilla con este nuevo juego de pinball de terror. Demuestra tu habilidad y valentía en las mesas más feas, desagradables e impresionantes de la historia de Zen Studios.\nCaracterísticas de enfriamiento:",
         "title_id": "010028F01B941000",
         "version": "1.0.3.0",
         "update_version": 196608,
@@ -115763,7 +115763,7 @@
         "publisher": "Ravenage Games",
         "image_format": "NSP",
         "interface_lang": "Ruso, Inglés [RUS / ENG / Multi 7]",
-        "voice_lang": "вьетнамская, Inglés",
+        "voice_lang": "vietnamita, inglés",
         "performance": "Sí (en 19.0.1, Atmosphere 1.9.1)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6705420.jpg",
@@ -115955,7 +115955,7 @@
             "https://i114.fastpic.org/thumb/2020/1123/77/d0c4b079f128948d84681064e160b377.jpeg",
             "https://i114.fastpic.org/thumb/2020/1123/96/8a06a4c9af5f241a0e0c261c5bc18b96.jpeg"
         ],
-        "description": "Сорвите куш, отвечая на коварные вопросы! В каждой игре вас ждут 15 заданий-вопросов, которые будут становиться всё сложнее и сложнее, а виртуальный призовой фонд будет расти. Более 3000 задач на различные темы (наука, история, искусство, развлечения), всё возрастающая сложность и жуткое давление аудитории и ведущего. Всё, чтобы заставить игрока понервничать!",
+        "description": "¡Gana a lo grande respondiendo preguntas difíciles! En cada juego encontrarás 15 tareas-preguntas, que serán cada vez más difíciles y el fondo de premios virtual aumentará. Más de 3000 problemas sobre diversos temas (ciencia, historia, arte, entretenimiento), complejidad creciente y una presión terrible por parte de la audiencia y el presentador. ¡Cualquier cosa que ponga nervioso al jugador!",
         "title_id": "010027F0128EB000",
         "version": "1.6.0.1",
         "update_version": 589824,
@@ -117172,7 +117172,7 @@
             "https://i126.fastpic.org/thumb/2025/1101/90/d5a4e34cf610c5687b3bf1a2c665fa90.jpeg",
             "https://i126.fastpic.org/thumb/2025/1101/fd/79572af0135414da4bca3ef2852e81fd.jpeg"
         ],
-        "description": "Сборник аркадных игр прямиком из 80-х — Operation Wolf, Operation Thunderbolt, Night Striker и Space Gun.\nВ Operation Wolf мы берём в руки пулемёт с гранатомётом и отправляемся спасать заложников с вражеской территории. Рельсовый шутер — стреляй метко и следи за патронами, чтобы не остаться с пустым магазином в самый неподходящий момент.\nNight Striker построена немного по-другому. Тут мы гоняем на футуристическом судне на воздушной подушке и боремся с какой-то террористической организацией. Сражения получаются довольно динамичными — всё-таки летаем, а не просто стоим на месте.\nК олдовым играм добавлены современные удобства: можно сохраняться, есть разные фильтры в стиле CRT-мониторов, показывается полезная информация.\nВключены 4 аркады:",
+        "description": "Una colección de juegos arcade de los años 80: Operation Wolf, Operation Thunderbolt, Night Striker y Space Gun.\nEn Operación Lobo, cogemos una ametralladora con un lanzagranadas y vamos a rescatar a los rehenes del territorio enemigo. Rail shooter: dispara con precisión y cuida tu munición para no terminar con el cargador vacío en el momento más inoportuno.\nNight Striker está construido de forma un poco diferente. Aquí estamos corriendo en un aerodeslizador futurista y luchando contra algún tipo de organización terrorista. Las batallas resultan bastante dinámicas; después de todo, volamos y no nos quedamos quietos.\nA los juegos antiguos se les han añadido comodidades modernas: puedes guardarlos, hay diferentes filtros al estilo de los monitores CRT y se muestra información útil.\n4 juegos arcade incluidos:",
         "title_id": "0100AAF01D9E0000",
         "version": "1.2.0",
         "update_version": 131072,
@@ -119663,7 +119663,7 @@
             "https://i127.fastpic.org/thumb/2026/0327/31/c3a02d51715774119532e58146972f31.jpeg",
             "https://i127.fastpic.org/thumb/2026/0327/28/5df878dbf9950f686c17ef6505e9bd28.jpeg"
         ],
-        "description": "Тактический пошаговый волейбольный рогалик — сочетание вышибалы и антропоморфной фантазийной вселенной. Прокачивайте своих игроков и побеждайте противника в напряжённой борьбе!\nОтправляйтесь в фантастический мир, где лучшие сходятся в ожесточенных сражениях. В «Smash it Wild» важен каждый матч: тактический пошаговый роуглайт-геймплей построен на сочетании волейбола и вышибал. Прокачивайте команду, снаряжайте игроков полезными предметами, находите выигрышные комбинации и постарайтесь выжить в этом напряженном рогалике, где поражение отбросит вас в начало пути.",
+        "description": "Un roguelike de voleibol táctico por turnos: una combinación de balón prisionero y un universo de fantasía antropomórfico. ¡Mejora a tus jugadores y derrota a tu oponente en una pelea tensa!\nAventúrate en un mundo de fantasía donde los mejores compiten en feroces batallas. Cada partido cuenta en Smash it Wild, con un juego roguelike táctico por turnos construido en torno a una combinación de voleibol y balón prisionero. Mejora tu equipo, equipa a los jugadores con elementos útiles, encuentra combinaciones ganadoras e intenta sobrevivir en este intenso roguelike, donde la derrota te hará retroceder al comienzo de tu viaje.",
         "title_id": "01002AA027086000",
         "version": "1.0.0",
         "titles": "01002AA027086000:0:"
@@ -121604,7 +121604,7 @@
             "https://i127.fastpic.org/thumb/2026/0519/aa/43eb7ee2adef58ee36eb80f8a207abaa.jpeg",
             "https://i127.fastpic.org/thumb/2026/0519/27/dc0ce0f5c88a75a159a67c10fec09f27.jpeg"
         ],
-        "description": "Цель игры ClanBomber — уничтожить семерых противников с помощью взрывчатых боеприпасов, но при этом избежать собственной гибели.\nИгра выполнена в жанре аркадного лабиринта. Игрок управляет персонажем, находящимся в нём, состоящем из разрушаемых и неразрушаемых стен. Он может оставлять бомбу, взрывающуюся через некоторое фиксированное время и разрушающую стены рядом с ней. Специальные бонусы могут увеличить количество одновременно оставляемых бомб, дальность их взрыва, скорость перемещения героя, дать возможность взрыва бомб по нажатию кнопки, невосприимчивость от взрыва бомб, прохождение сквозь разрушаемые стены или сквозь собственные еще невзорванные бомбы, также на уровне присутствуют противники.\nПроект рассчитан на многопользовательскую игру на одном экране, целью является победа над всеми противниками.",
+        "description": "El objetivo del juego ClanBomber es destruir a siete oponentes usando munición explosiva, pero al mismo tiempo evitar tu propia muerte.\nEl juego está hecho en el género de un laberinto arcade. El jugador controla un personaje ubicado en él, que consta de paredes destructibles e indestructibles. Puede dejar una bomba que explota después de un tiempo determinado y destruye las paredes cercanas. Los bonos especiales pueden aumentar la cantidad de bombas que quedan al mismo tiempo, el alcance de su explosión, la velocidad de movimiento del héroe, hacer posible explotar bombas con solo presionar un botón, la inmunidad a las explosiones de bombas, atravesar paredes destructibles o a través de las propias bombas sin explotar, y también hay oponentes en el nivel.\nEl proyecto está diseñado para jugar multijugador en una pantalla, el objetivo es derrotar a todos los oponentes.",
         "title_id": null,
         "version": "1.1"
     },
@@ -122443,7 +122443,7 @@
             "https://i122.fastpic.org/thumb/2023/0630/bb/832434efa792fc1082eab40c131276bb.jpeg",
             "https://i122.fastpic.org/thumb/2023/0630/19/47249927d12a6fe106dd85fc5da36e19.jpeg"
         ],
-        "description": "Ностальгический аркадный реслинг с приемами и добиваниями! Вас ждут спортсмены AEW, разнообразные матчи, суровый режим карьеры, многочисленные варианты настройки, более 40 видов оружия и не только!\nВ настоящее время эта промоутерская компания еженедельно выпускает две программы — Rampage и Dynamite — на TNT и TBS. В этих шоу принимают участие величайшие легенды ринга и набирающие популярность спортсмены. В AEW: Fight Forever вы сможете играть и за тех, и за других! Углубленный режим карьеры, настройка бойцов, знаменитые арены AEW, несколько типов матчей, включая старую добрую свалку... Впереди много интересного!",
+        "description": "¡Arcade nostálgico que lucha con movimientos y movimientos finales! ¡Con atletas de AEW, combates variados, un modo carrera exigente, múltiples opciones de personalización, más de 40 armas y más!\nLa promotora produce actualmente dos programas semanales, Rampage y Dynamite, en TNT y TBS. Estos espectáculos presentan a las mayores leyendas del ring y atletas en ascenso. ¡En AEW: Fight Forever puedes jugar con ambos! Modo carrera en profundidad, personalización de luchadores, famosas arenas AEW, múltiples tipos de combates, incluido un buen juego de práctica a la antigua usanza... ¡Hay mucho más por venir!",
         "title_id": "0100BD10190C1000",
         "version": "1.10.0",
         "update_version": 589824,
@@ -124666,7 +124666,7 @@
             "https://i124.fastpic.org/thumb/2024/0907/d8/50d21d4c524149d7964ff7660f0f46d8.jpeg",
             "https://i124.fastpic.org/thumb/2024/0907/e7/54467c8e8a171ce64fbf7d553ebabde7.jpeg"
         ],
-        "description": "Синематографический визуальный роман от мастеров из SPRITE, погружающий в эмоциональное путешествие двух молодых женщин, преодолевающих личные трудности и духовный рост вдвоём. В центре нашей истории Сакасита Мина и Сейно Ран сталкиваются вместе в отдалённом приморском домике. Мина начинает свой путь как новенькая ученица в элитной старшей школе. Чувствуя себя не в своей тарелке среди сверхобеспеченных сверстников, она замыкается и изолируется, проводя большую часть времени в комнате, окруженной сухоцветами. Мировосприятие девушки становится подобно уроборосу, а эмоциональное состояние ухудшается день ото дня вследствие избегания всяческих социальных взаимодействий и формирующихся в связи с этим психологических проблем.\nВ отличие от Мины, Сейно — «серебряная ложечка», что всегда следовала за родительскими наставлениями. Несмотря на избыточный материальный комфорт, понимание поверхностного характера в личных отношениях и отсутствие настоящей, искренней заботы со стороны всех окружающих приводит девушку к поискам перемен в своей жизни, где она встречает Мин. Здесь пути обеих пересекаются и ситуация становится катализатором взаимного исцеления эмоциональных ран, находя утешение и понимание друг в друге в такой степень, что раньше считали полностью недостижимым..\nРоли озвучивают:",
+        "description": "Una novela visual cinematográfica de los maestros de SPRITE, que nos sumerge en el viaje emocional de dos mujeres jóvenes mientras superan desafíos personales y crecen juntas espiritualmente. En el centro de nuestra historia, Sakashita Mina y Seino Ran se juntan en una remota casa junto al mar. Mina comienza su viaje como nueva estudiante en una escuela secundaria de élite. Sintiéndose fuera de lugar entre sus compañeros ultraricos, se retrae y se aísla, pasando la mayor parte del tiempo en una habitación rodeada de flores secas. La visión del mundo de la niña se vuelve como un ouroboros, y su estado emocional empeora día a día debido a la evitación de todas las interacciones sociales y los problemas psicológicos que surgen en relación con esto.\nA diferencia de Mina, Seino es una “cuchara de plata” que siempre siguió las instrucciones de sus padres. A pesar del exceso de comodidad material, la comprensión de la naturaleza superficial de las relaciones personales y la falta de atención real y sincera por parte de todos los que la rodean llevan a la niña a buscar cambios en su vida, donde conoce a Min. Aquí, ambos caminos se cruzan y la situación se convierte en un catalizador para la curación mutua de heridas emocionales, encontrando consuelo y comprensión mutuos en un grado que antes se pensaba que era completamente inalcanzable.\nLos roles son expresados ​​por:",
         "title_id": "010055901DE56000",
         "version": "1.0.2",
         "update_version": 131072,
@@ -129487,7 +129487,7 @@
             "https://i122.fastpic.org/thumb/2023/1209/d7/324682abdd1ee4261c4a87842bc0d5d7.jpeg",
             "https://i122.fastpic.org/thumb/2023/1209/86/fed51264a5fcd4bbe22170c67e5a9286.jpeg"
         ],
-        "description": "Окунитесь в чудесный мир смурфиков для самых маленьких игроков!\nДобро пожаловать в «Красочные истории», место, где ваш творческий потенциал и воображение позволят создавать сказки. Посетите их деревню, как будто вы один из них, и испытайте удивительные приключения — Смурфики с нетерпением ждут встречи с вами!\nЧтобы сделать каждую историю индивидуальной, игра предлагает множество инструментов на выбор. Вы сами решаете, какой цвет, размер кисти или тип инструмента использовать. Попробуйте смешать разные варианты, чтобы добиться удивительного эффекта.Другие Смурф-игры на Switch.",
+        "description": "¡Sumérgete en el maravilloso mundo de los Pitufos para los jugadores más jóvenes!\nBienvenido a Colorful Stories, un lugar donde tu creatividad e imaginación te permitirán crear cuentos de hadas. Visita su pueblo como si fueras uno de ellos y vive increíbles aventuras. ¡Los Pitufos están ansiosos por conocerte!\nPara personalizar cada historia, el juego ofrece una variedad de herramientas para elegir. Tú decides qué color, tamaño de pincel o tipo de herramienta utilizar. Intente mezclar cosas para obtener efectos sorprendentes. Más juegos de pitufos en Switch.",
         "title_id": "010049901D4D7000",
         "version": "1.0.1",
         "update_version": 65536,
@@ -130632,7 +130632,7 @@
         "publisher": "NAISU",
         "image_format": ".NSZ (comprimido ~36%, tamaño instalado 1.55 GB)",
         "interface_lang": "Ruso, Inglés [RUS / ENG / Multi 13]",
-        "voice_lang": "турецкая, Inglés",
+        "voice_lang": "Turco, Inglés",
         "performance": "Sí (en 18.1.0, Atmosphere 1.7.1)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6679450.jpg",
@@ -132189,7 +132189,7 @@
             "https://i124.fastpic.org/thumb/2025/0219/69/799e93b902285434f9e881a6de478369.jpeg",
             "https://i124.fastpic.org/thumb/2025/0219/cb/c04fddfd5b98ef39a7e5341ac9d7f4cb.jpeg"
         ],
-        "description": "Стратегическая RPG-игра, спин-офф серии Hyperdimension Neptunia.\nГлавным героем игры является Нуар, богиня королевства Ластан (PlayStation). В других играх она всегда играла второстепенную роль, но быстро стала фаворитом поклонников Нептунии и одним из самых популярных персонажей сериала — затем было принято решение создать игру, ориентированную именно на неё.\nВ нарисованной в чиби-стиле стратегической RPG вы соберете армию союзников, будете сражаться на картах с ловушками и поднимать свой Ранг, чтобы достичь сумасшедшего урона. Обращайте внимание на слабые места и проседающие показатели, иначе рискуете буквально превратиться в Тофу! Такими персонажей Нептунии вы еще никогда не видели!",
+        "description": "Un juego de rol estratégico, un derivado de la serie Hyperdimension Neptunia.\nEl personaje principal del juego es Noir, la diosa del reino de Lastan (PlayStation). En otros juegos, ella siempre jugó un papel menor, pero rápidamente se convirtió en la favorita de los fanáticos de Neptunia y en uno de los personajes más populares de la serie; luego se tomó la decisión de crear un juego centrado específicamente en ella.\nEn este juego de rol de estrategia estilo chibi, reunirás un ejército de aliados, lucharás a través de mapas llenos de trampas y subirás de nivel tu rango para lograr una increíble producción de daño. ¡Presta atención a los puntos débiles y a los indicadores caídos, de lo contrario corres el riesgo de convertirte literalmente en tofu! ¡Nunca antes habías visto a los personajes de Neptunia así!",
         "title_id": "0100D8501F976000",
         "version": "1.0.1",
         "update_version": 65536,
@@ -134177,7 +134177,7 @@
             "https://i125.fastpic.org/thumb/2025/0527/7b/47a4a1c816e9222c3150309a7921b87b.jpeg",
             "https://i125.fastpic.org/thumb/2025/0527/d9/c83cc223c7334c0f7f99de2c3eba30d9.jpeg"
         ],
-        "description": "Окунитесь в новую историю параллельных вселенных!..\nАйрис родилась в Мире DE-1, мире, который отражает Землю в 2000-х годах. С ее рождением была запущена череда трагических петель, которые постепенно были распутаны усилиями Араты Мизунаси и его команды. В итоге Айрис создала копию Мира DE-1, названную Миром DE-1.5. Здесь распри уступили место дружбе, каждый человек — идеальный винтик в идеальном мире. Но новый кризис угрожает миру…\nЗахватывающая и драматичная ролевая игра, в которой группа молодых людей путешествует по миру, заражённому насекомыми. Смерть угрожает команде на каждом шагу, пока она сталкивается с различными тайнами и опасностями. Внимание: игра полна вызывающих отчаяние смертельных концовок, написанных Макото Кэдоином, известным автором «Corpse Party».\nВидеотрейлер.Death End reQuest / Death End re Quest 2 см. здесь.",
+        "description": "¡Sumérgete en una nueva historia de universos paralelos!..\nIris nació en el Mundo DE-1, un mundo que refleja la Tierra en la década de 2000. Con su nacimiento se lanzaron una serie de bucles trágicos, que poco a poco fueron desenredados gracias al esfuerzo de Arata Mizunashi y su equipo. Iris terminó creando una copia de World DE-1, llamada World DE-1.5. Aquí las enemistades han dado paso a la amistad, cada persona es un engranaje ideal en un mundo ideal. Pero una nueva crisis amenaza al mundo...\nUn apasionante y dramático juego de rol en el que un grupo de jóvenes viaja por un mundo infestado de insectos. La muerte amenaza al equipo en todo momento mientras se enfrentan a diversos misterios y peligros. Advertencia: el juego está lleno de finales de muerte que inducen a la desesperación, escritos por Makoto Kadoin, el famoso autor de Corpse Party.\nVídeo tráiler. Solicitud de Death End / Death End re Quest 2 ver aquí.",
         "title_id": "010054B01BE90000",
         "version": "1.0.6",
         "update_version": 393216,
@@ -135850,7 +135850,7 @@
             "https://i114.fastpic.org/thumb/2021/0606/ae/3b125500f1091a45a4ada13a6deaf3ae.jpeg",
             "https://i114.fastpic.org/thumb/2021/0606/4b/f49a6965cab8c4fb3199bc4ebd59dc4b.jpeg"
         ],
-        "description": "Эпическая ролевая игра Ao no Kiseki Kai, продолжение культовой Zero no Kiseki KAI, действие которой происходит в автономном районе Кроссбелл, рассказывающая историю Специальной секции поддержки теперь доступна на Nintendo Switch!\nНапряженность вспыхнула в войне c мафией и таинственным наркотиком Гнозис. В конечном итоге, мир был восстановлен благодаря усилиям Специальной секции поддержки полицейского управления Кроссбелла. Имперские и республиканские чиновники, связанные с Орденом и мафией, были люстрированы, и с приходом нового мэра казалось, что будущее Кроссбелла исключительно светлое; однако, это была лишь временная передышка на неспокойном Земурском континенте..Официальная англоязычная версия там. Ещё игры серии The Legend of Heroes.",
+        "description": "¡El épico juego de rol Ao no Kiseki Kai, la secuela del icónico Zero no Kiseki KAI, ambientado en la Región Autónoma de Crossbell y que cuenta la historia de la Sección de Soporte Especial, ya está disponible en Nintendo Switch!\nLas tensiones estallan en una guerra con la mafia y la misteriosa droga Gnosis. Finalmente se restableció la paz gracias a los esfuerzos de la Sección de Apoyo Especial del Departamento de Policía de Crossbell. Se ilustraron a los funcionarios imperiales y republicanos asociados con la Orden y la mafia, y con la llegada de un nuevo alcalde, el futuro de Crossbell parecía excepcionalmente brillante; sin embargo, esto fue sólo un respiro temporal en el turbulento continente Zemur. La versión oficial en inglés está ahí. Más juegos de la serie The Legend of Heroes.",
         "title_id": "010085B01388A000",
         "version": "1.0.1",
         "update_version": 65536,
@@ -136901,7 +136901,7 @@
             "https://i122.fastpic.org/thumb/2023/0704/bd/d0899c3627426e20a113c726e31f4fbd.jpeg",
             "https://i122.fastpic.org/thumb/2023/0704/42/241c4742654f9095c28891c709510442.jpeg"
         ],
-        "description": "Продолжение истории после событий Trails of Cold Steel IV: эта часть служит завершением серии Trails, арок Кроссбелла и Эребония.\nИспытайте три различные сюжетные линии и переключайтесь между ними в любое время с помощью системы Crossroads. Кроме того, откройте для себя побочные эпизоды, чтобы полностью раскрыть персонажей и мир Земурии.",
+        "description": "Continuación de la historia después de los eventos de Trails of Cold Steel IV: esta parte sirve como conclusión de la serie Trails, los arcos Crossbell y Erebonia.\nExperimenta tres historias diferentes y cambia entre ellas en cualquier momento usando el sistema Crossroads. Además, descubre episodios paralelos para explorar completamente los personajes y el mundo de Zemuria.",
         "title_id": "01008CB0156BD000",
         "version": "1.0.3",
         "update_version": 196608,
@@ -139712,7 +139712,7 @@
             "https://i127.fastpic.org/thumb/2026/0419/83/631d1c5448d2d13c55a8b7c299f17d83.jpeg",
             "https://i127.fastpic.org/thumb/2026/0419/c0/8689558b7ea7d130e8665d313f714bc0.jpeg"
         ],
-        "description": "Ролевая игра в жанре «данжн кроулера», где вы исследуете проклятый подземный лабиринт «Затмение». Проклятия изменяют способности и действия членов вашей группы, и вам необходимо постоянно следить за состоянием команды, умея быстро принимать решения, как действовать.\nУправляйте и корректируйте эффекты спеллов, чтобы со временем создавать всё более сильных персонажей, и покорить зло!..\nВ городе Эхо, расположенном у живописного берега моря, жители начали боятся нападений из подземного лабиринта. В роли искателя приключений, вы получаете получаете новое задание — исследовать лабиринт и победить всех чудищ.. Отступать или продолжать — только ваш выбор: решения напрямую повлияют на успех исследований, также как и на жизнь (или смерть) ваших подопечных.",
+        "description": "Un juego de rol de mazmorras en el que exploras el laberinto subterráneo maldito de Eclipse. Las maldiciones cambian las habilidades y acciones de los miembros de tu grupo, y debes monitorear constantemente el estado del equipo, pudiendo decidir rápidamente cómo actuar.\n¡Administra y ajusta los efectos de los hechizos para crear personajes cada vez más poderosos con el tiempo y conquistar el mal!\nEn la ciudad de Echo, situada cerca de la pintoresca orilla del mar, los habitantes empezaron a temer ataques desde el laberinto subterráneo. Como aventurero, recibirás una nueva tarea: explorar el laberinto y derrotar a todos los monstruos. Retirarse o continuar es tu elección: las decisiones afectarán directamente el éxito de la investigación, así como la vida (o muerte) de tus pupilos.",
         "title_id": "0100485022F86000",
         "version": "1.0.1",
         "update_version": 65536,
@@ -140305,7 +140305,7 @@
             "https://i125.fastpic.org/thumb/2025/0818/06/5a7c2b82767fa55accc942ed03025706.jpeg",
             "https://i125.fastpic.org/thumb/2025/0818/e6/c42762a1a3d768311da55642f4047fe6.jpeg"
         ],
-        "description": "Отправляйтесь в яркое и нарисованное вручную приключение с Шпионом Гаем! Путешествуйте между городами в поисках подсказок и не дайте плохим парням уйти с сокровищами! Сможете ли вы найти их все? Исследуйте детективный мир самого храброго Трефлика-детектива и помогите ему спасти город Трефлик.\nДобро пожаловать в очаровательный город Трефлик – живописный город, населенный Трефликами. Хотя это небольшое и дружелюбное место, даже здесь жители иногда нуждаются в поддержке детектива. Вот тогда и приходит на помощь Шпион Гай – супердетектив, способный разгадать любую загадку и поймать каждого преступника в городе. Однако он не может сделать это без вашей помощи! Помимо захватывающих шпионских миссий, которые мы хотим представить в игре, наше творение предлагает визуальное оформление, созданное талантливой командой художников. Вся игра точно спроектирована с ручными деталями, где задача игрока состоит в поиске скрытых объектов в декорациях игры!",
+        "description": "¡Embárcate en una colorida aventura dibujada a mano con Spy Guy! ¡Viaja entre ciudades buscando pistas y no dejes que los malos se salgan con la suya! ¿Puedes encontrarlos todos? Explora el mundo detectivesco del detective más valiente de Treflick y ayúdalo a salvar la ciudad de Treflick.\nBienvenido a la encantadora ciudad de Treflik, un pintoresco pueblo habitado por Treflik. Aunque es un lugar pequeño y acogedor, también aquí los residentes a veces necesitan la ayuda de un detective. Entonces es cuando Spy Guy viene al rescate: un súper detective que puede resolver cualquier misterio y atrapar a todos los criminales de la ciudad. ¡Sin embargo, no puede hacer esto sin tu ayuda! Además de las emocionantes misiones de espionaje que queremos presentar en el juego, nuestra creación ofrece un diseño visual creado por un talentoso equipo de artistas. ¡Todo el juego está diseñado con precisión con detalles hechos a mano, donde la tarea del jugador es encontrar objetos ocultos en el escenario del juego!",
         "title_id": "010063401E073000",
         "version": "2.3.0",
         "update_version": 1048576,
@@ -142181,7 +142181,7 @@
             "https://i114.fastpic.org/thumb/2020/1017/29/c690ab6c0377cd35767b298194232729.jpeg",
             "https://i114.fastpic.org/thumb/2020/1017/97/331fe02231ae35504bb7435f37a69497.jpeg"
         ],
-        "description": "Яростное могущесто и звериный инстинкт зоидов в зрелищных поединках один на один на Nintendo Switch!.. Графика в стиле аниме Zoids Wild и интуитивно понятная боевая система в 3D, позволяющая с легкостью проводить невероятные комбинации. Zoids Wild: Blast Unleashed — это захватывающие сражения ваших любимых пилотов и их зоидов!\nНо кто такие зоиды — просто оружие или ваши партнеры? Ваше мастерство в бою определит, кто возьмет верх в конфликте между команды «Свобода» под предводительством Араши и команды «Темный металл» в новой истории. Сводите счеты в сражениях для двух игроков, испытайте мастерство в режимах заданий и сражений и отточите навыки в режиме практики. Выбирайте героя, выходите на поле битвы и сражайтесь, чтобы пробудить величайшую связь между людьми и зоидами — а потом используйте скрытое могущество «Дикого взрыва», чтобы победить противников.",
+        "description": "¡Lleva el poder furioso y los instintos bestiales de Zoids a espectaculares batallas uno contra uno en Nintendo Switch! Los gráficos estilo anime de Zoids Wild y un sistema de combate intuitivo en 3D facilitan los combos increíbles. Zoids Wild: Blast Unleashed presenta emocionantes batallas entre tus pilotos favoritos y sus Zoids.\n¿Pero quiénes son los zoids, sólo las armas o tus socios? Tu habilidad en combate determinará quién prevalecerá en el conflicto entre Team Freedom, liderado por Arashi, y Team Dark Metal en una nueva historia. Ajusta puntuaciones en batallas de dos jugadores, prueba tus habilidades en los modos Misión y Batalla, y perfecciona tus habilidades en el modo Práctica. Elige un héroe, sal al campo de batalla y lucha para despertar el mayor vínculo entre humanos y zoids; luego usa el poder oculto de Wild Blast para derrotar a tus oponentes.",
         "title_id": "0100BF9011CBE000",
         "version": "1.0.0",
         "update_version": 65536,
@@ -145144,7 +145144,7 @@
             "https://i127.fastpic.org/thumb/2026/0302/54/0b7c3323dbb3066e0f013b0f4f897e54.jpeg",
             "https://i127.fastpic.org/thumb/2026/0302/89/6dedfd2678cff22511faaa3d3b83ec89.jpeg"
         ],
-        "description": "С незапамятных времен существуют те, кто обладает сверхчеловеческими способностями. Этих существ, похожих на нечто среднее между человеком и зверем, называют полулюдьми. Они действовали как синоби и служили тем, кто стоял у власти.\nЮра и Тама. Эти кошки-ниндзя сделали свой динамичный вход. Их очарование и воля заставляют глав. героя принять их. Но как он будет их поддерживать? Как в наше время использовать ниндзя? По мере того, как он размышляет над этим вопросом, в нашем герое зарождаются чувства..\nНо кто же шпионит за ними из тени?.. Это — душевная история о девушках-кошках-ниндзя!Ещё визуальных новелл на Switch (renpy).",
+        "description": "Desde tiempos inmemoriales, ha habido quienes tienen habilidades sobrehumanas. Estas criaturas, que parecen un cruce entre un hombre y una bestia, se llaman semihumanos. Actuaban como shinobi y servían a quienes estaban en el poder.\nYura y Tama. Estos gatos ninja hicieron su entrada dinámica. Su encanto cautivará a los jefes. héroe para aceptarlos. ¿Pero cómo los apoyará? ¿Cómo utilizar los ninjas hoy en día? Mientras reflexiona sobre esta pregunta, surgen sentimientos en nuestro héroe...\nPero, ¿quién las espía desde las sombras?... ¡Esta es una historia conmovedora sobre las chicas gato ninja! Más novelas visuales en Switch (renpy).",
         "title_id": "0100D54024B24000",
         "version": "1.1.0",
         "update_version": 65536,
@@ -145177,7 +145177,7 @@
             "https://i124.fastpic.org/thumb/2025/0331/7b/e9cd9b2343033fb57bf73d5f37eb5f7b.jpeg",
             "https://i124.fastpic.org/thumb/2025/0331/2d/b46f393e5f29df49a42460554a2cd62d.jpeg"
         ],
-        "description": "Создавайте и планируйте игру с помощью динамического построения колод! Постоянно создавайте, трансформируйте и перебирайте свои карты по мере прохождения игры и перед каждым сражением, с фиксированным размером колоды в 20 карт, необходимым для каждого боя.\nПредварительно просматривайте врагов, с которыми вам предстоит сражаться, перед каждой схваткой, что даст вам возможность тщательно спланировать свою стратегию. Без случайных событий ваш успех в ваших руках — а ваши творческие способности и навыки определят шансы на победу!..\n— Выбирайте из 4 различных классов, каждый из которых имеет разные стили игры.",
+        "description": "¡Crea y planifica tu juego con construcción dinámica de mazos! Crea, transforma y recicla constantemente tus cartas a medida que avanzas en el juego y antes de cada batalla, con un tamaño de mazo fijo de 20 cartas necesarias para cada batalla.\nObtén una vista previa de los enemigos con los que lucharás antes de cada encuentro, lo que te permitirá planificar cuidadosamente tu estrategia. Sin eventos aleatorios, tu éxito está en tus manos, ¡y tu creatividad y habilidades determinarán tus posibilidades de ganar!\n- Elige entre 4 clases diferentes, cada una con estilos de juego diferentes.",
         "title_id": "0100E710214E7000",
         "version": "2.8.9",
         "update_version": 655360,
@@ -147610,7 +147610,7 @@
             "https://i111.fastpic.org/thumb/2020/0131/9c/1ffce7c1626882ce778fa98f7f681e9c.jpeg",
             "https://i111.fastpic.org/thumb/2020/0131/c7/63bdd0d7063f02b95c9dcbb360006ac7.jpeg"
         ],
-        "description": "Новелла, которая перенесет вас в загадочные земли!.. В роли героя по имени Хаято, вы очнетесь неизвестно где и обнаружите, что не помните о своем прошлом совершенно ничего.\nМаг по имени Шиори предлагает помочь вам найти свой путь, и с её помощью вы станете учится сражаться с монстрами, выполнять квесты и помещать предметы в странное метафизическое пространство, называемое «инвентарь». Шиори полна решимости выяснить, в чём тут дело, и вы не остановитесь, пока не узнаете всю правду!",
+        "description": "¡Una novela corta que te llevará a tierras misteriosas!.. En el papel de un héroe llamado Hayato, despertarás en un lugar desconocido y descubrirás que no recuerdas absolutamente nada de tu pasado.\nUna maga llamada Shiori se ofrece a ayudarte a encontrar el camino y, con su ayuda, aprenderás a luchar contra monstruos, completar misiones y colocar objetos en un extraño espacio metafísico llamado \"inventario\". Shiori está decidida a descubrir qué es, ¡y no pararás hasta descubrir toda la verdad!",
         "title_id": null,
         "version": "1.0.0"
     },
@@ -147640,7 +147640,7 @@
             "https://i128.fastpic.org/thumb/2026/0809/b1/b03b33f78debf4b3ddc70a3eb489c8b1.jpeg",
             "https://i128.fastpic.org/thumb/2026/0809/ee/39e6d9849b0889e9d136123d91f654ee.jpeg"
         ],
-        "description": "Обычный парень Юма внезапно обнаруживает, что его скучная жизнь стала намного интереснее, повстречав загадочную молодую девушку по имени Ева. Откройте для себя радость жизни с миловидной горничной в этом трогательном визуальном романе!\nЮма Китами — типичный наемный раб: просыпайся, работай, спи, повторить. Из-за рутинной работы он почти лишился амбиций, а его повседневная жизнь наполнена бесконечными сверхурочными, из-за чего остаётся так мало времени для личной жизни, не говоря уже о женитьбе. Но все меняется одной тихой зимней ночью. Успев на последний синкансэн до дома, вы находите у входной двери девушку всего в нескольких мгновениях до морозной смерти.\nВы заводите её в свой дом и делаете всё, что в ваших силах, чтобы вернуть прекрасную незнакомку к жизни. Когда она наконец приходит в себя, девушка представляется как Ева и очень хочет поблагодарить вас за своё спасение. И ещё она предлагает стать вашей горничной!",
+        "description": "Yuma, un tipo normal y corriente, descubre de repente que su aburrida vida se ha vuelto mucho más interesante cuando conoce a una misteriosa joven llamada Eva. ¡Descubre la alegría de vivir con una linda doncella en esta conmovedora novela visual!\nYuma Kitami es el típico esclavo asalariado: despierta, trabaja, duerme, repite. La rutina de su trabajo lo ha dejado casi desprovisto de ambiciones, y su vida diaria está llena de interminables horas extras, lo que le deja poco tiempo para su vida personal, y mucho menos para el matrimonio. Pero todo cambia una tranquila noche de invierno. Después de tomar el último shinkansen en casa, encuentras a una chica en la puerta principal a pocos momentos de morir congelada.\nLa traes a tu casa y haces todo lo que esté a tu alcance para devolverle la vida a la hermosa desconocida. Cuando finalmente recupera el sentido, la niña se presenta como Eve y realmente quiere agradecerte por salvarla. ¡Y también se ofrece a convertirse en tu sirvienta!",
         "title_id": "0100A3C215B22000",
         "version": "1.0.0H",
         "titles": "0100A3C215B22000:0:"
@@ -148042,7 +148042,7 @@
         "publisher": "Pan Vision",
         "image_format": ".NSZ (comprimido ~40%, tamaño instalado 9.17 GB)",
         "interface_lang": "Inglés [ENG]",
-        "voice_lang": "норвежская, датская, Inglés",
+        "voice_lang": "Noruego, Danés, Inglés",
         "performance": "Sí (en 20.5.0, Atmosphere 1.9.5)",
         "multiplayer": "Hasta 2 jugadores",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6152982.jpg",
@@ -149523,7 +149523,7 @@
         "publisher": "Thunder Lotus Games",
         "image_format": ".NSZ (comprimido ~66%, tamaño instalado 3.75 GB)",
         "interface_lang": "Ruso, Inglés [RUS / ENG / Multi 9]",
-        "voice_lang": "исландский",
+        "voice_lang": "islandés",
         "performance": "Sí (en 6.2 Atmosphere)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/5682792.jpg",
@@ -150547,7 +150547,7 @@
             "https://i122.fastpic.org/thumb/2023/0830/3b/5b1a6979424c95f7c1611e1c01ace43b.jpeg",
             "https://i122.fastpic.org/thumb/2023/0830/9d/f1bc5385a026ffc7d6e28ae3c3961b9d.jpeg"
         ],
-        "description": "Пройдите все четыре варианта концовок, делая свой выбор за Руни, и откройте все CG-сцены по мере прохождения этого комичного хентай-приключения!..\nПосле того как в деревне девушки все жители постоянно проявляли своё неуважение, молодая Руни решает разыскать женщину-великаншу и попросить у неё помощи. Встречая леди Блерог, свирепую отставную воительницу, владеющую секретной витаминной сывороткой, она становится способной превратить любого человека в огромного великана!..",
+        "description": "¡Juega los cuatro finales, elige como Rooney y desbloquea todas las escenas generadas por computadora a medida que avanzas en esta cómica aventura hentai!...\nDespués de que todos los residentes de la aldea de las niñas mostraran constantemente su falta de respeto, el joven Rooney decide encontrar a la mujer giganta y pedirle ayuda. Al conocer a Lady Blerog, una feroz guerrera retirada que posee un suero vitamínico secreto, ¡se vuelve capaz de convertir a cualquier persona en un enorme gigante!",
         "title_id": "010057D01BA78000",
         "version": "1.0.0",
         "titles": "010057D01BA78000:0:"
@@ -153798,7 +153798,7 @@
             "https://i122.fastpic.org/thumb/2023/0727/62/06d35836af617f27b4b430fb49800b62.jpeg",
             "https://i122.fastpic.org/thumb/2023/0727/80/a03b243b318954c2c2cbc9effccd8380.jpeg"
         ],
-        "description": "Период Сэнгоку (яп. 戦国時代 сэнгоку дзидай, «Эпоха воюющих провинций»), со второй половины XV до начала XVII века. Завоюйте и объедините средневековую Японию под одним флагом, воплощая мечту Оды Нобунаги!\n— Игроков прикрывают верные слуги, которые действуют по собственному усмотрению. Система «доминионов» позволит вам захватывать и передавать территории слугам. Получившие землю слуги в свою очередь посвятят себя развитию клана. Разделите восхитительно детализированную Японию эпохи Сэнгоку и ведите ее к процветанию!",
+        "description": "El período Sengoku (戦国時代 sengoku jidai, “Era de los Estados Combatientes”), desde la segunda mitad del siglo XV hasta principios del XVII. ¡Conquista y une el Japón medieval bajo una sola bandera, cumpliendo el sueño de Oda Nobunaga!\n— Los jugadores están protegidos por servidores leales que actúan según su propia discreción. El sistema de \"dominio\" te permitirá capturar y transferir territorios a sirvientes. Los sirvientes que reciben la tierra se dedicarán a su vez al desarrollo del clan. ¡Comparte el Japón deliciosamente detallado de la era Sengoku y llévalo hacia la prosperidad!",
         "title_id": "0100F9A01B0A3000",
         "version": "1.1.1",
         "update_version": 720896,
@@ -156086,7 +156086,7 @@
             "https://i125.fastpic.org/thumb/2025/0511/93/a548cc2b1bedaeb72e158d2fff065493.jpeg",
             "https://i125.fastpic.org/thumb/2025/0511/11/b103dcbc33061a960c2ae08418305211.jpeg"
         ],
-        "description": "Чтобы вернуться в свой изначальный мир, вы вдвоём со своей любимой витьюбершей должны выполнить все миссии, поставленные Мастером Игры, и победить!.. Отправьтесь в путешествие по фентезийному миру, чтобы победить Короля Демонов.\nПо мере того как вы проводите всё больше и больше времени вместе, ваша связь крепнет. Но когда вы наконец-то вернётесь в свой изначальный мир, то снова станете обычным японским школьником и очередной тиражной витьюбершей.\nКуда же приведёт вас ваша горячая история любви?..Ещё визуальных новелл на Switch (renpy).",
+        "description": "Para regresar a tu mundo original, tú y tu YouTuber favorito debéis completar todas las misiones asignadas por el Game Master y ¡ganar!. Embárcate en un viaje a través de un mundo de fantasía para derrotar al Rey Demonio.\nA medida que pasan más y más tiempo juntos, su conexión se fortalece. Pero cuando finalmente regreses a tu mundo original, volverás a convertirte en un colegial japonés común y corriente y en otro YouTuber de circulación.\n¿A dónde te llevará tu ardiente historia de amor? Más novelas visuales en Switch (renpy).",
         "title_id": "0100003020D46000",
         "version": "1.0.1",
         "update_version": 65536,
@@ -156444,7 +156444,7 @@
             "https://i122.fastpic.org/thumb/2023/0624/ee/849583c9800a512578be5e6713f33eee.jpeg",
             "https://i122.fastpic.org/thumb/2023/0624/da/1aba767489bf0677b4c2c64a6c82ebda.jpeg"
         ],
-        "description": "Оригинальная Jazz Jackrabbit 2 представляет собой компьютерную игру в жанре платформер, производства Epic MegaGames и Orange Games, являющейся продолжением сериала Jazz Jackrabbit о приключениях кролика Джазза (Jazz). В этой части появляется возможность играть за его брата Спэза Слэкрэббит (Spaz) и сестру Лори Джэкрэббит (Lori).\nВ раздаче представлен порт игры Jazz² Resurrection на платформу Nintendo Switch + ресурсы оригинальной игры. Порт первой игры, Jazz Jackrabbit (OpenJazzNX) см. здесь.",
+        "description": "El Jazz Jackrabbit 2 original es un juego de ordenador de plataformas producido por Epic MegaGames y Orange Games, una continuación de la serie Jazz Jackrabbit sobre las aventuras del conejo Jazz. En esta parte, es posible jugar como su hermano Spaz Slackrabbit (Spaz) y su hermana Lori Jackrabbit (Lori).\nLa distribución presenta un port del juego Jazz² Resurrection a la plataforma Nintendo Switch + recursos del juego original. Para ver una versión del primer juego, Jazz Jackrabbit (OpenJazzNX), consulte aquí.",
         "title_id": null,
         "version": "2.2.1"
     },
@@ -158035,7 +158035,7 @@
         "publisher": "Perun Creative",
         "image_format": ".NSZ (comprimido ~56%, tamaño instalado 4.09 GB)",
         "interface_lang": "Ruso, Inglés [RUS / ENG / Multi 7]",
-        "voice_lang": "чешская",
+        "voice_lang": "checo",
         "performance": "Sí (en 18.1.0, Atmosphere 1.7.1)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6693445.jpg",
@@ -163355,7 +163355,7 @@
             "https://i125.fastpic.org/thumb/2025/0526/a6/8655d132893abf43c5f18e98310fbba6.jpeg",
             "https://i125.fastpic.org/thumb/2025/0526/50/f668a3e8508b785cbdc4c6c853884c50.jpeg"
         ],
-        "description": "Студия Sunsoft возвращется, чтобы познакомить игроков с 8-битной японской классикой! В ретро-коллекции SUNSOFT is Back! Retro Game Selection вас ждут три игры легендарного японского издательства эпохи 8 бит плюс один маджонг, которые впервые были переведены на английский язык! Кроме переводов на другие языки, все игры также получили ряд улучшений, которые сделают игровой процесс более приятным и щадящим для современного поколения игроков.\nОкунитесь в богатую историю студии SUNSOFT, сыграв в эти приключенческие хиты и классические экшены 80-х!\nВключённые игры:",
+        "description": "¡Sunsoft Studios regresará para presentarles a los jugadores el clásico japonés de 8 bits! ¡En la colección retro SUNSOFT está de vuelta! Retro Game Selection incluye tres juegos del legendario editor japonés de la era de los 8 bits, además de un mahjong, ¡que han sido traducidos al inglés por primera vez! Además de las traducciones a otros idiomas, todos los juegos también han recibido una serie de mejoras que harán que la experiencia de juego sea más agradable y agradable para la generación moderna de jugadores.\n¡Experimente la rica historia de SUNSOFT con estas exitosas aventuras y juegos de acción clásicos de los 80!\nJuegos incluidos:",
         "title_id": "010044601E722000",
         "version": "1.1.0",
         "update_version": 196608,
@@ -167131,7 +167131,7 @@
         "publisher": "Charles Games",
         "image_format": ".NSZ (comprimido ~25%, tamaño instalado 2.75 GB)",
         "interface_lang": "Ruso, Inglés [RUS / ENG / Multi 4]",
-        "voice_lang": "чешская",
+        "voice_lang": "checo",
         "performance": "Sí (en 14.1.1, Atmosphere 1.3.2)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6213242.jpg",
@@ -174728,7 +174728,7 @@
             "https://i123.fastpic.org/thumb/2024/0411/86/ee2233a23a1f696b469c7aae2817fe86.jpeg",
             "https://i123.fastpic.org/thumb/2024/0411/b8/9ce110c00d014375746ded24229a87b8.jpeg"
         ],
-        "description": "— П-пожалуйста, приходите в кафе «Сетария»!",
+        "description": "— ¡P-por favor ven al café Setaria!",
         "title_id": "01002F401D67C000",
         "version": "1.0.1",
         "update_version": 65536,
@@ -174795,7 +174795,7 @@
         "titles": "010047F012BE2000:65536:"
     },
     {
-        "title": "Трилогия Ghost in the Pool / Weirdo / Concealed [NSZ][ENG/RUS (Mod.)]",
+        "title": "Trilogía Fantasma en la piscina / Raro / Oculto [NSZ][ENG/RUS (Mod.)]",
         "size": "1.12 GB",
         "magnet": "magnet:?xt=urn:btih:2E600010007CB067B20AA4C1627519FD9FD5618D&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6591331",
@@ -174821,7 +174821,7 @@
             "https://i125.fastpic.org/thumb/2025/0628/03/7a5a636c50ac4cde09d4aa877a671003.jpeg",
             "https://i125.fastpic.org/thumb/2025/0628/92/f046cef2e7dee4a7c1a89106a5402492.jpeg"
         ],
-        "description": "Эта причудливая чёрно-белая визуальная новелла перенесет вас в традиционную историю ужасов. Станьте свидетелем кошмарных сцен и созерцайте ужасающие моменты, от которых вас просто вывернет наизнанку!..\nСюжет и художественный стиль основаны на оригинальной серии хоррор-комиксов «诡闻斋» (Guiwenzhai, Джуйвэньчжай), игра была воссоздана с нуля и разработана CASCHA совместно с оригинальным авторами комикса, JOEY.\nВсё началось со слуха о том, что в школьном бассейне завёлся призрак, особенно если прийти туда ночью. Вся школа знает об этом, но администрация предпочитает хранить молчание, и просто закрывает бассейн сразу после обычных дневных занятий..",
+        "description": "Esta fantástica novela visual en blanco y negro te transportará a una historia de terror tradicional. ¡Sé testigo de escenas de pesadilla y contempla momentos terroríficos que simplemente te pondrán del revés!\nLa historia y el estilo artístico se basan en la serie de cómics de terror original \"诡闻斋\" (Guiwenzhai), el juego fue recreado desde cero y desarrollado por CASCHA junto con los creadores del cómic original, JOEY.\nTodo empezó con el rumor de que había un fantasma en la piscina del colegio, sobre todo si vas allí de noche. Toda la escuela lo sabe, pero la administración prefiere guardar silencio y simplemente cierra la piscina inmediatamente después de las clases diurnas habituales.",
         "title_id": "010089302307C000",
         "version": "2.0.0.4",
         "update_version": 262144,
@@ -181963,7 +181963,7 @@
             "https://i114.fastpic.org/thumb/2021/0422/f7/2250186e4a458e542222a23e2618b8f7.jpeg",
             "https://i114.fastpic.org/thumb/2021/0422/0d/075b1261418eb2cb2b71ae0e9cec490d.jpeg"
         ],
-        "description": "Представляем вам 2D-файтинг, в котором собираются персонажи из популярной серии ролевых игр «Shining». Шесть новых игроков будут участвовать в горячем сражении с 21 персонажами!.. В вашем распоряжении также: Рюга, Пэйрон, Рейдж, Сакуя, Алтина, Розелинда, Мелти, Фенрир, Рик, Урюкихимэ, Дилан, Руна, Мисти, Соня, Сяомэй и Исаак!\nОригинальный рассказ записан с полной голосовой озвучкой, а новая система «Навыков» создаст каждому свой стиль боя, где вы можете сражаться с соперниками, как пожелаете!..",
+        "description": "Presentamos un juego de lucha en 2D que reúne a personajes de la popular serie Shining RPG. ¡Seis nuevos jugadores participarán en una apasionante batalla con 21 personajes!... ¡También a tu disposición: Ryuga, Peiron, Reige, Sakuya, Altina, Roselinda, Melty, Fenrir, Rick, Uryukihime, Dylan, Runa, Misty, Sonya, Xiaomei e Isaac!\nLa historia original está grabada con actuación de voz completa y el nuevo sistema de \"Habilidades\" creará un estilo de lucha para todos, ¡donde podrás luchar contra tus oponentes como desees!",
         "title_id": "0100C4400CB7C000",
         "version": "1.0.1",
         "update_version": 65536,
@@ -182900,7 +182900,7 @@
             "https://i122.fastpic.org/thumb/2023/1124/65/e874b0e4ba3b9903bb13dc3c03aa4565.jpeg",
             "https://i122.fastpic.org/thumb/2023/1124/18/86b39b8f958c663ba51f361da5825a18.jpeg"
         ],
-        "description": "Эффективно сжигайте лишние объёмы с помощью тренировки мышц и аэробных упражнений!.. Сочетая высокоинтенсивную тренировку, приседания и скручивания мышц живота с аэробными упражнениями, такими как бокс, джазовый танец, самба и аэробика, эта фитнес-игра предлагает вам полноценную программу упражнений с джойконами, дома!\n45 типов движений, направленных на тренировку мышц и анаэробные упражнения, такие как выпады, прыжки и скручивания, позволяя реализовать методы HIIT специально на Nintendo Switch.\nАэробные упражнения, такие как танцы и бокс! Набор включает в себя 20 типов аэробных упражнений «Ритм-Фит» в течение длительного периода времени, приводящий тело в ритм. Попробуйте необычные танцы, такие как «Парапара» и «Отагей», чтобы развлечься!\nА великолепные японские актеры озвучки (сэйю) будут поддерживать ваш дух! Пять инструкторов с разными характерами не только дают полезные спортивные советы: как правильно двигаться, ставить руки и ноги, но также замотивируют вас и в нужный момент поддержат в вашей повседневной деятельности.Видеотрейлер.",
+        "description": "¡Quema grasa eficazmente con entrenamiento muscular y ejercicio aeróbico!... Combinando entrenamiento de alta intensidad, sentadillas y abdominales con ejercicios aeróbicos como boxeo, danza jazz, samba y aeróbic, este juego de fitness te ofrece un programa completo de ejercicios con joycons, ¡en casa!\n45 tipos de movimientos apuntan al entrenamiento muscular y ejercicios anaeróbicos como estocadas, saltos y abdominales, trayendo técnicas HIIT específicamente a Nintendo Switch.\n¡Ejercicios aeróbicos como baile y boxeo! El conjunto incluye 20 tipos de ejercicios aeróbicos “Rhythm-Fit” durante un largo período de tiempo, poniendo el cuerpo en ritmo. ¡Prueba bailes inusuales como Parapara y Otagay para divertirte!\n¡Y los increíbles actores de doblaje japoneses (actores de voz) te mantendrán en alto! Cinco instructores con diferentes personalidades no sólo te darán útiles consejos deportivos: cómo moverte correctamente, colocar brazos y piernas, sino que también te motivarán y apoyarán en tus actividades diarias en el momento adecuado. Vídeo tráiler.",
         "title_id": "0100514016CAC000",
         "version": "1.1.0",
         "update_version": 262144,
@@ -185031,7 +185031,7 @@
             "https://i122.fastpic.org/thumb/2023/1002/fc/8d0d924290fe559a5a270c23f65c3efc.jpeg",
             "https://i122.fastpic.org/thumb/2023/1002/0d/750301051c9317fd0d55662499752e0d.jpeg"
         ],
-        "description": "Хотели бы вы начать любовный роман со своим сэмпаем, которую так желали? «Дневник медицинского осмотра: захватывающие дни для меня и моего сэмпая» — прекрасная визуальная новелла с плавной анимацией персонажей при помощи системы E-mote в формате Full HD!..\nТакуя только что закончил медшколу и недавно начал работать интерном в местной поликлинике. Назначенным ему непосредственным наставником стала его сэмпай, на которую он станет равняться, Рё. Воссоединитесь ли вы со своей подругой детства Мио или поддадитесь искушениям Рё — решать только вам!\nВо второй части, «Второй странице дневника мед. осмотра: Ещё одна история захватывающих дней меня и моего сэмпая» зачинается новая история любви между молодым врачом-ординатором и простой медсестрой!..Ещё визуальных новелл на Switch (renpy).",
+        "description": "¿Te gustaría comenzar la historia de amor que tanto deseas con tu senpai? \"Diario médico: Días emocionantes para mí y mi Senpai\" es una hermosa novela visual con una animación de personajes fluida que utiliza E-mote en Full HD....\nTakuya acaba de graduarse de la escuela de medicina y recientemente comenzó a trabajar como pasante en una clínica local. Su mentor directo asignado era su senpai, a quien admiraría, Ryo. ¡Depende de ti reunirte con tu amiga de la infancia Mio o ceder a las tentaciones de Ryo!\nEn la segunda parte, \"La segunda página del diario médico. Examen: ¡Otra historia de los días emocionantes de mi senpai y yo\" comienza una nueva historia de amor entre un joven médico residente y una simple enfermera!...Más novelas visuales en Switch (renpy).",
         "title_id": "01002B500FEE6000",
         "version": "1.0.0",
         "titles": "01002B500FEE6000:0:;0100205013BE2000:0:"
@@ -185271,7 +185271,7 @@
             "https://i124.fastpic.org/thumb/2025/0319/c8/ae81aec2c1d187b5a3e46d9a8d552fc8.jpeg",
             "https://i124.fastpic.org/thumb/2025/0319/f4/ae710ca2aac356b8311032521235bef4.jpeg"
         ],
-        "description": "Такуя только что закончил мед. школу и недавно начал работать интерном в местной поликлинике. Назначенным ему непосредственным наставником стала его сэмпай, на которую он станет равняться, Рё. Воссоединитесь ли вы со своей подругой детства Мио или поддадитесь искушениям Рё — решать только вам!\nВо второй части, «Второй странице дневника медосмотра: Ещё одна история захватывающих дней меня и моего сэмпая» зачинается новая история любви между молодым врачом-ординатором и простой медсестрой!..\nЭто официальные игры; неофициальные renpy-порты без цензуры на японском см. тут.Ещё визуальных новелл на Switch (renpy).",
+        "description": "Takuya acaba de terminar su medicina. escuela y recientemente comencé a trabajar como pasante en una clínica local. Su mentor directo asignado era su senpai, a quien admiraría, Ryo. ¡Depende de ti reunirte con tu amiga de la infancia Mio o ceder a las tentaciones de Ryo!\nEn la segunda parte, “La segunda página del diario de exámenes médicos: Otra historia de los emocionantes días entre mi senpai y yo”, ¡comienza una nueva historia de amor entre un joven médico residente y una simple enfermera!...\nEstos son juegos oficiales; Para ver ports de renpy no oficiales y sin censura en japonés, consulte aquí. Más novelas visuales en Switch (renpy).",
         "title_id": "0100DAA021544000",
         "version": "1.0.0",
         "titles": "0100DAA021544000:0:"
@@ -186662,7 +186662,7 @@
             "https://i125.fastpic.org/thumb/2025/0625/8c/4eff135453fb91f8f63f361f3ef5138c.jpeg",
             "https://i125.fastpic.org/thumb/2025/0625/0c/f9ffc4decbdb0a8aac38b46c2dd27b0c.jpeg"
         ],
-        "description": "Хватаете КРЫСУ, трясёте и наслаждаетесь. Была проблема в жизни – нет проблемы в жизни! Пробуйте и экспериментируйте! RATSHAKER – радикальное решение проблем с КРЫСАМИ! Надоели вечно снующие крысы? Скажите им «Пока!» с RATSHAKER – революционным средством для борьбы с вредителями! Берёте в руку, встряхиваете, а остальное за вас делает RATSHAKER! Прощайте крысоловки, разбрызганные мозги и испорченные резиновые перчатки!\nС RATSHAKER решение – в ваших руках! Почувствуйте себя главным и трясите КРЫСУ, пока та не сдастся! Чем сильнее вы её трясёте, тем вернее разрешаются все ваши проблемы! RATSHAKER – быстродействующее, простое и высокоэффективное средство для решения всех ваших проблем.\nЗачем скачивать RATSHAKER*?",
+        "description": "Coge la RAT, agítala y disfruta. Había un problema en la vida; ¡no hay ningún problema en la vida! ¡Prueba y experimenta! RATSHAKER: ¡una solución radical a los problemas con RATAS! ¿Estás cansado de que las ratas siempre corran por ahí? Diles \"¡Adiós!\" con RATSHAKER: ¡un producto revolucionario para el control de plagas! ¡Lo tomas en tu mano, lo agitas y RATSHAKER hace el resto por ti! ¡Adiós trampas para ratas, cerebros salpicados y guantes de goma arruinados!\n¡Con RATSHAKER la solución está en tus manos! ¡Siente que estás a cargo y agita la RATA hasta que se rinda! ¡Cuanto más lo agite, más probabilidades habrá de que se resuelvan todos sus problemas! RATSHAKER es una solución rápida, sencilla y muy eficaz para solucionar todos tus problemas.\n¿Por qué descargar RATSHAKER*?",
         "title_id": "01008DB0233C8000",
         "version": "1.0.1",
         "update_version": 65536,
@@ -189443,7 +189443,7 @@
             "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/0e8021bf1abace8f7ddbe8cd85fa6ef9c230c93355e394f765ba63fd789b7736.jpg&output=jpg",
             "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/4fc1bdf844ce7228ee28c4fa6382ed9b0258f17933a4285d637c2b24ee240a40.jpg&output=jpg"
         ],
-        "description": "Помогите Коулу отомстить злому «Скауту» и наглой кибернетической компании, которая уволила его с работы. Решайте головоломки, взламывайте аккаунты и не позволяйте отделу кибербезопасности захватить развивающуюся систему искусственного интеллекта. Но вскоре то, что начинается как простой акт мести, перерастает в нечто, от чего Коул больше никогда не может уйти..\nГоловоломки включают в себя быстрое объединение цепочек чисел, чтобы обойти меры безопасности и позаимствовать деньги корпораций. По мере того, как ИИ «Разведчик» узнаёт всё больше трюков, Chained бросит вызов вашей ловкости и предположениям о том, чего может стоить холодная месть.",
+        "description": "Ayuda a Cole a vengarse del malvado Scout y de la arrogante empresa de cibernética que lo despidió de su trabajo. Resuelva acertijos, piratee cuentas y evite que el departamento de ciberseguridad se haga cargo de su sistema de inteligencia artificial en desarrollo. Pero pronto lo que comienza como un simple acto de venganza se convierte en algo de lo que Cole nunca podrá escapar.\nLos acertijos implican conectar rápidamente cadenas de números para eludir las medidas de seguridad y pedir prestado dinero corporativo. A medida que AI Scout aprenda más trucos, Chained desafiará tu destreza y tus conjeturas sobre el costo de la fría venganza.",
         "title_id": "01000B9011596000",
         "version": "1.0.0",
         "titles": "01000B9011596000:0:"
@@ -189800,7 +189800,7 @@
             "https://i123.fastpic.org/thumb/2024/0325/90/a46dfc01be9699393c064885d887d890.jpeg",
             "https://i123.fastpic.org/thumb/2024/0325/2f/8e3b905e967ddf9a7899ce5a6327d32f.jpeg"
         ],
-        "description": "ТРОГДОР! — это весёлая аркадная игра, основанная на похождениях персонажа-дракона Трогдора из Strong Bad Email. Трогдор давит крестьян и сжигает дома, избегая при этом рыцарей и лучников.\nВ ролях (в порядке появления): Трогдор, Перес, Хакворт, Стив, Красный и синий рыцари, Сиамские лучники, Стронг Плохой, Керрек. А ночью есть время для... Трогдора!\nХотя в оригинальную игру по-прежнему можно играть в онлайне на современных устройствах благодаря HTML5, именно этот проект направлен на расширение оригинальной версии новыми функциями и многоплатформенными библиотеками, которые позволяют нативно портировать ее на широкий спектр систем: PSP, Wii U, Wii, Gamecube, 3DS, PS Vita, ПК и Nintendo Switch.",
+        "description": "¡TROGDOR! es un divertido juego arcade basado en las aventuras del personaje dragón Trogdor de Strong Bad Email. Trogdor aplasta a los campesinos y quema casas, evitando al mismo tiempo a los caballeros y arqueros.\nElenco (en orden de aparición): Trogdor, Pérez, Hackworth, Steve, Caballeros Rojos y Azules, Arqueros Siameses, Fuerte el Malo, Kerrek. Y por la noche hay tiempo para... ¡Trogdor!\nSi bien el juego original aún se puede jugar en línea en dispositivos modernos gracias a HTML5, este proyecto en particular tiene como objetivo expandir la versión original con nuevas características y bibliotecas multiplataforma que permitan su portabilidad nativa a una amplia gama de sistemas: PSP, Wii U, Wii, Gamecube, 3DS, PS Vita, PC y Nintendo Switch.",
         "title_id": null,
         "version": "2.3"
     },
@@ -189891,7 +189891,7 @@
             "https://i124.fastpic.org/thumb/2024/1212/03/f878e4c9c68761f44f607227a3cce503.jpeg",
             "https://i124.fastpic.org/thumb/2024/1212/56/19c9353717067926f14392617b234f56.jpeg"
         ],
-        "description": "Собакевича Пинкшейк снова украл Злой Скелето-Демон. Да как он ваще посмел?!..\nТеперь Пинкшейк должна использовать все свои супер-навыки, чтобы оживить четвероного любимца и помешать коварным планам Злодея. В стиле старого доброго классического 3D-платформера, прыгая с одного парящего острова на другой, используя мощный рывок и свой верный крюк, достигайте всё более дальних мест местного мира. И не забудьте своё главное оружие — зонтик!..\nОт русского разработчика.\nВидеотрейлер.Ещё лоу-поли 3D игр, похожих на эпоху PS1-PSX.",
+        "description": "Sobakevich Pinkshake fue robado nuevamente por el demonio esqueleto malvado. ¿Cómo se atreve finalmente?\nAhora Pinkshake debe usar todas sus súper habilidades para revivir a su mascota de cuatro patas y detener los malvados planes del Villano. Al estilo de un buen juego de plataformas clásico en 3D, salta de una isla flotante a otra, usando un poderoso tablero y tu confiable gancho de agarre, para llegar a lugares cada vez más distantes en el mundo local. Y no olvides tu arma principal: ¡un paraguas!...\nDe un desarrollador ruso.\nVídeo tráiler. Más juegos 3D de baja poli similar a la era PS1-PSX.",
         "title_id": null,
         "version": "1.2"
     },
@@ -192162,7 +192162,7 @@
             "https://i122.fastpic.org/thumb/2023/0721/93/8606d2709e797a279428670231305493.jpeg",
             "https://i122.fastpic.org/thumb/2023/0721/25/5fc640fc39254b3e4ccb087b1aceb225.jpeg"
         ],
-        "description": "Эдвард «Нед» Келли (3 июня 1854 — 11 ноября 1880, Мельбурн) — австралийский бушрейнджер XIX века, разбойник, известный своими дерзкими ограблениями банков, казнён через повешение за многочисленные нарушения закона. Предания и баллады о подвигах Неда Келли, где он предстаёт как «благородный разбойник», появились ещё при его жизни и стали неотъемлемой частью австралийского народного фольклора. Отношение к Неду Келли на удалённом материке далеко от однозначного: часть австралийцев считает его безжалостным убийцей, а часть — символом сопротивления колониальным властям и воплощением особенностей национального характера.\nПрорвитесь сквозь полчища врагов в образе Железного Неда в захватывающем приключенческом платформере, действие которого разворачивается в богатой на исторический бэкграунд австралийской деревенской глубинке.\n2D-платформер под DOOM, основанный на документальной биографии одного из самых печально известных преступников Австралии: пробирайтесь сквозь бесконечные полчища врагов, используя оригинальное, умасшедшее оружие; исследуйте закрученный взгляд на реальные события с участием легенд Страны Кенгуру!",
+        "description": "Edward \"Ned\" Kelly (3 de junio de 1854 - 11 de noviembre de 1880, Melbourne) fue un bandido y forajido australiano del siglo XIX conocido por sus atrevidos robos a bancos, ejecutados en la horca por numerosas violaciones de la ley. Leyendas y baladas sobre las hazañas de Ned Kelly, donde aparece como un \"noble ladrón\", aparecieron durante su vida y se convirtieron en una parte integral del folclore australiano. La actitud hacia Ned Kelly en el remoto continente está lejos de ser inequívoca: algunos australianos lo consideran un asesino despiadado, y otros lo consideran un símbolo de resistencia a las autoridades coloniales y la encarnación de las características del carácter nacional.\nÁbrete camino a través de hordas de enemigos como Iron Ned en una emocionante aventura de plataformas ambientada en el histórico interior de Australia.\nUn juego de plataformas DOOM en 2D basado en la biografía documental de uno de los criminales más famosos de Australia: ábrete camino a través de hordas interminables de enemigos usando armas originales y locas; ¡Explora una mirada retorcida a eventos reales que involucran leyendas del País Canguro!",
         "title_id": "0100CF301B848000",
         "version": "1.0.0",
         "titles": "0100CF301B848000:0:"
@@ -195543,7 +195543,7 @@
             "https://i123.fastpic.org/thumb/2024/0219/50/ace9f3fdaf606a414e6a5dc165a40950.jpeg",
             "https://i123.fastpic.org/thumb/2024/0219/4c/3a6f53d8df3a61d0cfdba2ffac444c4c.jpeg"
         ],
-        "description": "Похоже, ты очень устал, парень. Позволь мне налить тебе выпить.\nГлавный герой, то есть вы натыкаетесь на «Stella Abyss», маленький сокрытый ото всех глаз бар в уголке города, направляемый парящими ветрами, и открываете туда дверь.\nНапившись и заснув под приготовленный напиток, рекомендованный странным барменом, ГГ просыпается от эха в своей голове в незнакомом волшебном поселении. И перед вами стоит загадочное существо, парящее в воздухе, с цветущими цветами вокруг.\nЭта игра — просто сон нетрезвого человека, «Пьяный мир»?.. Вы, без руки и лица, оказались в ловушке здешнего мира грёз, чтобы это выяснить!..",
+        "description": "Parece que estás muy cansado, chico. Déjame servirte un trago.\nEl personaje principal, es decir, te topas con Stella Abyss, un pequeño bar escondido en un rincón de la ciudad, guiado por fuertes vientos, y abres la puerta allí.\nDespués de emborracharse y quedarse dormido con una bebida preparada recomendada por un extraño camarero, GG se despierta de un eco en su cabeza en un asentamiento mágico desconocido. Y frente a ti se encuentra una criatura misteriosa, flotando en el aire, con flores floreciendo a su alrededor.\n¿Este juego es solo el sueño de una persona borracha, \"Drunk World\"?... ¡Tú, sin mano ni cara, estás atrapado en el mundo de los sueños local para descubrirlo!...",
         "title_id": "010042A01D936000",
         "version": "1.0.0",
         "titles": "010042A01D936000:0:"
@@ -196123,7 +196123,7 @@
         "publisher": "Means Interactive",
         "image_format": ".NSZ (comprimido ~51%, tamaño instalado 0.98 GB)",
         "interface_lang": "Inglés [ENG]",
-        "voice_lang": "выдуманная",
+        "voice_lang": "ficticio",
         "performance": "Sí (en 14.1.2, Atmosphere 1.3.2)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6108621.jpg",
@@ -196152,7 +196152,7 @@
         "publisher": "Nakana.io",
         "image_format": ".NSZ (comprimido ~22%, tamaño instalado 1.08 GB)",
         "interface_lang": "Inglés [ENG]",
-        "voice_lang": "датская",
+        "voice_lang": "danés",
         "performance": "Sí (en 11.0.0, Atmosphere 1.1.1)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6122061.jpg",
@@ -200234,7 +200234,7 @@
             "https://i123.fastpic.org/thumb/2024/0824/e8/87e94ecda251f41ec3c9d1315fd91ae8.jpeg",
             "https://i123.fastpic.org/thumb/2024/0824/60/98f1bec4439297c24861a753d3f72b60.jpeg"
         ],
-        "description": "Трилогия загадочного приключения «A Clockwork Leyline», действие которого разворачивается в необычной школе, где существует настоящая магия теперь доступно в Full HD-качестве на Nintendo Switch!\nГлавного героя направляют в «Отдел расследования особых ситуаций» в первый же день его поступления в «Академию Тэнбин Рури». Роль этого филиала — решать магические происшествия, происходящие в старшей школе. Раскрывая различные дела, главный герой (то есть, вы) с друзьями столкнуться лицом к лицу с таинственной чародейской силой, сокрытой в обыкновенной японской школе...\nСборник включает в себя все 3 вышедшие части игры:",
+        "description": "¡Una trilogía de aventuras misteriosas, ambientada en una escuela inusual donde existe la magia real, ahora está disponible en Full HD en Nintendo Switch!\nEl personaje principal es enviado al “Departamento de Investigación de Situaciones Especiales” el primer día de su admisión a la Academia Tenbin Ruri. La función de esta rama es resolver incidentes mágicos que ocurren en la escuela secundaria. Resolviendo varios casos, el personaje principal (es decir, tú) y sus amigos se encontrarán cara a cara con un misterioso poder mágico escondido en una escuela japonesa común y corriente...\nLa colección incluye las 3 partes lanzadas del juego:",
         "title_id": "0100983013C9A000",
         "version": "1.0.0",
         "titles": "0100983013C9A000:0:"
@@ -200708,7 +200708,7 @@
             "https://i115.fastpic.org/thumb/2021/0715/76/a40eb692fe91804306fd7c493c876d76.jpeg",
             "https://i115.fastpic.org/thumb/2021/0715/76/9bad4934cbb028c903aaaef637231076.jpeg"
         ],
-        "description": "Сюрреалистичный японский хоррор в декорациях ностальгического жилого района Японии 2000-х годов!\nМосаико Судзуки 7 лет. Вороны каркают в святилищах, осьминоги гуляют в парках. Закатное солнце светит в окна домов.\nЭто всё — знакомый девочке город, но что-то тут всё же идёт не так..",
+        "description": "¡Terror japonés surrealista ambientado en una nostálgica zona residencial del Japón de la década de 2000!\nMosaico Suzuki tiene 7 años. Los cuervos graznan en los santuarios, los pulpos pasean por los parques. El sol poniente brilla a través de las ventanas de las casas.\nToda esta es una ciudad familiar para la chica, pero algo todavía sale mal aquí...",
         "title_id": "0100B40013CF2000",
         "version": "1.0.2",
         "update_version": 131072,
@@ -200875,7 +200875,7 @@
         "interface_lang": "Inglés [ENG]",
         "voice_lang": "Sin voces",
         "performance": "Sí (en 16.0.3, Atmosphere 1.5.4)",
-        "multiplayer": "до 4 игрооков",
+        "multiplayer": "hasta 4 jugadores",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6278650.jpg",
         "screenshots": [
             "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/89915e643483d50cb9d65ee775c89c4fbb5b31c26af3cb93717d21dee66b5271.jpg&output=jpg",
@@ -202825,7 +202825,7 @@
             "https://i120.fastpic.org/thumb/2022/0629/7f/4f1403e784ecd17a8cec32ecfd360c7f.jpeg",
             "https://i120.fastpic.org/thumb/2022/0629/06/8f615ba03436aaf315e3f1af8b99cc06.jpeg"
         ],
-        "description": "Сражайтесь с космическими пиратами вместе с Рапунцель, девушкой-андроидом с лучшими и длиннейшими волосами в мире! Чтобы защитить драгоценное убежище, где обитает её раса Джимо, милая инопланетянка Роуз с андроидом должны выполнить свою миссию.\nОружие Рапунцель — прыжки и волосы. Вместо рук и ног, мечей и магии Рапунцель размахивает своими длинными волосами, чтобы выбрасывать космических пиратов, подпрыгивая с помощью суперустройств.\nСмогут ли Рапунцель и Роза, миленькое пушистое инопланетное существо, благополучно выбраться из убежища вместе с вашей помощью?..",
+        "description": "¡Lucha contra los piratas espaciales con Rapunzel, la chica androide con el cabello mejor y más largo del mundo! Para proteger el precioso refugio donde vive su raza Jimoh, la linda alienígena Rose y su androide deben completar su misión.\nLas armas de Rapunzel son el salto y el pelo. En lugar de brazos y piernas, espadas y magia, Rapunzel balancea su largo cabello para expulsar a los piratas espaciales, rebotando con la ayuda de súper artilugios.\n¿Podrán Rapunzel y Rose, la linda criatura alienígena peluda, salir del refugio de manera segura con tu ayuda?",
         "title_id": "0100BD8016D2C000",
         "version": "1.01",
         "update_version": 65536,
@@ -202988,7 +202988,7 @@
         "developer": "Fred Wood",
         "publisher": "Screenwave Media",
         "image_format": "NSP",
-        "interface_lang": "Русскйи, Inglés [RUS / ENG / Multi 11]",
+        "interface_lang": "Ruso, Inglés [RUS / ENG / Multi 11]",
         "voice_lang": "Sin voces",
         "performance": "Sí (en 14.1.2, Atmosphere 1.3.2)",
         "multiplayer": "Hasta 2 jugadores",
@@ -205773,7 +205773,7 @@
             "https://i123.fastpic.org/thumb/2024/0730/e5/825ecd33c929a71ed762ad6bdec73ee5.jpeg",
             "https://i123.fastpic.org/thumb/2024/0730/9d/0564da6c439775ebbefb202bc45dfe9d.jpeg"
         ],
-        "description": "Сумасшедшая схватка между Kamen Rider и SHOCKER теперь показана в визуальном стиле SD, с различными системами усиления. Игроки смогут насладиться боевыми сценами, в которых они смогут в мгновение ока уничтожить врагов, используя свой собственный финальный приём.\nБудьте побеждены и восстаньте вновь! Сможете ли вы сразиться с Камен Райдером и сделать так, чтобы люди оставались людьми?",
+        "description": "La loca pelea entre Kamen Rider y SHOCKER ahora se muestra en estilo visual SD, con diferentes sistemas de encendido. Los jugadores podrán disfrutar de escenas de combate en las que podrán destruir a sus enemigos en un abrir y cerrar de ojos usando su propio movimiento final.\n¡Sé derrotado y levántate de nuevo! ¿Puedes luchar contra Kamen Rider y hacer que la gente siga siendo gente?",
         "title_id": "0100CD40192AC000",
         "version": "1.0.2",
         "update_version": 131072,
@@ -206075,7 +206075,7 @@
         "titles": "01000D101FB6C000:65536:"
     },
     {
-        "title": "Рукавичка / Rukavychka (port ) [NSP][Multi]",
+        "title": "Guante / Rukavychka (puerto) [NSP][Multi]",
         "size": "26.9 MB",
         "magnet": "magnet:?xt=urn:btih:580FBE990AF7F2B7E2772DD665B9FD18918C965F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6505226",
@@ -207253,7 +207253,7 @@
         "developer": "Limansia Games",
         "publisher": "17Studio",
         "image_format": ".NSZ (comprimido ~39%, tamaño instalado 0.19 GB)",
-        "interface_lang": "без текста",
+        "interface_lang": "sin texto",
         "voice_lang": "Sin voces",
         "performance": "Sí (en 16.0.1, Atmosphere 1.5.1)",
         "multiplayer": "No",
@@ -207593,7 +207593,7 @@
             "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/fa48590d5afb06c3e8db767ca9ef141f3d49e436cd5233ac3f5bbffa3e27d799.jpg&output=jpg",
             "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/a37b16ddf86cda13b969b2efeb90ba37f5e69a892f9b79a9efcba65e47a60b6d.jpg&output=jpg"
         ],
-        "description": "Поле битвы со множеством врагов и союзников. Ваши солдаты будут сражаться или отступать в бою по своему усмотрению. Вы — наблюдаете за действиями своих войск и можете либо переместить персонажей, находящихся в опасности, в безопасное место либо отправить сильного персонажа, чтобы он помог победить врагов — и привести свою армию к победе!\nИгра была впервые выпущена в 1988 году на японский PC-9800 под названием «First Queen». В новой версии игровой экран был увеличен, и в боях теперь можно использовать 2-й батальон войск, а общий игровой процесс был модернизирован!\nПервая королева, родившаяся в Орнике. Королева полна амбиций по контролю над миром и начала поход на юг. Страны, которые столкнулись с ней, не были объединены и пали перед ее армией, идущей к Орнику. С падением своей страны граф Ричмонт начинает контратаку с солдатами Крусибла. Победа над вражеским лидером может превратить соответствующие вражеские войска в союзников!",
+        "description": "Un campo de batalla con muchos enemigos y aliados. Tus soldados lucharán o se retirarán en la batalla como mejor les parezca. Supervisas las acciones de tus tropas y puedes mover a los personajes en peligro a un lugar seguro o enviar un personaje fuerte para ayudar a derrotar a tus enemigos y llevar a tu ejército a la victoria.\nEl juego se lanzó por primera vez en 1988 en el PC-9800 japonés con el título \"First Queen\". En la nueva versión, la pantalla del juego se ha ampliado y el segundo batallón de tropas ahora se puede utilizar en batallas, ¡y la jugabilidad general se ha modernizado!\nLa primera reina nacida en Ornica. La reina está llena de ambiciones de controlar el mundo y ha iniciado una campaña hacia el sur. Los países que la enfrentaron no estaban unidos y cayeron ante su ejército que marchaba hacia Ornik. Con la caída de su país, el conde de Richmont lanza un contraataque con los soldados del Crucible. ¡Derrotar a un líder enemigo puede convertir a las tropas enemigas correspondientes en aliados!",
         "title_id": "0100FEF019CF8000",
         "version": "1.0.0",
         "titles": "0100FEF019CF8000:0:"
@@ -215602,7 +215602,7 @@
             "https://i123.fastpic.org/thumb/2024/0615/31/952c8412fc042a5bd9719ec1daf8b831.jpeg",
             "https://i123.fastpic.org/thumb/2024/0615/1d/28ee4f053f2139675893c40871c0f91d.jpeg"
         ],
-        "description": "Перенеситесь в таинственный Мир Духов, каждый из которых преследует свои цели и имеет свои мотивы. Пока вы, сами того не сознавая, будете принимать решения, которые будет диктовать ваш характер, перед вами будут разворачиваться многие и многие ветки сюжета. В отдельные участки игры смогут попасть только люди с определенными чертами характера!",
+        "description": "Transpórtate al misterioso Mundo de los Espíritus, cada uno de los cuales persigue sus propios objetivos y tiene sus propios motivos. Mientras tú, sin darte cuenta, tomas decisiones que serán dictadas por tu personaje, muchas, muchas ramas de la trama se desarrollarán ante ti. ¡Solo las personas con ciertos rasgos de carácter podrán acceder a ciertas áreas del juego!",
         "title_id": "010065501D324000",
         "version": "0.5.81",
         "titles": "010065501D324000:0:"
