@@ -1,6 +1,6 @@
 # Кандидаты в магазин хоумбрю
 
-Обновлено: 2026-12-04. Чтобы добавить проект, впишите его в `homebrew-sources.json` (раздел `packages`).
+Обновлено: 2026-12-05. Чтобы добавить проект, впишите его в `homebrew-sources.json` (раздел `packages`).
 
 ## Нужна проверка
 
@@ -10,7 +10,7 @@
 | [2003scape/rsc-c](https://github.com/2003scape/rsc-c) | 136 | mudclient177-rev1 | 2022-04-01 | mudclient177-linux-x86_64.tar.gz, mudclient177-web.zip, mudclient177-wii.zip, mudclient177-windows-x86_64.zip, mudclient |
 | [AlvaroEPena/bo2-360-nx](https://github.com/AlvaroEPena/bo2-360-nx) | 20 | Release-1.1.0 | 2026-11-04 | bo2-360-nx-gamefiles-shader-extractor.zip, bo2-360-nx-release-1.1.0-switch+windows-build-kit.zip, bo2-360-nx-switch-PGO- |
 | [AndryTheBeast/Songate](https://github.com/AndryTheBeast/Songate) | 12 | v2.2.1 | 2026-11-24 | songate-manifest.json, SongateAND-2.2.1.apk, SongateNX-2.2.1.zip, SongateWIN-2.2.1.exe |
-| [Angle-Brackets/UprisingRecompiled](https://github.com/Angle-Brackets/UprisingRecompiled) | 121 | v0.3.6 | 2026-12-04 | uprising-recompiled-linux-x64.tar.gz, uprising-recompiled-macos-arm64.dmg, uprising-recompiled-windows-x64.exe, uprising |
+| [Angle-Brackets/UprisingRecompiled](https://github.com/Angle-Brackets/UprisingRecompiled) | 123 | v0.3.7 | 2026-12-05 | uprising-recompiled-linux-x64.tar.gz, uprising-recompiled-macos-arm64.dmg, uprising-recompiled-windows-x64.exe, uprising |
 | [Angle-Brackets/kickstand](https://github.com/Angle-Brackets/kickstand) | 0 | v0.1.2 | 2026-11-13 | kickstand-0.1.2-aarch64-apple-darwin.tar.gz, kickstand-0.1.2-x86_64-apple-darwin.tar.gz, kickstand-0.1.2-x86_64-pc-windo |
 | [Antman2023/UURemote-ns](https://github.com/Antman2023/UURemote-ns) | 17 | v0.1.11 | 2026-11-26 | SHA256SUMS, UURemote-ns-0.1.11-switch.zip, UURemote-ns.nro |
 | [ArakiW/switch-dsh-client](https://github.com/ArakiW/switch-dsh-client) | 0 | v0.1.0 | 2026-08-18 | switch-dsh-client.nro |
@@ -47,13 +47,13 @@
 | [EnzoBernardinoMartins/key2con](https://github.com/EnzoBernardinoMartins/key2con) | 9 | v0.2.1 | 2026-11-21 | key2con.v0-2-1.zip |
 | [ErrLogic/nada](https://github.com/ErrLogic/nada) | 1 | v0.1.0 | 2026-07-04 | sys-nada-v0.1.0.zip |
 | [FunkinNXTeam/FunkinLegacy](https://github.com/FunkinNXTeam/FunkinLegacy) | 3 | NX-1.0.1 | 2026-02-04 | Funkin.nro |
-| [HaDoKit/SolarNX](https://github.com/HaDoKit/SolarNX) | 2 | v0.2.5-alpha | 2026-11-03 | release.json, SolarNX-Rendezvous-linux-x64.zip, SolarNX-Rendezvous-win-x64.zip, SolarNX-Setup.exe, SolarNX-Switch.nro |
+| [HaDoKit/SolarNX](https://github.com/HaDoKit/SolarNX) | 2 | v0.2.15-alpha | 2026-12-05 | release.json, SolarNX-Rendezvous-linux-x64.zip, SolarNX-Rendezvous-win-x64.zip, SolarNX-Setup.exe, SolarNX-Switch.nro |
 | [HolyJoey/buckshot-roulette-nx](https://github.com/HolyJoey/buckshot-roulette-nx) | 0 | v1.0.0 | 2026-12-04 | BuckshotRouletteNX-1.0.0.zip, BuckshotRouletteNX-crossplay-mod-1.0.0.zip |
 | [Horizon-OC/Horizon-OC](https://github.com/Horizon-OC/Horizon-OC) | 295 | 2.6.1 | 2026-11-12 | dist.zip, dist_ext.zip |
 | [ImYourBoyRoy/switch-sd-mgr](https://github.com/ImYourBoyRoy/switch-sd-mgr) | 2 | v7.0.0 | 2026-05-31 | Switch-SD-Manager_Windows_Portable.zip, Switch.SD.Updater_7.0.0_amd64.AppImage, Switch.SD.Updater_7.0.0_amd64.deb, Switc |
 | [Insektaure/CheatShelf](https://github.com/Insektaure/CheatShelf) | 1 | 0.1.2 | 2026-10-23 | cheatshelf.ovl |
 | [Jack-The-Yoshi/One-Click-Game-Manager-OCGM-](https://github.com/Jack-The-Yoshi/One-Click-Game-Manager-OCGM-) | 1 | v1.0.1 | 2026-02-16 | OCGM.nro |
-| [JhondyDario/Greeny](https://github.com/JhondyDario/Greeny) | 15 | v1.0.3 | 2026-11-29 | greeny-1.0.3.zip, greeny-overlay-source-1.0.3.zip, greeny.nro |
+| [JhondyDario/Greeny](https://github.com/JhondyDario/Greeny) | 15 | v1.0.4 | 2026-12-04 | greeny-1.0.4.zip, greeny-overlay-source-1.0.4.zip, greeny.nro |
 | [JigSawFr/boreale-ha](https://github.com/JigSawFr/boreale-ha) | 0 | v0.10.0 | 2026-10-31 | boreale.zip, SHA256SUMS.txt |
 | [JoaoDavi-201000/DMC4-Refrain-Switch](https://github.com/JoaoDavi-201000/DMC4-Refrain-Switch) | 2 | 1.0.0 | 2026-12-02 | Devil.May.Cry.4.Refrain.Switch.Port.v1.0.0.zip |
 | [KakarottoCake/gcadapter-oc-nx](https://github.com/KakarottoCake/gcadapter-oc-nx) | 0 | v0.1.5-alpha | 2026-07-29 | gcadapter-oc-nx.zip |
@@ -154,7 +154,7 @@
 | [hauko1/switch-kino](https://github.com/hauko1/switch-kino) | 0 | v1.0.0 | 2026-11-29 | kino.nro, SwitchWave-1.1.2-kino-src.tar.xz, SwitchWave-1.1.2-kino.zip |
 | [hjalves/padshell](https://github.com/hjalves/padshell) | 1 | v0.0.4 | 2026-12-03 | padshell.nro |
 | [hotshotz79/nx-romget](https://github.com/hotshotz79/nx-romget) | ? | 0.1 | 2020-04-20 | main.py, NX-RomGet.zip |
-| [huangboran123/FoliaNX](https://github.com/huangboran123/FoliaNX) | 0 | v0.1.0 | 2026-12-04 | exefs.nsp, FoliaNX-Switch.zip, FoliaNX.nro, FoliaNX.ovl, SHA256SUMS.txt |
+| [huangboran123/FoliaNX](https://github.com/huangboran123/FoliaNX) | 0 | v0.1.1 | 2026-12-05 | exefs.nsp, FoliaNX-Switch.zip, FoliaNX.nro, FoliaNX.ovl, SHA256SUMS.txt |
 | [huntereb/awoo-installer](https://github.com/huntereb/awoo-installer) | ? | 1.3.6 | 2025-11-15 | Awoo-Installer.zip |
 | [hwfly-nx/firmware](https://github.com/hwfly-nx/firmware) | ? | 0.7.2 | 2023-01-08 | release_072.zip |
 | [iGlitch/Syobon-NX](https://github.com/iGlitch/Syobon-NX) | 0 | 1.0 | 2026-07-29 | syobon-nx.zip |
@@ -171,7 +171,7 @@
 | [kuvwa/NX-Stach](https://github.com/kuvwa/NX-Stach) | 0 | v1.0 | 2026-11-16 | NX-Stach-1.0.zip |
 | [lehoaian/se-hub](https://github.com/lehoaian/se-hub) | 0 | v1.0.0 | 2026-12-03 | se-hub.nro, se-hub.nro.sig |
 | [lesking72/nx-shrekmenu](https://github.com/lesking72/nx-shrekmenu) | ? | v3.5.0-1 | 2022-05-02 | nx-hbmenu.nro, nx-shrekmenu.nro |
-| [libsdl-org/sdl](https://github.com/libsdl-org/sdl) | ? | release-3.4.20 | 2026-11-03 | SDL3-3.4.20-win32-arm64.zip, SDL3-3.4.20-win32-x64.zip, SDL3-3.4.20-win32-x86.zip, SDL3-3.4.20.dmg, SDL3-3.4.20.tar.gz,  |
+| [libsdl-org/sdl](https://github.com/libsdl-org/sdl) | ? | release-3.4.22 | 2026-12-01 | SDL3-3.4.22-win32-arm64.zip, SDL3-3.4.22-win32-x64.zip, SDL3-3.4.22-win32-x86.zip, SDL3-3.4.22.dmg, SDL3-3.4.22.tar.gz,  |
 | [lord-akkrand/skyrim-nx-toolkit](https://github.com/lord-akkrand/skyrim-nx-toolkit) | ? | v2.7.0 | 2019-11-10 | Skyrim-NX-Toolkit.v2.7.0.zip |
 | [lozp1/07z](https://github.com/lozp1/07z) | 0 | v1.0.2 | 2026-10-13 | 07z-base-interfaz.zip, 07z-completo.zip, 07z-instalador.nsp, autorun-loader-ams1.11.2-5388824b.kip, autorun-loader-ams1. |
 | [lswtcs-nx/lswtcs-nx](https://github.com/lswtcs-nx/lswtcs-nx) | 4 | v0.5.0 | 2026-11-21 | lswtcs-v0.5.0.zip, lswtcs.nro, SHA256SUMS.txt |
@@ -191,19 +191,19 @@
 | [mzy1996/nova_nx](https://github.com/mzy1996/nova_nx) | 0 | v1.0.0 | 2026-12-03 | nova_nx-1.0.0.zip |
 | [neverlless/tsto-nx](https://github.com/neverlless/tsto-nx) | 0 | v0.1.0 | 2026-11-21 | tsto-nx-0.1.0.zip, tsto-nx.nro |
 | [nicoboss/nsz](https://github.com/nicoboss/nsz) | ? | 5.0.0 | 2026-08-02 | nsz-cli-linux-arm64, nsz-cli-linux-x64, nsz-cli-macos-arm64, nsz-cli-windows-arm64.exe, nsz-cli-windows-x64.exe, nsz-gui |
-| [nixentric/rpynx](https://github.com/nixentric/rpynx) | 8 | v0.1.0 | 2026-10-25 | ffmpeg-7.1.tar.xz, renpy-loader.nro, renpy-runtime.nro, rpynx-importer-macos-arm64.dmg, rpynx-importer-python.zip, rpynx |
+| [nixentric/rpynx](https://github.com/nixentric/rpynx) | 11 | v0.1.0 | 2026-10-25 | ffmpeg-7.1.tar.xz, renpy-loader.nro, renpy-runtime.nro, rpynx-importer-macos-arm64.dmg, rpynx-importer-python.zip, rpynx |
 | [nlohmann/json](https://github.com/nlohmann/json) | ? | v3.12.0 | 2025-04-11 | include.zip, include.zip.asc, json.hpp, json.hpp.asc, json.tar.xz, json.tar.xz.asc, json_fwd.hpp, json_fwd.hpp.asc |
 | [notnotme/osp](https://github.com/notnotme/osp) | ? | 0.4.5 | 2020-10-19 | osp.zip |
 | [penettrator/prototype2-nx](https://github.com/penettrator/prototype2-nx) | 21 | v1.0 | 2026-11-20 | Prototype2-forwarder.nsp, Prototype2-NX.zip |
 | [plutooo/nx-btred](https://github.com/plutooo/nx-btred) | ? | 0.9.3 | 2021-04-26 | nx-bted-0.9.3.zip |
 | [plv890/CorkDeck](https://github.com/plv890/CorkDeck) | 16 | v0.3e | 2026-10-11 | CorkDeck-0.3e.zip, SHA256SUMS.txt |
-| [ppkantorski/7th-Heaven-NX](https://github.com/ppkantorski/7th-Heaven-NX) | 13 | v1.1.6 | 2026-11-18 | 7th-Heaven-NX-1.1.6-linux-arm64.zip, 7th-Heaven-NX-1.1.6-linux-x64.zip, 7th-Heaven-NX-1.1.6-macos-arm64.zip, 7th-Heaven- |
+| [ppkantorski/7th-Heaven-NX](https://github.com/ppkantorski/7th-Heaven-NX) | 18 | v1.1.6 | 2026-11-18 | 7th-Heaven-NX-1.1.6-linux-arm64.zip, 7th-Heaven-NX-1.1.6-linux-x64.zip, 7th-Heaven-NX-1.1.6-macos-arm64.zip, 7th-Heaven- |
 | [ppkantorski/Alchemist-Repos](https://github.com/ppkantorski/Alchemist-Repos) | 5 | 2026-04-23 | 2026-04-23 | cucholix_contents.zip, cucholix_pchtxts.zip, Fl4sh9174_pchtxts.zip, KeatonTheBot_pchtxts.zip, StevensND_pchtxts.zip, the |
-| [ppkantorski/Alchemist](https://github.com/ppkantorski/Alchemist) | 47 | v1.0.6 | 2026-04-23 | Alchemist.zip |
-| [ppkantorski/HOC-Toolkit](https://github.com/ppkantorski/HOC-Toolkit) | 23 | v2.0.7 | 2026-11-01 | hoc-toolkit.zip |
-| [ppkantorski/Memory-Kit](https://github.com/ppkantorski/Memory-Kit) | 28 | v1.0.2 | 2026-05-20 | Memory.Kit.zip |
+| [ppkantorski/Alchemist](https://github.com/ppkantorski/Alchemist) | 50 | v1.0.6 | 2026-04-23 | Alchemist.zip |
+| [ppkantorski/HOC-Toolkit](https://github.com/ppkantorski/HOC-Toolkit) | 24 | v2.0.7 | 2026-11-01 | hoc-toolkit.zip |
+| [ppkantorski/Memory-Kit](https://github.com/ppkantorski/Memory-Kit) | 29 | v1.0.2 | 2026-05-20 | Memory.Kit.zip |
 | [ppkantorski/UltraGB-Overlay](https://github.com/ppkantorski/UltraGB-Overlay) | 14 | v1.0.2 | 2026-07-13 | sdout.zip, ultragb.ovl |
-| [ppkantorski/libultrahand](https://github.com/ppkantorski/libultrahand) | 72 | v2.6.4 | 2026-12-02 | libultrahand.zip |
+| [ppkantorski/libultrahand](https://github.com/ppkantorski/libultrahand) | 71 | v2.6.4 | 2026-12-02 | libultrahand.zip |
 | [proconsule/libusbdvd](https://github.com/proconsule/libusbdvd) | ? | 0.1.3 | 2026-08-21 | libusbdvd-0.1.3.zip, libusbdvd-example-c.nro |
 | [pugmatt/bedrockconnect](https://github.com/pugmatt/bedrockconnect) | ? | 1.72.1 | 2026-10-27 | BedrockConnect-1.0-SNAPSHOT.jar, BedrockConnect-setup.zip |
 | [rajkosto/nx-hbloader](https://github.com/rajkosto/nx-hbloader) | ? | v1.1 | 2018-07-30 | nx-hbloader_with_debug.zip |
@@ -237,7 +237,7 @@
 | [team-neptune/deepsea](https://github.com/team-neptune/deepsea) | ? | v4.15.0 | 2026-03-31 | deepsea-advanced_v4.15.0.zip, deepsea-minimal_v4.15.0.zip, deepsea-normal_v4.15.0.zip |
 | [thestr4ng3r/chiaki](https://github.com/thestr4ng3r/chiaki) | ? | v1.3.0 | 2020-10-18 | Chiaki-v1.3.0-Android.aab, Chiaki-v1.3.0-Android.apk, Chiaki-v1.3.0-Linux-x86_64.AppImage, Chiaki-v1.3.0-macOS-x86_64.dm |
 | [timschneeb/kdeconnect-nx](https://github.com/timschneeb/kdeconnect-nx) | 14 | v1.0.1 | 2026-06-09 | debug-symbols.zip, kdeconnect-nx.zip |
-| [timschneeb/nsmbw-nx](https://github.com/timschneeb/nsmbw-nx) | 9 | v1.3.0 | 2026-11-27 | assets.json, NSMBW-switch.zip |
+| [timschneeb/nsmbw-nx](https://github.com/timschneeb/nsmbw-nx) | 13 | v1.3.0 | 2026-11-27 | assets.json, NSMBW-switch.zip |
 | [tomeoeo/switch-shell-car](https://github.com/tomeoeo/switch-shell-car) | 0 | v1.1.1 | 2026-11-25 | shellrc.nro, shell_rc-ha.zip |
 | [tomodachi-windows/tomodachi-life-living-the-dream-pc](https://github.com/tomodachi-windows/tomodachi-life-living-the-dream-pc) | 1 | v1.3.2 | 2026-11-29 | tomodachi-life-living-the-dream-pc.zip |
 | [tomvita/atmosphere](https://github.com/tomvita/atmosphere) | ? | dmnt_with_extension | 2025-01-11 | dmnt.zip |

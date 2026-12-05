@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-04T20:54:09Z",
+ "generated": "2026-12-05T07:49:56Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -2495,6 +2495,11 @@
     "sysmodule"
    ]
   },
+  "sys-ftpd-next": {
+   "kinds": [
+    "sysmodule"
+   ]
+  },
   "sys-hidplus": {
    "kinds": [
     "sysmodule"
@@ -4278,18 +4283,18 @@
    "name": "switch-playtime-tracker",
    "title": "gowithme.club",
    "author": "gowithme.club",
-   "version": "1.2.1",
+   "version": "1.3.1",
    "category": "game",
-   "description": "Open-source Nintendo Switch playtime tracker for Atmosphere. One installer app sets up the sysmodule and links your console to your gowithme.club profile by QR code.",
-   "changelog": "Playtime tracker for a Nintendo Switch running Atmosphere: play sessions and hours from the console's play journal, synced to your gowithme.club profile. One file, `gowithme.club.nro`: an app that installs the tracker and links the console by a QR code.\n\n**Install:**\n\n1. Put `gowithme.club.nro` in the `switch` folder on the SD card (card reader or FTP).\n2. Open the homebrew menu (the Album, or any game started while holding R) and launch **gowithme.club**. It installs the sysmodule, starts it without a reboot and shows a six-digit code with a QR code.\n3. Scan the QR code with your phone, or enter the code at [gowithme.club/switch](https://gowithme.club/switch). Sign in with Google, Telegram or Discord; a new account is created on first sign-in.\n\n**Updating from 1.2.0 or earlier:** open this installer; it replaces the sysmodule in place and keeps your link.\n\n**What's new:**\n\n- The installer shows whose profile the console reports to: your gowithme.club nickname, with a QR code that opens the profile on your phone.\n- A help screen on the − button: QR codes for support in Telegram and Discord, and for this repository.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club.nro` | `41ed35ae432318d1b0ab52eafc0105d17d72dbed6482afeffd3e4a39ee647ed5` |\n| `exefs.nsp` inside it (`atmosphere/contents/4200000000505341/`) | `68e436de5ee2ed2f396eb1e0715ef84623a198aa3c060fff9316216333807b21` |",
+   "description": "Nintendo Switch playtime tracker for modded consoles running Atmosphere CFW. One homebrew app installs it and links the console to your gowithme.club profile: play time, sessions and hours played in each game.",
+   "changelog": "- The file carries its version in its name: `gowithme.club_v1.3.1.nro`. Opened, the installer deletes its older copies from the `switch` folder, so the homebrew menu lists gowithme.club once.\n\n**Install:** see the [README](https://github.com/gowithme-club/switch-playtime-tracker#install).\n\nTo update, put the new file in the `switch` folder and open it: it updates the module, keeps the console linked and deletes the old file.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.3.1.nro` | `b8f62aa3589daada9292f834b0f1b7d66ac69d4ab10825e05b47ca3ed2bf9b47` |",
    "url": "https://github.com/gowithme-club/switch-playtime-tracker",
    "repo": "gowithme-club/switch-playtime-tracker",
-   "updated": "2026-12-03",
-   "download_url": "https://github.com/gowithme-club/switch-playtime-tracker/releases/download/v1.2.1/gowithme.club.nro",
+   "updated": "2026-12-05",
+   "download_url": "https://github.com/gowithme-club/switch-playtime-tracker/releases/download/v1.3.1/gowithme.club_v1.3.1.nro",
    "download_type": "file",
-   "sha256": "41ed35ae432318d1b0ab52eafc0105d17d72dbed6482afeffd3e4a39ee647ed5",
-   "filesize": 1756024,
-   "extracted": 1756024,
+   "sha256": "b8f62aa3589daada9292f834b0f1b7d66ac69d4ab10825e05b47ca3ed2bf9b47",
+   "filesize": 1806824,
+   "extracted": 1806824,
    "files": [
     "U: switch/switch-playtime-tracker/switch-playtime-tracker.nro"
    ],
