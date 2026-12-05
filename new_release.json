@@ -1,4 +1,8 @@
 [
+  {"title": "Star Vaders (Starvaders) + 2 DLC", "title_id": "0100F57028F40000", "metacritic": null},
+  {"title": "Million Depth", "title_id": "0100896028E9E000", "metacritic": null},
+  {"title": "Dragon Quest Monsters the Withered World + 20 DLC", "title_id": "01000F1021FB0000", "metacritic": 86.0},
+  {"title": "Thief the Dark Project Remastered Gold", "title_id": "010011B029276000", "metacritic": null},
   {"title": "Winx Club Moonlight Quest + DLC", "title_id": "010052002750A000", "metacritic": 81.0},
   {"title": "Mouthwashing", "title_id": "0100434022E6A000", "metacritic": 88.0},
   {"title": "The Wolf Among Us Remastered", "title_id": "0100E000276F6000", "metacritic": 85.0},
@@ -8,10 +12,5 @@
   {"title": "EA Sports FC 27", "title_id": "0100C49025D3E000", "metacritic": null},
   {"title": "Star Ores Inc + 2 DLC", "title_id": "01008ED024492000", "metacritic": null},
   {"title": "Small Saga", "title_id": "0100731029A0A000", "metacritic": null},
-  {"title": "The Witch's Bakery", "title_id": "0100BCB025968000", "metacritic": null},
-  {"title": "Acorn Avengers", "title_id": "0100BB8028D10000", "metacritic": null},
-  {"title": "Idle Immortal + 2 DLC", "title_id": "010037D02742E000", "metacritic": null},
-  {"title": "Sonic Racing Crossworlds + 12 DLC", "title_id": "01006E001823C000", "metacritic": 82.0},
-  {"title": "Sea of Stars + DLC Throes of the Watchmaker", "title_id": "01008C0016544000", "metacritic": 87.0},
-  {"title": "Splatoon 3 + DLC Side Order, Inkopolis", "title_id": "0100C2500FC20000", "metacritic": 83.0}
+  {"title": "The Witch's Bakery", "title_id": "0100BCB025968000", "metacritic": null}
 ]
