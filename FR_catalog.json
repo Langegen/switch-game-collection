@@ -1,5 +1,58 @@
 [
     {
+        "title": "Nox + mod. Nathria (homebrew) [NRO][RUS]",
+        "size": "529.2 MB",
+        "magnet": "magnet:?xt=urn:btih:393DF73006E2ABF909540F3D0803265FB44257E5&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6947711",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6947711",
+        "year": "2000",
+        "genre": "Action RPG, Adventure , Homebrew",
+        "developer": "Westwood Studios",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "Russe [RUS]",
+        "voice_lang": "Russe",
+        "performance": "Oui, HOS 22.5.0 и Atmosphère 1.11.2",
+        "multiplayer": "Non",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947711.jpg",
+        "screenshots": [
+            "https://i7.imageban.ru/thumbs/2026.12.05/e87726f9fcf236fa5368b64bd4469314.jpg",
+            "https://i3.imageban.ru/thumbs/2026.12.05/f0d83b6ffa5c6139cdfec279605923e0.jpg",
+            "https://i6.imageban.ru/thumbs/2026.12.05/e8c730296ccbdf42fb008997694ad6c0.jpg",
+            "https://i8.imageban.ru/thumbs/2026.12.05/823b68df9ef8395593693178833d53e2.jpg"
+        ],
+        "description": "Gagner par la force des armes, maîtriser des monstres ou changer le cours du combat grâce à la magie : quelle voie choisirez-vous ? Le Grounder régulier Jack Mauer frappe Knox. Ce monde se souvient encore de la guerre contre les nécromanciens, mais ses défenseurs sont divisés et la reine Hécube prépare le retour de l'armée des morts.\nLe guerrier s'appuie sur une armure lourde, des armes puissantes et des techniques de combat. Le sorcier soumet les animaux et les monstres, invoque des créatures magiques, les envoie à la chasse ou leur ordonne de se défendre. Le mage dispose d'un riche arsenal de sorts et crée des pièges pouvant libérer une combinaison de sorts.\nLa classe choisie détermine les épreuves initiales, les tâches spéciales, les emplacements disponibles et la fin. Des batailles rapides vous attendent, où la précision, le mouvement et les combinaisons de forces vous aideront à sortir victorieux ou à détruire. Système \nTrueSight cache dans l'ombre ce que le héros ne peut pas voir. Les ennemis blessés cherchent de la nourriture ou tentent de s'échapper, et les tireurs gardent leurs distances et visent avec anticipation. Utilisez votre environnement pour gagner. Il y a des caches partout à Knox.",
+        "title_id": null,
+        "version": "0.0.47"
+    },
+    {
+        "title": "Grand Theft Auto V (portage GTA 5 c X360) [NSZ][RUS/Multi12]",
+        "size": "14.51 GB",
+        "magnet": "magnet:?xt=urn:btih:E61B6714AAF372125597BE9BFFE58CB484D1AC31&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6947003",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6947003",
+        "year": "2013",
+        "genre": "Action, Adventure, Homebrew",
+        "developer": "Rockstar North",
+        "publisher": "Unknown",
+        "image_format": "NSZ, 15.42 GB",
+        "interface_lang": "Russe, Anglais [RUS / ENG / Multi 12]",
+        "voice_lang": "Anglais",
+        "performance": "Oui (23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "Non",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947003.jpg",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1205/ff/4c45228b283a38816baf9c48796f5aff.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/63/65e54780aeee0a1120890f62cccb3963.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/75/23709511dffdfd4834e11e3d1c7d7675.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/92/274fddd1fa86891ea151893339669692.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/88/04a701364d7f8bbedb8842fef489cb88.jpeg"
+        ],
+        "description": "Grand Theft Auto V (en abrégé GTA V ou GTA 5) est un jeu informatique d'action-aventure en monde ouvert développé par Rockstar North et publié par Rockstar Games. Il s'agit du quinzième jeu de la série Grand Theft Auto et du prochain jeu majeur après Grand Theft Auto IV, sorti en 2008.[9] Grand Theft Auto V est initialement sorti sur les consoles de jeu PlayStation 3 et Xbox 360 en 2013, réédité en 2014 pour la PlayStation 4 et la Xbox One, en 2015 pour Windows et en 2022 pour la PlayStation 5 et la Xbox Series X/S. En Russie et dans la CEI, l'éditeur de Grand Theft Auto V était la société 1C-SoftClub.\nLe jeu se déroule dans l'État fictif de San Andreas, basé en Californie du Sud. Le scénario solo tourne autour des aventures de trois voleurs qui organisent des braquages ​​​​de plus en plus audacieux et affrontent à la fois le crime organisé et les forces de l'ordre. Pendant le jeu, le joueur contrôle le personnage sélectionné en mode première ou troisième personne ; Le personnage peut se déplacer librement dans le vaste monde du jeu, aussi bien à pied qu'en voiture et autres modes de transport. Ce qui distingue Grand Theft Auto V des autres jeux de la série, c'est la possibilité de basculer entre les personnages à tout moment, pendant et en dehors des missions. De nombreuses missions du jeu impliquent des vols et des vols de voitures ; en même temps, le personnage du jeu peut participer à des fusillades et à des poursuites. Grand Theft Auto Online propose un mode multijoueur en ligne intégré prenant en charge jusqu'à 30 joueurs simultanés, proposant des missions coopératives et compétitives.",
+        "title_id": null,
+        "version": "1.0.0"
+    },
+    {
         "title": "Star Vaders (Starvaders) + 2 DLC [NSZ][RUS/Multi10]",
         "size": "580.2 MB",
         "magnet": "magnet:?xt=urn:btih:3158A13529BC5C9045279AE5EAA11E9852C64F79&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
@@ -7415,7 +7468,7 @@
         "image_format": "NSP",
         "interface_lang": "Anglais [ENG]",
         "voice_lang": "Japonais, Anglais",
-        "performance": "Oui (sur 23.0.1, Atmosphere 1.12.2)",
+        "performance": "Oui (sur 22.5.0, Atmosphere 1.12.2)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6906386.jpg",
         "screenshots": [
@@ -206642,7 +206695,7 @@
         "titles": "010095901925C000:0:"
     },
     {
-        "title": "Nazi Zombies Portable (на Quakespasm) [NSP][ENG]",
+        "title": "Nazi Zombies Portable (à Quakespasm) [NSP][ENG]",
         "size": "32.3 MB",
         "magnet": "magnet:?xt=urn:btih:377273CF5944F9ED1901CA0A37196CF46912C6CF&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6307088",

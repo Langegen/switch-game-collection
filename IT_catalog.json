@@ -1,5 +1,58 @@
 [
     {
+        "title": "Nox + mod. Nathria (homebrew) [NRO][RUS]",
+        "size": "529.2 MB",
+        "magnet": "magnet:?xt=urn:btih:393DF73006E2ABF909540F3D0803265FB44257E5&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6947711",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6947711",
+        "year": "2000",
+        "genre": "Action RPG, Adventure , Homebrew",
+        "developer": "Westwood Studios",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "Russo [RUS]",
+        "voice_lang": "Russo",
+        "performance": "Sì, HOS 22.5.0 e Atmosphere 1.11.2",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947711.jpg",
+        "screenshots": [
+            "https://i7.imageban.ru/thumbs/2026.12.05/e87726f9fcf236fa5368b64bd4469314.jpg",
+            "https://i3.imageban.ru/thumbs/2026.12.05/f0d83b6ffa5c6139cdfec279605923e0.jpg",
+            "https://i6.imageban.ru/thumbs/2026.12.05/e8c730296ccbdf42fb008997694ad6c0.jpg",
+            "https://i8.imageban.ru/thumbs/2026.12.05/823b68df9ef8395593693178833d53e2.jpg"
+        ],
+        "description": "Vinci con la forza delle armi, sottometti i mostri o cambia il corso della battaglia con la magia: quale strada sceglierai? Il terrestre regolare Jack Mauer colpisce Knox. Questo mondo ricorda ancora la guerra con i negromanti, ma i suoi difensori sono divisi e la regina Ecuba sta preparando il ritorno dell'esercito dei morti.\nIl guerriero fa affidamento su armature pesanti, armi potenti e tecniche di combattimento. Lo stregone soggioga animali e mostri, evoca creature magiche, le manda a caccia o ordina loro di difendersi. Il mago ha un ricco arsenale di incantesimi e crea trappole che possono rilasciare una combinazione di incantesimi.\nLa classe scelta determina le prove iniziali, i compiti speciali, le posizioni disponibili e il finale. Ti aspettano battaglie frenetiche, dove precisione, movimento e combinazioni di forze ti aiuteranno a emergere vittorioso o a distruggere. Sistema \nTrueSight nasconde nell'ombra ciò che l'eroe non può vedere. I nemici feriti cercano cibo o tentano di scappare e i tiratori mantengono le distanze e prendono la mira con anticipazione. Usa il tuo ambiente per vincere. Ci sono depositi ovunque a Knox.",
+        "title_id": null,
+        "version": "0.0.47"
+    },
+    {
+        "title": "Grand Theft Auto V (port GTA 5 c X360) [NSZ][RUS/Multi12]",
+        "size": "14.51 GB",
+        "magnet": "magnet:?xt=urn:btih:E61B6714AAF372125597BE9BFFE58CB484D1AC31&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6947003",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6947003",
+        "year": "2013",
+        "genre": "Action, Adventure, Homebrew",
+        "developer": "Rockstar North",
+        "publisher": "Unknown",
+        "image_format": "NSZ, 15.42 GB",
+        "interface_lang": "Russo, Inglese [RUS / ENG / Multi 12]",
+        "voice_lang": "Inglese",
+        "performance": "Sì (23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947003.jpg",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1205/ff/4c45228b283a38816baf9c48796f5aff.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/63/65e54780aeee0a1120890f62cccb3963.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/75/23709511dffdfd4834e11e3d1c7d7675.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/92/274fddd1fa86891ea151893339669692.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/88/04a701364d7f8bbedb8842fef489cb88.jpeg"
+        ],
+        "description": "Grand Theft Auto V (abbreviato in GTA V o GTA 5) è un gioco per computer di azione e avventura a mondo aperto sviluppato da Rockstar North e pubblicato da Rockstar Games. È il quindicesimo gioco della serie Grand Theft Auto e il successivo gioco importante dopo Grand Theft Auto IV, pubblicato nel 2008.[9] Grand Theft Auto V è stato originariamente rilasciato per le console di gioco PlayStation 3 e Xbox 360 nel 2013, ripubblicato nel 2014 per PlayStation 4 e Xbox One, nel 2015 per Windows e nel 2022 per PlayStation 5 e Xbox Series X/S. In Russia e nella CSI, l'editore di Grand Theft Auto V era la società 1C-SoftClub.\nIl gioco è ambientato nello stato immaginario di San Andreas, basato sulla California meridionale. La trama per giocatore singolo ruota attorno alle avventure di tre rapinatori che organizzano rapine sempre più audaci e affrontano sia la criminalità organizzata che le forze dell'ordine. Durante il gioco, il giocatore controlla il personaggio selezionato in modalità prima o terza persona; Il personaggio può muoversi liberamente nel vasto mondo del gioco, sia a piedi che in auto e altri mezzi di trasporto. Ciò che distingue Grand Theft Auto V dagli altri giochi della serie è la possibilità di passare da un personaggio all'altro in qualsiasi momento, sia durante che al di fuori delle missioni. Molte delle missioni del gioco riguardano rapine e furti d'auto; allo stesso tempo, il personaggio del gioco può partecipare a sparatorie e inseguimenti. Grand Theft Auto Online è dotato di multiplayer online integrato che supporta fino a 30 giocatori simultanei, offrendo missioni sia cooperative che competitive.",
+        "title_id": null,
+        "version": "1.0.0"
+    },
+    {
         "title": "Star Vaders (Starvaders) + 2 DLC [NSZ][RUS/Multi10]",
         "size": "580.2 MB",
         "magnet": "magnet:?xt=urn:btih:3158A13529BC5C9045279AE5EAA11E9852C64F79&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
@@ -7417,7 +7470,7 @@
         "image_format": "NSP",
         "interface_lang": "Inglese [ENG]",
         "voice_lang": "Giapponese, Inglese",
-        "performance": "Sì (su 23.0.1, Atmosphere 1.12.2)",
+        "performance": "Sì (su 22.5.0, Atmosphere 1.12.2)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6906386.jpg",
         "screenshots": [

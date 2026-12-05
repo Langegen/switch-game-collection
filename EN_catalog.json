@@ -1,5 +1,58 @@
 [
     {
+        "title": "Nox + mod. Nathria (homebrew) [NRO][RUS]",
+        "size": "529.2 MB",
+        "magnet": "magnet:?xt=urn:btih:393DF73006E2ABF909540F3D0803265FB44257E5&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6947711",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6947711",
+        "year": "2000",
+        "genre": "Action RPG, Adventure , Homebrew",
+        "developer": "Westwood Studios",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "Russian [RUS]",
+        "voice_lang": "Russian",
+        "performance": "Yes, HOS 22.5.0 и Atmosphere 1.11.2",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947711.jpg",
+        "screenshots": [
+            "https://i7.imageban.ru/thumbs/2026.12.05/e87726f9fcf236fa5368b64bd4469314.jpg",
+            "https://i3.imageban.ru/thumbs/2026.12.05/f0d83b6ffa5c6139cdfec279605923e0.jpg",
+            "https://i6.imageban.ru/thumbs/2026.12.05/e8c730296ccbdf42fb008997694ad6c0.jpg",
+            "https://i8.imageban.ru/thumbs/2026.12.05/823b68df9ef8395593693178833d53e2.jpg"
+        ],
+        "description": "Win by force of arms, subdue monsters or change the course of battle with magic - which path will you choose? Regular grounder Jack Mauer hits Knox. This world still remembers the war with the necromancers, but its defenders are divided, and Queen Hecuba is preparing the return of the army of the dead.\nThe warrior relies on heavy armor, powerful weapons and fighting techniques. The sorcerer subjugates animals and monsters, summons magical creatures, sends them on a hunt, or orders them to defend himself. The mage has a rich arsenal of spells and creates traps that can release a combination of spells.\nThe chosen class determines the initial tests, special tasks, available locations and the ending. Fast-paced battles await you, where accuracy, movement and combinations of forces will help you emerge victorious or destroy. System \nTrueSight hides in the shadows what the hero cannot see. Wounded enemies are looking for food or trying to escape, and the shooters keep their distance and take aim with anticipation. Use your environment to win. There are caches everywhere in Knox.",
+        "title_id": null,
+        "version": "0.0.47"
+    },
+    {
+        "title": "Grand Theft Auto V (port GTA 5 c X360) [NSZ][RUS/Multi12]",
+        "size": "14.51 GB",
+        "magnet": "magnet:?xt=urn:btih:E61B6714AAF372125597BE9BFFE58CB484D1AC31&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6947003",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6947003",
+        "year": "2013",
+        "genre": "Action, Adventure, Homebrew",
+        "developer": "Rockstar North",
+        "publisher": "Unknown",
+        "image_format": "NSZ, 15.42 GB",
+        "interface_lang": "Russian, English [RUS / ENG / Multi 12]",
+        "voice_lang": "English",
+        "performance": "Yes (23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947003.jpg",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1205/ff/4c45228b283a38816baf9c48796f5aff.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/63/65e54780aeee0a1120890f62cccb3963.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/75/23709511dffdfd4834e11e3d1c7d7675.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/92/274fddd1fa86891ea151893339669692.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/88/04a701364d7f8bbedb8842fef489cb88.jpeg"
+        ],
+        "description": "Grand Theft Auto V (abbreviated as GTA V or GTA 5) is an open-world action-adventure computer game developed by Rockstar North and published by Rockstar Games. It is the fifteenth game in the Grand Theft Auto series and the next major game after Grand Theft Auto IV, released in 2008.[9] Grand Theft Auto V was originally released for the PlayStation 3 and Xbox 360 game consoles in 2013, re-released in 2014 for the PlayStation 4 and Xbox One, in 2015 for Windows, and in 2022 for the PlayStation 5 and Xbox Series X/S. In Russia and the CIS, the publisher of Grand Theft Auto V was the company 1C-SoftClub.\nThe game takes place in the fictional state of San Andreas, based on Southern California. The single-player storyline revolves around the adventures of three robbers who stage increasingly daring heists and confront both organized crime and law enforcement agencies. During the game, the player controls the selected character in first or third person mode; The character can move freely throughout the vast world of the game, both on foot and in cars and other modes of transport. What sets Grand Theft Auto V apart from other games in the series is the ability to switch between characters at any time, both during and outside of missions. Many of the game's missions involve robberies and car thefts; at the same time, the game character can participate in shootouts and chases. Grand Theft Auto Online features built-in online multiplayer that supports up to 30 simultaneous players, offering both co-op and competitive missions.",
+        "title_id": null,
+        "version": "1.0.0"
+    },
+    {
         "title": "Star Vaders (Starvaders) + 2 DLC [NSZ][RUS/Multi10]",
         "size": "580.2 MB",
         "magnet": "magnet:?xt=urn:btih:3158A13529BC5C9045279AE5EAA11E9852C64F79&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
@@ -7417,7 +7470,7 @@
         "image_format": "NSP",
         "interface_lang": "English [ENG]",
         "voice_lang": "Japanese, English",
-        "performance": "Yes (on 23.0.1, Atmosphere 1.12.2)",
+        "performance": "Yes (on 22.5.0, Atmosphere 1.12.2)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6906386.jpg",
         "screenshots": [
