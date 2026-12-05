@@ -86,9 +86,9 @@
 | [Trinalord777/DK64Recomp-NX](https://github.com/Trinalord777/DK64Recomp-NX) | 7 | v1.1.2 | 2026-10-11 | DK64Recomp-NX-v1.1.2.zip |
 | [TrueBad0ur/switch-shell](https://github.com/TrueBad0ur/switch-shell) | 0 | 0.2.3 | 2026-12-03 | switch-shell.nro |
 | [Ultra-NX/UltraNX](https://github.com/Ultra-NX/UltraNX) | 845 | 3.1-R3 | 2026-11-11 | Ultra.zip |
-| [UnderwaterOverground/tailscale-nx](https://github.com/UnderwaterOverground/tailscale-nx) | 109 | v1.4.2 | 2026-12-01 | tailscale-nx-1.4.2.zip |
-| [UnderwaterOverground/wireguard-nx](https://github.com/UnderwaterOverground/wireguard-nx) | 19 | v1.2.0 | 2026-12-01 | wireguard-nx-1.2.0.zip |
-| [UnderwaterOverground/zerotier-nx](https://github.com/UnderwaterOverground/zerotier-nx) | 6 | v1.0.2 | 2026-12-01 | zerotier-nx-1.0.2.zip |
+| [UnderwaterOverground/tailscale-nx](https://github.com/UnderwaterOverground/tailscale-nx) | 118 | v1.4.3 | 2026-12-05 | tailscale-nx-1.4.3.zip |
+| [UnderwaterOverground/wireguard-nx](https://github.com/UnderwaterOverground/wireguard-nx) | 19 | v1.2.1 | 2026-12-05 | wireguard-nx-1.2.1.zip |
+| [UnderwaterOverground/zerotier-nx](https://github.com/UnderwaterOverground/zerotier-nx) | 8 | v1.0.3 | 2026-12-05 | zerotier-nx-1.0.3.zip |
 | [VelizarSeleznev/switch-quick-settings](https://github.com/VelizarSeleznev/switch-quick-settings) | 0 | v1.0.0 | 2026-10-25 | quick-settings-1.0.0.zip, quick-settings-demo.mp4 |
 | [Yirr777/PartyBoard-NX](https://github.com/Yirr777/PartyBoard-NX) | 1 | v0.2.0-preview | 2026-11-07 | PartyBoard-forwarder.nsp, partyboard-switch.zip, SHA256SUMS |
 | [aarvsn/gta3-nx](https://github.com/aarvsn/gta3-nx) | 1 | v1.0.0 | 2026-07-31 | gta3-nx.nacp, gta3-nx.nro |
@@ -154,7 +154,7 @@
 | [hauko1/switch-kino](https://github.com/hauko1/switch-kino) | 0 | v1.0.0 | 2026-11-29 | kino.nro, SwitchWave-1.1.2-kino-src.tar.xz, SwitchWave-1.1.2-kino.zip |
 | [hjalves/padshell](https://github.com/hjalves/padshell) | 1 | v0.0.4 | 2026-12-03 | padshell.nro |
 | [hotshotz79/nx-romget](https://github.com/hotshotz79/nx-romget) | ? | 0.1 | 2020-04-20 | main.py, NX-RomGet.zip |
-| [huangboran123/FoliaNX](https://github.com/huangboran123/FoliaNX) | 0 | v0.1.1 | 2026-12-05 | exefs.nsp, FoliaNX-Switch.zip, FoliaNX.nro, FoliaNX.ovl, SHA256SUMS.txt |
+| [huangboran123/FoliaNX](https://github.com/huangboran123/FoliaNX) | 0 | v0.1.2 | 2026-12-05 | exefs.nsp, FoliaNX-Switch.zip, FoliaNX.nro, FoliaNX.ovl, SHA256SUMS.txt |
 | [huntereb/awoo-installer](https://github.com/huntereb/awoo-installer) | ? | 1.3.6 | 2025-11-15 | Awoo-Installer.zip |
 | [hwfly-nx/firmware](https://github.com/hwfly-nx/firmware) | ? | 0.7.2 | 2023-01-08 | release_072.zip |
 | [iGlitch/Syobon-NX](https://github.com/iGlitch/Syobon-NX) | 0 | 1.0 | 2026-07-29 | syobon-nx.zip |
@@ -168,6 +168,7 @@
 | [jinghaihan/feth-overlay](https://github.com/jinghaihan/feth-overlay) | 0 | v0.4.1 | 2026-10-15 | feth-overlay.ovl |
 | [jorgebelmar/switch-zcci-compressor](https://github.com/jorgebelmar/switch-zcci-compressor) | 0 | v1.1.4 | 2026-07-23 | 3ds_to_zcci_compressor_v1.1.4.nro |
 | [jshsakura/oc-cookingfoil-client](https://github.com/jshsakura/oc-cookingfoil-client) | 0 | v0.5.1 | 2026-10-24 | cookingfoil-v0.5.1.zip, cookingfoil.nro |
+| [kkozhelin/turbo-switch-vulkan](https://github.com/kkozhelin/turbo-switch-vulkan) | 6 | v2.0 | 2026-12-05 | SHA256SUMS.txt, turbo-switch-vulkan-v2.0-redirect-alloc.zip, turbo-switch-vulkan-v2.0-standard.zip |
 | [kuvwa/NX-Stach](https://github.com/kuvwa/NX-Stach) | 0 | v1.0 | 2026-11-16 | NX-Stach-1.0.zip |
 | [lehoaian/se-hub](https://github.com/lehoaian/se-hub) | 0 | v1.0.0 | 2026-12-03 | se-hub.nro, se-hub.nro.sig |
 | [lesking72/nx-shrekmenu](https://github.com/lesking72/nx-shrekmenu) | ? | v3.5.0-1 | 2022-05-02 | nx-hbmenu.nro, nx-shrekmenu.nro |
@@ -194,7 +195,7 @@
 | [nixentric/rpynx](https://github.com/nixentric/rpynx) | 11 | v0.1.0 | 2026-10-25 | ffmpeg-7.1.tar.xz, renpy-loader.nro, renpy-runtime.nro, rpynx-importer-macos-arm64.dmg, rpynx-importer-python.zip, rpynx |
 | [nlohmann/json](https://github.com/nlohmann/json) | ? | v3.12.0 | 2025-04-11 | include.zip, include.zip.asc, json.hpp, json.hpp.asc, json.tar.xz, json.tar.xz.asc, json_fwd.hpp, json_fwd.hpp.asc |
 | [notnotme/osp](https://github.com/notnotme/osp) | ? | 0.4.5 | 2020-10-19 | osp.zip |
-| [penettrator/prototype2-nx](https://github.com/penettrator/prototype2-nx) | 21 | v1.0 | 2026-11-20 | Prototype2-forwarder.nsp, Prototype2-NX.zip |
+| [penettrator/prototype2-nx](https://github.com/penettrator/prototype2-nx) | 21 | v1.1 | 2026-12-05 | Prototype2-forwarder.nsp, Prototype2-NX.zip |
 | [plutooo/nx-btred](https://github.com/plutooo/nx-btred) | ? | 0.9.3 | 2021-04-26 | nx-bted-0.9.3.zip |
 | [plv890/CorkDeck](https://github.com/plv890/CorkDeck) | 16 | v0.3e | 2026-10-11 | CorkDeck-0.3e.zip, SHA256SUMS.txt |
 | [ppkantorski/7th-Heaven-NX](https://github.com/ppkantorski/7th-Heaven-NX) | 18 | v1.1.6 | 2026-11-18 | 7th-Heaven-NX-1.1.6-linux-arm64.zip, 7th-Heaven-NX-1.1.6-linux-x64.zip, 7th-Heaven-NX-1.1.6-macos-arm64.zip, 7th-Heaven- |
