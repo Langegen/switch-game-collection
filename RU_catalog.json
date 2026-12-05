@@ -66,31 +66,32 @@
         "titles": "010011B029276000:131072:"
     },
     {
-        "title": "Tekken 6 (хоумбрю)",
-        "size": "6.8 GB",
-        "magnet": "magnet:?xt=urn:btih:47250C1A7B8CB059848AA090C2FC7004B2F2B3A0&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "title": "Tekken 6 (порт) [NRO][RUS]",
+        "size": "6.75 GB",
+        "magnet": "magnet:?xt=urn:btih:4B3978F1AADCAE1606BADE00B529B5E5E55932A2&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6947047",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6947047",
         "year": "2009",
         "genre": "Fighting, Homebrew",
-        "developer": "Tekken Project Team",
+        "developer": "Tekken Project Team, Bandai Namco Entertainment",
         "publisher": "Unknown",
         "image_format": "NRO",
         "interface_lang": "Русский [RUS]",
-        "voice_lang": "Английская",
+        "voice_lang": "английская",
         "performance": "Да (на 20.5.0, ultra 3.0)",
-        "multiplayer": "Unknown",
+        "multiplayer": "до 2 игроков",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947047.jpg",
         "screenshots": [
             "https://i2.imageban.ru/thumbs/2026.12.04/25692acb8ec83160e4bcc083dc3bf289.webp",
             "https://i3.imageban.ru/thumbs/2026.12.04/57638ab3863c2979383d1e7c3ad8c112.webp",
             "https://i2.imageban.ru/thumbs/2026.12.04/a520bedb2c6bd9c5f05e22aa388c945b.webp",
-            "https://i6.imageban.ru/thumbs/2026.12.04/c212ba9db4cd76186e0b36cc413fd3b0.jpg",
-            "https://i1.imageban.ru/thumbs/2026.12.04/a53bd27fe3f225c50ad990eac22bdf0b.jpg"
+            "https://i3.imageban.ru/thumbs/2026.12.04/15c76ef7def7e6715342895a37b6c4ef.jpg",
+            "https://i1.imageban.ru/thumbs/2026.12.04/a53bd27fe3f225c50ad990eac22bdf0b.jpg",
+            "https://i5.imageban.ru/thumbs/2026.12.04/0300a98e4c08affc618c8e7a023176f8.jpg"
         ],
         "description": "tekken6-nx от xsaja — нативный порт Tekken 6 с Xbox 360 на Nintendo Switch. Код игры статически рекомпилирован с ReXGlue, а вызовы Direct3D рисуются прямо на deko3d рендерером из reNut. Порт начался с проекта tekken6-recomp от mahmoud-mess. Версия 1.0.0 вышла 27 ноября 2026 года, исправление 1.0.1 — 28 ноября 2026 года.\nШестая основная часть серии Tekken. Разработана японской командой Tekken Project Team (подразделением Bandai Namco Studio) и издана компанией Bandai Namco Entertainment.",
         "title_id": null,
-        "version": "Europe, Rev 1"
+        "version": "1.0.1"
     },
     {
         "title": "Winx Club Moonlight Quest + DLC [NSZ][RUS/Multi18]",
@@ -99,7 +100,7 @@
         "topic_id": "6946314",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6946314",
         "year": "2026",
-        "genre": "Action, Adventure",
+        "genre": "Adventure, Action",
         "developer": "Balio Studio SRL",
         "publisher": "Unknown",
         "image_format": ".NSZ (сжато ~18%, установленный объём 2,34 ГБ)",
@@ -1648,16 +1649,16 @@
         "version": "1.13"
     },
     {
-        "title": "Million Depth (демонстрационная версия) [NSZ][DEMO][ENG]",
-        "size": "413 MB",
-        "magnet": "magnet:?xt=urn:btih:2E5C3540228388AC0120F0803FA5CE1EDCC26EEF&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "title": "Million Depth [NSZ][ENG]",
+        "size": "578.5 MB",
+        "magnet": "magnet:?xt=urn:btih:DFA5E6C91E408DD3C80F8079C7B3CB0837CB3D47&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6937545",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6937545",
         "year": "2026, декабрь",
         "genre": "Action, Adventure, Roguelite",
         "developer": "Cyber Space Biotope",
         "publisher": "Playism",
-        "image_format": ".NSZ (сжато ~79%, установленный объём 1.94 ГБ) [DEMO]",
+        "image_format": ".NSZ (сжато ~76%, установленный объём 2.41 ГБ)",
         "interface_lang": "Английский [ENG]",
         "voice_lang": "не озвучивается",
         "performance": "Да (на 23.0.1, Atmosphere 1.12.2)",
@@ -1675,9 +1676,10 @@
             "https://i129.fastpic.org/thumb/2026/1113/5b/c7dbeb53d2d5d367fe728f0a880c775b.jpeg"
         ],
         "description": "Мома отправляется в путь, чтобы найти своего друга — он находится где-то в недрах «Миллиона глубин» подземного комплекса, насчитывающего миллион этажей. Однако её ждёт мир, который постоянно меняется. Истинная история «Миллиона глубин» разнится в зависимости от временной линии, а судьба самой Момы меняется вместе с окружающим её миром.\nРешения, принятые вами в прошлом, эхом отзываются в будущем — и даже в других временных линиях — самым неожиданным образом. Ей предстоит собрать воедино разрозненные подсказки, чтобы разгадать многочисленные тайны своего путешествия.\nСоздавайте оружие и участвуйте в стратегических сражениях с использованием механики остановки времени, погружаясь в глубины этого подземного мира, состоящего из миллиона удивительных этажей!",
-        "title_id": "010006102A00E000",
-        "version": "3.1.3",
-        "titles": "010006102A00E000:0:"
+        "title_id": "0100896028E9E000",
+        "version": "3.1.4",
+        "update_version": 131072,
+        "titles": "0100896028E9E000:131072:"
     },
     {
         "title": "Tearscape [NSP][RUS/Multi11]",
@@ -7401,9 +7403,9 @@
         "titles": "01001A7022D9E000:196608:"
     },
     {
-        "title": "Dragon Quest Monsters the Withered World (демонстрационная версия) [NSP][DEMO][ENG]",
-        "size": "2.43 GB",
-        "magnet": "magnet:?xt=urn:btih:C6DB1E10DEBC88F36FC2C9068C42085049315F8F&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "title": "Dragon Quest Monsters the Withered World + 20 DLC [NSP][ENG]",
+        "size": "5.48 GB",
+        "magnet": "magnet:?xt=urn:btih:5F72570DB1FDC5DF14FB3D79234EB6A8DEB3C0BC&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6906386",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6906386",
         "year": "2026, декабрь",
@@ -7413,21 +7415,22 @@
         "image_format": "NSP",
         "interface_lang": "Английский [ENG]",
         "voice_lang": "японская, английская",
-        "performance": "Да (на 22.5.0, Atmosphere 1.11.2)",
+        "performance": "Да (на 23.0.1, Atmosphere 1.12.2)",
         "multiplayer": "нет",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6906386.jpg",
         "screenshots": [
-            "https://i128.fastpic.org/thumb/2026/0910/d1/c2055a0cbaf476f03dcdc1d1368c11d1.jpeg",
-            "https://i128.fastpic.org/thumb/2026/0910/dc/20d16f93a9ea4b3abd4dd8a391686fdc.jpeg",
-            "https://i128.fastpic.org/thumb/2026/0910/2d/0dc3f693bd87d40754208d2c9a1f482d.jpeg",
-            "https://i128.fastpic.org/thumb/2026/0910/83/d3948f851fc66dc6ee3710caf9e94883.jpeg",
-            "https://i128.fastpic.org/thumb/2026/0910/45/b450afcc37489d392a087cb505fc4145.jpeg",
-            "https://i128.fastpic.org/thumb/2026/0910/2d/e97589faa36b6a9c2d4b5b7e9b0ff22d.jpeg"
+            "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/f6e32eda5704cffd30391f4ac50aa3475ddb7945ea7283da0a398ab2890869ac.jpg&output=jpg",
+            "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/57d3141a34a61c1bee4c6c3759467cf9240c4c8fab8e1d79fab7a7ecd461cc5b.jpg&output=jpg",
+            "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/9765f53e31323584743a2a42d3e39337ff9a3395fe442aa73713f65b63368ff0.jpg&output=jpg",
+            "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3c911c715811d94542d031615164120e8e0a86a0b139809a0184e7cb272ac6d5.jpg&output=jpg",
+            "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/c0b8b201505b35e61ade7c5ff1b256362a7d02ee3707319e52314d3d5e47b3b7.jpg&output=jpg",
+            "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/590ace51c761407cc516486203b5d0dcedb4e89d576b235b1ac89c86ff0fdc7e.jpg&output=jpg"
         ],
         "description": "В этой ролевой игре вы сможете задружиться с монстрами серии Dragon Quest, выращивать их, выводить всё новые виды и бороться друг с другом: присоединяйтесь к начинающим укротителям монстров, Бьянке и Нере — их ждет приключение, которое запомнится надолго!",
-        "title_id": "0100F08026D0C000",
-        "version": "1.0.0",
-        "titles": "0100F08026D0C000:0:"
+        "title_id": "01000F1021FB0000",
+        "version": "1.0.1",
+        "update_version": 65536,
+        "titles": "01000F1021FB0000:65536:"
     },
     {
         "title": "Clockwork Rabbit [NSZ][RUS/Multi13]",

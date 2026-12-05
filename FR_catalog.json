@@ -66,31 +66,32 @@
         "titles": "010011B029276000:131072:"
     },
     {
-        "title": "Tekken 6 (homebrew)",
-        "size": "6.8 GB",
-        "magnet": "magnet:?xt=urn:btih:47250C1A7B8CB059848AA090C2FC7004B2F2B3A0&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "title": "Tekken 6 (portage ) [NRO][RUS]",
+        "size": "6.75 GB",
+        "magnet": "magnet:?xt=urn:btih:4B3978F1AADCAE1606BADE00B529B5E5E55932A2&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6947047",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6947047",
         "year": "2009",
         "genre": "Fighting, Homebrew",
-        "developer": "Tekken Project Team",
+        "developer": "Tekken Project Team, Bandai Namco Entertainment",
         "publisher": "Unknown",
         "image_format": "NRO",
         "interface_lang": "Russe [RUS]",
         "voice_lang": "Anglais",
         "performance": "Oui (sur 20.5.0, ultra 3.0)",
-        "multiplayer": "Unknown",
+        "multiplayer": "Jusqu'à 2 joueurs",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947047.jpg",
         "screenshots": [
             "https://i2.imageban.ru/thumbs/2026.12.04/25692acb8ec83160e4bcc083dc3bf289.webp",
             "https://i3.imageban.ru/thumbs/2026.12.04/57638ab3863c2979383d1e7c3ad8c112.webp",
             "https://i2.imageban.ru/thumbs/2026.12.04/a520bedb2c6bd9c5f05e22aa388c945b.webp",
-            "https://i6.imageban.ru/thumbs/2026.12.04/c212ba9db4cd76186e0b36cc413fd3b0.jpg",
-            "https://i1.imageban.ru/thumbs/2026.12.04/a53bd27fe3f225c50ad990eac22bdf0b.jpg"
+            "https://i3.imageban.ru/thumbs/2026.12.04/15c76ef7def7e6715342895a37b6c4ef.jpg",
+            "https://i1.imageban.ru/thumbs/2026.12.04/a53bd27fe3f225c50ad990eac22bdf0b.jpg",
+            "https://i5.imageban.ru/thumbs/2026.12.04/0300a98e4c08affc618c8e7a023176f8.jpg"
         ],
         "description": "tekken6-nx par xsaja est un portage natif de Tekken 6 de la Xbox 360 à la Nintendo Switch. Le code du jeu est recompilé statiquement avec ReXGlue et les appels Direct3D sont dessinés directement vers deko3d par le moteur de rendu reNut. Le portage a commencé avec le projet tekken6-recomp de mahmoud-mess. La version 1.0.0 est sortie le 27 novembre 2026, le patch 1.0.1 est sorti le 28 novembre 2026.\nLe sixième volet principal de la série Tekken. Développé par l'équipe japonaise du projet Tekken (une division de Bandai Namco Studio) et publié par Bandai Namco Entertainment.",
         "title_id": null,
-        "version": "Europe, Rev 1"
+        "version": "1.0.1"
     },
     {
         "title": "Winx Club Moonlight Quest + DLC [NSZ][RUS/Multi18]",
@@ -99,7 +100,7 @@
         "topic_id": "6946314",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6946314",
         "year": "2026",
-        "genre": "Action, Adventure",
+        "genre": "Adventure, Action",
         "developer": "Balio Studio SRL",
         "publisher": "Unknown",
         "image_format": ".NSZ (compressé ~18%, taille installée 2,34 GB)",
@@ -1648,16 +1649,16 @@
         "version": "1.13"
     },
     {
-        "title": "Million Depth (version démo) [NSZ][DEMO][ENG]",
-        "size": "413 MB",
-        "magnet": "magnet:?xt=urn:btih:2E5C3540228388AC0120F0803FA5CE1EDCC26EEF&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "title": "Million Depth [NSZ][ENG]",
+        "size": "578.5 MB",
+        "magnet": "magnet:?xt=urn:btih:DFA5E6C91E408DD3C80F8079C7B3CB0837CB3D47&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6937545",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6937545",
         "year": "2026, décembre",
         "genre": "Action, Adventure, Roguelite",
         "developer": "Cyber Space Biotope",
         "publisher": "Playism",
-        "image_format": ".NSZ (compressé ~79%, taille installée 1.94 GB) [DEMO]",
+        "image_format": ".NSZ (compressé ~76%, taille installée 2.41 GB)",
         "interface_lang": "Anglais [ENG]",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 23.0.1, Atmosphere 1.12.2)",
@@ -1675,9 +1676,10 @@
             "https://i129.fastpic.org/thumb/2026/1113/5b/c7dbeb53d2d5d367fe728f0a880c775b.jpeg"
         ],
         "description": "Moma part en voyage pour retrouver son ami - il se trouve quelque part dans les profondeurs du Million Deeps, un complexe souterrain d'un million d'étages. Cependant, elle fait face à un monde en constante évolution. L'histoire vraie de A Million Deep varie en fonction de la chronologie et le destin de Moma change avec le monde qui l'entoure.\nLes décisions que vous avez prises dans le passé se répercutent dans le futur, et même à travers les époques, de manière inattendue. Elle doit rassembler des indices épars pour percer les nombreux mystères de son voyage.\nFabriquez des armes et participez à des batailles stratégiques en utilisant des mécanismes d'arrêt du temps tout en plongeant dans les profondeurs de ce monde souterrain composé d'un million d'étages incroyables !",
-        "title_id": "010006102A00E000",
-        "version": "3.1.3",
-        "titles": "010006102A00E000:0:"
+        "title_id": "0100896028E9E000",
+        "version": "3.1.4",
+        "update_version": 131072,
+        "titles": "0100896028E9E000:131072:"
     },
     {
         "title": "Tearscape [NSP][RUS/Multi11]",
@@ -7401,33 +7403,34 @@
         "titles": "01001A7022D9E000:196608:"
     },
     {
-        "title": "Dragon Quest Monsters the Withered World (version démo) [NSP][DEMO][ENG]",
-        "size": "2.43 GB",
-        "magnet": "magnet:?xt=urn:btih:C6DB1E10DEBC88F36FC2C9068C42085049315F8F&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "title": "Dragon Quest Monsters the Withered World + 20 DLC [NSP][ENG]",
+        "size": "5.48 GB",
+        "magnet": "magnet:?xt=urn:btih:5F72570DB1FDC5DF14FB3D79234EB6A8DEB3C0BC&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6906386",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6906386",
         "year": "2026, décembre",
         "genre": "Role-Playing, Adventure",
         "developer": "Tose Co Ltd.",
-        "publisher": "Square Enix",
+        "publisher": "SQUARE ENIX",
         "image_format": "NSP",
         "interface_lang": "Anglais [ENG]",
         "voice_lang": "Japonais, Anglais",
-        "performance": "Oui (sur 22.5.0, Atmosphere 1.11.2)",
+        "performance": "Oui (sur 23.0.1, Atmosphere 1.12.2)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6906386.jpg",
         "screenshots": [
-            "https://i128.fastpic.org/thumb/2026/0910/d1/c2055a0cbaf476f03dcdc1d1368c11d1.jpeg",
-            "https://i128.fastpic.org/thumb/2026/0910/dc/20d16f93a9ea4b3abd4dd8a391686fdc.jpeg",
-            "https://i128.fastpic.org/thumb/2026/0910/2d/0dc3f693bd87d40754208d2c9a1f482d.jpeg",
-            "https://i128.fastpic.org/thumb/2026/0910/83/d3948f851fc66dc6ee3710caf9e94883.jpeg",
-            "https://i128.fastpic.org/thumb/2026/0910/45/b450afcc37489d392a087cb505fc4145.jpeg",
-            "https://i128.fastpic.org/thumb/2026/0910/2d/e97589faa36b6a9c2d4b5b7e9b0ff22d.jpeg"
+            "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/f6e32eda5704cffd30391f4ac50aa3475ddb7945ea7283da0a398ab2890869ac.jpg&output=jpg",
+            "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/57d3141a34a61c1bee4c6c3759467cf9240c4c8fab8e1d79fab7a7ecd461cc5b.jpg&output=jpg",
+            "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/9765f53e31323584743a2a42d3e39337ff9a3395fe442aa73713f65b63368ff0.jpg&output=jpg",
+            "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3c911c715811d94542d031615164120e8e0a86a0b139809a0184e7cb272ac6d5.jpg&output=jpg",
+            "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/c0b8b201505b35e61ade7c5ff1b256362a7d02ee3707319e52314d3d5e47b3b7.jpg&output=jpg",
+            "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/590ace51c761407cc516486203b5d0dcedb4e89d576b235b1ac89c86ff0fdc7e.jpg&output=jpg"
         ],
-        "description": "Dans ce jeu de rôle, vous pouvez devenir amis avec des monstres de la série Dragon Quest, les élever, élever de nouvelles espèces et vous battre : rejoignez les dompteuses de monstres novices, Bianca et Nera, pour une aventure dont on se souviendra longtemps !",
-        "title_id": "0100F08026D0C000",
-        "version": "1.0.0",
-        "titles": "0100F08026D0C000:0:"
+        "description": "* Ce produit est destiné à la version Nintendo Switch™.\n* Il existe aussi une version de ce jeu pour Nintendo Switch™ 2. Assurez-vous de bien choisir la version que vous désirez. \n\nDans ce JDR, vous vous liez d’amitié avec des monstres de la série DRAGON QUEST, les élevez, synthétisez de nouvelles créatures et les faites combattre d’autres monstres.\n\nRejoignez les monstro-dresseuses débutantes Bianca et Nera alors qu’elles se lancent dans l’aventure de toute une vie.\n\n[Au sujet du jeu]\nApprivoisez une gamme de monstres\n- Il y a toute une gamme de monstres avec qui se lier d’amitié, y compris de nombreux favoris adorés de la série DRAGON QUEST.\n- Même si chaque monstre possède ses propres caractéristiques et attributs, ils peuvent aussi apprendre des tonnes de capacités, vous permettant de peaufiner votre équipe à votre image.\n- Combinez deux monstres via la fonctionnalité de synthèse pour créer une créature encore plus puissante, peut-être même une que vous n’avez jamais encore vue.\n- Créez une équipe formée de vos monstres préférés, afin qu’ils combattent exactement comme vous le souhaitez. Les possibilités sont époustouflantes!\n\nUn monde rempli de merveilles\n- Avec le style visuel unique du jeu, on ne sait jamais vraiment ce qui se cache au-delà de la courbe de l’horizon.\n- Chaque pas en avant en révèle davantage sur votre environnement, où de nouvelles découvertes et des surprises renouvelées vous attendent.\n\nDes monstres à vos côtés\n- Vos monstres vous suivront alors que vous explorez le monde, et vous profiterez de l’aventure ensemble.\n- Vous pouvez emmener n’importe quel monstre avec vous, quel que soit son type ou sa taille.\n\nRestez compétitif grâce au contenu supplémentaire\n- Les fonctionnalités en ligne vous permettent de combattre avec des dresseurs du monde entier.\n- Avec une variété de modes, allant des tournois sérieux aux matchs amicaux, il y a beaucoup à essayer.\n- Envoyez votre équipe la plus forte au combat et tentez votre chance pour remporter des prix fantastiques!",
+        "title_id": "01000F1021FB0000",
+        "version": "1.0.1",
+        "update_version": 65536,
+        "titles": "01000F1021FB0000:65536:"
     },
     {
         "title": "Clockwork Rabbit [NSZ][RUS/Multi13]",
@@ -63003,7 +63006,7 @@
             "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/719c00cff919abe78e6d5dc47387f24193e13ff89bbb281fdb0e1f85e0ec565b.jpg&output=jpg",
             "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/adacd984ec11819cf50ffe2127e6ba5f5ce500f857bc39690504ef2e2cd27277.jpg&output=jpg"
         ],
-        "description": "♡ 5 Очаровательных дам – героини Love Esquire - это не просто красивые лица! Каждая из них имеет свои собственные уникальные предыстории, сюжеты и маленькие грязные секреты…\n\n♡ Пошаговый бой – вы не можете быть достойным оруженосцем, но у вас есть ряд нетрадиционных методов, чтобы сохранить жизнь вашего рыцаря. Дразните, подбадривайте, лечите и расчистите себе путь к победе!\n\n♡ Повышайте навыки – Становитесь лучше, станьте идеальным человеком! Улучшение навыков влияет не только на ведения боя, но также сильно влияет на отношения девушкам к вам.\n\n♡ Полный английский озвучка – Услышьте, как ваши дамы выражают неизменную любовь к вам!\n\n♡ Заводите отношения – Усильте свои навыки очарования, дарите подарки и шепчите в ушки сладкие словечки. Получите больше очков девичьего внимания, и вы откроете дверцу к ее или их сердечку.\n\n♡ Множество концовок – Что ждет оруженосца в конце путешествия? Дикий секс или смерть девственником? Будьте осторожны с выбором!",
+        "description": "♡ 5 Charmantes dames - les héroïnes de Love Esquire ne sont pas que de beaux visages ! Chacun d’eux a sa propre histoire, ses intrigues et ses sales petits secrets…\n\n♡ Combat au tour par tour - Vous n'êtes peut-être pas un digne écuyer, mais vous disposez d'un certain nombre de méthodes non conventionnelles pour garder votre chevalier en vie. Taquinez, encouragez, guérissez et ouvrez la voie à la victoire !\n\n♡ Améliorez vos compétences – Devenez une meilleure personne, devenez une personne idéale ! Améliorer vos compétences affecte non seulement le combat, mais affecte également grandement l'attitude des filles à votre égard.\n\n♡ Voix off en anglais complet – Écoutez vos femmes exprimer leur amour sans faille pour vous !\n\n♡ Démarrez une relation – Améliorez vos talents de charme, offrez des cadeaux et murmurez des mots doux à vos oreilles. Obtenez plus de points d’attention chez les filles et vous ouvrirez la porte à elle ou à leur cœur.\n\n♡ Fins multiples – Qu'est-ce qui attend l'écuyer à la fin du voyage ? Sexe sauvage ou mort en tant que vierge ? Soyez prudent dans votre choix !",
         "title_id": "0100D600129A4000",
         "version": "1.3.7",
         "update_version": 65536,
