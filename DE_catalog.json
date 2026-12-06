@@ -28,7 +28,7 @@
     {
         "title": "Grand Theft Auto V (Port GTA 5 c X360) [NSZ][RUS/Multi12]",
         "size": "14.51 GB",
-        "magnet": "magnet:?xt=urn:btih:E61B6714AAF372125597BE9BFFE58CB484D1AC31&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "magnet": "magnet:?xt=urn:btih:FD518A78ADD27FB209467A25D96B22DD244376CE&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6947003",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6947003",
         "year": "2013",
@@ -38,7 +38,7 @@
         "image_format": "NSZ, 15.42 GB",
         "interface_lang": "Russisch, Englisch [RUS / ENG / Multi 12]",
         "voice_lang": "Englisch",
-        "performance": "Ja (23.5.0, Atmosphere 1.12.2)",
+        "performance": "Ja (23.5.0, Atmosphere 1.12.2, 4R 2.7 4VRR+FRG)",
         "multiplayer": "Nein",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947003.jpg",
         "screenshots": [
@@ -46,11 +46,12 @@
             "https://i129.fastpic.org/thumb/2026/1205/63/65e54780aeee0a1120890f62cccb3963.jpeg",
             "https://i129.fastpic.org/thumb/2026/1205/75/23709511dffdfd4834e11e3d1c7d7675.jpeg",
             "https://i129.fastpic.org/thumb/2026/1205/92/274fddd1fa86891ea151893339669692.jpeg",
-            "https://i129.fastpic.org/thumb/2026/1205/88/04a701364d7f8bbedb8842fef489cb88.jpeg"
+            "https://i129.fastpic.org/thumb/2026/1205/88/04a701364d7f8bbedb8842fef489cb88.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1205/e0/6a375da0df35fca5484ea81debb5aee0.jpeg"
         ],
         "description": "Grand Theft Auto V (abgekürzt als GTA V oder GTA 5) ist ein Open-World-Action-Adventure-Computerspiel, das von Rockstar North entwickelt und von Rockstar Games veröffentlicht wurde. Es ist das fünfzehnte Spiel der Grand Theft Auto-Reihe und das nächste große Spiel nach Grand Theft Auto IV, das 2008 veröffentlicht wurde.[9] Grand Theft Auto V wurde ursprünglich 2013 für die Spielekonsolen PlayStation 3 und Xbox 360 veröffentlicht, 2014 für PlayStation 4 und Xbox One, 2015 für Windows und 2022 für PlayStation 5 und Xbox Series X/S erneut veröffentlicht. In Russland und der GUS war 1C-SoftClub der Herausgeber von Grand Theft Auto V.\nDas Spiel findet im fiktiven Bundesstaat San Andreas statt, der an Südkalifornien angelehnt ist. Die Einzelspieler-Story dreht sich um die Abenteuer dreier Räuber, die immer gewagtere Raubüberfälle verüben und sich sowohl der organisierten Kriminalität als auch den Strafverfolgungsbehörden stellen. Während des Spiels steuert der Spieler den ausgewählten Charakter im Ego- oder Third-Person-Modus; Der Charakter kann sich frei in der riesigen Welt des Spiels bewegen, sowohl zu Fuß als auch in Autos und anderen Transportmitteln. Was Grand Theft Auto V von anderen Spielen der Serie unterscheidet, ist die Möglichkeit, jederzeit zwischen den Charakteren zu wechseln, sowohl während als auch außerhalb von Missionen. Viele Missionen des Spiels beinhalten Raubüberfälle und Autodiebstähle. Gleichzeitig kann der Spielcharakter an Schießereien und Verfolgungsjagden teilnehmen. Grand Theft Auto Online verfügt über einen integrierten Online-Mehrspielermodus, der bis zu 30 gleichzeitige Spieler unterstützt und sowohl Koop- als auch Wettbewerbsmissionen bietet.",
         "title_id": null,
-        "version": "1.0.0"
+        "version": "1.0.1"
     },
     {
         "title": "Star Vaders (Starvaders) + 2 DLC [NSZ][RUS/Multi10]",
