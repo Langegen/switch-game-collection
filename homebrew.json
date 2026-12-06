@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-05T20:32:54Z",
+ "generated": "2026-12-06T07:37:26Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -4283,18 +4283,18 @@
    "name": "switch-playtime-tracker",
    "title": "gowithme.club",
    "author": "gowithme.club",
-   "version": "1.4.0",
+   "version": "1.5.0",
    "category": "game",
    "description": "Nintendo Switch playtime tracker for modded consoles running Atmosphere CFW. One homebrew app installs it and links the console to your gowithme.club profile: play time, sessions and hours played in each game.",
-   "changelog": "- A game started with R held, which opens the homebrew menu in its place, no\n  longer counts as playing that game.\n- The console sends the name an installed title gives itself, so ports and\n  forwarders the site does not know are identified sooner. The \"playing\"\n  notification shows that name when the site has none.\n\n**Install:** see the [README](https://github.com/gowithme-club/switch-playtime-tracker#install).\n\nTo update, put the new file in the `switch` folder and open it: it updates the module, keeps the console linked and deletes the old file.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.4.0.nro` | `e7a5844bd2c5cc3c15cb5635d1cbf3b21baca3c346156ba4e8d16f7b18bf01a2` |",
+   "changelog": "- The installer updates itself: when a newer release is out, it shows what\n  changed and, if you agree, downloads and opens it.\n- New screens: the first one says what you have opened, and the linked one\n  shows your profile with the hours and games recorded on this console.\n\n**Install:** see the [README](https://github.com/gowithme-club/switch-playtime-tracker#install).\n\nTo update, put the new file in the `switch` folder and open it: it updates the module, keeps the console linked and deletes the old file.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.5.0.nro` | `d6cdfe62149293770a9e87ceeddf55a26897040df067d6dd534df582412613da` |",
    "url": "https://github.com/gowithme-club/switch-playtime-tracker",
    "repo": "gowithme-club/switch-playtime-tracker",
-   "updated": "2026-12-05",
-   "download_url": "https://github.com/gowithme-club/switch-playtime-tracker/releases/download/v1.4.0/gowithme.club_v1.4.0.nro",
+   "updated": "2026-12-06",
+   "download_url": "https://github.com/gowithme-club/switch-playtime-tracker/releases/download/v1.5.0/gowithme.club_v1.5.0.nro",
    "download_type": "file",
-   "sha256": "e7a5844bd2c5cc3c15cb5635d1cbf3b21baca3c346156ba4e8d16f7b18bf01a2",
-   "filesize": 1809192,
-   "extracted": 1809192,
+   "sha256": "d6cdfe62149293770a9e87ceeddf55a26897040df067d6dd534df582412613da",
+   "filesize": 2069316,
+   "extracted": 2069316,
    "files": [
     "U: switch/switch-playtime-tracker/switch-playtime-tracker.nro"
    ],
