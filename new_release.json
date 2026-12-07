@@ -1,4 +1,7 @@
 [
+  {"title": "Mousebusters", "title_id": "0100AC201F96A000", "metacritic": null},
+  {"title": "SONIC PICO PARK", "title_id": "0100A1A029580000", "metacritic": null},
+  {"title": "MIG Switch Game Collection Vol 2: сборник №2 из 300 игр для флеш-картриджа MIG Switch", "title_id": "0100749009844000", "metacritic": null},
   {"title": "Star Vaders (Starvaders) + 2 DLC", "title_id": "0100F57028F40000", "metacritic": null},
   {"title": "Million Depth", "title_id": "0100896028E9E000", "metacritic": null},
   {"title": "Dragon Quest Monsters the Withered World + 20 DLC", "title_id": "01000F1021FB0000", "metacritic": 86.0},
@@ -9,6 +12,5 @@
   {"title": "Taxi Chaos 2", "title_id": "0100FDE0228C6000", "metacritic": 42.0},
   {"title": "Hellbound Inc", "title_id": "010068D02A124000", "metacritic": null},
   {"title": "Grime II (2)", "title_id": "010003402954C000", "metacritic": null},
-  {"title": "EA Sports FC 27", "title_id": "0100C49025D3E000", "metacritic": null},
-  {"title": "Star Ores Inc + 2 DLC", "title_id": "01008ED024492000", "metacritic": null}
+  {"title": "EA Sports FC 27", "title_id": "0100C49025D3E000", "metacritic": null}
 ]
