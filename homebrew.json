@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-06T20:34:35Z",
+ "generated": "2026-12-07T08:16:49Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -4283,18 +4283,18 @@
    "name": "switch-playtime-tracker",
    "title": "gowithme.club",
    "author": "gowithme.club",
-   "version": "1.5.0",
+   "version": "1.5.2",
    "category": "game",
    "description": "Nintendo Switch playtime tracker for modded consoles running Atmosphere CFW: hours played and sessions in each game, synced to your gowithme.club profile. No Nintendo Switch Online required.",
-   "changelog": "- The installer updates itself: when a newer release is out, it shows what\n  changed and, if you agree, downloads and opens it.\n- New screens: the first one says what you have opened, and the linked one\n  shows your profile with the hours and games recorded on this console.\n\n**Install:** see the [README](https://github.com/gowithme-club/switch-playtime-tracker#install).\n\nTo update, put the new file in the `switch` folder and open it: it updates the module, keeps the console linked and deletes the old file.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.5.0.nro` | `d6cdfe62149293770a9e87ceeddf55a26897040df067d6dd534df582412613da` |",
+   "changelog": "- Fixed a renamed profile starting over as a new one.\n- Fixed two profiles with the same name sharing one history.\n\n**Install:** see the [README](https://github.com/gowithme-club/switch-playtime-tracker#install).\n\nTo update, put the new file in the `switch` folder and open it: it updates the module, keeps the console linked and deletes the old file.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.5.2.nro` | `2e20e82e354cc95012b2de6892e44cb76bb79d5c3672578b36b74525177625f6` |",
    "url": "https://github.com/gowithme-club/switch-playtime-tracker",
    "repo": "gowithme-club/switch-playtime-tracker",
-   "updated": "2026-12-06",
-   "download_url": "https://github.com/gowithme-club/switch-playtime-tracker/releases/download/v1.5.0/gowithme.club_v1.5.0.nro",
+   "updated": "2026-12-07",
+   "download_url": "https://github.com/gowithme-club/switch-playtime-tracker/releases/download/v1.5.2/gowithme.club_v1.5.2.nro",
    "download_type": "file",
-   "sha256": "d6cdfe62149293770a9e87ceeddf55a26897040df067d6dd534df582412613da",
-   "filesize": 2069316,
-   "extracted": 2069316,
+   "sha256": "2e20e82e354cc95012b2de6892e44cb76bb79d5c3672578b36b74525177625f6",
+   "filesize": 2074980,
+   "extracted": 2074980,
    "files": [
     "U: switch/switch-playtime-tracker/switch-playtime-tracker.nro"
    ],
