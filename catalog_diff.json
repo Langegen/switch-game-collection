@@ -1,10 +1,37 @@
 {
   "version": 1,
-  "generated_at": 1796571172,
+  "generated_at": 1796601992,
   "window_hours": 72,
   "deleted_topic_ids": [],
   "added_or_updated": {
     "ru": [
+      {
+        "title": "MIG Switch Game Collection Vol 2: сборник №2 из 300 игр для флеш-картриджа MIG Switch [XCI+BIN][RUS/Multi]",
+        "size": "1.386 TB",
+        "magnet": "magnet:?xt=urn:btih:B65203888B062DAC5372082A36B44FE5A7C9F1AA&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6823434",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6823434",
+        "year": "2017-2026",
+        "genre": "VA",
+        "developer": "VA",
+        "publisher": "VA",
+        "image_format": ".XCI (trimmed/non-trimmed) + .BIN",
+        "interface_lang": "Русский, Английский [RUS / ENG / Multi]",
+        "voice_lang": "VA",
+        "performance": "Да (на HOS 23.5.0)",
+        "multiplayer": "нет",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6823434.jpg",
+        "screenshots": [
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/9a9e3001cb20a1738cddfe91b4871dd6535446db03618d5d645a026fc783d31d.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/ff081ee9cdab3b23dc5dfb9904239220066a49adc08a2462da565ff76147c088.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/dbb4039ffffcb62ca4783622d0fd33129ebc056f3af922274653724ae3a76e8f.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/7325c7fdc744199562a4d9017368f7d16ef634cad4a2db215fb7f661a88fda43.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3a71dfe6935007e55d76c98385df8776cff7bf1fd9ebe03fc21be14846221865.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3e6f59ee8029dc145680d6625ca69f8d5f5495e78e9f1f903b175b826d463452.jpg&output=jpg"
+        ],
+        "description": "20XX — это Rogue-подобный экшн-платформер, в который можно играть с другом. Прыгай и стреляй на постоянно меняющихся уровнях, собирай классные новые возможности и сражайся с могучими боссами во имя спасения человеческой расы (возможно)!\n\nВ 20XX также есть совместная игра. Играй вместе с другом на диване или через интернет!\n\n20XX поддерживает 1-2 игроков локально или онлайн.\n\nВозможности:\n— Точное управление — твой персонаж делает именно то, что ты хочешь!\n— Можно собрать более 100 мощных усилений!\n— Множество различных игровых режимов и необязательных модификаторов сложности!\n— Ежедневные и еженедельные испытания!\n— Все возможности игры доступных как в одиночном режиме, так и при совместной игре! (Онлайн или локально)\n\nЭлементы Rogue-подобной игры:\n— Случайные уровни: при каждой игре в 20XX уровни будут совершенно новыми!\n— Смерть навсегда: каждая игра в 20XX — настоящая отдельная жизнь! После смерти ты отправляешься в штаб, где сможешь купить мощные обновления для будущих игр. (Также в игре есть режим Reverent, где у тебя есть три жизни в игре вместо одной.)\n— Устойчивые обновления: по ходу игры в 20XX ты можешь получить частички души, которые откроют мощные устойчивые обновления и расширят число предметов, которые ты сможешь найти в игре!",
+        "title_id": "0100749009844000"
+      },
       {
         "title": "Grand Theft Auto V (порт GTA 5 с X360) [NSZ][RUS/Multi12]",
         "size": "14.51 GB",
@@ -398,6 +425,33 @@
     ],
     "en": [
       {
+        "title": "20XX [XCI+BIN][RUS/Multi]",
+        "size": "1.386 TB",
+        "magnet": "magnet:?xt=urn:btih:B65203888B062DAC5372082A36B44FE5A7C9F1AA&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6823434",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6823434",
+        "year": "2017-2026",
+        "genre": "VA",
+        "developer": "VA",
+        "publisher": "Batterystaple",
+        "image_format": ".XCI (trimmed/non-trimmed) + .BIN",
+        "interface_lang": "Russian, English [RUS / ENG / Multi]",
+        "voice_lang": "VA",
+        "performance": "Yes (on HOS 23.5.0)",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6823434.jpg",
+        "screenshots": [
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/9a9e3001cb20a1738cddfe91b4871dd6535446db03618d5d645a026fc783d31d.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/ff081ee9cdab3b23dc5dfb9904239220066a49adc08a2462da565ff76147c088.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/dbb4039ffffcb62ca4783622d0fd33129ebc056f3af922274653724ae3a76e8f.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/7325c7fdc744199562a4d9017368f7d16ef634cad4a2db215fb7f661a88fda43.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3a71dfe6935007e55d76c98385df8776cff7bf1fd9ebe03fc21be14846221865.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3e6f59ee8029dc145680d6625ca69f8d5f5495e78e9f1f903b175b826d463452.jpg&output=jpg"
+        ],
+        "description": "20XX is a roguelike action platformer that you can play with a friend. Jump and shoot your way through ever-changing levels, collect awesome new powers, and battle mighty bosses in the name of saving the human race maybe!\n\n20XX also features full co-op. Play with a friend on the couch or over the internet!\n\n20XX supports 1-2 players locally or online.\n\nFeatures:\n- Crisp, precise controls - do exactly what you want your character to!\n- Over 100 mighty powerups to collect!\n- Tons of different play modes and optional difficulty modifiers!\n- Seeded Daily and Weekly Challenges!\n- All gameplay features available in both single player and co-op! (online or local)\n\nRoguelike Elements:\n- Random levels: each time you play 20XX, the stages you play through will be brand new!\n- Permanent death: each 20XX playthrough is a self-contained life! Death sends you back to HQ, where you can buy powerful upgrades for future runs. (There's also a Reverent Mode where you get three lives to make it through the game instead of one.)\n- Persistent Upgrades: as you play 20XX, you'll earn Soul Chips, which unlock powerful Permanent Upgrades and expand the pool of items that can you can find as you play!",
+        "title_id": "0100749009844000"
+      },
+      {
         "title": "Grand Theft Auto V (port GTA 5 c X360) [NSZ][RUS/Multi12]",
         "size": "14.51 GB",
         "magnet": "magnet:?xt=urn:btih:FD518A78ADD27FB209467A25D96B22DD244376CE&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
@@ -789,6 +843,33 @@
       }
     ],
     "es": [
+      {
+        "title": "20XX [XCI+BIN][RUS/Multi]",
+        "size": "1.386 TB",
+        "magnet": "magnet:?xt=urn:btih:B65203888B062DAC5372082A36B44FE5A7C9F1AA&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6823434",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6823434",
+        "year": "2017-2026",
+        "genre": "VA",
+        "developer": "VA",
+        "publisher": "Batterystaple",
+        "image_format": ".XCI (trimmed/non-trimmed) + .BIN",
+        "interface_lang": "Ruso, Inglés [RUS / ENG / Multi]",
+        "voice_lang": "VA",
+        "performance": "Sí (en HOS 23.5.0)",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6823434.jpg",
+        "screenshots": [
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/9a9e3001cb20a1738cddfe91b4871dd6535446db03618d5d645a026fc783d31d.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/ff081ee9cdab3b23dc5dfb9904239220066a49adc08a2462da565ff76147c088.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/dbb4039ffffcb62ca4783622d0fd33129ebc056f3af922274653724ae3a76e8f.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/7325c7fdc744199562a4d9017368f7d16ef634cad4a2db215fb7f661a88fda43.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3a71dfe6935007e55d76c98385df8776cff7bf1fd9ebe03fc21be14846221865.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3e6f59ee8029dc145680d6625ca69f8d5f5495e78e9f1f903b175b826d463452.jpg&output=jpg"
+        ],
+        "description": "20XX es una plataforma de acción roguelike que puedes jugar con un amigo. ¡Salta y dispara a través de niveles siempre cambiantes, recolecta nuevos e increíbles poderes y lucha contra poderosos jefes, tal vez en pos de salvar a la raza humana!\n\n20XX también cuenta con características de actividades conjuntas completas. ¡Juega con un amigo en el sofá o por internet!\n\n20XX admite de 1 a 2 jugadores localmente o en línea.\n\nCaracterísticas:\n• Controles nítidos y precisos: ¡haz exactamente lo que quieres que haga tu personaje!\n• ¡Más de 100  poderosos potenciadores para coleccionar!\n• ¡Toneladas de diferentes modos de juego y modificadores de dificultad opcionales!\n• ¡Desafíos diarios y semanales sembrados!\n• ¡Todas las funciones del juego están disponibles tanto para un jugador como para un conjunto! (en línea o local)\n\nElementos Roguelike:\n• Niveles aleatorios: cada vez que juegas 20XX, ¡las etapas por donde juegas serán completamente nuevas!\n• Muerte permanente: cada partida 20XX es una vida autónoma. La muerte te envía de regreso a la sede central, donde puedes comprar mejoras potentes para futuras carreras. (También hay un modo reverente en el que obtienes tres vidas en lugar de una para poder superar el juego).\n• Actualizaciones persistentes: mientras juegas 20XX, ganarás Soul Chips, que desbloquean poderosas mejoras permanentes y amplían el grupo de objetos que puedes encontrar mientras juegas.",
+        "title_id": "0100749009844000"
+      },
       {
         "title": "Grand Theft Auto V (port GTA 5 c X360) [NSZ][RUS/Multi12]",
         "size": "14.51 GB",
@@ -1182,6 +1263,33 @@
     ],
     "fr": [
       {
+        "title": "20XX [XCI+BIN][RUS/Multi]",
+        "size": "1.386 TB",
+        "magnet": "magnet:?xt=urn:btih:B65203888B062DAC5372082A36B44FE5A7C9F1AA&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6823434",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6823434",
+        "year": "2017-2026",
+        "genre": "VA",
+        "developer": "VA",
+        "publisher": "Batterystaple",
+        "image_format": ".XCI (trimmed/non-trimmed) + .BIN",
+        "interface_lang": "Russe, Anglais [RUS / ENG / Multi]",
+        "voice_lang": "VA",
+        "performance": "Oui (sur HOS 23.5.0)",
+        "multiplayer": "Non",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6823434.jpg",
+        "screenshots": [
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/9a9e3001cb20a1738cddfe91b4871dd6535446db03618d5d645a026fc783d31d.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/ff081ee9cdab3b23dc5dfb9904239220066a49adc08a2462da565ff76147c088.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/dbb4039ffffcb62ca4783622d0fd33129ebc056f3af922274653724ae3a76e8f.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/7325c7fdc744199562a4d9017368f7d16ef634cad4a2db215fb7f661a88fda43.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3a71dfe6935007e55d76c98385df8776cff7bf1fd9ebe03fc21be14846221865.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3e6f59ee8029dc145680d6625ca69f8d5f5495e78e9f1f903b175b826d463452.jpg&output=jpg"
+        ],
+        "description": "20XX est un jeu de plateforme d’action de type rogue-like que vous pouvez jouer avec un ami. Sautez et tirez pour vous frayer un chemin à travers des niveaux toujours changeants, collectez de nouveaux pouvoirs impressionnants, et combattez de puissants boss sous prétexte de sauver la race humaine peut-être!\n\n20XX offre également un mode coopératif complet. Jouez avec un ami sur le canapé ou sur Internet!\n\n20XX supporte 1 à 2 joueurs en local ou en ligne.\n\nCaractéristiques :\n• Des commandes précises – faites exactement ce que vous voulez que votre personnage fasse!\n• Plus de 100 augmentations de puissance à collectionner!\n• Des tonnes de modes de jeu différents et des modificateurs de difficulté optionnels!\n• Des défis quotidiens et hebdomadaires!\n• Toutes les fonctionnalités de jeu sont disponibles en mode solo et en mode coopératif! (en ligne ou local)\n\nÉléments du rogue-like :\n• Niveaux aléatoires : chaque fois que vous jouez à 20XX, les étapes que vous traversez seront toutes nouvelles!\n• Mort permanente : chaque partie de 20XX est une vie autonome! La mort vous renvoie au QG où vous pouvez acheter de puissantes mises à niveau pour vos futurs essais. (Il y a aussi un mode « Reverent » où vous obtenez trois vies au lieu d’une seule pour jouer à la partie).\n• Mises à niveau persistantes : en jouant à 20XX, vous gagnerez des Soul Chips, qui débloqueront de puissantes mises à niveau permanentes et élargiront la gamme d’objets que vous pouvez trouver en jouant!",
+        "title_id": "0100749009844000"
+      },
+      {
         "title": "Grand Theft Auto V (portage GTA 5 c X360) [NSZ][RUS/Multi12]",
         "size": "14.51 GB",
         "magnet": "magnet:?xt=urn:btih:FD518A78ADD27FB209467A25D96B22DD244376CE&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
@@ -1573,6 +1681,33 @@
       }
     ],
     "de": [
+      {
+        "title": "20XX [XCI+BIN][RUS/Multi]",
+        "size": "1.386 TB",
+        "magnet": "magnet:?xt=urn:btih:B65203888B062DAC5372082A36B44FE5A7C9F1AA&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6823434",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6823434",
+        "year": "2017-2026",
+        "genre": "VA",
+        "developer": "VA",
+        "publisher": "Batterystaple",
+        "image_format": ".XCI (trimmed/non-trimmed) + .BIN",
+        "interface_lang": "Russisch, Englisch [RUS / ENG / Multi]",
+        "voice_lang": "VA",
+        "performance": "Ja (auf HOS 23.5.0)",
+        "multiplayer": "Nein",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6823434.jpg",
+        "screenshots": [
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/9a9e3001cb20a1738cddfe91b4871dd6535446db03618d5d645a026fc783d31d.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/ff081ee9cdab3b23dc5dfb9904239220066a49adc08a2462da565ff76147c088.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/dbb4039ffffcb62ca4783622d0fd33129ebc056f3af922274653724ae3a76e8f.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/7325c7fdc744199562a4d9017368f7d16ef634cad4a2db215fb7f661a88fda43.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3a71dfe6935007e55d76c98385df8776cff7bf1fd9ebe03fc21be14846221865.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3e6f59ee8029dc145680d6625ca69f8d5f5495e78e9f1f903b175b826d463452.jpg&output=jpg"
+        ],
+        "description": "20XX ist ein Rogue-like-Action-Plattformspiel, das du mit einem Freund zusammen spielen kannst. Springe und schieße dir deinen Weg durch sich ständig verändernde Level, sammle tolle neue Kräfte und bekämpfe mächtige Bosse, um so vielleicht die Menschheit zu retten!\n\n20XX verfügt außerdem über einen vollständigen Coop-Modus. Spiele mit einem Freund zusammen – auf der Couch oder übers Internet.\n\n20XX unterstützt 1-2 Spieler vor Ort oder online.\n\nFunktionen:\n- Genaue, präzise Steuerung – deine Figur macht genau das, was du willst!\n- Mehr als 100 mächtige Powerups zum sammeln!\n- Tonnenweise verschiedene Spielmodi und optionale Schwierigkeits-Modifikatoren!\n- Tages- und Wochen-Challenges mit Setzliste!\n- Alle Spielfunktionen sind sowohl im Einzelspieler- als auch im Coop-Modus verfügbar! (online oder vor Ort)\n\nRogue-like-Elemente:\n- Zufallslevel: Jedes Mal, wenn du 20XX spielst, spielst du in einem ganz neuen Spielszenario!\n- Permanent Death: Jedes 20XX-Spiel ist ein in sich geschlossenes Leben! Stirbt deine Figur, gelangst du zurück ins HQ, wo du mächtige Upgrades für die nächsten Runden kaufen kannst. (Es gibt außerdem einen Reverent-Mode, bei dem du statt nur einem Leben drei erhältst, um es durch das Spiel zu schaffen.)\n- Permanente Upgrades: Wenn du 20XX spielst, erhältst du Soul Chips, mit denen du mächtige Permanente Upgrades freischalten und so den Pool an Items, die du im Spiel finden, erweitern kannst.",
+        "title_id": "0100749009844000"
+      },
       {
         "title": "Grand Theft Auto V (Port GTA 5 c X360) [NSZ][RUS/Multi12]",
         "size": "14.51 GB",
@@ -1966,6 +2101,33 @@
     ],
     "it": [
       {
+        "title": "20XX [XCI+BIN][RUS/Multi]",
+        "size": "1.386 TB",
+        "magnet": "magnet:?xt=urn:btih:B65203888B062DAC5372082A36B44FE5A7C9F1AA&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6823434",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6823434",
+        "year": "2017-2026",
+        "genre": "VA",
+        "developer": "VA",
+        "publisher": "Batterystaple",
+        "image_format": ".XCI (trimmed/non-trimmed) + .BIN",
+        "interface_lang": "Russo, Inglese [RUS / ENG / Multi]",
+        "voice_lang": "VA",
+        "performance": "Sì (su HOS 23.5.0)",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6823434.jpg",
+        "screenshots": [
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/9a9e3001cb20a1738cddfe91b4871dd6535446db03618d5d645a026fc783d31d.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/ff081ee9cdab3b23dc5dfb9904239220066a49adc08a2462da565ff76147c088.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/dbb4039ffffcb62ca4783622d0fd33129ebc056f3af922274653724ae3a76e8f.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/7325c7fdc744199562a4d9017368f7d16ef634cad4a2db215fb7f661a88fda43.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3a71dfe6935007e55d76c98385df8776cff7bf1fd9ebe03fc21be14846221865.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3e6f59ee8029dc145680d6625ca69f8d5f5495e78e9f1f903b175b826d463452.jpg&output=jpg"
+        ],
+        "description": "20XX è un platformer d'azione roguelike che puoi giocare con un amico. Fatti strada saltando e sparando attraverso dei livelli in costante cambiamento, raccogli fantastici nuovi poteri e combatti potenti boss nel nome della salvezza della razza umana!\n\n20XX presenta inoltre una modalità cooperativa completa. Gioca con un amico sul divano o attraverso internet!\n\n20XX supporta 1-2 giocatori in locale o online.\n\nCaratteristiche:\n- Controlli esatti e precisi - fai esattamente quello che vuoi che il personaggio faccia!\n- Oltre 100 incredibili potenziamenti da raccogliere!\n- Un sacco di modalità di gioco diverse e modificatori di difficoltà opzionali!\n- Sfide con seeding Quotidiane e Settimanali!\n- Tutte le caratteristiche di gioco sono disponibili sia in modalità giocatore singolo che cooperativa! (online o locale)\n\nElementi Roguelike:\n- Livelli casuali: ogni volta che giochi a 20XX, i livelli che attraversi saranno completamente nuovi!\n- Morte permanente: ogni partita in 20XX è una vita a sé stante! Morire ti riporta al QG, dove potrai acquistare potenziamenti per le partite future. (C'è anche una Modalità Riverente, nella quale ottieni tre vite per arrivare alla fine del gioco invece di una.)\n- Potenziamenti Continui: giocando a 20XX otterrai dei Frammenti d'Anima, i quali sbloccano formidabili Potenziamenti Permanenti e ampliano la gamma di oggetti che puoi trovare giocando!",
+        "title_id": "0100749009844000"
+      },
+      {
         "title": "Grand Theft Auto V (port GTA 5 c X360) [NSZ][RUS/Multi12]",
         "size": "14.51 GB",
         "magnet": "magnet:?xt=urn:btih:FD518A78ADD27FB209467A25D96B22DD244376CE&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
@@ -2358,6 +2520,33 @@
     ],
     "pt_br": [
       {
+        "title": "20XX [XCI+BIN][RUS/Multi]",
+        "size": "1.386 TB",
+        "magnet": "magnet:?xt=urn:btih:B65203888B062DAC5372082A36B44FE5A7C9F1AA&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6823434",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6823434",
+        "year": "2017-2026",
+        "genre": "VA",
+        "developer": "VA",
+        "publisher": "Batterystaple",
+        "image_format": ".XCI (trimmed/non-trimmed) + .BIN",
+        "interface_lang": "Russo, Inglês [RUS / ENG / Multi]",
+        "voice_lang": "VA",
+        "performance": "Sim (no HOS 23.5.0)",
+        "multiplayer": "Não",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6823434.jpg",
+        "screenshots": [
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/9a9e3001cb20a1738cddfe91b4871dd6535446db03618d5d645a026fc783d31d.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/ff081ee9cdab3b23dc5dfb9904239220066a49adc08a2462da565ff76147c088.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/dbb4039ffffcb62ca4783622d0fd33129ebc056f3af922274653724ae3a76e8f.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/7325c7fdc744199562a4d9017368f7d16ef634cad4a2db215fb7f661a88fda43.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3a71dfe6935007e55d76c98385df8776cff7bf1fd9ebe03fc21be14846221865.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3e6f59ee8029dc145680d6625ca69f8d5f5495e78e9f1f903b175b826d463452.jpg&output=jpg"
+        ],
+        "description": "20XX é uma plataforma de ação no estilo masmorra em que você pode jogar com um amigo. Pule e atire pelo seu caminho ao longo de níveis que não param de mudar, colecione novos poderes incríveis, e batalhe contra poderosos inimigos em nome de uma possível salvação da humanidade!\n\n20XX também possui um modo cooperativo completo. Jogue com um amigo no sofá ou através da Internet.\n\n20XX suporta 1 ou 2 jogadores localmente ou on-line.\n\nCaracterísticas:\n- Comandos limpos e precisos – faça exatamente o que você quer que o seu personagem faça!\n- Mais de 100 habilidades poderosas para coletar!\n- Milhares de modos de jogo diferentes e modificadores de dificuldade opcionais!\n- Semeado Diariamente e Desafios Semanais!\n- Todas as características estão disponíveis tanto no modo de um único jogador como no cooperativo! (On-line ou local)\n\nElementos do Modo de Jogo Masmorra:\n- Níveis aleatórios: toda vez que você jogar 20XX, os níveis em que você jogará serão novos!\n- Morte permanente: cada partida de 20XX é uma vida autossuficiente! Morrer faz com que você volte para o QG, onde você poderá comprar melhorias poderias para as próximas partidas. (Também há a Modalidade Reverente, onde você recebe três vidas para vencer o jogo, no lugar de apenas uma).\n- Melhorias Persistentes: conforme joga o 20XX, você ganha Fichas de Alma, que desbloqueiam Melhorias Permanentes e expandem a lista de itens que você pode encontrar enquanto joga!",
+        "title_id": "0100749009844000"
+      },
+      {
         "title": "Grand Theft Auto V (port GTA 5 c X360) [NSZ][RUS/Multi12]",
         "size": "14.51 GB",
         "magnet": "magnet:?xt=urn:btih:FD518A78ADD27FB209467A25D96B22DD244376CE&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
@@ -2749,6 +2938,33 @@
       }
     ],
     "zh_hans": [
+      {
+        "title": "MIG Switch 游戏合集第 2 卷：MIG Switch 闪存卡带 300 款游戏合集第 2 号 [XCI+BIN][RUS/Multi]",
+        "size": "1.386 TB",
+        "magnet": "magnet:?xt=urn:btih:B65203888B062DAC5372082A36B44FE5A7C9F1AA&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6823434",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6823434",
+        "year": "2017-2026",
+        "genre": "VA",
+        "developer": "VA",
+        "publisher": "VA",
+        "image_format": ".XCI (trimmed/non-trimmed) + .BIN",
+        "interface_lang": "俄语, 英语 [RUS / ENG / Multi]",
+        "voice_lang": "VA",
+        "performance": "是 (在 HOS 23.5.0)",
+        "multiplayer": "无",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6823434.jpg",
+        "screenshots": [
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/9a9e3001cb20a1738cddfe91b4871dd6535446db03618d5d645a026fc783d31d.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/ff081ee9cdab3b23dc5dfb9904239220066a49adc08a2462da565ff76147c088.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/dbb4039ffffcb62ca4783622d0fd33129ebc056f3af922274653724ae3a76e8f.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/7325c7fdc744199562a4d9017368f7d16ef634cad4a2db215fb7f661a88fda43.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3a71dfe6935007e55d76c98385df8776cff7bf1fd9ebe03fc21be14846221865.jpg&output=jpg",
+          "https://wsrv.nl/?url=https://img-eshop.cdn.nintendo.net/i/3e6f59ee8029dc145680d6625ca69f8d5f5495e78e9f1f903b175b826d463452.jpg&output=jpg"
+        ],
+        "description": "20XX 是一款 Rogue-like 动作平台游戏，您可以与朋友一起玩。跳跃并射击不断变化的关卡，收集酷炫的新力量，并与强大的头目战斗以拯救人类（也许）！\n\n20XX 还具有合作游戏功能。在沙发上或在线与朋友一起玩！\n\n20XX 支持 1-2 名本地或在线玩家。\n\n特点：\n- 精确控制 - 你的角色完全按照你的意愿行事！\n- 你可以收集超过 100 种强大的道具！\n- 许多不同的游戏模式和可选的难度调节器！\n- 每日和每周挑战！\n- 所有游戏功能在单人模式和一起玩时都可用！ （在线或本地）\n\nRogue-like 游戏的要素：\n- 随机关卡：每次玩20XX，关卡都会是全新的！\n— 死亡是永恒的：20XX的每一场比赛都是真正的独立生活！死亡后，你会前往总部，在那里你可以购买未来游戏的强大升级。 （游戏还有一种虔诚模式，你在游戏中拥有三条生命，而不是一条。）\n- 持久升级：当您玩到 20XX 时，您可以获得灵魂碎片，从而解锁强大的持久升级并扩大您在游戏中可以找到的物品数量！",
+        "title_id": "0100749009844000"
+      },
       {
         "title": "Grand Theft Auto V (移植版 GTA 5 c X360) [NSZ][RUS/Multi12]",
         "size": "14.51 GB",

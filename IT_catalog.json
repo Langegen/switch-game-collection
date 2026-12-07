@@ -8144,8 +8144,8 @@
     },
     {
         "title": "20XX [XCI+BIN][RUS/Multi]",
-        "size": "1.127 TB",
-        "magnet": "magnet:?xt=urn:btih:B50E5F5CF4C147B9A811628DBBCE10A609D70DBA&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "size": "1.386 TB",
+        "magnet": "magnet:?xt=urn:btih:B65203888B062DAC5372082A36B44FE5A7C9F1AA&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6823434",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6823434",
         "year": "2017-2026",
@@ -8155,7 +8155,7 @@
         "image_format": ".XCI (trimmed/non-trimmed) + .BIN",
         "interface_lang": "Russo, Inglese [RUS / ENG / Multi]",
         "voice_lang": "VA",
-        "performance": "Sì (su HOS 22.5.0)",
+        "performance": "Sì (su HOS 23.5.0)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6823434.jpg",
         "screenshots": [
