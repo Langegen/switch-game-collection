@@ -851,6 +851,21 @@
    "type": "file",
    "zip_root": ""
   },
+  "natsumecy/2on1-installer": {
+   "asset_key": "848355414:2026-12-08T02:24:17Z",
+   "extracted": 1831841,
+   "files": [],
+   "icon_url": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/homebrew/icons/2on1-installer.jpg",
+   "nacp": {
+    "author": "natsumecy",
+    "title": "2on1 UI Installer",
+    "version": "0.3.0"
+   },
+   "sha256": "ea98d55123b587da8b6333b75586a06583a82294349615d88532760533555486",
+   "size": 1831841,
+   "type": "file",
+   "zip_root": ""
+  },
   "o0zz/sys-con": {
    "asset_key": "835901594:2026-12-05T08:32:01Z",
    "extracted": 543451,
@@ -1000,7 +1015,7 @@
    "zip_root": ""
   },
   "rashevskyv/dbipatcher": {
-   "asset_key": "836612424:2026-12-05T12:30:41Z",
+   "asset_key": "849384006:2026-12-08T07:53:31Z",
    "extracted": 16637485,
    "files": [],
    "icon_url": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/homebrew/icons/dbipatcher.jpg",
@@ -1458,7 +1473,7 @@
   "azselim/localsend-nx": {
    "description": "Unofficial LocalSend client for Nintendo Switch homebrew. \"Airdrop\" files and text between your Switch and phones or computers over Wi-Fi.",
    "full_name": "azselim/localsend-nx",
-   "stargazers_count": 29,
+   "stargazers_count": 31,
    "topics": [
     "airdrop-alternative",
     "cpp",
@@ -1821,32 +1836,6 @@
     "switch-homebrew"
    ]
   },
-  "kazar-root/nxnow": {
-   "description": "Unofficial GeForce NOW cloud gaming client for Nintendo Switch (homebrew .nro). Play your Steam, Battle.net and EA PC games on your Switch with no gaming PC or Moonlight: up to 60 FPS, virtual keyboard, mouse mode, QR-code sign-in and 8 languages. Not affiliated with NVIDIA or Nintendo. KazaR-RooT",
-   "full_name": "kazar-root/NxNow",
-   "stargazers_count": 14,
-   "topics": [
-    "cloud-gaming",
-    "counter",
-    "cpp",
-    "diablo",
-    "ffmpeg",
-    "geforce-now",
-    "homebrew",
-    "kazar-root",
-    "libnx",
-    "nintendo-switch",
-    "nro",
-    "nvidia",
-    "nxnow",
-    "streaming",
-    "streaming-video",
-    "strike",
-    "warcraft",
-    "webrtc",
-    "world-of-warcraft"
-   ]
-  },
   "kipi000/nsw-fetch": {
    "description": "",
    "full_name": "kipi000/nsw-fetch",
@@ -1912,6 +1901,18 @@
     "gta6-radio",
     "nintendo-switch-homebrew",
     "switch",
+    "switch-homebrew"
+   ]
+  },
+  "natsumecy/2on1-installer": {
+   "description": "Homebrew app that builds 2on1 UI on the console from its own system files and installs it",
+   "full_name": "natsumecy/2on1-installer",
+   "stargazers_count": 2,
+   "topics": [
+    "atmosphere",
+    "homebrew",
+    "nintendo-switch",
+    "nro",
     "switch-homebrew"
    ]
   },
@@ -2152,6 +2153,7 @@
   "mklan/nx-archive-browser": "2026-11-10",
   "murat303/iptv-player": "2026-11-09",
   "muveeer/radionx": "2026-11-18",
+  "natsumecy/2on1-installer": "2026-12-08",
   "paulodiasred/bm64switch": "2026-11-09",
   "polonx/upcomingswitchgames": "2026-11-12",
   "qret/modkitnx": "2026-11-10",
@@ -7588,6 +7590,10 @@
    "checked": "2026-12-06",
    "pushed_at": ""
   },
+  "adobro020/toontown-rewritten-nx": {
+   "checked": "2026-12-08",
+   "pushed_at": "2026-12-08T06:28:07Z"
+  },
   "adrianaferraris/yuzu-emu": {
    "checked": "2026-11-09",
    "pushed_at": "2026-10-14T07:24:38Z"
@@ -7629,9 +7635,9 @@
    "pushed_at": ""
   },
   "aks796/vista": {
-   "candidate": "| [aks796/Vista](https://github.com/aks796/Vista) | 159 | v1.0.0-rc6 | 2026-12-08 | vista-1.0-rc6.zip, vista.nro, vista.nro.sig |",
+   "candidate": "| [aks796/Vista](https://github.com/aks796/Vista) | 168 | v1.0.0-rc7 | 2026-12-08 | vista-1.0-rc7.zip, vista.nro, vista.nro.sig |",
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-08T01:11:39Z"
+   "pushed_at": "2026-12-08T10:01:34Z"
   },
   "aks796/xenosphere": {
    "candidate": "| [aks796/xenosphere](https://github.com/aks796/xenosphere) | 14 | 1.12.2 | 2026-11-29 | CHANGELOG.md, xenosphere-1.12.2-40mb.zip, xenosphere-1.12.2-hoc-2.6.1-40mb.zip, xenosphere-1.12.2-hoc-2.6.1-tinfoil.zip, |",
@@ -7728,11 +7734,11 @@
   },
   "armaatus/rommsync-nx": {
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-07T13:27:57Z"
+   "pushed_at": "2026-12-08T14:32:21Z"
   },
   "aryan2371/yuzu-emulator-enhancer": {
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-08T01:43:31Z"
+   "pushed_at": "2026-12-08T12:59:53Z"
   },
   "ashrafhanyy/maxpayne2_nx": {
    "candidate": "| [AshrafHanyy/maxpayne2_nx](https://github.com/AshrafHanyy/maxpayne2_nx) | 0 | v0.1.0 | 2026-10-28 | maxpayne.nro |",
@@ -7840,9 +7846,9 @@
    "pushed_at": "2026-10-12T04:54:49Z"
   },
   "berny23/slingshot-animals-recomp": {
-   "candidate": "| [Berny23/slingshot-animals-recomp](https://github.com/Berny23/slingshot-animals-recomp) | 68 | v1.3.6 | 2026-12-07 | slingshot-builder-linux-x86_64.tar.xz, slingshot-builder-macos-universal.zip, slingshot-builder-windows-x86_64.exe, slin |",
+   "candidate": "| [Berny23/slingshot-animals-recomp](https://github.com/Berny23/slingshot-animals-recomp) | 68 | v1.3.7 | 2026-12-08 | slingshot-builder-linux-x86_64.tar.xz, slingshot-builder-macos-universal.zip, slingshot-builder-windows-x86_64.exe, slin |",
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-07T17:56:33Z"
+   "pushed_at": "2026-12-08T08:29:57Z"
   },
   "biigdrong/borderlands2-mobile": {
    "checked": "2026-11-27",
@@ -7889,7 +7895,7 @@
   },
   "boreale-labs/boreale-kit": {
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-07T21:20:45Z"
+   "pushed_at": "2026-12-08T08:09:13Z"
   },
   "boreale-labs/boreale-link": {
    "candidate": "| [boreale-labs/boreale-link](https://github.com/boreale-labs/boreale-link) | 0 | v0.2.0 | 2026-12-01 | boreale-link.json, boreale-link.nsp, boreale-link.zip, SHA256SUMS.txt |",
@@ -7898,7 +7904,7 @@
   },
   "boreale-labs/playshelf": {
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-08T01:46:45Z"
+   "pushed_at": "2026-12-08T08:08:06Z"
   },
   "borisovinfra/sakura-switch": {
    "candidate": "| [borisovinfra/Sakura-Switch](https://github.com/borisovinfra/Sakura-Switch) | 6 | v2.1.0 | 2026-10-16 | Sakura-Switch-PRO-v2.1.0-macOS-Intel.zip |",
@@ -8064,7 +8070,7 @@
   },
   "ctj01/switch2pc": {
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-07T12:44:37Z"
+   "pushed_at": "2026-12-08T14:02:53Z"
   },
   "curl/curl": {
    "candidate": "| [curl/curl](https://github.com/curl/curl) | ? | curl-8_23_0 | 2026-10-14 | curl-8-.23.0.jpg, curl-8.23.0.tar.bz2, curl-8.23.0.tar.bz2.asc, curl-8.23.0.tar.gz, curl-8.23.0.tar.gz.asc, curl-8.23.0. |",
@@ -8137,8 +8143,9 @@
    "pushed_at": ""
   },
   "delfus77/nxdock": {
-   "checked": "2026-12-07",
-   "pushed_at": "2026-12-06T22:20:16Z"
+   "candidate": "| [DeLFuS77/NXDock](https://github.com/DeLFuS77/NXDock) | 11 | 1.0.0 | 2026-12-08 | NXDock-1.0.0-sd.zip, NXDock-1.0.0.intoto.jsonl, NXDock.nro, SHA256SUMS.txt, SHA256SUMS.txt.minisig |",
+   "checked": "2026-12-08",
+   "pushed_at": "2026-12-08T06:37:39Z"
   },
   "denpingus/nxcloud": {
    "candidate": "| [denpingus/NXCloud](https://github.com/denpingus/NXCloud) | 7 | v0.5.1-beta | 2026-10-23 | nxcloud.nro, nxstream.nro |",
@@ -8285,10 +8292,15 @@
    "checked": "2026-12-04",
    "pushed_at": ""
   },
-  "dxmxlxtxxn/mw3nx": {
-   "candidate": "| [dxmxlxtxxn/mw3nx](https://github.com/dxmxlxtxxn/mw3nx) | 6 | v0.2.0 | 2026-12-04 | mw3nx-0.2.0-01F2D6C0A9E50000.nsp, mw3nx-setup-0.2.0.zip |",
+  "dxmxlxtxxn/damnationx-nx": {
+   "candidate": "| [dxmxlxtxxn/damnationx-nx](https://github.com/dxmxlxtxxn/damnationx-nx) | 2 | v0.1.0 | 2026-12-08 | damnationx-nx-0.1.0-switch.zip, damnationx-nx-0.1.0.nro |",
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-08T01:58:56Z"
+   "pushed_at": "2026-12-08T03:22:58Z"
+  },
+  "dxmxlxtxxn/mw3nx": {
+   "candidate": "| [dxmxlxtxxn/mw3nx](https://github.com/dxmxlxtxxn/mw3nx) | 6 | v0.2.1 | 2026-12-08 | mw3nx-0.2.1-01F2D6C0A9E50000.nsp, mw3nx-setup-0.2.1.zip |",
+   "checked": "2026-12-08",
+   "pushed_at": "2026-12-08T03:08:51Z"
   },
   "dylanaraps/neofetch": {
    "checked": "2026-12-04",
@@ -8296,7 +8308,7 @@
   },
   "eduquisehuayra-collab/yuzu-switch-emulator-tutorial": {
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-08T00:14:17Z"
+   "pushed_at": "2026-12-08T11:31:49Z"
   },
   "elijahxb/switch-playlogtool": {
    "checked": "2026-11-09",
@@ -8496,9 +8508,14 @@
    "pushed_at": "2026-11-13T22:20:28Z"
   },
   "hadokit/solarnx": {
-   "candidate": "| [HaDoKit/SolarNX](https://github.com/HaDoKit/SolarNX) | 2 | v0.2.15-alpha | 2026-12-05 | release.json, SolarNX-Rendezvous-linux-x64.zip, SolarNX-Rendezvous-win-x64.zip, SolarNX-Setup.exe, SolarNX-Switch.nro |",
-   "checked": "2026-12-05",
-   "pushed_at": "2026-12-05T03:25:32Z"
+   "candidate": "| [HaDoKit/SolarNX](https://github.com/HaDoKit/SolarNX) | 3 | v0.3.0-alpha | 2026-12-08 | release.json, SolarNX-Rendezvous-linux-x64.zip, SolarNX-Rendezvous-win-x64.zip, SolarNX-Setup.exe, SolarNX-Switch.nro |",
+   "checked": "2026-12-08",
+   "pushed_at": "2026-12-08T17:53:18Z"
+  },
+  "hadrianrab/xfoil": {
+   "candidate": "| [hadrianrab/Xfoil](https://github.com/hadrianrab/Xfoil) | 1 | v0.7.12 | 2026-12-07 | xfoil.nro |",
+   "checked": "2026-12-08",
+   "pushed_at": "2026-12-08T11:15:12Z"
   },
   "hamhub7/pause-nx": {
    "candidate": "| [hamhub7/pause-nx](https://github.com/hamhub7/pause-nx) | ? | 1.2 | 2019-09-11 | PAUSE-nx.v1.2.zip |",
@@ -8604,9 +8621,9 @@
    "pushed_at": ""
   },
   "huangboran123/folianx": {
-   "candidate": "| [huangboran123/FoliaNX](https://github.com/huangboran123/FoliaNX) | 0 | v0.1.4 | 2026-12-08 | exefs.nsp, FoliaNX-Switch.zip, FoliaNX.nro, FoliaNX.ovl, SHA256SUMS.txt |",
+   "candidate": "| [huangboran123/FoliaNX](https://github.com/huangboran123/FoliaNX) | 0 | v0.2.2 | 2026-12-08 | exefs.nsp, FoliaNX-Switch.zip, FoliaNX.nro, FoliaNX.ovl, SHA256SUMS.txt |",
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-08T01:42:28Z"
+   "pushed_at": "2026-12-08T14:57:06Z"
   },
   "huntereb/awoo-installer": {
    "candidate": "| [huntereb/awoo-installer](https://github.com/huntereb/awoo-installer) | ? | 1.3.6 | 2025-11-15 | Awoo-Installer.zip |",
@@ -8752,7 +8769,7 @@
   },
   "joaodavi-201000/gta-v-port": {
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-07T15:15:04Z"
+   "pushed_at": "2026-12-08T03:35:38Z"
   },
   "joaodavi-201000/tube-jumpers-expanded": {
    "candidate": "| [JoaoDavi-201000/Tube-Jumpers-Expanded](https://github.com/JoaoDavi-201000/Tube-Jumpers-Expanded) | 1 | 1.0.0 | 2026-12-02 | TubeJumpers_Expanded_1.0.0_Android.zip, TubeJumpers_Expanded_1.0.0_Linux.zip, TubeJumpers_Expanded_1.0.0_Mobile_Source.z |",
@@ -8801,6 +8818,11 @@
   "kayjannongit/brumenx": {
    "checked": "2026-11-23",
    "pushed_at": "2026-11-23T22:16:42Z"
+  },
+  "kazar-root/nxnow": {
+   "candidate": "| [kazar-root/NxNow](https://github.com/kazar-root/NxNow) | 14 | v0.2.6 | 2026-12-08 | FFmpeg-e932809b8f-source.tar.gz, NxNow-Android.apk, NxNow-iOS.ipa, NxNow-Switch2.nro, NxNow.nro, SHA256SUMS.txt |",
+   "checked": "2026-12-08",
+   "pushed_at": "2026-12-08T17:48:21Z"
   },
   "kkozhelin/turbo-switch-vulkan": {
    "candidate": "| [kkozhelin/turbo-switch-vulkan](https://github.com/kkozhelin/turbo-switch-vulkan) | 6 | v2.0 | 2026-12-05 | SHA256SUMS.txt, turbo-switch-vulkan-v2.0-redirect-alloc.zip, turbo-switch-vulkan-v2.0-standard.zip |",
@@ -9020,7 +9042,7 @@
   },
   "mohamedsaid5363-star/miiverse-archipelago": {
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-07T21:39:14Z"
+   "pushed_at": "2026-12-08T07:30:12Z"
   },
   "mohit2096/yuzu-emulator-toolkit": {
    "checked": "2026-11-23",
@@ -9068,7 +9090,7 @@
   },
   "nathantendo/firefonx": {
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-07T22:59:03Z"
+   "pushed_at": "2026-12-08T18:29:49Z"
   },
   "natinusala/borealis": {
    "checked": "2026-12-03",
@@ -9086,14 +9108,9 @@
    "checked": "2026-12-05",
    "pushed_at": ""
   },
-  "natsumecy/2on1-installer": {
-   "candidate": "| [natsumecy/2on1-installer](https://github.com/natsumecy/2on1-installer) | 0 | v0.2.1 | 2026-12-07 | 2on1-installer.nro |",
-   "checked": "2026-12-07",
-   "pushed_at": "2026-12-07T06:15:20Z"
-  },
   "natsumecy/2on1-ui": {
-   "checked": "2026-12-07",
-   "pushed_at": "2026-12-07T06:15:15Z"
+   "checked": "2026-12-08",
+   "pushed_at": "2026-12-08T02:24:08Z"
   },
   "nawias/bar128-love": {
    "checked": "2026-12-04",
@@ -9232,9 +9249,9 @@
    "pushed_at": ""
   },
   "plv890/corkdeck": {
-   "candidate": "| [plv890/CorkDeck](https://github.com/plv890/CorkDeck) | 16 | v0.3e | 2026-10-11 | CorkDeck-0.3e.zip, SHA256SUMS.txt |",
-   "checked": "2026-11-09",
-   "pushed_at": "2026-10-11T17:41:01Z"
+   "candidate": "| [plv890/CorkDeck](https://github.com/plv890/CorkDeck) | 25 | v0.5a | 2026-12-08 | CorkDeck-0.5a.zip, SHA256SUMS.txt |",
+   "checked": "2026-12-08",
+   "pushed_at": "2026-12-08T11:04:15Z"
   },
   "povstalez/kefir-updater": {
    "checked": "2026-12-04",
@@ -9243,7 +9260,7 @@
   "ppkantorski/7th-heaven-nx": {
    "candidate": "| [ppkantorski/7th-Heaven-NX](https://github.com/ppkantorski/7th-Heaven-NX) | 19 | v1.1.7 | 2026-12-07 | 7th-Heaven-NX-1.1.7-linux-arm64.zip, 7th-Heaven-NX-1.1.7-linux-x64.zip, 7th-Heaven-NX-1.1.7-macos-arm64.zip, 7th-Heaven- |",
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-07T08:33:58Z"
+   "pushed_at": "2026-12-08T05:21:57Z"
   },
   "ppkantorski/alchemist": {
    "candidate": "| [ppkantorski/Alchemist](https://github.com/ppkantorski/Alchemist) | 50 | v1.0.6 | 2026-04-23 | Alchemist.zip |",
@@ -9438,7 +9455,7 @@
   },
   "sakamochanq/qgis-nx": {
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-07T16:26:42Z"
+   "pushed_at": "2026-12-08T17:53:04Z"
   },
   "sakarie9/nx-screenuploader": {
    "candidate": "| [sakarie9/NX-ScreenUploader](https://github.com/sakarie9/NX-ScreenUploader) | 17 | v0.4.0 | 2026-10-14 | NX-ScreenUploader.zip |",
@@ -9545,7 +9562,7 @@
   "sonerx7/nexvyn-os-nx": {
    "candidate": "| [sonerx7/Nexvyn-OS-NX](https://github.com/sonerx7/Nexvyn-OS-NX) | 91 | v1.5.0 | 2026-12-07 | NexvynOS.nro, NexvynSDK-1.5.0.zip, SHA256SUMS.txt |",
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-07T18:59:07Z"
+   "pushed_at": "2026-12-08T05:50:46Z"
   },
   "sorrovvs/switch-tram-display": {
    "candidate": "| [sorrovvs/switch-tram-display](https://github.com/sorrovvs/switch-tram-display) | 1 | v1.0 | 2026-12-04 | vienna-oeffis.nro |",
@@ -9609,7 +9626,7 @@
   },
   "stratumfletcher/nintendo-game-emulator-hub": {
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-07T20:50:26Z"
+   "pushed_at": "2026-12-08T14:57:17Z"
   },
   "strrationalism/cpymo": {
    "candidate": "| [Strrationalism/CPyMO](https://github.com/Strrationalism/CPyMO) | 153 | v1.1.9 | 2023-08-14 | CPyMO.ASCII.Art.for.Linux.zip, CPyMO.ASCII.Art.for.macOS.zip, CPyMO.ASCII.Art.for.Windows.zip, CPyMO.for.Android.Accessi |",
@@ -9688,7 +9705,7 @@
   },
   "thaolia/fzerogx-nx": {
    "checked": "2026-12-08",
-   "pushed_at": "2026-12-07T22:33:13Z"
+   "pushed_at": "2026-12-08T17:56:50Z"
   },
   "the-4n/hacbrewpack": {
    "checked": "2026-12-03",
