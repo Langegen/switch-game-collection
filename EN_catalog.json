@@ -9,7 +9,7 @@
         "genre": "Arcade, Platformer, Party",
         "developer": "TECOPARK",
         "publisher": "Unknown",
-        "image_format": ".NSZ (compressed ~54.17%, installed size 432 GB)",
+        "image_format": ".NSZ (compressed ~54.17%, installed size 432 MB)",
         "interface_lang": "Russian, English [RUS / ENG / Multi 11]",
         "voice_lang": "English",
         "performance": "Yes (on 23.5.0, Atmosphere 1.12.2)",
@@ -40,7 +40,7 @@
         "genre": "Action,Adventure",
         "developer": "Odencat",
         "publisher": "Unknown",
-        "image_format": ".NSZ (compressed ~73.98%, installed size 269 GB)",
+        "image_format": ".NSZ (compressed ~73.98%, installed size 269 MB)",
         "interface_lang": "Russian, English [RUS / ENG / Multi 12]",
         "voice_lang": "English",
         "performance": "Yes (on 23.5.0, Atmosphere 1.12.2)",
@@ -503,8 +503,8 @@
     },
     {
         "title": "Time Shift (port ) [NRO][RUS]",
-        "size": "4.05 GB",
-        "magnet": "magnet:?xt=urn:btih:FB4603E30E971134057C588A9F73292DB9A2F909&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "size": "4.07 GB",
+        "magnet": "magnet:?xt=urn:btih:EC564F73404BEDAF3B0F0F67C21050D4A70CD272&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6943630",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6943630",
         "year": "2007",
@@ -527,7 +527,7 @@
         ],
         "description": "TimeShift is a sci-fi first-person shooter developed by Saber Interactive and published by Sierra Entertainment. The action takes place in an alternative dark reality, which was captured by the dictator Dr. Aiden Kron, who changed the course of history with the help of the stolen Alpha Chronosuit.\nThe main character is a nameless scientist wearing a more advanced quantum suit, Beta, who travels back in time to stop Kron and correct the timeline. A key feature of the gameplay is time management: the player can slow down, stop completely or reverse it to dodge bullets, disarm enemies and solve puzzles.\nAccording to aggregator Metacritic, the game received mixed positive reviews from the press - from 71 to 74 points out of 100, depending on the platform, while critics and players especially noted the time management mechanics.",
         "title_id": null,
-        "version": "1.0.0"
+        "version": "Release (p310-notel"
     },
     {
         "title": "Max Payne 2 the Fall of MaxPayne (homebrew) [NRO][ENG]",
