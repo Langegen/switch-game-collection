@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-07T08:16:49Z",
+ "generated": "2026-12-08T02:03:28Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -4283,18 +4283,18 @@
    "name": "switch-playtime-tracker",
    "title": "gowithme.club",
    "author": "gowithme.club",
-   "version": "1.5.2",
+   "version": "1.5.3",
    "category": "game",
    "description": "Nintendo Switch playtime tracker for modded consoles running Atmosphere CFW: hours played and sessions in each game, synced to your gowithme.club profile. No Nintendo Switch Online required.",
-   "changelog": "- Fixed a renamed profile starting over as a new one.\n- Fixed two profiles with the same name sharing one history.\n\n**Install:** see the [README](https://github.com/gowithme-club/switch-playtime-tracker#install).\n\nTo update, put the new file in the `switch` folder and open it: it updates the module, keeps the console linked and deletes the old file.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.5.2.nro` | `2e20e82e354cc95012b2de6892e44cb76bb79d5c3672578b36b74525177625f6` |",
+   "changelog": "- Added your profiles to the site by name as soon as the console is linked.\n\n**Install:** see the [README](https://github.com/gowithme-club/switch-playtime-tracker#install).\n\nTo update, put the new file in the `switch` folder and open it: it updates the module, keeps the console linked and deletes the old file.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.5.3.nro` | `eba0074e770df5667b52902482cba42a7e0f349742a7c81a5c1b8bd9f24faa53` |",
    "url": "https://github.com/gowithme-club/switch-playtime-tracker",
    "repo": "gowithme-club/switch-playtime-tracker",
    "updated": "2026-12-07",
-   "download_url": "https://github.com/gowithme-club/switch-playtime-tracker/releases/download/v1.5.2/gowithme.club_v1.5.2.nro",
+   "download_url": "https://github.com/gowithme-club/switch-playtime-tracker/releases/download/v1.5.3/gowithme.club_v1.5.3.nro",
    "download_type": "file",
-   "sha256": "2e20e82e354cc95012b2de6892e44cb76bb79d5c3672578b36b74525177625f6",
-   "filesize": 2074980,
-   "extracted": 2074980,
+   "sha256": "eba0074e770df5667b52902482cba42a7e0f349742a7c81a5c1b8bd9f24faa53",
+   "filesize": 2076036,
+   "extracted": 2076036,
    "files": [
     "U: switch/switch-playtime-tracker/switch-playtime-tracker.nro"
    ],
