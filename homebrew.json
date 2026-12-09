@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-08T18:31:30Z",
+ "generated": "2026-12-09T11:27:37Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -2644,18 +2644,18 @@
    "name": "2on1-installer",
    "title": "2on1 UI Installer",
    "author": "natsumecy",
-   "version": "0.3.0",
+   "version": "0.3.1",
    "category": "tool",
    "description": "Homebrew app that builds 2on1 UI on the console from its own system files and installs it",
-   "changelog": "- **Firmware 22.5.0** is now supported (as well as 23.0.1 and 23.5.0).\n- **Tidier SD card:** the app's folder moves from `sdmc:/2on1` to `sdmc:/switch/2on1` (backups, settings, your Switch 2 files). This happens by itself the first time you open 0.3.0, and a short note tells you. Nothing is overwritten: if something has the same name in both folders, it stays in the old one. Thanks to the tester who suggested it!\n- **Layouts closer to stock (22.5.0 and 23.5.0):** every screen now keeps a small block of system data that earlier versions shortened. Nothing looked wrong before, but the files are now exactly as the console expects.\n- **Switch 2 sounds (optional extras):** the HOME sounds now also cover the Wi-Fi settings screen. The user page sounds now work on every supported version.\n\n**Update:** replace `sdmc:/switch/2on1-installer.nro` with this one (you can also keep it in `sdmc:/switch/2on1/`), open it, then install again to get the new layouts.\n\nSupports firmware 22.5.0, 23.0.1 and 23.5.0. Unofficial fan project, not affiliated with Nintendo. Use at your own risk.",
+   "changelog": "- **Round \"new\" dots:** the blue dot that marks something new (News and Nintendo Switch Online buttons, notifications, user page) no longer has one edge cut flat. The News dot is now as crisp as the others.\n- **Dot stays visible when selected:** moving the cursor onto a button with a new dot no longer hides the dot. The cursor ring now sits on top of it, like on the stock HOME menu.\n\n**Update:** replace `sdmc:/switch/2on1-installer.nro` with this one (you can also keep it in `sdmc:/switch/2on1/`), open it, then install again to get the new layouts.\n\nSupports firmware 22.5.0, 23.0.1 and 23.5.0. Unofficial fan project, not affiliated with Nintendo. Use at your own risk.",
    "url": "https://github.com/natsumecy/2on1-installer",
    "repo": "natsumecy/2on1-installer",
    "updated": "2026-12-08",
-   "download_url": "https://github.com/natsumecy/2on1-installer/releases/download/v0.3.0/2on1-installer.nro",
+   "download_url": "https://github.com/natsumecy/2on1-installer/releases/download/v0.3.1/2on1-installer.nro",
    "download_type": "file",
-   "sha256": "ea98d55123b587da8b6333b75586a06583a82294349615d88532760533555486",
-   "filesize": 1831841,
-   "extracted": 1831841,
+   "sha256": "851bae6024632c72e32716852b6d377b9d6df2e41ce2f39b2907a7af0044d962",
+   "filesize": 1836561,
+   "extracted": 1836561,
    "files": [
     "U: switch/2on1-installer/2on1-installer.nro"
    ],
@@ -2688,6 +2688,29 @@
     "ru": "Обновление CFW, читов и файлов прошивки",
     "zh-Hans": "集中更新自制系统、金手指及固件文件的工具。"
    }
+  },
+  {
+   "name": "ankinx",
+   "title": "AnkiNX",
+   "author": "Lucas H",
+   "version": "0.12.5",
+   "category": "tool",
+   "description": "",
+   "changelog": "A smoother start and easier-to-read deck lists.\n\n### Changed\n\n- **A smooth start.** AnkiNX shows a loading screen until the deck list, its counts and the forest are ready, then fades it in, instead of the list jumping into place. The opening sync runs behind it, and its messages appear once the list is up.\n- **Easier-to-read counts.** Over a forest, deck names, the New, Learn and Due counts and the status line get a soft shadow, and the column colours are adjusted to stand out on every scenery.\n\n### Fixed\n\n- **Menus no longer show battery, Wi-Fi and clock** in their corner, for example when choosing the forest's scenery.\n\n### Good to know\n\n- **Using the FSRS-7 edition (`AnkiNX-fsrs7.nro`)?** The same changes are in **0.13.3-fsrs7**.\n\n### How to update\n\nIn AnkiNX, open **Settings › About › Updates**, or copy `AnkiNX.nro` to `/switch/` on the SD card, replacing the previous one.",
+   "url": "https://github.com/lukasheber/ankinx",
+   "repo": "lukasheber/ankinx",
+   "updated": "2026-12-08",
+   "download_url": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.5/AnkiNX.nro",
+   "download_type": "file",
+   "sha256": "4079979197e815d8bcea43d47c8660626efcc4439cdbc0858a2473cfd91191d3",
+   "filesize": 98632642,
+   "extracted": 98632642,
+   "files": [
+    "U: switch/ankinx/ankinx.nro"
+   ],
+   "icon_url": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/homebrew/icons/ankinx.jpg",
+   "auto": true,
+   "first_seen": "2026-12-09"
   },
   {
    "name": "atmosphere-updater",
