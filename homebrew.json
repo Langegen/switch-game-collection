@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-10T03:05:37Z",
+ "generated": "2026-12-10T22:48:54Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -914,12 +914,6 @@
   "Neumann": {
    "kinds": [
     "app"
-   ]
-  },
-  "NexStatus": {
-   "kinds": [
-    "app",
-    "overlay"
    ]
   },
   "NooDS": {
@@ -2693,18 +2687,18 @@
    "name": "ankinx",
    "title": "AnkiNX",
    "author": "Lucas H",
-   "version": "0.12.5",
+   "version": "0.12.6",
    "category": "tool",
    "description": "",
-   "changelog": "A smoother start and easier-to-read deck lists.\n\n### Changed\n\n- **A smooth start.** AnkiNX shows a loading screen until the deck list, its counts and the forest are ready, then fades it in, instead of the list jumping into place. The opening sync runs behind it, and its messages appear once the list is up.\n- **Easier-to-read counts.** Over a forest, deck names, the New, Learn and Due counts and the status line get a soft shadow, and the column colours are adjusted to stand out on every scenery.\n\n### Fixed\n\n- **Menus no longer show battery, Wi-Fi and clock** in their corner, for example when choosing the forest's scenery.\n\n### Good to know\n\n- **Using the FSRS-7 edition (`AnkiNX-fsrs7.nro`)?** The same changes are in **0.13.3-fsrs7**.\n\n### How to update\n\nIn AnkiNX, open **Settings › About › Updates**, or copy `AnkiNX.nro` to `/switch/` on the SD card, replacing the previous one.",
+   "changelog": "A dependable start, a larger heatmap and fewer sync messages.\n\n### Changed\n\n- **A larger heatmap.** In **Statistics**, Memory Forest's heatmap uses the screen's whole width, at about twice its earlier size.\n- **Fewer media messages.** \"Media sync complete\" shows only when files were downloaded, uploaded or deleted. Media sync errors are still reported.\n\n### Fixed\n\n- **The deck list is ready when the loading screen closes.** With a slow opening sync, the loading screen could close before the list had loaded, and the list then appeared on its own. The list now loads before the sync starts.\n- **Deck overview buttons appear together.** **Custom study** and **Options** no longer show up after the other buttons.\n\n### Good to know\n\n- **Using the FSRS-7 edition (`AnkiNX-fsrs7.nro`)?** The same changes are in **0.13.4-fsrs7**.\n\n### How to update\n\nIn AnkiNX, open **Settings › About › Updates**, or copy `AnkiNX.nro` to `/switch/` on the SD card, replacing the previous one.",
    "url": "https://github.com/lukasheber/ankinx",
    "repo": "lukasheber/ankinx",
-   "updated": "2026-12-08",
-   "download_url": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.5/AnkiNX.nro",
+   "updated": "2026-12-10",
+   "download_url": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.6/AnkiNX.nro",
    "download_type": "file",
-   "sha256": "4079979197e815d8bcea43d47c8660626efcc4439cdbc0858a2473cfd91191d3",
-   "filesize": 98632642,
-   "extracted": 98632642,
+   "sha256": "8d157ba857e0d315a244f6e3065bc7465eb11050279a12c2a1ee1c8070dfe83e",
+   "filesize": 85616434,
+   "extracted": 85616434,
    "files": [
     "U: switch/ankinx/ankinx.nro"
    ],
@@ -4218,6 +4212,30 @@
    "description_i18n": {
     "zh-Hans": "《真·女神转生V》存档编辑器，修改前建议备份存档。"
    }
+  },
+  {
+   "name": "spelunkr-switch",
+   "title": "SPELUNKR (unofficial)",
+   "author": "TheLogicalShaman - fan app for spelunkr.tv",
+   "version": "1.0.1",
+   "category": "tool",
+   "description": "SPELUNKR for Switch (unofficial): free 24/7 retro cable TV from spelunkr.tv and the Internet Archive, as Switch homebrew",
+   "changelog": "Small update for **SPELUNKR for Switch**, the free, unofficial fan app for spelunkr.tv (free 24/7 cable TV from the Internet Archive).\r\n\r\n**Update:** replace `/switch/spelunkr.nro` with the new `spelunkr.nro`. Your settings stay.\r\n\r\n### Fixed\r\n- On the TV sets, the controls bar no longer covers the set's knobs and labels\r\n- A stray line over the 90s set's power button\r\n- When the network or spelunkr.tv is down, the guide and chat now wait longer between tries (up to 2 minutes) instead of retrying every few seconds\r\n\r\nAlso new: [SPELUNKR for PC](https://github.com/Weigh13/spelunkr-pc) for Windows and Linux.\r\n\r\nNot made by or affiliated with spelunkr.tv. Watch it on the web at https://spelunkr.tv.",
+   "url": "https://github.com/weigh13/spelunkr-switch",
+   "repo": "weigh13/spelunkr-switch",
+   "updated": "2026-12-10",
+   "download_url": "https://github.com/Weigh13/spelunkr-switch/releases/download/v1.0.1/spelunkr.nro",
+   "download_type": "file",
+   "sha256": "6d55affaa48ffe035be3ce2fbb0aa71b8c9f8dc445dafd07f1656c86e80e4f3e",
+   "filesize": 27209928,
+   "extracted": 27209928,
+   "files": [
+    "U: switch/spelunkr-switch/spelunkr-switch.nro"
+   ],
+   "icon_url": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/homebrew/icons/spelunkr-switch.jpg",
+   "license": "GPL-3.0",
+   "auto": true,
+   "first_seen": "2026-12-10"
   },
   {
    "name": "stardust-toolkit",
