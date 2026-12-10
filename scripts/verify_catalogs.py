@@ -24,8 +24,8 @@ EXPECTED_KEYS = [
     "voice_lang", "performance", "multiplayer", "cover",
     "screenshots", "description", "title_id"
 ]
-# Необязательные поля в конце записи: пишутся, только если версия известна
-OPTIONAL_KEYS = ["version", "update_version", "titles"]
+# Необязательные поля в конце записи: пишутся, только если известна версия/языки
+OPTIONAL_KEYS = ["version", "update_version", "titles", "languages"]
 
 def main():
     print("=== Verifying All 8 Nintendo Switch Catalogs ===")

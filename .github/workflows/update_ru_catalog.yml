@@ -38,6 +38,9 @@ jobs:
       - name: Run Multi-Language Catalogs build script (EN, ES, FR, DE, IT, PT-BR, ZH-Hans)
         run: python scripts/build_catalogs.py --lang all --max-translate 300
 
+      - name: Enrich catalogs with TitleDB game languages
+        run: python scripts/enrich_catalog_languages.py RU_catalog.json EN_catalog.json ES_catalog.json FR_catalog.json DE_catalog.json IT_catalog.json PT_BR_catalog.json ZH_Hans_catalog.json --in-place --stats --cache-dir .titledb_cache
+
       - name: Generate unified 72-hour catalog diff
         run: python scripts/generate_catalog_diff.py
 
