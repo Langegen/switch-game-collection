@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-10T22:48:54Z",
+ "generated": "2026-12-11T15:11:26Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -2687,18 +2687,18 @@
    "name": "ankinx",
    "title": "AnkiNX",
    "author": "Lucas H",
-   "version": "0.12.6",
+   "version": "0.12.7",
    "category": "tool",
    "description": "",
-   "changelog": "A dependable start, a larger heatmap and fewer sync messages.\n\n### Changed\n\n- **A larger heatmap.** In **Statistics**, Memory Forest's heatmap uses the screen's whole width, at about twice its earlier size.\n- **Fewer media messages.** \"Media sync complete\" shows only when files were downloaded, uploaded or deleted. Media sync errors are still reported.\n\n### Fixed\n\n- **The deck list is ready when the loading screen closes.** With a slow opening sync, the loading screen could close before the list had loaded, and the list then appeared on its own. The list now loads before the sync starts.\n- **Deck overview buttons appear together.** **Custom study** and **Options** no longer show up after the other buttons.\n\n### Good to know\n\n- **Using the FSRS-7 edition (`AnkiNX-fsrs7.nro`)?** The same changes are in **0.13.4-fsrs7**.\n\n### How to update\n\nIn AnkiNX, open **Settings › About › Updates**, or copy `AnkiNX.nro` to `/switch/` on the SD card, replacing the previous one.",
+   "changelog": "A cleaner study screen, real bold and italic text in cards, and a deck list that is easy to read in the light theme.\n\n### Study screen\n\n- **More room for the card.** The deck name, the new, learning and due counts, the timer and the mark star now sit in the header, so the card starts right under it. The card has rounded corners.\n- **Flags on the card.** A flagged card shows a band in the flag's colour along its top edge.\n- **Draw is now optional.** The Draw button is off by default. To use the whiteboard, turn on **Settings › Study › Show the Draw button over the card (handheld)**. Draw then sits at the card's bottom-right corner, with **Clear** beside it while you draw.\n- **Cards stand out in the dark theme.** The card is a shade lighter than the screen, so its edges are easy to see.\n\n### Cards\n\n- **Real bold and italic.** Bold text uses a true bold typeface for Latin and Japanese instead of a thickened regular one. Serif and monospace text have their own bold and italic styles.\n- **Bold stays bold in deck fonts.** When a deck's own font lacks some characters, such as Japanese in a Latin-only font, those characters are bold too.\n- **Faster first cards.** Cards that use their own fonts or bold text open faster the first time.\n\n### Themes\n\n- **A readable deck list in the light theme.** Over a Memory Forest background, the deck list always uses light text on a darkened scene, whatever the theme. Without a background, it follows the theme.\n- **Theme changes apply at the next launch.** Choosing another theme in **Settings › About › Theme** asks you to restart AnkiNX, instead of leaving open screens half in the old colours.\n- **Matching counts.** In the light theme, the deck overview and the study screen use the same count colours as the deck list.\n\n### Fixed\n\n- **The deck list keeps your place.** Coming back from studying, a deck's overview or Settings, the focus returns to the deck you were on instead of jumping to another one.\n- **No tick in action menus.** Menus of a",
    "url": "https://github.com/lukasheber/ankinx",
    "repo": "lukasheber/ankinx",
-   "updated": "2026-12-10",
-   "download_url": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.6/AnkiNX.nro",
+   "updated": "2026-12-11",
+   "download_url": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.7/AnkiNX.nro",
    "download_type": "file",
-   "sha256": "8d157ba857e0d315a244f6e3065bc7465eb11050279a12c2a1ee1c8070dfe83e",
-   "filesize": 85616434,
-   "extracted": 85616434,
+   "sha256": "e97ef4bb433274b6e15e2fd9926aad7972ace60a17f44b7d3fc6a51694089ec5",
+   "filesize": 92166494,
+   "extracted": 92166494,
    "files": [
     "U: switch/ankinx/ankinx.nro"
    ],
