@@ -1,10 +1,39 @@
 {
   "version": 1,
-  "generated_at": 1797045276,
+  "generated_at": 1797112885,
   "window_hours": 72,
   "deleted_topic_ids": [],
   "added_or_updated": {
     "ru": [
+      {
+        "title": "Mercenaries 2 World in Flames (порт) [NRO][RUS/ENG]",
+        "size": "6.45 GB",
+        "magnet": "magnet:?xt=urn:btih:F3BAA05C880E341DDA6BD6A128980610926EFA3F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6921545",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6921545",
+        "year": "2008",
+        "genre": "Action, Homebrew",
+        "developer": "Pandemic Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Русский, Английский [RUS / ENG]",
+        "voice_lang": "английская",
+        "performance": "Да (на 20.5.0, Atmosphere 1.11.2)",
+        "multiplayer": "Нет",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6921545.jpg",
+        "screenshots": [
+          "https://i128.fastpic.org/thumb/2026/1011/1f/2ea07fe33d9a3f13c58b3d8f0696ff1f.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/e6/dc44818032db54fc9086bb2ff2189fe6.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/20/e9f11f8cd88fdbf047db43a80b2bcb20.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/7c/dded5d3cf9f144ce033db4ccefef507c.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/1f/9567578be52b04fa4264fe13512d5d1f.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/3a/a68f227f7ff388eacd33bda983f84e3a.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/bc/30ab38c3c56c353b543d5052394a68bc.jpeg"
+        ],
+        "description": "Mercenaries 2: World in Flames, она же Mercenaries 2; с англ. — «Наёмники 2: Мир в огне» — шутер от третьего лица с открытым миром, разработанный Pandemic Studios и изданный Electronic Arts. Вторая часть серии и продолжение Mercenaries: Playground of Destruction. Анонсирована на E3 2006, вышла 31 августа 2008 года в Северной Америке и 5 сентября в Европе на PC, PlayStation 2, PlayStation 3 и Xbox 360. Пресса оценила игру средне, но коммерчески она была успешна: продано свыше 1,9 млн копий, по некоторым данным — более 2 млн.\nСюжет разворачивается в вымышленной охваченной войной Венесуэле. Игрок с самого начала выбирает одного из трёх наёмников: Криса Джейкобса — тяжеловооружённого бойца с большим запасом боеприпасов; Дженнифер Муи — быструю и скрытную убийцу; Маттиаса Нильссона — неуравновешенного шведа с ускоренным восстановлением здоровья. После предательства оружейного барона Рамона Солано, не заплатившего за работу и попытавшегося убить героя, тот решает мстить и развязывает войну, чтобы вернуть деньги и установить порядок в стране. Открытый мир Венесуэлы делится между фракциями: Союзниками, Китайцами, Пиратами, Освободительной армией Венесуэлы и силами Солано.",
+        "title_id": null,
+        "version": "0.3.0"
+      },
       {
         "title": "Prototype 2 (порт) [NRO][RUS/ENG]",
         "size": "7.4 GB",
@@ -311,6 +340,35 @@
     ],
     "en": [
       {
+        "title": "Mercenaries 2 World in Flames (port ) [NRO][RUS/ENG]",
+        "size": "6.45 GB",
+        "magnet": "magnet:?xt=urn:btih:F3BAA05C880E341DDA6BD6A128980610926EFA3F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6921545",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6921545",
+        "year": "2008",
+        "genre": "Action, Homebrew",
+        "developer": "Pandemic Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Russian, English [RUS / ENG]",
+        "voice_lang": "English",
+        "performance": "Yes (on 20.5.0, Atmosphere 1.11.2)",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6921545.jpg",
+        "screenshots": [
+          "https://i128.fastpic.org/thumb/2026/1011/1f/2ea07fe33d9a3f13c58b3d8f0696ff1f.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/e6/dc44818032db54fc9086bb2ff2189fe6.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/20/e9f11f8cd88fdbf047db43a80b2bcb20.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/7c/dded5d3cf9f144ce033db4ccefef507c.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/1f/9567578be52b04fa4264fe13512d5d1f.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/3a/a68f227f7ff388eacd33bda983f84e3a.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/bc/30ab38c3c56c353b543d5052394a68bc.jpeg"
+        ],
+        "description": "Mercenaries 2: World in Flames, aka Mercenaries 2; from English - Mercenaries 2: World on Fire is an open-world third-person shooter video game developed by Pandemic Studios and published by Electronic Arts. The second part of the series and continuation of Mercenaries: Playground of Destruction. Announced at E3 2006, it was released on August 31, 2008 in North America and September 5 in Europe on PC, PlayStation 2, PlayStation 3 and Xbox 360. The press rated the game average, but it was commercially successful: over 1.9 million copies were sold, according to some sources - more than 2 million.\nThe story takes place in a fictional war-torn Venezuela. From the very beginning, the player chooses one of three mercenaries: Chris Jacobs, a heavily armed fighter with a large supply of ammunition; Jennifer Mui - a fast and secretive assassin; Mattias Nilsson - an unbalanced Swede with accelerated health recovery. After the betrayal of the arms baron Ramon Solano, who did not pay for the work and tried to kill the hero, he decides to take revenge and starts a war to return the money and establish order in the country. The open world of Venezuela is divided between factions: Allies, Chinese, Pirates, Venezuelan Liberation Army and Solano forces.",
+        "title_id": null,
+        "version": "0.3.0"
+      },
+      {
         "title": "Prototype 2 (port ) [NRO][RUS/ENG]",
         "size": "7.4 GB",
         "magnet": "magnet:?xt=urn:btih:3F6B126D4DECD9F8FC1C7A3BE4A0B250DBE2F39A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
@@ -615,6 +673,35 @@
       }
     ],
     "es": [
+      {
+        "title": "Mercenaries 2 World in Flames (port ) [NRO][RUS/ENG]",
+        "size": "6.45 GB",
+        "magnet": "magnet:?xt=urn:btih:F3BAA05C880E341DDA6BD6A128980610926EFA3F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6921545",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6921545",
+        "year": "2008",
+        "genre": "Action, Homebrew",
+        "developer": "Pandemic Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Ruso, Inglés [RUS / ENG]",
+        "voice_lang": "Inglés",
+        "performance": "Sí (en 20.5.0, Atmosphere 1.11.2)",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6921545.jpg",
+        "screenshots": [
+          "https://i128.fastpic.org/thumb/2026/1011/1f/2ea07fe33d9a3f13c58b3d8f0696ff1f.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/e6/dc44818032db54fc9086bb2ff2189fe6.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/20/e9f11f8cd88fdbf047db43a80b2bcb20.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/7c/dded5d3cf9f144ce033db4ccefef507c.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/1f/9567578be52b04fa4264fe13512d5d1f.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/3a/a68f227f7ff388eacd33bda983f84e3a.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/bc/30ab38c3c56c353b543d5052394a68bc.jpeg"
+        ],
+        "description": "Mercenaries 2: World in Flames, también conocido como Mercenaries 2; del inglés - Mercenaries 2: World on Fire es un videojuego de disparos en tercera persona de mundo abierto desarrollado por Pandemic Studios y publicado por Electronic Arts. La segunda parte de la serie y continuación de Mercenaries: Playground of Destruction. Anunciado en el E3 de 2006, se lanzó el 31 de agosto de 2008 en Norteamérica y el 5 de septiembre en Europa para PC, PlayStation 2, PlayStation 3 y Xbox 360. La prensa calificó el juego como promedio, pero tuvo éxito comercial: se vendieron más de 1,9 millones de copias, según algunas fuentes, más de 2 millones.\nLa historia tiene lugar en una Venezuela ficticia devastada por la guerra. Desde el principio, el jugador elige uno de los tres mercenarios: Chris Jacobs, un luchador fuertemente armado con una gran cantidad de municiones; Jennifer Mui: una asesina rápida y reservada; Mattias Nilsson: un sueco desequilibrado con una recuperación de salud acelerada. Tras la traición del barón de armas Ramón Solano, que no pagó el trabajo e intentó matar al héroe, decide vengarse e inicia una guerra para devolver el dinero y restablecer el orden en el país. El mundo abierto de Venezuela está dividido entre facciones: Aliados, Chinos, Piratas, Ejército Libertador de Venezuela y fuerzas Solano.",
+        "title_id": null,
+        "version": "0.3.0"
+      },
       {
         "title": "Prototype 2 (port ) [NRO][RUS/ENG]",
         "size": "7.4 GB",
@@ -921,6 +1008,35 @@
     ],
     "fr": [
       {
+        "title": "Mercenaries 2 World in Flames (portage ) [NRO][RUS/ENG]",
+        "size": "6.45 GB",
+        "magnet": "magnet:?xt=urn:btih:F3BAA05C880E341DDA6BD6A128980610926EFA3F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6921545",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6921545",
+        "year": "2008",
+        "genre": "Action, Homebrew",
+        "developer": "Pandemic Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Russe, Anglais [RUS / ENG]",
+        "voice_lang": "Anglais",
+        "performance": "Oui (sur 20.5.0, Atmosphere 1.11.2)",
+        "multiplayer": "Non",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6921545.jpg",
+        "screenshots": [
+          "https://i128.fastpic.org/thumb/2026/1011/1f/2ea07fe33d9a3f13c58b3d8f0696ff1f.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/e6/dc44818032db54fc9086bb2ff2189fe6.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/20/e9f11f8cd88fdbf047db43a80b2bcb20.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/7c/dded5d3cf9f144ce033db4ccefef507c.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/1f/9567578be52b04fa4264fe13512d5d1f.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/3a/a68f227f7ff388eacd33bda983f84e3a.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/bc/30ab38c3c56c353b543d5052394a68bc.jpeg"
+        ],
+        "description": "Mercenaires 2 : Monde en flammes, alias Mercenaires 2 ; de l'anglais - Mercenaries 2: World on Fire est un jeu vidéo de tir à la troisième personne en monde ouvert développé par Pandemic Studios et publié par Electronic Arts. La deuxième partie de la série et suite de Mercenaries : Playground of Destruction. Annoncé à l'E3 2006, il est sorti le 31 août 2008 en Amérique du Nord et le 5 septembre en Europe sur PC, PlayStation 2, PlayStation 3 et Xbox 360. La presse a évalué le jeu dans la moyenne, mais il a connu un succès commercial : plus de 1,9 million d'exemplaires ont été vendus, selon certaines sources - plus de 2 millions.\nL'histoire se déroule dans un Venezuela fictif déchiré par la guerre. Dès le début, le joueur choisit l'un des trois mercenaires : Chris Jacobs, un combattant lourdement armé et doté d'une grande réserve de munitions ; Jennifer Mui - une assassine rapide et secrète ; Mattias Nilsson - un Suédois déséquilibré avec une récupération de santé accélérée. Après la trahison du baron d'armes Ramon Solano, qui n'a pas payé le travail et a tenté de tuer le héros, il décide de se venger et déclenche une guerre pour restituer l'argent et rétablir l'ordre dans le pays. Le monde ouvert du Venezuela est divisé entre factions : Alliés, Chinois, Pirates, Armée de libération vénézuélienne et forces Solano.",
+        "title_id": null,
+        "version": "0.3.0"
+      },
+      {
         "title": "Prototype 2 (portage ) [NRO][RUS/ENG]",
         "size": "7.4 GB",
         "magnet": "magnet:?xt=urn:btih:3F6B126D4DECD9F8FC1C7A3BE4A0B250DBE2F39A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
@@ -1225,6 +1341,35 @@
       }
     ],
     "de": [
+      {
+        "title": "Mercenaries 2 World in Flames (Port ) [NRO][RUS/ENG]",
+        "size": "6.45 GB",
+        "magnet": "magnet:?xt=urn:btih:F3BAA05C880E341DDA6BD6A128980610926EFA3F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6921545",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6921545",
+        "year": "2008",
+        "genre": "Action, Homebrew",
+        "developer": "Pandemic Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Russisch, Englisch [RUS / ENG]",
+        "voice_lang": "Englisch",
+        "performance": "Ja (auf 20.5.0, Atmosphere 1.11.2)",
+        "multiplayer": "Nein",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6921545.jpg",
+        "screenshots": [
+          "https://i128.fastpic.org/thumb/2026/1011/1f/2ea07fe33d9a3f13c58b3d8f0696ff1f.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/e6/dc44818032db54fc9086bb2ff2189fe6.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/20/e9f11f8cd88fdbf047db43a80b2bcb20.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/7c/dded5d3cf9f144ce033db4ccefef507c.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/1f/9567578be52b04fa4264fe13512d5d1f.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/3a/a68f227f7ff388eacd33bda983f84e3a.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/bc/30ab38c3c56c353b543d5052394a68bc.jpeg"
+        ],
+        "description": "Mercenaries 2: World in Flames, auch bekannt als Mercenaries 2; aus dem Englischen – Mercenaries 2: World on Fire ist ein Open-World-Third-Person-Shooter-Videospiel, das von Pandemic Studios entwickelt und von Electronic Arts veröffentlicht wurde. Der zweite Teil der Serie und Fortsetzung von Mercenaries: Playground of Destruction. Das auf der E3 2006 angekündigte Spiel wurde am 31. August 2008 in Nordamerika und am 5. September 2008 in Europa auf PC, PlayStation 2, PlayStation 3 und Xbox 360 veröffentlicht. Die Presse bewertete das Spiel als mittelmäßig, war aber kommerziell erfolgreich: Einigen Quellen zufolge wurden über 1,9 Millionen Exemplare verkauft – mehr als 2 Millionen.\nDie Geschichte spielt in einem fiktiven, vom Krieg zerrütteten Venezuela. Von Anfang an wählt der Spieler einen von drei Söldnern: Chris Jacobs, einen schwer bewaffneten Kämpfer mit einem großen Munitionsvorrat; Jennifer Mui – eine schnelle und geheimnisvolle Attentäterin; Mattias Nilsson – ein unausgeglichener Schwede mit beschleunigter Genesung. Nach dem Verrat des Waffenbarons Ramon Solano, der die Arbeit nicht bezahlte und versuchte, den Helden zu töten, beschließt er, sich zu rächen und beginnt einen Krieg, um das Geld zurückzugeben und Ordnung im Land herzustellen. Die offene Welt Venezuelas ist zwischen Fraktionen aufgeteilt: Alliierte, Chinesen, Piraten, venezolanische Befreiungsarmee und Solano-Streitkräfte.",
+        "title_id": null,
+        "version": "0.3.0"
+      },
       {
         "title": "Prototype 2 (Port ) [NRO][RUS/ENG]",
         "size": "7.4 GB",
@@ -1531,6 +1676,35 @@
     ],
     "it": [
       {
+        "title": "Mercenaries 2 World in Flames (port ) [NRO][RUS/ENG]",
+        "size": "6.45 GB",
+        "magnet": "magnet:?xt=urn:btih:F3BAA05C880E341DDA6BD6A128980610926EFA3F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6921545",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6921545",
+        "year": "2008",
+        "genre": "Action, Homebrew",
+        "developer": "Pandemic Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Russo, Inglese [RUS / ENG]",
+        "voice_lang": "Inglese",
+        "performance": "Sì (su 20.5.0, Atmosphere 1.11.2)",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6921545.jpg",
+        "screenshots": [
+          "https://i128.fastpic.org/thumb/2026/1011/1f/2ea07fe33d9a3f13c58b3d8f0696ff1f.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/e6/dc44818032db54fc9086bb2ff2189fe6.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/20/e9f11f8cd88fdbf047db43a80b2bcb20.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/7c/dded5d3cf9f144ce033db4ccefef507c.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/1f/9567578be52b04fa4264fe13512d5d1f.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/3a/a68f227f7ff388eacd33bda983f84e3a.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/bc/30ab38c3c56c353b543d5052394a68bc.jpeg"
+        ],
+        "description": "Mercenari 2: Mondo in Fiamme, alias Mercenari 2; dall'inglese - Mercenaries 2: World on Fire è un videogioco sparatutto in terza persona a mondo aperto sviluppato da Pandemic Studios e pubblicato da Electronic Arts. La seconda parte della serie e la continuazione di Mercenaries: Playground of Destruction. Annunciato all'E3 2006, è stato rilasciato il 31 agosto 2008 in Nord America e il 5 settembre in Europa su PC, PlayStation 2, PlayStation 3 e Xbox 360. La stampa ha valutato il gioco nella media, ma ha avuto un successo commerciale: sono state vendute oltre 1,9 milioni di copie, secondo alcune fonti - più di 2 milioni.\nLa storia è ambientata in un immaginario Venezuela devastato dalla guerra. Fin dall'inizio, il giocatore sceglie uno dei tre mercenari: Chris Jacobs, un combattente pesantemente armato con una grande scorta di munizioni; Jennifer Mui - un'assassina veloce e riservata; Mattias Nilsson - uno svedese sbilanciato con un recupero della salute accelerato. Dopo il tradimento del barone delle armi Ramon Solano, che non ha pagato il lavoro e ha tentato di uccidere l'eroe, decide di vendicarsi e inizia una guerra per restituire il denaro e ristabilire l'ordine nel paese. Il mondo aperto del Venezuela è diviso tra fazioni: alleati, cinesi, pirati, Esercito di liberazione venezuelano e forze di Solano.",
+        "title_id": null,
+        "version": "0.3.0"
+      },
+      {
         "title": "Prototype 2 (port ) [NRO][RUS/ENG]",
         "size": "7.4 GB",
         "magnet": "magnet:?xt=urn:btih:3F6B126D4DECD9F8FC1C7A3BE4A0B250DBE2F39A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
@@ -1836,6 +2010,35 @@
     ],
     "pt_br": [
       {
+        "title": "Mercenaries 2 World in Flames (port ) [NRO][RUS/ENG]",
+        "size": "6.45 GB",
+        "magnet": "magnet:?xt=urn:btih:F3BAA05C880E341DDA6BD6A128980610926EFA3F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6921545",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6921545",
+        "year": "2008",
+        "genre": "Action, Homebrew",
+        "developer": "Pandemic Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Russo, Inglês [RUS / ENG]",
+        "voice_lang": "Inglês",
+        "performance": "Sim (no 20.5.0, Atmosphere 1.11.2)",
+        "multiplayer": "Não",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6921545.jpg",
+        "screenshots": [
+          "https://i128.fastpic.org/thumb/2026/1011/1f/2ea07fe33d9a3f13c58b3d8f0696ff1f.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/e6/dc44818032db54fc9086bb2ff2189fe6.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/20/e9f11f8cd88fdbf047db43a80b2bcb20.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/7c/dded5d3cf9f144ce033db4ccefef507c.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/1f/9567578be52b04fa4264fe13512d5d1f.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/3a/a68f227f7ff388eacd33bda983f84e3a.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/bc/30ab38c3c56c353b543d5052394a68bc.jpeg"
+        ],
+        "description": "Mercenários 2: Mundo em Chamas, também conhecido como Mercenários 2; do inglês - Mercenaries 2: World on Fire é um videogame de tiro em terceira pessoa de mundo aberto desenvolvido pela Pandemic Studios e publicado pela Electronic Arts. A segunda parte da série e continuação de Mercenaries: Playground of Destruction. Anunciado na E3 2006, foi lançado em 31 de agosto de 2008 na América do Norte e 5 de setembro na Europa para PC, PlayStation 2, PlayStation 3 e Xbox 360. A imprensa avaliou o jogo como médio, mas foi um sucesso comercial: mais de 1,9 milhão de cópias foram vendidas, segundo algumas fontes - mais de 2 milhões.\nA história se passa em uma Venezuela fictícia devastada pela guerra. Desde o início, o jogador escolhe um dos três mercenários: Chris Jacobs, um lutador fortemente armado e com grande estoque de munições; Jennifer Mui – uma assassina rápida e secreta; Mattias Nilsson - um sueco desequilibrado com recuperação acelerada da saúde. Após a traição do barão das armas Ramon Solano, que não pagou pela obra e tentou matar o herói, ele decide se vingar e inicia uma guerra para devolver o dinheiro e estabelecer a ordem no país. O mundo aberto da Venezuela está dividido entre facções: Aliados, Chineses, Piratas, Exército de Libertação da Venezuela e forças de Solano.",
+        "title_id": null,
+        "version": "0.3.0"
+      },
+      {
         "title": "Prototype 2 (port ) [NRO][RUS/ENG]",
         "size": "7.4 GB",
         "magnet": "magnet:?xt=urn:btih:3F6B126D4DECD9F8FC1C7A3BE4A0B250DBE2F39A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
@@ -2140,6 +2343,35 @@
       }
     ],
     "zh_hans": [
+      {
+        "title": "Mercenaries 2 World in Flames (移植版 ) [NRO][RUS/ENG]",
+        "size": "6.45 GB",
+        "magnet": "magnet:?xt=urn:btih:F3BAA05C880E341DDA6BD6A128980610926EFA3F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6921545",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6921545",
+        "year": "2008",
+        "genre": "Action, Homebrew",
+        "developer": "Pandemic Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "俄语, 英语 [RUS / ENG]",
+        "voice_lang": "英语",
+        "performance": "是 (在 20.5.0, Atmosphere 1.11.2)",
+        "multiplayer": "无",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6921545.jpg",
+        "screenshots": [
+          "https://i128.fastpic.org/thumb/2026/1011/1f/2ea07fe33d9a3f13c58b3d8f0696ff1f.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/e6/dc44818032db54fc9086bb2ff2189fe6.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/20/e9f11f8cd88fdbf047db43a80b2bcb20.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/7c/dded5d3cf9f144ce033db4ccefef507c.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/1f/9567578be52b04fa4264fe13512d5d1f.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/3a/a68f227f7ff388eacd33bda983f84e3a.jpeg",
+          "https://i128.fastpic.org/thumb/2026/1011/bc/30ab38c3c56c353b543d5052394a68bc.jpeg"
+        ],
+        "description": "《雇佣兵 2：战火世界》，又名《雇佣兵 2》； 《雇佣兵 2：烈火世界》是一款由 Pandemic Studios 开发、Electronic Arts 发行的开放世界第三人称射击游戏。该系列的第二部分和《雇佣兵：毁灭游乐场》的延续。该游戏在 2006 年 E3 上发布，并于 2008 年 8 月 31 日在北美和 9 月 5 日在欧洲在 PC、PlayStation 2、PlayStation 3 和 Xbox 360 上发布。媒体对游戏的评价一般，但它在商业上取得了成功：销量超过 190 万份，据一些消息来源称超过 200 万份。\n故事发生在虚构的饱受战争蹂躏的委内瑞拉。从一开始，玩家就从三名雇佣兵中选择一个：克里斯·雅各布斯，一名全副武装的战士，拥有大量弹药；克里斯·雅各布斯，一名全副武装的战士；詹妮弗·梅 (Jennifer Mui) - 快速而神秘的刺客；马蒂亚斯·尼尔森（Mattias Nilsson） - 一位身体不平衡的瑞典人，健康恢复速度加快。在军火大亨拉蒙·索拉诺背叛后，他不支付工作费用并试图杀死英雄，他决定报仇并发动战争以归还金钱并建立国家秩序。委内瑞拉的开放世界分为不同派别：同盟国、中国、海盗、委内瑞拉解放军和索拉诺部队。",
+        "title_id": null,
+        "version": "0.3.0"
+      },
       {
         "title": "Prototype 2 (移植版 ) [NRO][RUS/ENG]",
         "size": "7.4 GB",

@@ -2093,8 +2093,8 @@
     },
     {
         "title": "Mercenaries 2 World in Flames (port ) [NRO][RUS/ENG]",
-        "size": "6.46 GB",
-        "magnet": "magnet:?xt=urn:btih:45A7978749E80852A3E8542ABF4BA50F62E99C83&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "size": "6.45 GB",
+        "magnet": "magnet:?xt=urn:btih:F3BAA05C880E341DDA6BD6A128980610926EFA3F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6921545",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6921545",
         "year": "2008",
@@ -2118,7 +2118,7 @@
         ],
         "description": "Mercenaries 2: World in Flames, también conocido como Mercenaries 2; del inglés - Mercenaries 2: World on Fire es un videojuego de disparos en tercera persona de mundo abierto desarrollado por Pandemic Studios y publicado por Electronic Arts. La segunda parte de la serie y continuación de Mercenaries: Playground of Destruction. Anunciado en el E3 de 2006, se lanzó el 31 de agosto de 2008 en Norteamérica y el 5 de septiembre en Europa para PC, PlayStation 2, PlayStation 3 y Xbox 360. La prensa calificó el juego como promedio, pero tuvo éxito comercial: se vendieron más de 1,9 millones de copias, según algunas fuentes, más de 2 millones.\nLa historia tiene lugar en una Venezuela ficticia devastada por la guerra. Desde el principio, el jugador elige uno de los tres mercenarios: Chris Jacobs, un luchador fuertemente armado con una gran cantidad de municiones; Jennifer Mui: una asesina rápida y reservada; Mattias Nilsson: un sueco desequilibrado con una recuperación de salud acelerada. Tras la traición del barón de armas Ramón Solano, que no pagó el trabajo e intentó matar al héroe, decide vengarse e inicia una guerra para devolver el dinero y restablecer el orden en el país. El mundo abierto de Venezuela está dividido entre facciones: Aliados, Chinos, Piratas, Ejército Libertador de Venezuela y fuerzas Solano.",
         "title_id": null,
-        "version": "0.2.0"
+        "version": "0.3.0"
     },
     {
         "title": "The Coffin of Andy and Leyley (homebrew) [NRO][RUS/ENG]",
