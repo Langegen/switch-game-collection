@@ -344,9 +344,9 @@ def latest_gitlab_release(repo: str, project_id: int | None = None) -> dict | No
     for release in releases:
         if not isinstance(release, dict):
             continue
-        match = re.fullmatch(r"[vV]?(\d+)\.(\d+)\.(\d+)", str(release.get("tag_name", "")))
+        match = re.fullmatch(r"[vV]?(\d+(?:\.\d+){2,3})", str(release.get("tag_name", "")))
         if match and not release.get("upcoming_release"):
-            stable.append((tuple(map(int, match.groups())), release))
+            stable.append((tuple(map(int, match[1].split("."))), release))
     if not stable:
         return None
     return normalize_gitlab_release(max(stable, key=lambda item: item[0])[1],
