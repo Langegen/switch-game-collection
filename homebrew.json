@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-12T09:38:05Z",
+ "generated": "2026-12-13T04:30:28Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -2687,18 +2687,18 @@
    "name": "ankinx",
    "title": "AnkiNX",
    "author": "Lucas H",
-   "version": "0.12.7",
+   "version": "0.12.8",
    "category": "tool",
    "description": "",
-   "changelog": "A cleaner study screen, real bold and italic text in cards, and a deck list that is easy to read in the light theme.\n\n### Study screen\n\n- **More room for the card.** The deck name, the new, learning and due counts, the timer and the mark star now sit in the header, so the card starts right under it. The card has rounded corners.\n- **Flags on the card.** A flagged card shows a band in the flag's colour along its top edge.\n- **Draw is now optional.** The Draw button is off by default. To use the whiteboard, turn on **Settings › Study › Show the Draw button over the card (handheld)**. Draw then sits at the card's bottom-right corner, with **Clear** beside it while you draw.\n- **Cards stand out in the dark theme.** The card is a shade lighter than the screen, so its edges are easy to see.\n\n### Cards\n\n- **Real bold and italic.** Bold text uses a true bold typeface for Latin and Japanese instead of a thickened regular one. Serif and monospace text have their own bold and italic styles.\n- **Bold stays bold in deck fonts.** When a deck's own font lacks some characters, such as Japanese in a Latin-only font, those characters are bold too.\n- **Faster first cards.** Cards that use their own fonts or bold text open faster the first time.\n\n### Themes\n\n- **A readable deck list in the light theme.** Over a Memory Forest background, the deck list always uses light text on a darkened scene, whatever the theme. Without a background, it follows the theme.\n- **Theme changes apply at the next launch.** Choosing another theme in **Settings › About › Theme** asks you to restart AnkiNX, instead of leaving open screens half in the old colours.\n- **Matching counts.** In the light theme, the deck overview and the study screen use the same count colours as the deck list.\n\n### Fixed\n\n- **The deck list keeps your place.** Coming back from studying, a deck's overview or Settings, the focus returns to the deck you were on instead of jumping to another one.\n- **No tick in action menus.** Menus of a",
+   "changelog": "Filtered decks get their own actions, and the sync icon only reports real changes.\r\n\r\n### Filtered decks\r\n\r\n- **Rebuild, Empty and Delete.** A filtered deck, such as the Custom Study Session, shows **Rebuild** (X), **Empty** (Y) and **Delete deck** (−) on its overview instead of Custom study and Options. Empty and Delete return its cards to their own decks, and a message says how many went back. Its description explains what a filtered deck is, as in Anki.\r\n\r\n### Sync\r\n\r\n- **No pending changes right after a sync.** Memory Forest's daily record and collapsing or expanding a deck no longer make the sync icon show changes to send. Both still sync with your next reviews.\r\n- **Media count only when files move.** The file count next to the sync icon now appears only when media is being uploaded or downloaded, not while AnkiNX just checks that everything is up to date.\r\n\r\n### Fixed\r\n\r\n- **Readable notes in Settings.** The explanations under the options are easy to read in the dark theme.\r\n- **No Draw flash.** The Draw button no longer flashes while the study screen opens.\r\n- **No highlight over the sync dialog.** The deck list's highlighted row no longer shows through the sync dialog after studying.\r\n- **The \"···\" button stays visible** on deck rows over a bright sky.\r\n- **Steadier deck overview.** The overview no longer jumps when the deck's description appears, and descriptions have more space between lines.\r\n- **Cleaner messages.** A message that wraps onto a second line no longer starts that line with a space.\r\n\n- **Using the FSRS-7 edition (`AnkiNX-fsrs7.nro`)?** The same changes are in **0.13.7-fsrs7**.\n\n### How to update\n\nIn AnkiNX, open **Settings › About › Updates**, or copy `AnkiNX.nro` to `/switch/` on the SD card, replacing the previous one.",
    "url": "https://github.com/lukasheber/ankinx",
    "repo": "lukasheber/ankinx",
-   "updated": "2026-12-11",
-   "download_url": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.7/AnkiNX.nro",
+   "updated": "2026-12-12",
+   "download_url": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.8/AnkiNX.nro",
    "download_type": "file",
-   "sha256": "e97ef4bb433274b6e15e2fd9926aad7972ace60a17f44b7d3fc6a51694089ec5",
-   "filesize": 92166494,
-   "extracted": 92166494,
+   "sha256": "323e0bf184de3a7247531999a1c2ddd9f5450b9ec0d7a56cec09a1f7dd20aced",
+   "filesize": 92196066,
+   "extracted": 92196066,
    "files": [
     "U: switch/ankinx/ankinx.nro"
    ],
