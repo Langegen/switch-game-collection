@@ -1,5 +1,31 @@
 [
     {
+        "title": "Harry Potter and the Philosopher's Stone [NRO][RUS]",
+        "size": "872.6 MB",
+        "magnet": "magnet:?xt=urn:btih:6321A81C1B57E66265730E78DA6AD548F84D3DD7&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6951720",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6951720",
+        "year": "2001",
+        "genre": "Action, Adventure, Homebrew",
+        "developer": "Argonaut Games",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "Russe [RUS] par Megara Studio, Paradox, Foxes",
+        "voice_lang": "Russe",
+        "performance": "Oui",
+        "multiplayer": "Non",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6951720.jpg",
+        "screenshots": [
+            "https://i8.imageban.ru/thumbs/2026.12.13/0ba1c97487bd9c14f96fd9974df592fe.jpg",
+            "https://i7.imageban.ru/thumbs/2026.12.13/4c53c67ccb80525a3058db09cbeea99e.jpg",
+            "https://i1.imageban.ru/thumbs/2026.12.13/0e35f4fb6021d39ab3314be6eecefb83.jpg"
+        ],
+        "description": "L'intrigue du jeu, similaire à celle du livre ou du film du même nom, raconte comment un garçon de onze ans nommé Harry Potter s'est retrouvé à l'école de sorcellerie et de sorcellerie de Poudlard.\nLe légendaire jeu PSone est désormais natif sur Switch.",
+        "title_id": "01004850314E0000",
+        "version": "1.0.0",
+        "titles": "01004850314E0000::"
+    },
+    {
         "title": "Arctic Eggs [NSZ][RUS/Multi13]",
         "size": "658.7 MB",
         "magnet": "magnet:?xt=urn:btih:C9EC3DBEBBDE4B3B03998A11BE2863027983A295&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
@@ -26,13 +52,13 @@
             "https://i129.fastpic.org/thumb/2026/1210/12/730944dabac93c93aded922ffad10012.jpeg",
             "https://i129.fastpic.org/thumb/2026/1210/e1/c6a32c1b36010e796fbe77f898c4b6e1.jpeg"
         ],
-        "description": "Приготовлено с обеих сторон. Как всегда.",
+        "description": "Cuit des deux côtés. Comme toujours.",
         "title_id": "01000ED026AEC000",
         "version": "1.0.0",
         "titles": "01000ED026AEC000:0:"
     },
     {
-        "title": "Pokemon Pokopia (portage на Switch 1 с Ounce2NX) [NRO][RUS (Mod.)/ENG]",
+        "title": "Pokemon Pokopia (portage sur Switch 1 c Ounce2NX) [NRO][RUS (Mod.)/ENG]",
         "size": "7.15 GB",
         "magnet": "magnet:?xt=urn:btih:2E326BBE2FF253699D7C426B028CD0580CCF7B4C&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6949678",
@@ -42,7 +68,7 @@
         "developer": "Game Freak, Omega Force, Nintendo, The Pokémon Company",
         "publisher": "traumzip",
         "image_format": "NRO",
-        "interface_lang": "Anglais [ENG] + опциональный mod машинного перевода par valayus",
+        "interface_lang": "Anglais [ENG] + mod de traduction automatique en option par valayus",
         "voice_lang": "Sans voix",
         "performance": "Oui (sur 23.5.0, Atmosphere 1.12.2)",
         "multiplayer": "Non",
@@ -58,13 +84,13 @@
             "https://i129.fastpic.org/thumb/2026/1210/c3/f5bc0efaf667b95326d1e98d84e34cc3.jpeg",
             "https://i129.fastpic.org/thumb/2026/1210/e3/1c25b5e2a8b8452e25927dc290ad1de3.jpeg"
         ],
-        "description": "Pokémon Pokopia — игра в жанре симулятор жизни, разработанная компаниями Game Freak и Omega Force при поддержке Nintendo и The Pokémon Company. Релиз игры состоялся 5 марта 2026 года на Nintendo Switch 2.\nКонцепция игры была придумана Сигэру Омори, которому показалось интересным предоставить фанатам серии возможность создавать собственные миры-песочницы для покемонов. Pokopia получила восторженные отзывы от критиков, став, на момент релиза, одной из лучших игр 2026 года и самой высокооценённой игрой среди проектов серии Pokémon на сайте Metacritic.\nPokémon Pokopia представляет собой гибрид Animal Crossing, Minecraft, Stardew Valley и Viva Pinata. Игрок берёт под управление принявшего человеческий облик покемона Дитто, и должен создать собственный «райский уголок», взаимодействуя с сотнями карманных монстров. В игре представлено 300 покемонов, выбранных с I по IX поколение франшизы.Другие игры Pokemon на Switch.",
+        "description": "Pokémon Pokopia est un jeu de simulation de vie développé par Game Freak et Omega Force avec le soutien de Nintendo et The Pokémon Company. Le jeu est sorti le 5 mars 2026 sur Nintendo Switch 2.\nLe concept du jeu a été créé par Shigeru Omori, qui a pensé qu'il serait intéressant de donner aux fans de la série la possibilité de créer leurs propres mondes bac à sable pour Pokémon. Pokopia a reçu des critiques élogieuses de la part des critiques, devenant, au moment de sa sortie, l'un des meilleurs jeux de 2026 et le jeu Pokémon le mieux noté sur Metacritic.\nPokémon Pokopia est un hybride d'Animal Crossing, Minecraft, Stardew Valley et Viva Pinata. Le joueur prend le contrôle du Pokémon Idem, qui a pris forme humaine, et doit créer son propre « paradis » en interagissant avec des centaines de monstres de poche. Le jeu propose 300 Pokémon, sélectionnés parmi les générations I à IX de la franchise. Autres jeux Pokémon sur Switch.",
         "title_id": "0100289584648000",
         "version": "2.0.1",
         "titles": "0100289584648000:0:"
     },
     {
-        "title": "Kingdom Hearts HD 1.5+2.5 Remix (4 игры по отдельности) [RePack][NSZ][RUS (Mod.)]",
+        "title": "Kingdom Hearts HD 1.5+2.5 Remix (4 jeux séparément) [RePack][NSZ][RUS (Mod.)]",
         "size": "29.41 GB",
         "magnet": "magnet:?xt=urn:btih:BDC4DDB7EEA9B99A3ECF703596DA63DDCAA28340&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6949551",
@@ -73,8 +99,8 @@
         "genre": "Action, Role-Playing",
         "developer": "Square Enix",
         "publisher": "Unknown",
-        "image_format": "NSZ, репаки:",
-        "interface_lang": "Russe [RUS] (ручной traduction к 1-ой игре par The Miracle, остальные части traduction automatique TheSkip)",
+        "image_format": "NSZ, reconditionne :",
+        "interface_lang": "Russe [RUS] (traduction manuelle du 1er jeu par The Miracle, autres parties de la traduction automatique TheSkip)",
         "voice_lang": "Anglais",
         "performance": "Oui (sur 23.5.0, Atmosphere 1.12.2)",
         "multiplayer": "Non",
@@ -90,7 +116,7 @@
             "https://i129.fastpic.org/thumb/2026/1209/f1/dbdf10d174a350bc3b92d716871eb7f1.jpeg",
             "https://i129.fastpic.org/thumb/2026/1209/89/9e11a35639c33dd4bd594e90e9496589.jpeg"
         ],
-        "description": "Нам — 20 лет! Любимые герои возвращаются, начиная с самого первого приключения!..\nОбязательный к ознакомлению сборник всем любителям Disney и SQUARE ENIX: вооружитесь легендарным Ключ-Клинком и раскройте истинную магию дружбы, исследуя полюбившиеся с детства миры, защищая их от тьмы..\nВ эту официальную коллекцию включены следующие 4 игры:\n1. KINGDOM HEARTS FINAL MIX",
+        "description": "Nous avons 20 ans ! Les personnages préférés sont de retour, dès la toute première aventure !..\nUne collection incontournable pour tous les fans de Disney et de SQUARE ENIX : armez-vous de la légendaire Keyblade et découvrez la véritable magie de l'amitié, en explorant les mondes que vous aimez depuis l'enfance, en les protégeant des ténèbres.\nCette collection officielle comprend les 4 jeux suivants :\n1. MÉLANGE FINAL DE KINGDOM HEARTS",
         "title_id": "0100F155E1040000",
         "version": "1.0.0",
         "titles": "0100F155E1040000:0:;0100F155E1010000:0:;0100F155E1020000:0:;0100F155E1030000:0:"
@@ -151,7 +177,7 @@
             "https://i129.fastpic.org/thumb/2026/1209/07/d21410b5829edb969a8c7813eefffb07.jpeg",
             "https://i129.fastpic.org/thumb/2026/1209/d3/18535a0b083a885dbc0300bb1227dfd3.jpeg"
         ],
-        "description": "Новая история профессора Лейтона в серии приключенческих головоломок, проданной по всему миру тиражом более 20 миллионов копий. Профессор Лейтон и Люк оказываются втянуты в загадочное дело в Паровом Бизоне — удивительном городе изобретателей, функционирующем на паровых технологиях.\nЛейтон и Люк отправляются навстречу новым приключениям в мир паровых технологий — новая история про профессора Лейтона из серии приключенческих головоломок, разошедшейся по всему миру тиражом более 20 миллионов копий.\nДействие происходит в Северной Америке под конец эпохи Дикого запада. Это новое приключение приведет вас в Паровой Бизон — удивительный город изобретателей, преобразившийся благодаря быстрому развитию паровых технологий. Но профессор Лейтон и Люк обнаруживают, что в городе происходит нечто загадочное, и устремляются навстречу новому приключению.",
+        "description": "La nouvelle histoire du professeur Layton dans la série d'aventures et de puzzles vendue à plus de 20 millions d'exemplaires dans le monde. Le professeur Layton et Luke se retrouvent mêlés à une mystérieuse affaire à Steam Buffalo, une étonnante ville d'inventeurs alimentés par la technologie de la vapeur.\nLayton et Luke se lancent dans de nouvelles aventures dans le monde de la technologie vapeur - la nouvelle histoire du professeur Layton dans la série d'aventures et de puzzles qui s'est vendue à plus de 20 millions d'exemplaires dans le monde.\nL'action se déroule en Amérique du Nord, à la fin de l'ère du Far West. Cette nouvelle aventure vous emmène à Steam Buffalo, une étonnante ville d'inventeurs transformée par le développement rapide de la technologie de la vapeur. Mais le professeur Layton et Luke découvrent que quelque chose de mystérieux se passe dans la ville et se précipitent vers une nouvelle aventure.",
         "title_id": "01007E301AA90000",
         "version": "1.0.1",
         "update_version": 65536,
@@ -184,7 +210,7 @@
             "https://i129.fastpic.org/thumb/2026/1208/1a/f87cbf68d8016e4eb41c5dae71e9aa1a.jpeg",
             "https://i129.fastpic.org/thumb/2026/1208/0e/51cbc5c34c9e80a3d0789dfc37450b0e.jpeg"
         ],
-        "description": "Орда приближается, но вы готовы с ней сразиться!",
+        "description": "La horde approche, mais vous êtes prêt à la combattre !",
         "title_id": "01007CC01F1EE000",
         "version": "1.0.1b",
         "titles": "01007CC01F1EE000:0:"
@@ -214,7 +240,7 @@
             "https://i129.fastpic.org/thumb/2026/1207/29/e1f162b68dbbc19935b273d41d8e2529.jpeg",
             "https://i129.fastpic.org/thumb/2026/1207/ff/37c7cc90df114a89560d29a69980e7ff.jpeg"
         ],
-        "description": "Соник и ПИКО ПАРК объединяются для сотрудничества мечты!",
+        "description": "Sonic et PICO PARK s'associent pour une collaboration de rêve !",
         "title_id": "0100A1A029580000",
         "version": "1.0.1a",
         "update_version": 131072,
@@ -252,9 +278,9 @@
         "languages": "zh-Hans,zh-Hant,en,ru,ja,ko,es,fr,de,it,pt"
     },
     {
-        "title": "Nox + мод Nathria (portage ) [NRO][RUS]",
-        "size": "529.2 MB",
-        "magnet": "magnet:?xt=urn:btih:393DF73006E2ABF909540F3D0803265FB44257E5&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "title": "Nox + mod Nathria (portage) [NRO][RUS/ENG]",
+        "size": "701.6 MB",
+        "magnet": "magnet:?xt=urn:btih:C95228E1D83408FBFE3FA1D43029BA959EFB0F33&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6947711",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6947711",
         "year": "2000",
@@ -262,8 +288,8 @@
         "developer": "Westwood Studios",
         "publisher": "Unknown",
         "image_format": "NRO",
-        "interface_lang": "Russe [RUS]",
-        "voice_lang": "Russe",
+        "interface_lang": "Russe, Anglais [RUS / ENG]",
+        "voice_lang": "Russe, Anglais",
         "performance": "Oui, HOS 22.5.0 и Atmosphère 1.11.2",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947711.jpg",
@@ -275,7 +301,7 @@
         ],
         "description": "Gagner par la force des armes, maîtriser des monstres ou changer le cours du combat grâce à la magie : quelle voie choisirez-vous ? Le Grounder régulier Jack Mauer frappe Knox. Ce monde se souvient encore de la guerre contre les nécromanciens, mais ses défenseurs sont divisés et la reine Hécube prépare le retour de l'armée des morts.\nLe guerrier s'appuie sur une armure lourde, des armes puissantes et des techniques de combat. Le sorcier soumet les animaux et les monstres, invoque des créatures magiques, les envoie à la chasse ou leur ordonne de se défendre. Le mage dispose d'un riche arsenal de sorts et crée des pièges pouvant libérer une combinaison de sorts.\nLa classe choisie détermine les épreuves initiales, les tâches spéciales, les emplacements disponibles et la fin. Des batailles rapides vous attendent, où la précision, le mouvement et les combinaisons de forces vous aideront à sortir victorieux ou à détruire. Système \nTrueSight cache dans l'ombre ce que le héros ne peut pas voir. Les ennemis blessés cherchent de la nourriture ou tentent de s'échapper, et les tireurs gardent leurs distances et visent avec anticipation. Utilisez votre environnement pour gagner. Il y a des caches partout à Knox.",
         "title_id": null,
-        "version": "0.0.47"
+        "version": "0.0.53"
     },
     {
         "title": "Grand Theft Auto V (portage GTA 5 c X360) [NSZ][RUS/Multi12]",
@@ -4888,9 +4914,9 @@
         "languages": "zh-Hans,zh-Hant,en,ru,ja,ko,es,fr,de,it"
     },
     {
-        "title": "Prototype 2 (portage ) [NRO][RUS/ENG]",
-        "size": "7.4 GB",
-        "magnet": "magnet:?xt=urn:btih:3F6B126D4DECD9F8FC1C7A3BE4A0B250DBE2F39A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "title": "Prototype 1 & 2 (portage ) [NRO][RUS/ENG]",
+        "size": "14.29 GB",
+        "magnet": "magnet:?xt=urn:btih:6D8D14AE541A51A37762F436760722E26BA0E52A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6922832",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6922832",
         "year": "2012",
@@ -4899,24 +4925,24 @@
         "publisher": "Unknown",
         "image_format": "NRO",
         "interface_lang": "Russe, Anglais [RUS / ENG]",
-        "voice_lang": "Russe",
+        "voice_lang": "Anglais (P1), Russe (P2)",
         "performance": "Oui (sur 20.5.0, Atmosphere 1.11.2)",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6922832.jpg",
         "screenshots": [
-            "https://i129.fastpic.org/thumb/2026/1121/24/b8da738847788fe9ebc74aee0a6d6024.jpeg",
-            "https://i129.fastpic.org/thumb/2026/1121/51/b954c00ee0285947280416e6b233e451.jpeg",
-            "https://i129.fastpic.org/thumb/2026/1121/f2/d0825dd309558a021db677af558d2ef2.jpeg",
-            "https://i129.fastpic.org/thumb/2026/1121/e8/918611b6359da6fcf39095ddacd075e8.jpeg",
-            "https://i129.fastpic.org/thumb/2026/1121/58/635e3b82e974a186e3318e5bc6a79b58.jpeg",
-            "https://i129.fastpic.org/thumb/2026/1121/56/b42181ffc45f186e5ac8c307fba0f156.jpeg",
-            "https://i129.fastpic.org/thumb/2026/1121/2f/4ca03f2d9cd9dc339856aaa026a76a2f.jpeg",
-            "https://i129.fastpic.org/thumb/2026/1121/76/b186aaa371ad899d22ab2309b83fe976.jpeg",
-            "https://i129.fastpic.org/thumb/2026/1121/20/7a718ccc9625730cd2f72637d92ea620.jpeg"
+            "https://i129.fastpic.org/thumb/2026/1213/e9/a32a3599090ba595abe7283b4dc214e9.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1213/a8/d2bbf661d70a27cd34bf8fa9a51d80a8.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1213/c1/5c4f75cccb577dc6fee3a9f8d562b5c1.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1213/e9/38e9450fdb9f8af66d19198e2b7d91e9.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1213/33/98b98550081e0a2458d582cab39bdf33.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1213/4d/c9e80ea637a6c7da3d2eb53da0f7384d.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1213/bd/4796e29b00f39bc41d6ea1b5177d92bd.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1213/0c/b0339becbaadfb6b89c9303b5ac33d0c.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1213/a9/ebc67be5b6d5f9b548e0611c73e2cda9.jpeg"
         ],
-        "description": "Un virus mortel qui s'est libéré a transformé la métropole au seuil de l'enfer. Divisée en zones de sécurité, la ville est devenue un immense piège. Certaines rues sont contrôlées par les militaires, qui détruisent toute manifestation d'infection. Les zones restantes sont devenues une « zone rouge » - la demeure des mutants qui dévorent sans pitié leurs victimes. Quelque part, parmi les bâtiments détruits, se cache Alex Mercer, le principal responsable de la propagation du virus. Et maintenant, l'ancien sergent James Heller s'y rend également, désireux de venger sa famille décédée dans les premiers jours du cataclysme. Bienvenue à New York Zéro. La saison de chasse est ouverte. La suite du best-seller cruel et sanglant du studio Radical Entertainment poursuivra l'histoire de la transformation d'une personne en une arme absolue. Faites des ravages et des destructions dans les rues de la ville en utilisant les capacités que le virus vous confère. Transformez le corps du héros en absorbant de nombreux ennemis. Utilisez des options de voyage illimitées pour explorer les ruines de New York Zero et vivre de nouvelles expériences. Lutte. Tuer. Changement. Sacrifiez votre humanité pour un seul objectif : détruire... Alex... Mercer !",
+        "description": "Manhattan est en proie à un virus mortel et la métropole est devenue le seuil de l'enfer. Les rues ont été envahies par les personnes infectées et les militaires du Black Watch nettoient la ville avec les habitants. New York est divisée en zones de sécurité et est devenue un immense piège : certains quartiers sont contrôlés par l’armée, détruisant toute manifestation de l’infection, d’autres se sont transformés en « zone rouge » où vivent des mutants impitoyables.\nPrototype. Alex Mercer se réveille dans la morgue de la société Gentek sans aucun souvenir du passé, mais avec un corps capable d'absorber les gens, de prendre leur apparence, leurs souvenirs et leurs compétences. Pas à pas, il découvre la vérité sur qui il est et qui a transmis l'infection.\nPrototype 2. L'ancien sergent James Heller cherche à se venger de la famille décédée au début du cataclysme. Sa cible est Alex Mercer, le principal responsable de la propagation du virus, caché parmi les ruines de New York Zero. La saison de chasse est ouverte.\nComment installer :",
         "title_id": null,
-        "version": "1.1.0"
+        "version": "1.2.1"
     },
     {
         "title": "Prey 2006 (homebrew openPrey) [NRO][ENG,RUS (Voice Mod.)]",
