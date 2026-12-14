@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-13T21:41:11Z",
+ "generated": "2026-12-14T14:10:27Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -2687,18 +2687,18 @@
    "name": "ankinx",
    "title": "AnkiNX",
    "author": "Lucas H",
-   "version": "0.12.9",
+   "version": "0.12.10",
    "category": "tool",
    "description": "",
-   "changelog": "AnkiNX now keeps itself up to date, and deck options get an FSRS section that can optimize your parameters on the console.\n\n### Updates\n\n- **Automatic updates.** When a new version is out, AnkiNX downloads it in the background and installs it when you exit the app. A message says when it is ready, and **Settings › About › Updates** shows the progress. It is on by default; turn off **Download and install updates automatically** to be asked first, as before.\n- **Studying comes first.** The download pauses while you study and while the FSRS optimizer runs, and carries on afterwards. If the connection drops or you close AnkiNX, it continues where it stopped next time. A file that doesn't match the release exactly is never installed.\n\n### Deck options\n\n- **An FSRS section, as in Anki.** FSRS, desired retention, the preset's parameters (default or optimized), the optimizer's search, rescheduling on change and the health check now sit together in their own section.\n- **Optimize on the console.** **Optimize parameters** fits FSRS to your own reviews, with progress and Cancel. When it finds better parameters, it shows how well the current and the optimized ones predict your reviews, and you choose which to keep.\n- **Readable notes.** The notes under options are no longer partly covered by the highlight of the row above them.\n\n### How to update\n\nIn AnkiNX, open **Settings › About › Updates**, or copy `AnkiNX.nro` to `/switch/` on the SD card, replacing the previous one. From this version on, AnkiNX updates itself.",
+   "changelog": "AnkiNX now runs on Anki 26.11.\n\n### Anki 26.11\n\n- **Lower memory in full syncs.** Uploading or downloading the whole collection needs less memory, which helps with large collections.\n- **Typed answers ignoring case.** Cards with `{{type:ci:Field}}` compare your answer without regard to upper and lower case, as in Anki.\n- **Numeric field searches.** The browser understands Anki 26.11's searches that compare a field's number, such as `Frequency<500`.\n- **Filtered decks.** Rebuilding a filtered deck works again when FSRS is off.\n\n### How to update\n\nAnkiNX 0.12.9 downloads this version by itself and installs it when you exit. You can also open **Settings › About › Updates**, or copy `AnkiNX.nro` to `/switch/` on the SD card, replacing the previous one.",
    "url": "https://github.com/lukasheber/ankinx",
    "repo": "lukasheber/ankinx",
    "updated": "2026-12-13",
-   "download_url": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.9/AnkiNX.nro",
+   "download_url": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.10/AnkiNX.nro",
    "download_type": "file",
-   "sha256": "fdf4c07e50876846fe6343aa904996ec2db2dfbed67931ae66076a8509d0a39f",
-   "filesize": 92382658,
-   "extracted": 92382658,
+   "sha256": "99b462fc2ae60305a1588e90a52dbb4207a88df6ba8d4999b4732ce611852cac",
+   "filesize": 93345218,
+   "extracted": 93345218,
    "files": [
     "U: switch/ankinx/ankinx.nro"
    ],
@@ -4876,6 +4876,29 @@
    "description_i18n": {
     "zh-Hans": "查询当前天气、气温及天气状况的工具。"
    }
+  },
+  {
+   "name": "xplayer",
+   "title": "XPlayer",
+   "author": "keyn",
+   "version": "0.0002",
+   "category": "tool",
+   "description": "",
+   "changelog": "",
+   "url": "https://github.com/k3yn/xplayer",
+   "repo": "k3yn/xplayer",
+   "updated": "2026-12-08",
+   "download_url": "https://github.com/K3yn/xplayer/releases/download/0.0002/XPlayer.nro",
+   "download_type": "file",
+   "sha256": "1450a90e6e59a5b4f6ec8818868cf84cf1d6bfb2777e1c87bd6c9789323414d7",
+   "filesize": 31163311,
+   "extracted": 31163311,
+   "files": [
+    "U: switch/xplayer/xplayer.nro"
+   ],
+   "icon_url": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/homebrew/icons/xplayer.jpg",
+   "auto": true,
+   "first_seen": "2026-12-14"
   }
  ]
 }
