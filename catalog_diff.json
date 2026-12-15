@@ -1,10 +1,41 @@
 {
   "version": 1,
-  "generated_at": 1797268476,
+  "generated_at": 1797342825,
   "window_hours": 72,
   "deleted_topic_ids": [],
   "added_or_updated": {
     "ru": [
+      {
+        "title": "Петька и Василий Иванович спасают галактику, Судный день (порты Red Comrades Save the Galaxy, RC2: For the Great Justice) [NRO][RUS]",
+        "size": "2.83 GB",
+        "magnet": "magnet:?xt=urn:btih:9234D2AE28777792E7DAC455A56AE5656E4C0441&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6926622",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6926622",
+        "year": "1998",
+        "genre": "Point & Click, Homebrew",
+        "developer": "S.K.I.F., Eltechs, Бука",
+        "publisher": "artem14133q",
+        "image_format": "NSP",
+        "interface_lang": "Русский [RUS]",
+        "voice_lang": "русская",
+        "performance": "Да",
+        "multiplayer": "нет",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6926622.jpg",
+        "screenshots": [
+          "https://i129.fastpic.org/thumb/2026/1023/41/e66c8801ccb82dc39f34e9c74b59bd41.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/49/995f2380e564deb21d7cf1082b2ac549.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/37/340fb34fd75f73695070f874960c2b37.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/3e/5040e4596a8963a0e6a8f5db87dec33e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/07/1e0220971a9b0c0e5489750f0b573a07.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/3e/b13a29fc9820bfa4a99158f0542e363e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/39/f853bba08ce4ca2395d49948eff5f439.jpeg",
+          "https://i1.imageban.ru/out/2026/10/27/03f7238f5fd75e9e887ff4e8b5447ca5.jpg",
+          "https://i129.fastpic.org/thumb/2026/1027/ee/460918e1470b81a3f86e020c553931ee.jpeg"
+        ],
+        "description": "Петька и Василий Иванович спасают галактику — компьютерная игра в жанре юмористического графического квеста, разработанная компанией S.K.I.F. и выпущенная компанией «Бука» в ноябре 1998 года для Microsoft Windows, а также 11 сентября 2014 для устройств Android. Стала родоначальником целой одноимённой серии.\n16 февраля 2016 года было выпущено переиздание для современных версий операционной системы Windows и широкоформатных мониторов под названием «Петька и Василий Иванович: Перезагрузка», также доступное с английскими субтитрами под названием Red Comrades Save the Galaxy: Reloaded.",
+        "title_id": null,
+        "version": "1.0.0"
+      },
       {
         "title": "Harry Potter and the Philosopher's Stone (Гарри Поттер и философский камень, порт) [NRO][RUS]",
         "size": "872.6 MB",
@@ -120,6 +151,37 @@
     ],
     "en": [
       {
+        "title": "Petka and Vasily Ivanovich save the galaxy, Judgment Day (port s Red Comrades Save the Galaxy, RC2: For the Great Justice) [NRO][RUS]",
+        "size": "2.83 GB",
+        "magnet": "magnet:?xt=urn:btih:9234D2AE28777792E7DAC455A56AE5656E4C0441&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6926622",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6926622",
+        "year": "1998",
+        "genre": "Point & Click, Homebrew",
+        "developer": "S.K.I.F., Eltechs, Бука",
+        "publisher": "artem14133q",
+        "image_format": "NSP",
+        "interface_lang": "Russian [RUS]",
+        "voice_lang": "Russian",
+        "performance": "Yes",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6926622.jpg",
+        "screenshots": [
+          "https://i129.fastpic.org/thumb/2026/1023/41/e66c8801ccb82dc39f34e9c74b59bd41.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/49/995f2380e564deb21d7cf1082b2ac549.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/37/340fb34fd75f73695070f874960c2b37.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/3e/5040e4596a8963a0e6a8f5db87dec33e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/07/1e0220971a9b0c0e5489750f0b573a07.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/3e/b13a29fc9820bfa4a99158f0542e363e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/39/f853bba08ce4ca2395d49948eff5f439.jpeg",
+          "https://i1.imageban.ru/out/2026/10/27/03f7238f5fd75e9e887ff4e8b5447ca5.jpg",
+          "https://i129.fastpic.org/thumb/2026/1027/ee/460918e1470b81a3f86e020c553931ee.jpeg"
+        ],
+        "description": "Petka and Vasily Ivanovich save the galaxy is a computer game in the genre of a humorous graphic quest developed by S.K.I.F. and released by Buka in November 1998 for Microsoft Windows, as well as on September 11, 2014 for Android devices. She became the founder of a whole series of the same name.\nOn February 16, 2016, a re-release was released for modern versions of the Windows operating system and widescreen monitors under the title \"Petka and Vasily Ivanovich: Reloaded\", also available with English subtitles under the title Red Comrades Save the Galaxy: Reloaded.",
+        "title_id": null,
+        "version": "1.0.0"
+      },
+      {
         "title": "Harry Potter and the Philosopher's Stone [NRO][RUS]",
         "size": "872.6 MB",
         "magnet": "magnet:?xt=urn:btih:6321A81C1B57E66265730E78DA6AD548F84D3DD7&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
@@ -233,6 +295,37 @@
       }
     ],
     "es": [
+      {
+        "title": "Petka y Vasily Ivanovich salvan la galaxia, Judgment Day (puerto s Red Comrades Save the Galaxy, RC2: For the Great Justice) [NRO][RUS]",
+        "size": "2.83 GB",
+        "magnet": "magnet:?xt=urn:btih:9234D2AE28777792E7DAC455A56AE5656E4C0441&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6926622",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6926622",
+        "year": "1998",
+        "genre": "Point & Click, Homebrew",
+        "developer": "S.K.I.F., Eltechs, Бука",
+        "publisher": "artem14133q",
+        "image_format": "NSP",
+        "interface_lang": "Ruso [RUS]",
+        "voice_lang": "Ruso",
+        "performance": "Sí",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6926622.jpg",
+        "screenshots": [
+          "https://i129.fastpic.org/thumb/2026/1023/41/e66c8801ccb82dc39f34e9c74b59bd41.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/49/995f2380e564deb21d7cf1082b2ac549.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/37/340fb34fd75f73695070f874960c2b37.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/3e/5040e4596a8963a0e6a8f5db87dec33e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/07/1e0220971a9b0c0e5489750f0b573a07.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/3e/b13a29fc9820bfa4a99158f0542e363e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/39/f853bba08ce4ca2395d49948eff5f439.jpeg",
+          "https://i1.imageban.ru/out/2026/10/27/03f7238f5fd75e9e887ff4e8b5447ca5.jpg",
+          "https://i129.fastpic.org/thumb/2026/1027/ee/460918e1470b81a3f86e020c553931ee.jpeg"
+        ],
+        "description": "Petka y Vasily Ivanovich salvan la galaxia es un juego de ordenador del género de búsqueda gráfica humorística desarrollado por S.K.I.F. y lanzado por Buka en noviembre de 1998 para Microsoft Windows, así como el 11 de septiembre de 2014 para dispositivos Android. Se convirtió en la fundadora de toda una serie del mismo nombre.\nEl 16 de febrero de 2016, se lanzó un relanzamiento para versiones modernas del sistema operativo Windows y monitores de pantalla ancha con el título \"Petka y Vasily Ivanovich: Reloaded\", también disponible con subtítulos en inglés con el título Red Comrades Save the Galaxy: Reloaded.",
+        "title_id": null,
+        "version": "1.0.0"
+      },
       {
         "title": "Harry Potter and the Philosopher's Stone [NRO][RUS]",
         "size": "872.6 MB",
@@ -348,6 +441,37 @@
     ],
     "fr": [
       {
+        "title": "Petka et Vasily Ivanovich sauvent la galaxie, Judgment Day (portage s Red Comrades Save the Galaxy, RC2: For the Great Justice) [NRO][RUS]",
+        "size": "2.83 GB",
+        "magnet": "magnet:?xt=urn:btih:9234D2AE28777792E7DAC455A56AE5656E4C0441&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6926622",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6926622",
+        "year": "1998",
+        "genre": "Point & Click, Homebrew",
+        "developer": "S.K.I.F., Eltechs, Бука",
+        "publisher": "artem14133q",
+        "image_format": "NSP",
+        "interface_lang": "Russe [RUS]",
+        "voice_lang": "Russe",
+        "performance": "Oui",
+        "multiplayer": "Non",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6926622.jpg",
+        "screenshots": [
+          "https://i129.fastpic.org/thumb/2026/1023/41/e66c8801ccb82dc39f34e9c74b59bd41.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/49/995f2380e564deb21d7cf1082b2ac549.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/37/340fb34fd75f73695070f874960c2b37.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/3e/5040e4596a8963a0e6a8f5db87dec33e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/07/1e0220971a9b0c0e5489750f0b573a07.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/3e/b13a29fc9820bfa4a99158f0542e363e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/39/f853bba08ce4ca2395d49948eff5f439.jpeg",
+          "https://i1.imageban.ru/out/2026/10/27/03f7238f5fd75e9e887ff4e8b5447ca5.jpg",
+          "https://i129.fastpic.org/thumb/2026/1027/ee/460918e1470b81a3f86e020c553931ee.jpeg"
+        ],
+        "description": "Petka et Vasily Ivanovich sauvent la galaxie est un jeu informatique du genre quête graphique humoristique développé par S.K.I.F. et publié par Buka en novembre 1998 pour Microsoft Windows, ainsi que le 11 septembre 2014 pour les appareils Android. Elle est devenue la fondatrice de toute une série du même nom.\nLe 16 février 2016, une réédition a été publiée pour les versions modernes du système d'exploitation Windows et les moniteurs grand écran sous le titre « Petka et Vasily Ivanovich : Reloaded », également disponible avec sous-titres anglais sous le titre Red Comrades Save the Galaxy : Reloaded.",
+        "title_id": null,
+        "version": "1.0.0"
+      },
+      {
         "title": "Harry Potter and the Philosopher's Stone [NRO][RUS]",
         "size": "872.6 MB",
         "magnet": "magnet:?xt=urn:btih:6321A81C1B57E66265730E78DA6AD548F84D3DD7&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
@@ -461,6 +585,37 @@
       }
     ],
     "de": [
+      {
+        "title": "Petka und Wassili Iwanowitsch retten die Galaxie, Tag des Jüngsten Gerichts (Port s Red Comrades Save the Galaxy, RC2: Für die große Gerechtigkeit) [NRO][RUS]",
+        "size": "2.83 GB",
+        "magnet": "magnet:?xt=urn:btih:9234D2AE28777792E7DAC455A56AE5656E4C0441&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6926622",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6926622",
+        "year": "1998",
+        "genre": "Point & Click, Homebrew",
+        "developer": "S.K.I.F., Eltechs, Бука",
+        "publisher": "artem14133q",
+        "image_format": "NSP",
+        "interface_lang": "Russisch [RUS]",
+        "voice_lang": "Russisch",
+        "performance": "Ja",
+        "multiplayer": "Nein",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6926622.jpg",
+        "screenshots": [
+          "https://i129.fastpic.org/thumb/2026/1023/41/e66c8801ccb82dc39f34e9c74b59bd41.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/49/995f2380e564deb21d7cf1082b2ac549.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/37/340fb34fd75f73695070f874960c2b37.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/3e/5040e4596a8963a0e6a8f5db87dec33e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/07/1e0220971a9b0c0e5489750f0b573a07.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/3e/b13a29fc9820bfa4a99158f0542e363e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/39/f853bba08ce4ca2395d49948eff5f439.jpeg",
+          "https://i1.imageban.ru/out/2026/10/27/03f7238f5fd75e9e887ff4e8b5447ca5.jpg",
+          "https://i129.fastpic.org/thumb/2026/1027/ee/460918e1470b81a3f86e020c553931ee.jpeg"
+        ],
+        "description": "Petka und Wassili Iwanowitsch retten die Galaxie ist ein Computerspiel im Genre einer humorvollen grafischen Quest, entwickelt von S.K.I.F. und von Buka im November 1998 für Microsoft Windows sowie am 11. September 2014 für Android-Geräte veröffentlicht. Sie wurde zur Begründerin einer ganzen gleichnamigen Serie.\nAm 16. Februar 2016 erschien eine Neuveröffentlichung für moderne Versionen des Windows-Betriebssystems und Widescreen-Monitore unter dem Titel „Petka und Wassili Iwanowitsch: Reloaded“, auch mit englischen Untertiteln unter dem Titel Red Comrades Save the Galaxy: Reloaded erhältlich.",
+        "title_id": null,
+        "version": "1.0.0"
+      },
       {
         "title": "Harry Potter and the Philosopher's Stone [NRO][RUS]",
         "size": "872.6 MB",
@@ -576,6 +731,37 @@
     ],
     "it": [
       {
+        "title": "Petka e Vasily Ivanovich salvano la galassia, Judgment Day (port s Red Comrades Save the Galaxy, RC2: For the Great Justice) [NRO][RUS]",
+        "size": "2.83 GB",
+        "magnet": "magnet:?xt=urn:btih:9234D2AE28777792E7DAC455A56AE5656E4C0441&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6926622",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6926622",
+        "year": "1998",
+        "genre": "Point & Click, Homebrew",
+        "developer": "S.K.I.F., Eltechs, Бука",
+        "publisher": "artem14133q",
+        "image_format": "NSP",
+        "interface_lang": "Russo [RUS]",
+        "voice_lang": "Russo",
+        "performance": "Sì",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6926622.jpg",
+        "screenshots": [
+          "https://i129.fastpic.org/thumb/2026/1023/41/e66c8801ccb82dc39f34e9c74b59bd41.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/49/995f2380e564deb21d7cf1082b2ac549.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/37/340fb34fd75f73695070f874960c2b37.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/3e/5040e4596a8963a0e6a8f5db87dec33e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/07/1e0220971a9b0c0e5489750f0b573a07.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/3e/b13a29fc9820bfa4a99158f0542e363e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/39/f853bba08ce4ca2395d49948eff5f439.jpeg",
+          "https://i1.imageban.ru/out/2026/10/27/03f7238f5fd75e9e887ff4e8b5447ca5.jpg",
+          "https://i129.fastpic.org/thumb/2026/1027/ee/460918e1470b81a3f86e020c553931ee.jpeg"
+        ],
+        "description": "Petka e Vasily Ivanovich salvano la galassia è un gioco per computer nel genere di una ricerca grafica umoristica sviluppato da S.K.I.F. e rilasciato da Buka nel novembre 1998 per Microsoft Windows e l'11 settembre 2014 per dispositivi Android. È diventata la fondatrice di un'intera serie con lo stesso nome.\nIl 16 febbraio 2016 è stata rilasciata una riedizione per le versioni moderne del sistema operativo Windows e monitor widescreen con il titolo \"Petka e Vasily Ivanovich: Reloaded\", disponibile anche con sottotitoli in inglese con il titolo Red Comrades Save the Galaxy: Reloaded.",
+        "title_id": null,
+        "version": "1.0.0"
+      },
+      {
         "title": "Harry Potter and the Philosopher's Stone [NRO][RUS]",
         "size": "872.6 MB",
         "magnet": "magnet:?xt=urn:btih:6321A81C1B57E66265730E78DA6AD548F84D3DD7&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
@@ -690,6 +876,37 @@
     ],
     "pt_br": [
       {
+        "title": "Petka e Vasily Ivanovich salvam a galáxia, Dia do Julgamento (porto Red Comrades Save the Galaxy, RC2: For the Great Justice) [NRO][RUS]",
+        "size": "2.83 GB",
+        "magnet": "magnet:?xt=urn:btih:9234D2AE28777792E7DAC455A56AE5656E4C0441&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6926622",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6926622",
+        "year": "1998",
+        "genre": "Point & Click, Homebrew",
+        "developer": "S.K.I.F., Eltechs, Бука",
+        "publisher": "artem14133q",
+        "image_format": "NSP",
+        "interface_lang": "Russo [RUS]",
+        "voice_lang": "Russo",
+        "performance": "Sim",
+        "multiplayer": "Não",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6926622.jpg",
+        "screenshots": [
+          "https://i129.fastpic.org/thumb/2026/1023/41/e66c8801ccb82dc39f34e9c74b59bd41.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/49/995f2380e564deb21d7cf1082b2ac549.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/37/340fb34fd75f73695070f874960c2b37.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/3e/5040e4596a8963a0e6a8f5db87dec33e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/07/1e0220971a9b0c0e5489750f0b573a07.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/3e/b13a29fc9820bfa4a99158f0542e363e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/39/f853bba08ce4ca2395d49948eff5f439.jpeg",
+          "https://i1.imageban.ru/out/2026/10/27/03f7238f5fd75e9e887ff4e8b5447ca5.jpg",
+          "https://i129.fastpic.org/thumb/2026/1027/ee/460918e1470b81a3f86e020c553931ee.jpeg"
+        ],
+        "description": "Petka e Vasily Ivanovich salvam a galáxia é um jogo de computador no gênero de busca gráfica humorística desenvolvido por S.K.I.F. e lançado pela Buka em novembro de 1998 para Microsoft Windows, bem como em 11 de setembro de 2014 para dispositivos Android. Ela se tornou a fundadora de toda uma série com o mesmo nome.\nEm 16 de fevereiro de 2016, foi lançado um relançamento para versões modernas do sistema operacional Windows e monitores widescreen sob o título \"Petka e Vasily Ivanovich: Reloaded\", também disponível com legendas em inglês sob o título Red Comrades Save the Galaxy: Reloaded.",
+        "title_id": null,
+        "version": "1.0.0"
+      },
+      {
         "title": "Harry Potter and the Philosopher's Stone [NRO][RUS]",
         "size": "872.6 MB",
         "magnet": "magnet:?xt=urn:btih:6321A81C1B57E66265730E78DA6AD548F84D3DD7&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
@@ -803,6 +1020,37 @@
       }
     ],
     "zh_hans": [
+      {
+        "title": "Петька и Василий Иванович спасают галактику, Судный день (移植版 ы Red Comrades Save the Galaxy, RC2: For the Great Justice) [NRO][RUS]",
+        "size": "2.83 GB",
+        "magnet": "magnet:?xt=urn:btih:9234D2AE28777792E7DAC455A56AE5656E4C0441&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6926622",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6926622",
+        "year": "1998",
+        "genre": "Point & Click, Homebrew",
+        "developer": "S.K.I.F., Eltechs, Бука",
+        "publisher": "artem14133q",
+        "image_format": "NSP",
+        "interface_lang": "俄语 [RUS]",
+        "voice_lang": "俄语",
+        "performance": "是",
+        "multiplayer": "无",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6926622.jpg",
+        "screenshots": [
+          "https://i129.fastpic.org/thumb/2026/1023/41/e66c8801ccb82dc39f34e9c74b59bd41.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/49/995f2380e564deb21d7cf1082b2ac549.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/37/340fb34fd75f73695070f874960c2b37.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/3e/5040e4596a8963a0e6a8f5db87dec33e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/07/1e0220971a9b0c0e5489750f0b573a07.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/3e/b13a29fc9820bfa4a99158f0542e363e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1023/39/f853bba08ce4ca2395d49948eff5f439.jpeg",
+          "https://i1.imageban.ru/out/2026/10/27/03f7238f5fd75e9e887ff4e8b5447ca5.jpg",
+          "https://i129.fastpic.org/thumb/2026/1027/ee/460918e1470b81a3f86e020c553931ee.jpeg"
+        ],
+        "description": "佩特卡和瓦西里·伊万诺维奇拯救银河系是一款由 S.K.I.F. 开发的幽默图形任务类型的电脑游戏。 Buka 于 1998 年 11 月针对 Microsoft Windows 发布，并于 2014 年 9 月 11 日针对 Android 设备发布。她成为整个同名系列的创始人。\n2016 年 2 月 16 日，针对现代版本的 Windows 操作系统和宽屏显示器发布了重新发行版，标题为“Petka 和 Vasily Ivanovich：Reloaded”，同时还提供英文字幕，标题为“Red Comrades Save the Galaxy：Reloaded”。",
+        "title_id": null,
+        "version": "1.0.0"
+      },
       {
         "title": "Harry Potter and the Philosopher's Stone [NRO][RUS]",
         "size": "872.6 MB",
