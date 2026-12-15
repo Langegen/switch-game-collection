@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-14T14:10:27Z",
+ "generated": "2026-12-15T13:59:37Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -4890,9 +4890,9 @@
    "updated": "2026-12-08",
    "download_url": "https://github.com/K3yn/xplayer/releases/download/0.0002/XPlayer.nro",
    "download_type": "file",
-   "sha256": "1450a90e6e59a5b4f6ec8818868cf84cf1d6bfb2777e1c87bd6c9789323414d7",
-   "filesize": 31163311,
-   "extracted": 31163311,
+   "sha256": "2a89b7e1d1d892c314ffcd27d7782282698080d11a28e023a96cbc6a3cdd9328",
+   "filesize": 32135687,
+   "extracted": 32135687,
    "files": [
     "U: switch/xplayer/xplayer.nro"
    ],
