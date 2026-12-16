@@ -1,6 +1,6 @@
 # Кандидаты в магазин хоумбрю
 
-Обновлено: 2026-12-15. Чтобы добавить проект, впишите его в `homebrew-sources.json` (раздел `packages`).
+Обновлено: 2026-12-16. Чтобы добавить проект, впишите его в `homebrew-sources.json` (раздел `packages`).
 
 ## Нужна проверка
 
@@ -15,7 +15,7 @@
 | [Antman2023/UURemote-ns](https://github.com/Antman2023/UURemote-ns) | 17 | v0.1.11 | 2026-11-26 | SHA256SUMS, UURemote-ns-0.1.11-switch.zip, UURemote-ns.nro |
 | [ArakiW/switch-dsh-client](https://github.com/ArakiW/switch-dsh-client) | 0 | v0.1.0 | 2026-08-18 | switch-dsh-client.nro |
 | [AshrafHanyy/maxpayne2_nx](https://github.com/AshrafHanyy/maxpayne2_nx) | 0 | v0.1.0 | 2026-10-28 | maxpayne.nro |
-| [B-loom/YOUlauncher](https://github.com/B-loom/YOUlauncher) | 3 | v1.0.2 | 2026-12-13 | YOUlauncher-Horizon-1.0.1.nro, YOUlauncher-portable-1.0.2.zip, YOUlauncher-setup-1.0.2.exe |
+| [B-loom/YOUlauncher](https://github.com/B-loom/YOUlauncher) | 4 | v1.0.3 | 2026-12-15 | YOUlauncher-Horizon-1.0.2.nro, YOUlauncher-portable-1.0.3.zip, YOUlauncher-setup-1.0.3.exe |
 | [BanhMi93P/asura-nx](https://github.com/BanhMi93P/asura-nx) | 22 | v1.0.2 | 2026-11-23 | asura-nx-v1.0.2.zip |
 | [BanhMi93P/deadpool-nx](https://github.com/BanhMi93P/deadpool-nx) | 30 | v1.0.3 | 2026-12-02 | deadpool-nx-v1.0.3.zip |
 | [BanhMi93P/sleeping-dogs-nx](https://github.com/BanhMi93P/sleeping-dogs-nx) | 19 | v1.0.6 | 2026-12-02 | sleeping-dogs-nx-v1.0.6.zip |
@@ -57,7 +57,9 @@
 | [Horizon-OC/Horizon-OC](https://github.com/Horizon-OC/Horizon-OC) | 304 | 2.6.2 | 2026-12-13 | dist.zip, dist_ext.zip |
 | [ImYourBoyRoy/switch-sd-mgr](https://github.com/ImYourBoyRoy/switch-sd-mgr) | 3 | v7.0.0 | 2026-05-31 | Switch-SD-Manager_Windows_Portable.zip, Switch.SD.Updater_7.0.0_amd64.AppImage, Switch.SD.Updater_7.0.0_amd64.deb, Switc |
 | [Insektaure/CheatShelf](https://github.com/Insektaure/CheatShelf) | 1 | 0.1.2 | 2026-10-23 | cheatshelf.ovl |
+| [Izaak88/MissionControl-Wii-Guitar](https://github.com/Izaak88/MissionControl-Wii-Guitar) | 0 | 0.16.1 | 2026-12-16 | MissionControl-0.16.1-wii-guitar-.47e5d82.FUNCIONAL.zip |
 | [Jack-The-Yoshi/One-Click-Game-Manager-OCGM-](https://github.com/Jack-The-Yoshi/One-Click-Game-Manager-OCGM-) | 1 | v1.0.1 | 2026-02-16 | OCGM.nro |
+| [JeremKOYTB/TriCoreDownloader](https://github.com/JeremKOYTB/TriCoreDownloader) | 42 | v2.0.1 | 2026-10-15 | TriCoreDownloader.zip, TriCoreDownloader_Linux_x86_64.AppImage, TriCoreDownloader_macOS_arm64.dmg, TriCoreDownloader_mac |
 | [JhondyDario/Greeny](https://github.com/JhondyDario/Greeny) | 19 | v1.0.5 | 2026-12-10 | greeny-1.0.5.zip, greeny-overlay-source-1.0.5.zip, greeny.nro |
 | [JoaoDavi-201000/DMC4-Refrain-Switch](https://github.com/JoaoDavi-201000/DMC4-Refrain-Switch) | 2 | 1.0.0 | 2026-12-02 | Devil.May.Cry.4.Refrain.Switch.Port.v1.0.0.zip |
 | [JoaoDavi-201000/Tube-Jumpers-Expanded](https://github.com/JoaoDavi-201000/Tube-Jumpers-Expanded) | 1 | 1.0.0 | 2026-12-02 | TubeJumpers_Expanded_1.0.0_Android.zip, TubeJumpers_Expanded_1.0.0_Linux.zip, TubeJumpers_Expanded_1.0.0_Mobile_Source.z |
@@ -165,6 +167,7 @@
 | [gerisson1996/gow-collection-nx](https://github.com/gerisson1996/gow-collection-nx) | 62 | 1.4 | 2026-11-23 | gow-nx.zip |
 | [googlefonts/inconsolata](https://github.com/googlefonts/inconsolata) | ? | v3.000 | 2019-12-12 | FONTLOG.txt, fonts_otf.zip, fonts_ttf.zip, Inconsolata-VF.ttf, OFL.txt, README.md |
 | [granule256/nxcourier](https://github.com/granule256/nxcourier) | 3 | v1.0.3 | 2026-10-27 | NXC-NS-v1.0.3.zip, NXC-PC-v1.0.3.zip, SHA256SUMS.txt |
+| [haizenc/NinComX](https://github.com/haizenc/NinComX) | 0 | v0.9.0 | 2026-12-15 | nincomx.nro |
 | [hamhub7/pause-nx](https://github.com/hamhub7/pause-nx) | ? | 1.2 | 2019-09-11 | PAUSE-nx.v1.2.zip |
 | [hamletdufromage/sigpatches-updater](https://github.com/hamletdufromage/sigpatches-updater) | ? | 0.2 | 2020-09-12 | sigpatches-updater.zip |
 | [hauko1/switch-kino](https://github.com/hauko1/switch-kino) | 0 | v1.0.0 | 2026-11-29 | kino.nro, SwitchWave-1.1.2-kino-src.tar.xz, SwitchWave-1.1.2-kino.zip |
@@ -189,7 +192,7 @@
 | [kazar-root/NxNow](https://github.com/kazar-root/NxNow) | 14 | v0.3.1 | 2026-12-14 | FFmpeg-e932809b8f-source.tar.gz, NxNow-Android.apk, NxNow-iOS.ipa, NxNow-Knulli.zip, NxNow-Switch2.nro, NxNow.nro, SHA25 |
 | [kkozhelin/turbo-switch-vulkan](https://github.com/kkozhelin/turbo-switch-vulkan) | 6 | v2.0 | 2026-12-05 | SHA256SUMS.txt, turbo-switch-vulkan-v2.0-redirect-alloc.zip, turbo-switch-vulkan-v2.0-standard.zip |
 | [kuvwa/NX-Stach](https://github.com/kuvwa/NX-Stach) | 0 | v1.0 | 2026-11-16 | NX-Stach-1.0.zip |
-| [lehoaian/se-hub](https://github.com/lehoaian/se-hub) | 0 | v1.0.0 | 2026-12-03 | se-hub.nro, se-hub.nro.sig |
+| [lehoaian/se-hub](https://github.com/lehoaian/se-hub) | 0 | v1.0.1 | 2026-12-16 | se-hub.nro, se-hub.nro.sig |
 | [lesking72/nx-shrekmenu](https://github.com/lesking72/nx-shrekmenu) | ? | v3.5.0-1 | 2022-05-02 | nx-hbmenu.nro, nx-shrekmenu.nro |
 | [libsdl-org/sdl](https://github.com/libsdl-org/sdl) | ? | release-3.4.22 | 2026-12-01 | SDL3-3.4.22-win32-arm64.zip, SDL3-3.4.22-win32-x64.zip, SDL3-3.4.22-win32-x86.zip, SDL3-3.4.22.dmg, SDL3-3.4.22.tar.gz,  |
 | [lord-akkrand/skyrim-nx-toolkit](https://github.com/lord-akkrand/skyrim-nx-toolkit) | ? | v2.7.0 | 2019-11-10 | Skyrim-NX-Toolkit.v2.7.0.zip |
@@ -237,7 +240,7 @@
 | [realTimexo/Switch-Toolbox-2](https://github.com/realTimexo/Switch-Toolbox-2) | 4 | v2.1.3 | 2026-11-06 | SwitchToolbox2-2.1.3.zip |
 | [reisyukaku/reinx](https://github.com/reisyukaku/reinx) | ? | v3.0 | 2020-05-05 | ReiNX_3.0_hotfix.zip |
 | [reisyukaku/reinxtoolkit](https://github.com/reisyukaku/reinxtoolkit) | ? | v1.3 | 2019-03-20 | ReiNXToolkit.zip |
-| [rickz0rz/twinlead](https://github.com/rickz0rz/twinlead) | 2 | v0.4.0 | 2026-12-15 | twinlead-x86_64.AppImage, twinlead.nro, twinlead.zip |
+| [rickz0rz/twinlead](https://github.com/rickz0rz/twinlead) | 2 | v0.6.0 | 2026-12-16 | twinlead-x86_64.AppImage, twinlead.nro, twinlead.zip |
 | [roccodev/xcnx-file-loader](https://github.com/roccodev/xcnx-file-loader) | 19 | 2.0.3 | 2026-12-01 | test-all.zip, xcnx-file-loader-torna.zip, xcnx-file-loader-xc2-jp.zip, xcnx-file-loader-xc2-ww.zip, xcnx-file-loader-xc3 |
 | [rock88/moonlight-libretro](https://github.com/rock88/moonlight-libretro) | ? | 1.0.3 | 2020-05-15 | moonlight_libretro.zip, moonlight_libretro_latest_ffmpeg.zip |
 | [s3340326706-tech/deepstream-ns-qqmusic](https://github.com/s3340326706-tech/deepstream-ns-qqmusic) | 0 | v0.9.6 | 2026-10-21 | Deepstream_v0.9.6_Switch.zip |
@@ -286,8 +289,8 @@
 | [yyoossk/atmosphere-with-hekate](https://github.com/yyoossk/atmosphere-with-hekate) | ? | 2.0 | 2025-11-25 | Atmosphere-with-Hekate.zip |
 | [zhongyang219/musicplayer2](https://github.com/zhongyang219/musicplayer2) | ? | V2.78 | 2025-12-27 | MusicPlayer2_V2.78_x64.zip, MusicPlayer2_V2.78_x86.zip |
 | [zhtipu/Bourne-NX](https://github.com/zhtipu/Bourne-NX) | 3 | v0.1.0 | 2026-11-28 | bourne.nro, nsp-loader.zip |
-| [zhtipu/nx-porting-kit](https://github.com/zhtipu/nx-porting-kit) | 2 | v1.1.1 | 2026-12-04 | NXPortingKit.zip, NXPortingKit.zip.sha256 |
-| [zhtipu/shank2-nx](https://github.com/zhtipu/shank2-nx) | 3 | v1.0.1 | 2026-11-14 | nsp-loader.zip, shank2-nx-1.0.1.nsp, shank2.nro |
+| [zhtipu/nx-porting-kit](https://github.com/zhtipu/nx-porting-kit) | 6 | v1.2.0 | 2026-12-15 | NXPortingKit.zip, NXPortingKit.zip.sha256 |
+| [zhtipu/shank2-nx](https://github.com/zhtipu/shank2-nx) | 6 | v1.0.2 | 2026-12-15 | nsp-loader.zip, shank2-nx-1.0.2.nsp, shank2.nro |
 | [zofo007/NFS-Carbon-NX](https://github.com/zofo007/NFS-Carbon-NX) | 18 | v1.1.0 | 2026-10-30 | nfscarbon-1.1.0-src.zip, nfscarbon-1.1.0.zip, SHA256SUMS.txt |
 | [zuhayermasud/Calculator_NX-Overlay](https://github.com/zuhayermasud/Calculator_NX-Overlay) | 0 | v2.0.0-ultrahand | 2026-11-26 | ovl-Calculator_NX.ovl |
 

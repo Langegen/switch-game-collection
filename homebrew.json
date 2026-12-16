@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-15T13:59:37Z",
+ "generated": "2026-12-16T08:37:26Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -4217,18 +4217,18 @@
    "name": "spelunkr-switch",
    "title": "SPELUNKR (unofficial)",
    "author": "TheLogicalShaman - fan app for spelunkr.tv",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "category": "tool",
    "description": "SPELUNKR for Switch (unofficial): free 24/7 retro cable TV from spelunkr.tv and the Internet Archive, as Switch homebrew",
-   "changelog": "The biggest update yet: picture-in-picture, hardware video decoding, and the app now updates itself.\r\n\r\n**Install:** copy `spelunkr.nro` to `/switch/` on your SD card (over the old one) and start it from the Homebrew Menu. From v1.1 on, later versions install from inside the app: **Menu > APP > Updates**.\r\n\r\n### New in v1.1\r\n- **Picture-in-picture:** a second channel or a mini guide in the top-right corner. Right stick left / right switches it (off, second channel, mini guide), up / down changes its channel or scrolls the guide, and **B** swaps it onto the big screen. Small, medium or large in Menu > CHANNELS.\r\n- **Hardware video decoding:** the Switch's own video chip (NVDEC) now plays the picture, so HD tapes run smoothly. If a tape is still too big, SPELUNKR finds a smaller copy of it on archive.org.\r\n- **New sound engine:** SPELUNKR runs its own sound thread and recovers by itself if the sound stalls.\r\n- **Updates itself:** Menu > APP > Updates downloads the new version, checks it against GitHub and swaps it in when SPELUNKR closes. Start it again and you're on the new one.\r\n- **Bulletins** crawl along the bottom when a new channel starts, a favorite show comes on, or a channel loses signal. Star a show while it's on to get one next time.\r\n- **Show facts** on the info banner (from Wikipedia and the Internet Archive).\r\n- **Auto volume** evens out loud and quiet tapes.\r\n- **Lock controls** (Menu > CHANNELS): hold L + R and press Y to unlock. Handy with little kids.\r\n- **Stats page** (Menu > APP > Stats) and first-run tips.\r\n- The screen dimmer moved into the Menu.\r\n\r\nNot made by or affiliated with spelunkr.tv. Watch it on the web at https://spelunkr.tv.\r\nProblems? Open an Issue with the newest file from `/switch/spelunkr/logs/`.",
+   "changelog": "A stability update: sleep mode, picture-in-picture and the video chip.\r\n\r\n**Install:** Menu > APP > Updates and press A (from v1.1.0), or copy `spelunkr.nro` to `/switch/` over the old one.\r\n\r\n### Fixed in v1.1.1\r\n- **Waking from sleep:** SPELUNKR notices when the console wakes up, starts fresh video decoders and tunes both pictures again at live. The picture-in-picture no longer tries to catch up on every minute it slept through (that used to fill the Wi-Fi and lead to \"sound only\" and crashes).\r\n- **Picture-in-picture channel changes after a sleep** no longer freeze the main picture. The main picture and the corner now take turns with the Switch's video chip, and the corner keeps its decoder between channels.\r\n- **If the video chip ever hangs anyway**, SPELUNKR switches to software decoding until the next sleep or restart (picture and sound, not \"sound only\"), and never locks up waiting for it.\r\n- **Torn green and pink pictures** in the corner after swapping channels with B are gone.\r\n- **No re-tune loops** on slow archive.org servers: a tape that starts behind stays put instead of tuning over and over.\r\n\r\n### Also new\r\n- **Welcome tour:** a short illustrated tour on first launch (and once after this update). Open it again from Menu > APP > Tips.\r\n- **TV sets and the ZL picker load in the background** after the first show starts, so the first change of set and the first ZL picker come up at once.\r\n- **Sound stays in sync** on tapes whose sound runs ahead of its picture (the Cartoon Network / Toonami blocks).\r\n- **Station breaks show in the corner**, with the channel's colours and the break card.\r\n- **B-swap is instant** when the corner is already playing: its picture goes big straight away.\r\n- **Smoother auto volume** (no more pumping), and a corner that lost its signal tries again by itself.\r\n\r\nNot made by or affiliated with spelunkr.tv. Watch it on the web at https://spelunkr.tv.\r\nProblems? Open an Issue with the newest file from `/switch/spelunkr/logs/`.",
    "url": "https://github.com/weigh13/spelunkr-switch",
    "repo": "weigh13/spelunkr-switch",
-   "updated": "2026-12-13",
-   "download_url": "https://github.com/Weigh13/spelunkr-switch/releases/download/v1.1.0/spelunkr.nro",
+   "updated": "2026-12-15",
+   "download_url": "https://github.com/Weigh13/spelunkr-switch/releases/download/v1.1.1/spelunkr.nro",
    "download_type": "file",
-   "sha256": "0de512986a38e1e37833e89a163e63a4a3313f1f5b9e54ef1b6d0a513647f70d",
-   "filesize": 27283656,
-   "extracted": 27283656,
+   "sha256": "5f0fa087d11e8695b452256919be4aff8bcc70515dfe9048aa617708e9dbe1e8",
+   "filesize": 30145796,
+   "extracted": 30145796,
    "files": [
     "U: switch/spelunkr-switch/spelunkr-switch.nro"
    ],
