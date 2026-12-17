@@ -10,7 +10,7 @@
 | [2003scape/rsc-c](https://github.com/2003scape/rsc-c) | 136 | mudclient177-rev1 | 2022-04-01 | mudclient177-linux-x86_64.tar.gz, mudclient177-web.zip, mudclient177-wii.zip, mudclient177-windows-x86_64.zip, mudclient |
 | [AlvaroEPena/bo2-360-nx](https://github.com/AlvaroEPena/bo2-360-nx) | 20 | Release-1.1.0 | 2026-11-04 | bo2-360-nx-gamefiles-shader-extractor.zip, bo2-360-nx-release-1.1.0-switch+windows-build-kit.zip, bo2-360-nx-switch-PGO- |
 | [AndryTheBeast/Songate](https://github.com/AndryTheBeast/Songate) | 12 | v2.2.1 | 2026-11-24 | songate-manifest.json, SongateAND-2.2.1.apk, SongateNX-2.2.1.zip, SongateWIN-2.2.1.exe |
-| [Angle-Brackets/UprisingRecompiled](https://github.com/Angle-Brackets/UprisingRecompiled) | 170 | v0.4.1 | 2026-12-12 | uprising-recompiled-linux-x64.tar.gz, uprising-recompiled-macos-arm64.dmg, uprising-recompiled-macos-arm64.zip, uprising |
+| [Angle-Brackets/UprisingRecompiled](https://github.com/Angle-Brackets/UprisingRecompiled) | 171 | v0.4.1 | 2026-12-12 | uprising-recompiled-linux-x64.tar.gz, uprising-recompiled-macos-arm64.dmg, uprising-recompiled-macos-arm64.zip, uprising |
 | [Angle-Brackets/kickstand](https://github.com/Angle-Brackets/kickstand) | 0 | v0.1.2 | 2026-11-13 | kickstand-0.1.2-aarch64-apple-darwin.tar.gz, kickstand-0.1.2-x86_64-apple-darwin.tar.gz, kickstand-0.1.2-x86_64-pc-windo |
 | [Antman2023/UURemote-ns](https://github.com/Antman2023/UURemote-ns) | 17 | v0.1.11 | 2026-11-26 | SHA256SUMS, UURemote-ns-0.1.11-switch.zip, UURemote-ns.nro |
 | [ArakiW/switch-dsh-client](https://github.com/ArakiW/switch-dsh-client) | 0 | v0.1.0 | 2026-08-18 | switch-dsh-client.nro |
@@ -51,7 +51,7 @@
 | [ErrLogic/nada](https://github.com/ErrLogic/nada) | 1 | v0.1.0 | 2026-07-04 | sys-nada-v0.1.0.zip |
 | [FunkinNXTeam/FunkinLegacy](https://github.com/FunkinNXTeam/FunkinLegacy) | 3 | NX-1.0.1 | 2026-02-04 | Funkin.nro |
 | [HaDoKit/SolarNX](https://github.com/HaDoKit/SolarNX) | 3 | v0.3.0-alpha | 2026-12-08 | release.json, SolarNX-Rendezvous-linux-x64.zip, SolarNX-Rendezvous-win-x64.zip, SolarNX-Setup.exe, SolarNX-Switch.nro |
-| [Hellsing/yugiohfmr-nx](https://github.com/Hellsing/yugiohfmr-nx) | 1 | v0.3.1.1 | 2026-12-08 | yfm-redecomp-v0.3.1.1-switch.nro, yfm-redecomp-v0.3.1.1-switch.nro.sha256, yfm-redecomp-v0.3.1.1-switch.size.json, yfm-r |
+| [Hellsing/yugiohfmr-nx](https://github.com/Hellsing/yugiohfmr-nx) | 1 | v0.3.1.2 | 2026-12-17 | yugiohfmr-nx-v0.3.1.2-switch.nro, yugiohfmr-nx-v0.3.1.2-switch.nro.sha256, yugiohfmr-nx-v0.3.1.2-switch.size.json, yugio |
 | [Herbrax/Chiral-FTP](https://github.com/Herbrax/Chiral-FTP) | 16 | v1.3 | 2026-12-07 | chiral-ftp-1.3-aarch64.AppImage, chiral-ftp-1.3-android.apk, chiral-ftp-1.3-windows-x64.exe, chiral-ftp-1.3-x86_64.AppIm |
 | [HolyJoey/buckshot-roulette-nx](https://github.com/HolyJoey/buckshot-roulette-nx) | 4 | v1.0.1 | 2026-12-13 | BuckshotRouletteNX-1.0.1.zip, BuckshotRouletteNX-crossplay-mod-1.0.1.zip |
 | [Horizon-OC/Horizon-OC](https://github.com/Horizon-OC/Horizon-OC) | 304 | 2.6.2 | 2026-12-13 | dist.zip, dist_ext.zip |
@@ -63,6 +63,7 @@
 | [JhondyDario/Greeny](https://github.com/JhondyDario/Greeny) | 20 | v1.0.5 | 2026-12-10 | greeny-1.0.5.zip, greeny-overlay-source-1.0.5.zip, greeny.nro |
 | [JoaoDavi-201000/DMC4-Refrain-Switch](https://github.com/JoaoDavi-201000/DMC4-Refrain-Switch) | 2 | 1.0.0 | 2026-12-02 | Devil.May.Cry.4.Refrain.Switch.Port.v1.0.0.zip |
 | [JoaoDavi-201000/Tube-Jumpers-Expanded](https://github.com/JoaoDavi-201000/Tube-Jumpers-Expanded) | 1 | 1.0.0 | 2026-12-02 | TubeJumpers_Expanded_1.0.0_Android.zip, TubeJumpers_Expanded_1.0.0_Linux.zip, TubeJumpers_Expanded_1.0.0_Mobile_Source.z |
+| [Jonathan8520/mvlo-nx](https://github.com/Jonathan8520/mvlo-nx) | 0 | v1.0.0 | 2026-12-16 | mvlo-nx-1.0.0.zip |
 | [KakarottoCake/gcadapter-oc-nx](https://github.com/KakarottoCake/gcadapter-oc-nx) | 0 | v0.1.5-alpha | 2026-07-29 | gcadapter-oc-nx.zip |
 | [KoHaku743/horizon-nx-companion](https://github.com/KoHaku743/horizon-nx-companion) | 0 | v0.4.0 | 2026-11-25 | horizon-nx-companion-linux-x86_64.tar.gz, horizon-nx-companion-macos.zip, horizon-nx-companion-windows.zip |
 | [LaLemniscata/ben10-nx](https://github.com/LaLemniscata/ben10-nx) | 0 | v1.1.4 | 2026-11-06 | Ben10-NX-Installer.zip |
@@ -106,7 +107,7 @@
 | [Ynwateam/LiteView](https://github.com/Ynwateam/LiteView) | 6 | v1.2.1 | 2026-12-11 | LiteView-v1.2.1-macOS-arm64.dmg, LiteView-v1.2.1-Switch-SD.zip, SHA256SUMS.txt |
 | [aarvsn/gta3-nx](https://github.com/aarvsn/gta3-nx) | 1 | v1.0.0 | 2026-07-31 | gta3-nx.nacp, gta3-nx.nro |
 | [aarvsn/hl2-nx](https://github.com/aarvsn/hl2-nx) | 0 | v1.1.0 | 2026-07-29 | hl2_nx-v1.1.0.zip, hl2_nx.nro |
-| [aks796/Vista](https://github.com/aks796/Vista) | 202 | v1.0.0-rc12 | 2026-12-13 | vista-1.0-rc12.zip, vista.nro, vista.nro.sig |
+| [aks796/Vista](https://github.com/aks796/Vista) | 215 | v1.0.0-rc13 | 2026-12-17 | vista-1.0-rc13.zip, vista.nro, vista.nro.sig |
 | [aks796/xenosphere](https://github.com/aks796/xenosphere) | 19 | 1.12.2 | 2026-11-29 | CHANGELOG.md, xenosphere-1.12.2-40mb.zip, xenosphere-1.12.2-hoc-2.6.1-40mb.zip, xenosphere-1.12.2-hoc-2.6.1-tinfoil.zip, |
 | [alexislours/tomo_photofix](https://github.com/alexislours/tomo_photofix) | 1 | v1.1.1 | 2026-06-03 | tomo_photofix-emulator-v1.1.1.zip, tomo_photofix-v1.1.1.zip |
 | [alexislours/tomo_starterfree](https://github.com/alexislours/tomo_starterfree) | 0 | v1.1.0 | 2026-06-05 | tomo_starterfree-strict-v1.1.0.zip, tomo_starterfree-v1.1.0.zip |
@@ -135,7 +136,7 @@
 | [chiya695/TextReaderOverlay-NX-Revived](https://github.com/chiya695/TextReaderOverlay-NX-Revived) | 2 | v1.9.1 | 2026-08-08 | SHA256SUMS.txt, TextReaderOverlay-NX-1.9.1.zip |
 | [chuthree/nx-gamehide](https://github.com/chuthree/nx-gamehide) | 3 | v0.1.0 | 2026-10-13 | NX-GameHide-v0.1.0.zip |
 | [cid2mizard/mikmod-music-visualizer](https://github.com/cid2mizard/mikmod-music-visualizer) | ? | 1.2.1 | 2022-05-17 | MMMV.zip |
-| [cmdada/3DS-CLI](https://github.com/cmdada/3DS-CLI) | 48 | 5.3.2 | 2026-11-22 | 3ds_cli.zip, hbas-switch-3ds-cli.zip, hbas-wiiu-3ds-cli.zip, Image |
+| [cmdada/3DS-CLI](https://github.com/cmdada/3DS-CLI) | 52 | 5.3.3 | 2026-12-17 | 3ds_cli.zip, hbas-switch-3ds-cli.zip, hbas-wiiu-3ds-cli.zip, Image |
 | [crrapi/sys-speaker](https://github.com/crrapi/sys-speaker) | 0 | v1.0.0 | 2026-11-29 | sys-speaker-1.0.0.zip |
 | [curl/curl](https://github.com/curl/curl) | ? | curl-8_24_0 | 2026-12-09 | curl-8.24.0.tar.bz2, curl-8.24.0.tar.bz2.asc, curl-8.24.0.tar.gz, curl-8.24.0.tar.gz.asc, curl-8.24.0.tar.xz, curl-8.24. |
 | [d3fau4/nightfall](https://github.com/d3fau4/nightfall) | ? | 1.1.4 | 2021-09-25 | NightFall.zip |
@@ -148,7 +149,7 @@
 | [denpingus/NXCloud](https://github.com/denpingus/NXCloud) | 7 | v0.5.1-beta | 2026-10-23 | nxcloud.nro, nxstream.nro |
 | [deviroyrus/gatefold-foobar2000](https://github.com/deviroyrus/gatefold-foobar2000) | ? | v2.6.3 | 2026-12-16 | foo_gatefold-2.6.3.fb2k-component, Gatefold-Setup-2.6.3.exe, gatefold-theme-2.6.3.zip, SHA256SUMS.txt |
 | [devkitPro/3ds-hbmenu](https://github.com/devkitPro/3ds-hbmenu) | ? | v2.4.4 | 2026-11-01 | 3ds-hbmenu-v2.4.4.zip |
-| [dmhol/onyxshell](https://github.com/dmhol/onyxshell) | 0 | v1.0.210 | 2026-12-17 | install.bat, install.ps1, onyxcore.nsp, onyxloader.nsp, onyxoverlay.nsp, onyxshell-switcher.nro, onyxshell.nro |
+| [dmhol/onyxshell](https://github.com/dmhol/onyxshell) | 0 | v1.0.220 | 2026-12-17 | onyxshell-1.0.220.zip |
 | [dpadninja/realdrift_nx](https://github.com/dpadninja/realdrift_nx) | 1 | v1.5.3 | 2026-11-04 | realdrift_nx-v1.5.3.zip |
 | [drakkan/sftpgo](https://github.com/drakkan/sftpgo) | ? | v2.8.0 | 2026-12-08 | sftpgo-2.8.0-1.aarch64.rpm, sftpgo-2.8.0-1.armv7hl.rpm, sftpgo-2.8.0-1.ppc64le.rpm, sftpgo-2.8.0-1.x86_64.rpm, sftpgo_2. |
 | [duino-coin/duino-coin](https://github.com/duino-coin/duino-coin) | ? | 4.3 | 2025-02-22 | Duino-Coin_4.3_linux.zip, Duino-Coin_4.3_windows.zip |
@@ -168,7 +169,7 @@
 | [gerisson1996/gow-collection-nx](https://github.com/gerisson1996/gow-collection-nx) | 62 | 1.4 | 2026-11-23 | gow-nx.zip |
 | [googlefonts/inconsolata](https://github.com/googlefonts/inconsolata) | ? | v3.000 | 2019-12-12 | FONTLOG.txt, fonts_otf.zip, fonts_ttf.zip, Inconsolata-VF.ttf, OFL.txt, README.md |
 | [granule256/nxcourier](https://github.com/granule256/nxcourier) | 3 | v1.0.3 | 2026-10-27 | NXC-NS-v1.0.3.zip, NXC-PC-v1.0.3.zip, SHA256SUMS.txt |
-| [haizenc/NinComX](https://github.com/haizenc/NinComX) | 0 | v0.11.1 | 2026-12-16 | nincomx.nro |
+| [haizenc/NinComX](https://github.com/haizenc/NinComX) | 0 | v0.12.0 | 2026-12-17 | nincomx.nro |
 | [hamhub7/pause-nx](https://github.com/hamhub7/pause-nx) | ? | 1.2 | 2019-09-11 | PAUSE-nx.v1.2.zip |
 | [hamletdufromage/sigpatches-updater](https://github.com/hamletdufromage/sigpatches-updater) | ? | 0.2 | 2020-09-12 | sigpatches-updater.zip |
 | [hauko1/switch-kino](https://github.com/hauko1/switch-kino) | 0 | v1.0.0 | 2026-11-29 | kino.nro, SwitchWave-1.1.2-kino-src.tar.xz, SwitchWave-1.1.2-kino.zip |
@@ -178,7 +179,6 @@
 | [huntereb/awoo-installer](https://github.com/huntereb/awoo-installer) | ? | 1.3.6 | 2025-11-15 | Awoo-Installer.zip |
 | [hwfly-nx/firmware](https://github.com/hwfly-nx/firmware) | ? | 0.7.2 | 2023-01-08 | release_072.zip |
 | [i3sey/pipensx](https://github.com/i3sey/pipensx) | 348 | 1.8.1 | 2026-12-14 | pipensx.nro, pipensx.nro.sha256, SDOut.zip |
-| [iGlitch/Syobon-NX](https://github.com/iGlitch/Syobon-NX) | 0 | 1.0 | 2026-07-29 | syobon-nx.zip |
 | [incuryou/PiJava](https://github.com/incuryou/PiJava) | 11 | v0.2.130-R53-fix | 2026-11-29 | PiJava-0.2.130-R53-fix-Public-Source.zip, PiJava-0.2.130-R53-fix-Switch-GPU.nro, PiJava-0.2.130-R53-fix-Switch-GPU.nsp |
 | [ipungsx/SwitchSaber](https://github.com/ipungsx/SwitchSaber) | 0 | v3.0.1 | 2026-12-03 | SwitchSaber.nro, SwitchSaber.nro.sha256 |
 | [istador/ojds-nx](https://github.com/istador/ojds-nx) | ? | v1.0.8 | 2022-10-20 | OJDS-NX-v1.0.8.zip |
@@ -221,7 +221,7 @@
 | [notnotme/osp](https://github.com/notnotme/osp) | ? | 0.4.5 | 2020-10-19 | osp.zip |
 | [penettrator/prototype2-nx](https://github.com/penettrator/prototype2-nx) | 21 | v1.1 | 2026-12-05 | Prototype2-forwarder.nsp, Prototype2-NX.zip |
 | [plutooo/nx-btred](https://github.com/plutooo/nx-btred) | ? | 0.9.3 | 2021-04-26 | nx-bted-0.9.3.zip |
-| [plv890/CorkDeck](https://github.com/plv890/CorkDeck) | 30 | v0.5b | 2026-12-17 | CorkDeck-0.5b.zip, SHA256SUMS.txt |
+| [plv890/CorkDeck](https://github.com/plv890/CorkDeck) | 30 | v0.6 | 2026-12-17 | CorkDeck-0.6.zip, SHA256SUMS.txt |
 | [ppkantorski/7th-Heaven-NX](https://github.com/ppkantorski/7th-Heaven-NX) | 19 | v1.1.8 | 2026-12-13 | 7th-Heaven-NX-1.1.8-linux-arm64.zip, 7th-Heaven-NX-1.1.8-linux-x64.zip, 7th-Heaven-NX-1.1.8-macos-arm64.zip, 7th-Heaven- |
 | [ppkantorski/Alchemist-Repos](https://github.com/ppkantorski/Alchemist-Repos) | 5 | 2026-04-23 | 2026-04-23 | cucholix_contents.zip, cucholix_pchtxts.zip, Fl4sh9174_pchtxts.zip, KeatonTheBot_pchtxts.zip, StevensND_pchtxts.zip, the |
 | [ppkantorski/Alchemist](https://github.com/ppkantorski/Alchemist) | 50 | v1.0.6 | 2026-04-23 | Alchemist.zip |
@@ -241,7 +241,7 @@
 | [realTimexo/Switch-Toolbox-2](https://github.com/realTimexo/Switch-Toolbox-2) | 4 | v2.1.3 | 2026-11-06 | SwitchToolbox2-2.1.3.zip |
 | [reisyukaku/reinx](https://github.com/reisyukaku/reinx) | ? | v3.0 | 2020-05-05 | ReiNX_3.0_hotfix.zip |
 | [reisyukaku/reinxtoolkit](https://github.com/reisyukaku/reinxtoolkit) | ? | v1.3 | 2019-03-20 | ReiNXToolkit.zip |
-| [rickz0rz/twinlead](https://github.com/rickz0rz/twinlead) | 2 | v0.6.1 | 2026-12-16 | twinlead-x86_64.AppImage, twinlead.nro, twinlead.zip |
+| [rickz0rz/twinlead](https://github.com/rickz0rz/twinlead) | 2 | v0.8.0 | 2026-12-17 | twinlead-x86_64.AppImage, twinlead.nro, twinlead.zip |
 | [roccodev/xcnx-file-loader](https://github.com/roccodev/xcnx-file-loader) | 19 | 2.0.3 | 2026-12-01 | test-all.zip, xcnx-file-loader-torna.zip, xcnx-file-loader-xc2-jp.zip, xcnx-file-loader-xc2-ww.zip, xcnx-file-loader-xc3 |
 | [rock88/moonlight-libretro](https://github.com/rock88/moonlight-libretro) | ? | 1.0.3 | 2020-05-15 | moonlight_libretro.zip, moonlight_libretro_latest_ffmpeg.zip |
 | [s3340326706-tech/deepstream-ns-qqmusic](https://github.com/s3340326706-tech/deepstream-ns-qqmusic) | 0 | v0.9.6 | 2026-10-21 | Deepstream_v0.9.6_Switch.zip |
@@ -258,7 +258,7 @@
 | [sorrovvs/switch-tram-display](https://github.com/sorrovvs/switch-tram-display) | 1 | v1.0 | 2026-12-04 | vienna-oeffis.nro |
 | [spacecraft-nx/firmware](https://github.com/spacecraft-nx/firmware) | ? | 0.2.0 | 2021-10-14 | release_0.2.0.zip |
 | [spacemeowx2/ldn_mitm](https://github.com/spacemeowx2/ldn_mitm) | ? | v1.25.1 | 2026-04-08 | ldn_mitm_v1.25.1.zip |
-| [starboard-nx/sm3dl-switch](https://github.com/starboard-nx/sm3dl-switch) | 9 | v0.2.0 | 2026-12-17 | sm3dl-switch-0.2.0-linux-x64.zip, sm3dl-switch-0.2.0-macos-arm64.zip, sm3dl-switch-0.2.0-macos-x64.zip, sm3dl-switch-0.2 |
+| [starboard-nx/sm3dl-switch](https://github.com/starboard-nx/sm3dl-switch) | 11 | v0.2.0 | 2026-12-17 | sm3dl-switch-0.2.0-linux-x64.zip, sm3dl-switch-0.2.0-macos-arm64.zip, sm3dl-switch-0.2.0-macos-x64.zip, sm3dl-switch-0.2 |
 | [sthetix/fusecheck](https://github.com/sthetix/fusecheck) | ? | 1.0.5 | 2026-09-27 | FuseCheck-1.0.5.zip |
 | [sthetix/lockpick_rcm_pro](https://github.com/sthetix/lockpick_rcm_pro) | ? | 2.2.0 | 2026-09-17 | Lockpick_RCM_Pro-2.2.0.zip |
 | [storm21ch/emunandswitcher](https://github.com/storm21ch/emunandswitcher) | ? | 3.80_FWD | 2024-11-18 | Emunandswitcher.3.80.SD.Files.zip |
