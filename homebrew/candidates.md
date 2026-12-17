@@ -51,7 +51,7 @@
 | [ErrLogic/nada](https://github.com/ErrLogic/nada) | 1 | v0.1.0 | 2026-07-04 | sys-nada-v0.1.0.zip |
 | [FunkinNXTeam/FunkinLegacy](https://github.com/FunkinNXTeam/FunkinLegacy) | 3 | NX-1.0.1 | 2026-02-04 | Funkin.nro |
 | [HaDoKit/SolarNX](https://github.com/HaDoKit/SolarNX) | 3 | v0.3.0-alpha | 2026-12-08 | release.json, SolarNX-Rendezvous-linux-x64.zip, SolarNX-Rendezvous-win-x64.zip, SolarNX-Setup.exe, SolarNX-Switch.nro |
-| [Hellsing/Forbidden-Memories-Recompiled-Switch-Enhanced](https://github.com/Hellsing/Forbidden-Memories-Recompiled-Switch-Enhanced) | 0 | v0.3.1.1 | 2026-12-08 | yfm-redecomp-v0.3.1.1-switch.nro, yfm-redecomp-v0.3.1.1-switch.nro.sha256, yfm-redecomp-v0.3.1.1-switch.size.json, yfm-r |
+| [Hellsing/yugiohfmr-nx](https://github.com/Hellsing/yugiohfmr-nx) | 1 | v0.3.1.1 | 2026-12-08 | yfm-redecomp-v0.3.1.1-switch.nro, yfm-redecomp-v0.3.1.1-switch.nro.sha256, yfm-redecomp-v0.3.1.1-switch.size.json, yfm-r |
 | [Herbrax/Chiral-FTP](https://github.com/Herbrax/Chiral-FTP) | 16 | v1.3 | 2026-12-07 | chiral-ftp-1.3-aarch64.AppImage, chiral-ftp-1.3-android.apk, chiral-ftp-1.3-windows-x64.exe, chiral-ftp-1.3-x86_64.AppIm |
 | [HolyJoey/buckshot-roulette-nx](https://github.com/HolyJoey/buckshot-roulette-nx) | 4 | v1.0.1 | 2026-12-13 | BuckshotRouletteNX-1.0.1.zip, BuckshotRouletteNX-crossplay-mod-1.0.1.zip |
 | [Horizon-OC/Horizon-OC](https://github.com/Horizon-OC/Horizon-OC) | 304 | 2.6.2 | 2026-12-13 | dist.zip, dist_ext.zip |
@@ -81,7 +81,7 @@
 | [Revolution81/Butterscotch-Switch-Builder](https://github.com/Revolution81/Butterscotch-Switch-Builder) | 0 | v1.1 | 2026-10-22 | Butterscotch-Switch-Builder-PUBLIC.zip |
 | [Riviera71/Flare-Switch](https://github.com/Riviera71/Flare-Switch) | 7 | 1.11 | 2020-01-24 | flare-v1.11.zip, flare.nro |
 | [Roguei/switch-rdp](https://github.com/Roguei/switch-rdp) | 0 | b50 | 2026-10-24 | RDP_b50.nro, RDP_b50.zip |
-| [SEc-123/Roomcircuit_lanywhere-selfhost](https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost) | 16 | v0.9.20 | 2026-12-07 | SHA256SUMS.txt, switch-online-0.9.20-hats.zip, switch-online-0.9.20-sd.zip, switch-online-0.9.20-sdk-sources.tar, switch |
+| [SEc-123/Roomcircuit_lanywhere-selfhost](https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost) | 16 | v0.9.21 | 2026-12-17 | SHA256SUMS.txt, switch-online-0.9.21-hats.zip, switch-online-0.9.21-sd.zip, switch-online-0.9.21-sdk-sources.tar, switch |
 | [SKY1XS/nx-stickguard](https://github.com/SKY1XS/nx-stickguard) | 0 | v1.0.1 | 2026-12-07 | xmb-remastered-stickguard.zip |
 | [SKY1XS/slaunch-xmb-remastered](https://github.com/SKY1XS/slaunch-xmb-remastered) | 0 | v1.1.0 | 2026-12-07 | slaunch-xmb-remastered-complete.zip, slaunch-xmb-remastered.zip |
 | [SPIN0ZAi/nup-extractor](https://github.com/SPIN0ZAi/nup-extractor) | 89 | v1.0.15 | 2026-12-15 | NUP_Extractor-linux-x64, NUP_Extractor-v1.0.15-linux-x64.zip, NUP_Extractor-windows-x64.zip, NUP_Extractor.exe, SHA256SU |
@@ -221,7 +221,7 @@
 | [notnotme/osp](https://github.com/notnotme/osp) | ? | 0.4.5 | 2020-10-19 | osp.zip |
 | [penettrator/prototype2-nx](https://github.com/penettrator/prototype2-nx) | 21 | v1.1 | 2026-12-05 | Prototype2-forwarder.nsp, Prototype2-NX.zip |
 | [plutooo/nx-btred](https://github.com/plutooo/nx-btred) | ? | 0.9.3 | 2021-04-26 | nx-bted-0.9.3.zip |
-| [plv890/CorkDeck](https://github.com/plv890/CorkDeck) | 25 | v0.5a | 2026-12-08 | CorkDeck-0.5a.zip, SHA256SUMS.txt |
+| [plv890/CorkDeck](https://github.com/plv890/CorkDeck) | 30 | v0.5b | 2026-12-17 | CorkDeck-0.5b.zip, SHA256SUMS.txt |
 | [ppkantorski/7th-Heaven-NX](https://github.com/ppkantorski/7th-Heaven-NX) | 19 | v1.1.8 | 2026-12-13 | 7th-Heaven-NX-1.1.8-linux-arm64.zip, 7th-Heaven-NX-1.1.8-linux-x64.zip, 7th-Heaven-NX-1.1.8-macos-arm64.zip, 7th-Heaven- |
 | [ppkantorski/Alchemist-Repos](https://github.com/ppkantorski/Alchemist-Repos) | 5 | 2026-04-23 | 2026-04-23 | cucholix_contents.zip, cucholix_pchtxts.zip, Fl4sh9174_pchtxts.zip, KeatonTheBot_pchtxts.zip, StevensND_pchtxts.zip, the |
 | [ppkantorski/Alchemist](https://github.com/ppkantorski/Alchemist) | 50 | v1.0.6 | 2026-04-23 | Alchemist.zip |
@@ -258,7 +258,7 @@
 | [sorrovvs/switch-tram-display](https://github.com/sorrovvs/switch-tram-display) | 1 | v1.0 | 2026-12-04 | vienna-oeffis.nro |
 | [spacecraft-nx/firmware](https://github.com/spacecraft-nx/firmware) | ? | 0.2.0 | 2021-10-14 | release_0.2.0.zip |
 | [spacemeowx2/ldn_mitm](https://github.com/spacemeowx2/ldn_mitm) | ? | v1.25.1 | 2026-04-08 | ldn_mitm_v1.25.1.zip |
-| [starboard-nx/sm3dl-switch](https://github.com/starboard-nx/sm3dl-switch) | 7 | v0.1.3 | 2026-12-15 | sm3dl-switch-0.1.3-linux-x64.zip, sm3dl-switch-0.1.3-macos-arm64.zip, sm3dl-switch-0.1.3-macos-x64.zip, sm3dl-switch-0.1 |
+| [starboard-nx/sm3dl-switch](https://github.com/starboard-nx/sm3dl-switch) | 9 | v0.2.0 | 2026-12-17 | sm3dl-switch-0.2.0-linux-x64.zip, sm3dl-switch-0.2.0-macos-arm64.zip, sm3dl-switch-0.2.0-macos-x64.zip, sm3dl-switch-0.2 |
 | [sthetix/fusecheck](https://github.com/sthetix/fusecheck) | ? | 1.0.5 | 2026-09-27 | FuseCheck-1.0.5.zip |
 | [sthetix/lockpick_rcm_pro](https://github.com/sthetix/lockpick_rcm_pro) | ? | 2.2.0 | 2026-09-17 | Lockpick_RCM_Pro-2.2.0.zip |
 | [storm21ch/emunandswitcher](https://github.com/storm21ch/emunandswitcher) | ? | 3.80_FWD | 2024-11-18 | Emunandswitcher.3.80.SD.Files.zip |

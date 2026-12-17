@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-17T05:55:22Z",
+ "generated": "2026-12-17T13:09:40Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -3538,18 +3538,18 @@
    "name": "localsend-nx",
    "title": "LocalSend NX",
    "author": "azselim",
-   "version": "0.3.1",
+   "version": "0.4.0",
    "category": "tool",
    "description": "Unofficial LocalSend client for Nintendo Switch homebrew. \"Airdrop\" files and text between your Switch and phones or computers over Wi-Fi.",
-   "changelog": "## Install\n\nNew: download `localsend-nx.nro` below and copy it to `sdmc:/switch/`.\n\nAlready installed: on 0.1.2 or later, go to Settings > About > Software update. On older versions, send this `localsend-nx.nro` to your Switch with LocalSend and accept the update prompt.\n\n## Fixed\n\n- Receiving a file of 4 GB or more no longer freezes the app after accepting it ([#1](https://github.com/azselim/localsend-nx/issues/1)).\n- With the debug log on, the previous run's log is kept as `log.old.txt`, so a crash or freeze can still be reported after reopening the app.\n\nFull history in [CHANGELOG.md](https://github.com/azselim/localsend-nx/blob/main/CHANGELOG.md).\n\nSHA-256 of `localsend-nx.nro`: `d247b18707dfaca52f314b2852503dde50c04f68bfe038cf8f9f576a5509a5ea`",
+   "changelog": "## Install\n\nNew: download `localsend-nx.nro` below and copy it to `sdmc:/switch/`.\n\nAlready installed: on 0.1.2 or later, go to Settings > About > Software update. On older versions, send this `localsend-nx.nro` to your Switch with LocalSend and accept the update prompt.\n\n## New\n\n- **Install `.nsz` and `.xci`.** Compressed packages are decompressed as they arrive, and game card images install like any other package, skipping the system update the card carries. Both install straight from the network, like `.nsp`.\n- **A new browser page for \"Receive via link\".** Drop files on it, check the list and remove what you don't want before sending. Each file shows its own progress and a transfer can be canceled. Shared files can be downloaded all at once.\n- **Game details in the browser.** Games show their name, icon, type and version on the page before you send them. The Switch's request shows them before you accept, too, including for homebrew forwarders.\n- **Choose where games install from the browser.** SD card or system memory, with the free space of each, or save them as files. The choice is remembered, and the Switch then only asks to accept.\n- **Trusted browsers.** A browser that scans the QR code on the Switch is trusted, and so is one you choose \"Always accept\" for. Trusted browsers send and install without a prompt and can download shared files right away. Settings > Receive > Trusted browsers lists them with when each last sent files, and forgets one or all of them.\n- **What's new.** The first launch after an update shows what changed, and Settings > About > What's new shows it again.\n\n## Changed\n\n- `.nsp` files are called app packages rather than game packages, since they can also hold updates, DLC and homebrew.\n\nFull history in [CHANGELOG.md](https://github.com/azselim/localsend-nx/blob/main/CHANGELOG.md).\n\nSHA-256 of `localsend-nx.nro`: `2b9b944d11633b840d47670e07900f740486cde61dccae5c1ba0c64436904121`",
    "url": "https://github.com/azselim/localsend-nx",
    "repo": "azselim/localsend-nx",
-   "updated": "2026-12-10",
-   "download_url": "https://github.com/azselim/localsend-nx/releases/download/v0.3.1/localsend-nx.nro",
+   "updated": "2026-12-17",
+   "download_url": "https://github.com/azselim/localsend-nx/releases/download/v0.4.0/localsend-nx.nro",
    "download_type": "file",
-   "sha256": "d247b18707dfaca52f314b2852503dde50c04f68bfe038cf8f9f576a5509a5ea",
-   "filesize": 2623106,
-   "extracted": 2623106,
+   "sha256": "2b9b944d11633b840d47670e07900f740486cde61dccae5c1ba0c64436904121",
+   "filesize": 2821526,
+   "extracted": 2821526,
    "files": [
     "U: switch/localsend-nx/localsend-nx.nro"
    ],
