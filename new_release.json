@@ -1,4 +1,5 @@
 [
+  {"title": "Elements Destiny", "title_id": "0100F7001520A000", "metacritic": null},
   {"title": "Harry Potter and the Philosopher's Stone (Гарри Поттер и философский камень, порт)", "title_id": "01004850314E0000", "metacritic": 64.0},
   {"title": "Donkey Kong Bananza (порт на Switch 1 с Ounce2NX)", "title_id": "01001CD475D56000", "metacritic": null},
   {"title": "The Invincible", "title_id": "01001C70249B8000", "metacritic": null},
@@ -12,8 +13,5 @@
   {"title": "Mousebusters", "title_id": "0100AC201F96A000", "metacritic": null},
   {"title": "Sonic Pico Park", "title_id": "0100A1A029580000", "metacritic": null},
   {"title": "MIG Switch Game Collection Vol 2: сборник №2 из 300 игр для флеш-картриджа MIG Switch", "title_id": "0100749009844000", "metacritic": null},
-  {"title": "Star Vaders (Starvaders) + 2 DLC", "title_id": "0100F57028F40000", "metacritic": null},
-  {"title": "Million Depth", "title_id": "0100896028E9E000", "metacritic": null},
-  {"title": "Dragon Quest Monsters the Withered World + 20 DLC", "title_id": "01000F1021FB0000", "metacritic": 86.0},
-  {"title": "Thief the Dark Project Remastered Gold", "title_id": "010011B029276000", "metacritic": null}
+  {"title": "Star Vaders (Starvaders) + 2 DLC", "title_id": "0100F57028F40000", "metacritic": null}
 ]
