@@ -26,7 +26,7 @@
             "https://i129.fastpic.org/thumb/2026/1216/40/b6272600c421d2fb5d7af527c6750840.jpeg",
             "https://i129.fastpic.org/thumb/2026/1216/e6/076a8542335563f8995f3b2f46f18ee6.jpeg"
         ],
-        "description": "Des années ont passé. La menace du passé semble si lointaine et irréelle de nos jours. Pourtant l’arrivée d’un inconnu change tout ! Eirik O'Forey apporte de sombres nouvelles, un avertissement qu'une autre Croisade de l'Ombre est à portée de main. Un danger qui pourrait consumer Solitas à jamais. Un danger auquel Erica ne peut pas non plus échapper, puisque seuls les descendants des Clans Élémentaires ont le pouvoir et même une chance de résister à la menace. Pas seul, bien sûr, mais seulement en unissant nos forces. L’alternative ne semble pas très prometteuse : la chute de Solitas, et peut-être la chute du monde tel que nous le connaissons. Embarquez pour un voyage vers l'inconnu. Affrontez des peurs inimaginables et des forces obscures et exploitez le pouvoir des éléments pour détruire à jamais la Croisade de l'Ombre.\nMettez-vous à la place d'Erica et rejoignez-la dans sa mission apparemment désespérée : retrouver tous ceux qui ont été choisis pour faire face à une sombre menace. Formez une équipe puissante et parfois hilarante qui non seulement se soutiennent mutuellement au combat, mais s'entraident également pour surmonter les difficultés du monde du jeu : combattez les créatures indescriptibles qui vous chassent. Dans des combats tactiques au tour par tour, à vous de trouver la bonne stratégie pour gagner et tirer le meilleur parti des capacités de votre groupe. Mais il n'y a pas que les créatures et les ennemis hostiles qui vous attendent : il sera parfois tout aussi important d'affronter vos propres peurs.\nEn chemin, Erica, Leah, Malin et Karen rencontrent un grand nombre de personnages. Certains auront des tâches à accomplir, d’autres seront déterminés à atteindre leurs propres objectifs égoïstes, et d’autres encore offriront une perspective étrange et inhabituelle sur les événements qui se déroulent à Solitas. Une chose est claire : chacun d’eux peut amener l’histoire dans une toute nouvelle direction. Lequel exactement, vous devez le découvrir !..",
+        "description": "Прошли годы. Угроза из прошлого кажется в наши дни такой далекой и нереальной. И все же появление незнакомца меняет все!.. Эйрик О'Фори приносит мрачные новости, предупреждение о том, что близится еще один Теневой Крестовый Поход. Опасность, которая может поглотить Солитас навсегда. Опасность, от которой Эрика тоже не может убежать, поскольку только потомки Кланов Стихий обладают силой и хотя бы шансом противостоять угрозе. Не в одиночку, конечно, а только объединив силы. Альтернатива выглядит не очень многообещающе: падение Солитаса, а может быть, и падение мира, каким мы его знаем. Отправьтесь в путешествие в неизвестность. Столкнитесь с невообразимыми страхами и мрачными силами и используйте силу стихий, чтобы навсегда уничтожить Теневой Крестовый Поход.\nПоставьте себя на место Эрики и присоединитесь к ней в ее, казалось бы, безнадежной миссии: найти всех тех, кто был избран противостоять темной угрозе. Соберите могущественную, а порой и весёлую команду, которая не только поддерживает друг друга в бою, но и помогает друг другу преодолевать трудности в игровом мире: сразитесь с неописуемыми существами, которые охотятся за вами. В тактических пошаговых битвах именно от вас зависит поиск правильной стратегии для победы и максимальное использование способностей вашей группы. Но вас будут поджидать не только враждебные существа и враги – иногда не менее важно будет столкнуться с собственными страхами.\nПо пути Эрика, Лия, Малин и Карен встречают огромное количество персонажей. У некоторых найдутся для них задания, другие будут полны решимости достичь своих собственных эгоистичных целей, а третьи предложат странный и необычный взгляд на события, происходящие в Солитасе. Ясно только одно: каждый из них может направить историю в совершенно новом направлении. В каком именно, вам предстоит узнать!..\nВидеотрейлер.",
         "title_id": "0100F7001520A000",
         "version": "1.1.1",
         "update_version": 131072,
@@ -529,8 +529,8 @@
     },
     {
         "title": "Tekken 6 (portage ) [NRO][RUS]",
-        "size": "6.75 GB",
-        "magnet": "magnet:?xt=urn:btih:4B3978F1AADCAE1606BADE00B529B5E5E55932A2&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "size": "6.93 GB",
+        "magnet": "magnet:?xt=urn:btih:F83FB0DEFFF3A5C857382315BE0638D37169C28D&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6947047",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6947047",
         "year": "2009",
@@ -553,7 +553,7 @@
         ],
         "description": "tekken6-nx par xsaja est un portage natif de Tekken 6 de la Xbox 360 à la Nintendo Switch. Le code du jeu est recompilé statiquement avec ReXGlue et les appels Direct3D sont dessinés directement vers deko3d par le moteur de rendu reNut. Le portage a commencé avec le projet tekken6-recomp de mahmoud-mess. La version 1.0.0 est sortie le 27 novembre 2026, le patch 1.0.1 est sorti le 28 novembre 2026.\nLe sixième volet principal de la série Tekken. Développé par l'équipe japonaise du projet Tekken (une division de Bandai Namco Studio) et publié par Bandai Namco Entertainment.",
         "title_id": null,
-        "version": "1.0.1"
+        "version": "2.0.0"
     },
     {
         "title": "Winx Club Moonlight Quest + DLC [NSZ][RUS/Multi18]",
