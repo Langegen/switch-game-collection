@@ -28,6 +28,18 @@ class GitLabReleaseTests(unittest.TestCase):
         self.assertEqual(problem, "")
         self.assertEqual(asset["name"], "tool.nro")
 
+    def test_numeric_revision_and_next_stable_release(self):
+        tags = ["v1.5.7", "1.5.7.2", "v1.5.7.10", "v1.6.0-rc1", "1.5.8.1.2", "1.6"]
+        releases = [release(tag, []) for tag in tags]
+        releases.append(dict(release("v2.0.0.1", []), upcoming_release=True))
+        for expected in ("v1.5.7.10", "v1.5.8"):
+            with patch.object(h, "http_get", side_effect=[
+                json.dumps({"path_with_namespace": REPO, "id": ID}).encode(),
+                json.dumps(releases).encode(),
+            ]):
+                self.assertEqual(h.latest_gitlab_release(REPO, ID)["tag_name"], expected)
+            releases.append(release("v1.5.8", []))
+
     def test_approved_project_only(self):
         for url in ("http://gitlab.com/" + REPO + "/-/tool.nro",
                     "https://gitlab.com.evil.invalid/" + REPO + "/-/tool.nro",
