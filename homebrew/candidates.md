@@ -1,6 +1,6 @@
 # Кандидаты в магазин хоумбрю
 
-Обновлено: 2026-12-17. Чтобы добавить проект, впишите его в `homebrew-sources.json` (раздел `packages`).
+Обновлено: 2026-12-18. Чтобы добавить проект, впишите его в `homebrew-sources.json` (раздел `packages`).
 
 ## Нужна проверка
 
@@ -10,7 +10,7 @@
 | [2003scape/rsc-c](https://github.com/2003scape/rsc-c) | 136 | mudclient177-rev1 | 2022-04-01 | mudclient177-linux-x86_64.tar.gz, mudclient177-web.zip, mudclient177-wii.zip, mudclient177-windows-x86_64.zip, mudclient |
 | [AlvaroEPena/bo2-360-nx](https://github.com/AlvaroEPena/bo2-360-nx) | 20 | Release-1.1.0 | 2026-11-04 | bo2-360-nx-gamefiles-shader-extractor.zip, bo2-360-nx-release-1.1.0-switch+windows-build-kit.zip, bo2-360-nx-switch-PGO- |
 | [AndryTheBeast/Songate](https://github.com/AndryTheBeast/Songate) | 12 | v2.2.1 | 2026-11-24 | songate-manifest.json, SongateAND-2.2.1.apk, SongateNX-2.2.1.zip, SongateWIN-2.2.1.exe |
-| [Angle-Brackets/UprisingRecompiled](https://github.com/Angle-Brackets/UprisingRecompiled) | 171 | v0.4.1 | 2026-12-12 | uprising-recompiled-linux-x64.tar.gz, uprising-recompiled-macos-arm64.dmg, uprising-recompiled-macos-arm64.zip, uprising |
+| [Angle-Brackets/UprisingRecompiled](https://github.com/Angle-Brackets/UprisingRecompiled) | 171 | v0.4.2 | 2026-12-18 | uprising-recompiled-android-arm64-v8a.apk, uprising-recompiled-linux-x64.tar.gz, uprising-recompiled-macos-arm64.dmg, up |
 | [Angle-Brackets/kickstand](https://github.com/Angle-Brackets/kickstand) | 0 | v0.1.2 | 2026-11-13 | kickstand-0.1.2-aarch64-apple-darwin.tar.gz, kickstand-0.1.2-x86_64-apple-darwin.tar.gz, kickstand-0.1.2-x86_64-pc-windo |
 | [Antman2023/UURemote-ns](https://github.com/Antman2023/UURemote-ns) | 17 | v0.1.11 | 2026-11-26 | SHA256SUMS, UURemote-ns-0.1.11-switch.zip, UURemote-ns.nro |
 | [ArakiW/switch-dsh-client](https://github.com/ArakiW/switch-dsh-client) | 0 | v0.1.0 | 2026-08-18 | switch-dsh-client.nro |
@@ -58,9 +58,10 @@
 | [ImYourBoyRoy/switch-sd-mgr](https://github.com/ImYourBoyRoy/switch-sd-mgr) | 3 | v7.0.0 | 2026-05-31 | Switch-SD-Manager_Windows_Portable.zip, Switch.SD.Updater_7.0.0_amd64.AppImage, Switch.SD.Updater_7.0.0_amd64.deb, Switc |
 | [Insektaure/CheatShelf](https://github.com/Insektaure/CheatShelf) | 1 | 0.1.2 | 2026-10-23 | cheatshelf.ovl |
 | [Izaak88/MissionControl-Wii-Guitar](https://github.com/Izaak88/MissionControl-Wii-Guitar) | 0 | 0.16.1 | 2026-12-16 | MissionControl-0.16.1-wii-guitar-.47e5d82.FUNCIONAL.zip |
+| [J0taEme/SwitchLogger](https://github.com/J0taEme/SwitchLogger) | 0 | v1.0.0 | 2026-12-17 | switchlogger.nro |
 | [Jack-The-Yoshi/One-Click-Game-Manager-OCGM-](https://github.com/Jack-The-Yoshi/One-Click-Game-Manager-OCGM-) | 1 | v1.0.1 | 2026-02-16 | OCGM.nro |
 | [JeremKOYTB/TriCoreDownloader](https://github.com/JeremKOYTB/TriCoreDownloader) | 42 | v3.0.1 | 2026-12-16 | TriCoreDownloader.zip, TriCoreDownloader_Linux_x86_64.AppImage, TriCoreDownloader_macOS_arm64.dmg, TriCoreDownloader_mac |
-| [JhondyDario/Greeny](https://github.com/JhondyDario/Greeny) | 20 | v1.0.5 | 2026-12-10 | greeny-1.0.5.zip, greeny-overlay-source-1.0.5.zip, greeny.nro |
+| [JhondyDario/Greeny](https://github.com/JhondyDario/Greeny) | 20 | v1.0.6 | 2026-12-18 | greeny-1.0.6.zip, greeny-overlay-source-1.0.6.zip, greeny.nro |
 | [JoaoDavi-201000/DMC4-Refrain-Switch](https://github.com/JoaoDavi-201000/DMC4-Refrain-Switch) | 2 | 1.0.0 | 2026-12-02 | Devil.May.Cry.4.Refrain.Switch.Port.v1.0.0.zip |
 | [JoaoDavi-201000/Tube-Jumpers-Expanded](https://github.com/JoaoDavi-201000/Tube-Jumpers-Expanded) | 1 | 1.0.0 | 2026-12-02 | TubeJumpers_Expanded_1.0.0_Android.zip, TubeJumpers_Expanded_1.0.0_Linux.zip, TubeJumpers_Expanded_1.0.0_Mobile_Source.z |
 | [Jonathan8520/mvlo-nx](https://github.com/Jonathan8520/mvlo-nx) | 0 | v1.0.0 | 2026-12-16 | mvlo-nx-1.0.0.zip |
@@ -82,7 +83,7 @@
 | [Revolution81/Butterscotch-Switch-Builder](https://github.com/Revolution81/Butterscotch-Switch-Builder) | 0 | v1.1 | 2026-10-22 | Butterscotch-Switch-Builder-PUBLIC.zip |
 | [Riviera71/Flare-Switch](https://github.com/Riviera71/Flare-Switch) | 7 | 1.11 | 2020-01-24 | flare-v1.11.zip, flare.nro |
 | [Roguei/switch-rdp](https://github.com/Roguei/switch-rdp) | 0 | b50 | 2026-10-24 | RDP_b50.nro, RDP_b50.zip |
-| [SEc-123/Roomcircuit_lanywhere-selfhost](https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost) | 16 | v0.9.21 | 2026-12-17 | SHA256SUMS.txt, switch-online-0.9.21-hats.zip, switch-online-0.9.21-sd.zip, switch-online-0.9.21-sdk-sources.tar, switch |
+| [SEc-123/Roomcircuit_lanywhere-selfhost](https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost) | 17 | v0.9.22 | 2026-12-18 | SHA256SUMS.txt, switch-online-0.9.22-hats.zip, switch-online-0.9.22-sd.zip, switch-online-0.9.22-sdk-sources.tar, switch |
 | [SKY1XS/nx-stickguard](https://github.com/SKY1XS/nx-stickguard) | 0 | v1.0.1 | 2026-12-07 | xmb-remastered-stickguard.zip |
 | [SKY1XS/slaunch-xmb-remastered](https://github.com/SKY1XS/slaunch-xmb-remastered) | 0 | v1.1.0 | 2026-12-07 | slaunch-xmb-remastered-complete.zip, slaunch-xmb-remastered.zip |
 | [SPIN0ZAi/nup-extractor](https://github.com/SPIN0ZAi/nup-extractor) | 89 | v1.0.15 | 2026-12-15 | NUP_Extractor-linux-x64, NUP_Extractor-v1.0.15-linux-x64.zip, NUP_Extractor-windows-x64.zip, NUP_Extractor.exe, SHA256SU |
@@ -149,7 +150,7 @@
 | [denpingus/NXCloud](https://github.com/denpingus/NXCloud) | 7 | v0.5.1-beta | 2026-10-23 | nxcloud.nro, nxstream.nro |
 | [deviroyrus/gatefold-foobar2000](https://github.com/deviroyrus/gatefold-foobar2000) | ? | v2.6.3 | 2026-12-16 | foo_gatefold-2.6.3.fb2k-component, Gatefold-Setup-2.6.3.exe, gatefold-theme-2.6.3.zip, SHA256SUMS.txt |
 | [devkitPro/3ds-hbmenu](https://github.com/devkitPro/3ds-hbmenu) | ? | v2.4.4 | 2026-11-01 | 3ds-hbmenu-v2.4.4.zip |
-| [dmhol/onyxshell](https://github.com/dmhol/onyxshell) | 0 | v1.0.220 | 2026-12-17 | onyxshell-1.0.220.zip |
+| [dmhol/onyxshell](https://github.com/dmhol/onyxshell) | 1 | v1.0.301 | 2026-12-18 | onyxcore.nsp, onyxloader.nsp, onyxoverlay.nsp, onyxshell-1.0.301.zip, onyxshell-switcher.nro, onyxshell.nro |
 | [dpadninja/realdrift_nx](https://github.com/dpadninja/realdrift_nx) | 1 | v1.5.3 | 2026-11-04 | realdrift_nx-v1.5.3.zip |
 | [drakkan/sftpgo](https://github.com/drakkan/sftpgo) | ? | v2.8.0 | 2026-12-08 | sftpgo-2.8.0-1.aarch64.rpm, sftpgo-2.8.0-1.armv7hl.rpm, sftpgo-2.8.0-1.ppc64le.rpm, sftpgo-2.8.0-1.x86_64.rpm, sftpgo_2. |
 | [duino-coin/duino-coin](https://github.com/duino-coin/duino-coin) | ? | 4.3 | 2025-02-22 | Duino-Coin_4.3_linux.zip, Duino-Coin_4.3_windows.zip |
@@ -225,7 +226,7 @@
 | [ppkantorski/7th-Heaven-NX](https://github.com/ppkantorski/7th-Heaven-NX) | 19 | v1.1.8 | 2026-12-13 | 7th-Heaven-NX-1.1.8-linux-arm64.zip, 7th-Heaven-NX-1.1.8-linux-x64.zip, 7th-Heaven-NX-1.1.8-macos-arm64.zip, 7th-Heaven- |
 | [ppkantorski/Alchemist-Repos](https://github.com/ppkantorski/Alchemist-Repos) | 5 | 2026-04-23 | 2026-04-23 | cucholix_contents.zip, cucholix_pchtxts.zip, Fl4sh9174_pchtxts.zip, KeatonTheBot_pchtxts.zip, StevensND_pchtxts.zip, the |
 | [ppkantorski/Alchemist](https://github.com/ppkantorski/Alchemist) | 50 | v1.0.6 | 2026-04-23 | Alchemist.zip |
-| [ppkantorski/HOC-Toolkit](https://github.com/ppkantorski/HOC-Toolkit) | 25 | v2.0.7 | 2026-11-01 | hoc-toolkit.zip |
+| [ppkantorski/HOC-Toolkit](https://github.com/ppkantorski/HOC-Toolkit) | 26 | v2.0.7 | 2026-11-01 | hoc-toolkit.zip |
 | [ppkantorski/Memory-Kit](https://github.com/ppkantorski/Memory-Kit) | 29 | v1.0.2 | 2026-05-20 | Memory.Kit.zip |
 | [ppkantorski/UltraGB-Overlay](https://github.com/ppkantorski/UltraGB-Overlay) | 14 | v1.0.2 | 2026-07-13 | sdout.zip, ultragb.ovl |
 | [ppkantorski/libultrahand](https://github.com/ppkantorski/libultrahand) | 72 | v2.6.5 | 2026-12-06 | libultrahand.zip |
@@ -241,7 +242,7 @@
 | [realTimexo/Switch-Toolbox-2](https://github.com/realTimexo/Switch-Toolbox-2) | 4 | v2.1.3 | 2026-11-06 | SwitchToolbox2-2.1.3.zip |
 | [reisyukaku/reinx](https://github.com/reisyukaku/reinx) | ? | v3.0 | 2020-05-05 | ReiNX_3.0_hotfix.zip |
 | [reisyukaku/reinxtoolkit](https://github.com/reisyukaku/reinxtoolkit) | ? | v1.3 | 2019-03-20 | ReiNXToolkit.zip |
-| [rickz0rz/twinlead](https://github.com/rickz0rz/twinlead) | 2 | v0.8.0 | 2026-12-17 | twinlead-x86_64.AppImage, twinlead.nro, twinlead.zip |
+| [rickz0rz/twinlead](https://github.com/rickz0rz/twinlead) | 2 | v0.9.0 | 2026-12-18 | twinlead-x86_64.AppImage, twinlead.nro, twinlead.zip |
 | [roccodev/xcnx-file-loader](https://github.com/roccodev/xcnx-file-loader) | 19 | 2.0.3 | 2026-12-01 | test-all.zip, xcnx-file-loader-torna.zip, xcnx-file-loader-xc2-jp.zip, xcnx-file-loader-xc2-ww.zip, xcnx-file-loader-xc3 |
 | [rock88/moonlight-libretro](https://github.com/rock88/moonlight-libretro) | ? | 1.0.3 | 2020-05-15 | moonlight_libretro.zip, moonlight_libretro_latest_ffmpeg.zip |
 | [s3340326706-tech/deepstream-ns-qqmusic](https://github.com/s3340326706-tech/deepstream-ns-qqmusic) | 0 | v0.9.6 | 2026-10-21 | Deepstream_v0.9.6_Switch.zip |
@@ -274,7 +275,7 @@
 | [tomvita/breeze-beta](https://github.com/tomvita/breeze-beta) | ? | beta108.4c | 2026-06-17 | Breeze.zip, version.txt |
 | [tomvita/noexes](https://github.com/tomvita/noexes) | ? | 1.4.157 | 2022-05-05 | 054e4f4558454000.zip, 054e4f4558454000_18.zip, JNoexsClient.jar |
 | [tomvita/nxcheatcode](https://github.com/tomvita/nxcheatcode) | ? | 12062026 | 2026-12-06 | titles.zip, version.txt |
-| [traumzip/Ounce2NX](https://github.com/traumzip/Ounce2NX) | 638 | v0.1.5 | 2026-12-15 | hacbrewpack-source-1a5f378c1b57.zip, ounce2nx-toolkit-linux-x86_64.zip, Ounce2NX-x86_64.AppImage, SHA256SUMS |
+| [traumzip/Ounce2NX](https://github.com/traumzip/Ounce2NX) | 766 | v0.1.6 | 2026-12-18 | hacbrewpack-source-1a5f378c1b57.zip, ounce2nx-toolkit-linux-x86_64.zip, Ounce2NX-x86_64.AppImage, SHA256SUMS |
 | [tukwk/switchcloud](https://github.com/tukwk/switchcloud) | 0 | v0.1.0 | 2026-11-23 | README.md, README.ru.md, scswitch.nro |
 | [werwolv/edizon](https://github.com/werwolv/edizon) | ? | v3.1.0 | 2022-01-16 | EdiZon.nro, ovlEdiZon.ovl |
 | [willv678/WarpPoint](https://github.com/willv678/WarpPoint) | 0 | v1.12.1 | 2026-11-26 | SHA256SUMS.txt, WarpPoint-1.12.1.dmg, WarpPoint-Switch-1.12.1.zip |
