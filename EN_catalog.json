@@ -8664,7 +8664,7 @@
         "image_format": ".XCI (trimmed/non-trimmed) + .BIN",
         "interface_lang": "Russian, English [RUS / ENG / Multi]",
         "voice_lang": "VA",
-        "performance": "Yes (on HOS 23.5.0)",
+        "performance": "Yes (on HOS 23.6.0)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6823434.jpg",
         "screenshots": [
