@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-18T22:01:50Z",
+ "generated": "2026-12-19T05:16:35Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -2992,6 +2992,30 @@
    "description_i18n": {
     "zh-Hans": "简化 Switch 关机和重启操作的电源菜单工具。"
    }
+  },
+  {
+   "name": "eff1gy",
+   "title": "Eff1gy Link",
+   "author": "graypfroot",
+   "version": "0.3.90",
+   "category": "emu",
+   "description": "Pokémon save editor for every main game, Red/Blue to Legends Z-A. Runs on Windows, Mac, Linux and your phone, with legality checks and one-click fixes.",
+   "changelog": "",
+   "url": "https://github.com/graypfroot/eff1gy",
+   "repo": "graypfroot/eff1gy",
+   "updated": "2026-12-17",
+   "download_url": "https://github.com/graypfroot/eff1gy/releases/download/v0.3.90/Eff1gy-Link.nro",
+   "download_type": "file",
+   "sha256": "2277c8488c0846c656e5675808c9b7c172e3d6f40ee53b83424ea89dfe4d0170",
+   "filesize": 2771707,
+   "extracted": 2771707,
+   "files": [
+    "U: switch/eff1gy/eff1gy.nro"
+   ],
+   "icon_url": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/homebrew/icons/eff1gy.jpg",
+   "license": "GPL-3.0",
+   "auto": true,
+   "first_seen": "2026-12-19"
   },
   {
    "name": "exefsmanager",
