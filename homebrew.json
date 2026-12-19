@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-19T05:16:35Z",
+ "generated": "2026-12-19T12:12:38Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -4900,29 +4900,6 @@
    "description_i18n": {
     "zh-Hans": "查询当前天气、气温及天气状况的工具。"
    }
-  },
-  {
-   "name": "xplayer",
-   "title": "XPlayer",
-   "author": "keyn",
-   "version": "0.0002",
-   "category": "tool",
-   "description": "",
-   "changelog": "",
-   "url": "https://github.com/k3yn/xplayer",
-   "repo": "k3yn/xplayer",
-   "updated": "2026-12-08",
-   "download_url": "https://github.com/K3yn/xplayer/releases/download/0.0002/XPlayer.nro",
-   "download_type": "file",
-   "sha256": "2a89b7e1d1d892c314ffcd27d7782282698080d11a28e023a96cbc6a3cdd9328",
-   "filesize": 32135687,
-   "extracted": 32135687,
-   "files": [
-    "U: switch/xplayer/xplayer.nro"
-   ],
-   "icon_url": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/homebrew/icons/xplayer.jpg",
-   "auto": true,
-   "first_seen": "2026-12-14"
   }
  ]
 }
