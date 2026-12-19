@@ -2194,7 +2194,7 @@
   "yassinsolim/aw-nx": {
    "description": "Call of Duty: Advanced Warfare on the Nintendo Switch: a native static recompilation built from your own discs (campaign, multiplayer, title update 17, Exo Zombies, crossplay with Android)",
    "full_name": "yassinsolim/aw-nx",
-   "stargazers_count": 17,
+   "stargazers_count": 18,
    "topics": [
     "advanced-warfare",
     "call-of-duty",
@@ -7700,9 +7700,9 @@
    "pushed_at": "2026-12-04T22:37:25Z"
   },
   "7some/loquat": {
-   "candidate": "| [7some/Loquat](https://github.com/7some/Loquat) | 5 | v4.0.0 | 2026-12-19 | orchid-v4.0.0-linux-aarch64-pgo.AppImage, orchid-v4.0.0-linux-aarch64-pgo.tar.gz, orchid-v4.0.0-linux-aarch64.AppImage,  |",
+   "candidate": "| [7some/Loquat](https://github.com/7some/Loquat) | 5 | 4.0.0 | 2026-12-19 | orchid-v4.0.0-linux-aarch64-pgo.AppImage, orchid-v4.0.0-linux-aarch64-pgo.tar.gz, orchid-v4.0.0-linux-aarch64.AppImage,  |",
    "checked": "2026-12-19",
-   "pushed_at": "2026-12-19T03:49:39Z"
+   "pushed_at": "2026-12-19T18:52:09Z"
   },
   "a1ex4/ownfoil": {
    "checked": "2026-12-13",
@@ -7883,7 +7883,7 @@
   },
   "aryan2371/yuzu-emulator-enhancer": {
    "checked": "2026-12-19",
-   "pushed_at": "2026-12-19T13:58:32Z"
+   "pushed_at": "2026-12-19T18:16:05Z"
   },
   "ashrafhanyy/maxpayne2_nx": {
    "candidate": "| [AshrafHanyy/maxpayne2_nx](https://github.com/AshrafHanyy/maxpayne2_nx) | 0 | v0.1.0 | 2026-10-28 | maxpayne.nro |",
@@ -7891,8 +7891,8 @@
    "pushed_at": "2026-10-28T21:16:50Z"
   },
   "astralemu/ryuldnnx": {
-   "checked": "2026-12-04",
-   "pushed_at": "2026-12-03T20:53:11Z"
+   "checked": "2026-12-19",
+   "pushed_at": "2026-12-19T20:27:20Z"
   },
   "atlasnx/kosmos": {
    "checked": "2026-12-12",
@@ -8413,7 +8413,7 @@
   "dimasick-git/ryazha-status-monitor": {
    "candidate": "| [Dimasick-git/Ryazha-Status-Monitor](https://github.com/Dimasick-git/Ryazha-Status-Monitor) | 3 | 1.5.6-sys-quick | 2026-12-12 | Ryazha-Status-Monitor.ovl, Ryazha-Status-Monitor.zip |",
    "checked": "2026-12-19",
-   "pushed_at": "2026-12-19T12:49:40Z"
+   "pushed_at": "2026-12-19T17:23:09Z"
   },
   "dimasick-git/ryazhahand-overlay": {
    "candidate": "| [Dimasick-git/Ryazhahand-Overlay](https://github.com/Dimasick-git/Ryazhahand-Overlay) | 3 | v2.6.0 | 2026-12-12 | sdout.zip |",
@@ -8427,8 +8427,8 @@
   },
   "dimasick-git/sys-clk": {
    "candidate": "| [Dimasick-git/Sys-clk](https://github.com/Dimasick-git/Sys-clk) | 2 | v3.7.0 | 2026-12-12 | Ryazha-clk-3.7.0-AMS-1.11.2.zip, Ryazha-clk-3.7.0-AMS-1.12.0.zip, Ryazha-clk-3.7.0-AMS-1.12.1.zip, Ryazha-clk-3.7.0-AMS- |",
-   "checked": "2026-12-13",
-   "pushed_at": "2026-12-12T14:04:27Z"
+   "checked": "2026-12-19",
+   "pushed_at": "2026-12-19T18:38:38Z"
   },
   "dlbeer/quirc": {
    "checked": "2026-12-13",
@@ -8500,7 +8500,7 @@
   },
   "eduquisehuayra-collab/yuzu-switch-emulator-tutorial": {
    "checked": "2026-12-19",
-   "pushed_at": "2026-12-19T13:44:34Z"
+   "pushed_at": "2026-12-19T21:00:26Z"
   },
   "elijahxb/switch-playlogtool": {
    "checked": "2026-11-09",
@@ -8665,7 +8665,7 @@
   "g-brrzzn/lego-lord-of-the-rings-nx": {
    "candidate": "| [g-brrzzn/lego-lord-of-the-rings-nx](https://github.com/g-brrzzn/lego-lord-of-the-rings-nx) | 6 | v0.2.1 | 2026-12-19 | lotr-v0.2.1.zip |",
    "checked": "2026-12-19",
-   "pushed_at": "2026-12-19T16:55:01Z"
+   "pushed_at": "2026-12-19T18:37:51Z"
   },
   "g-brrzzn/recomp-playbook": {
    "checked": "2026-12-19",
@@ -8724,9 +8724,9 @@
    "pushed_at": "2026-12-10T22:33:43Z"
   },
   "haizenc/nincomx": {
-   "candidate": "| [haizenc/NinComX](https://github.com/haizenc/NinComX) | 0 | v0.12.0 | 2026-12-17 | nincomx.nro |",
-   "checked": "2026-12-17",
-   "pushed_at": "2026-12-17T18:36:41Z"
+   "candidate": "| [haizenc/NinComX](https://github.com/haizenc/NinComX) | 0 | v0.13.0 | 2026-12-19 | nincomx.nro |",
+   "checked": "2026-12-19",
+   "pushed_at": "2026-12-19T21:14:24Z"
   },
   "hamhub7/pause-nx": {
    "candidate": "| [hamhub7/pause-nx](https://github.com/hamhub7/pause-nx) | ? | 1.2 | 2019-09-11 | PAUSE-nx.v1.2.zip |",
@@ -9079,8 +9079,8 @@
    "pushed_at": "2026-12-19T13:48:52Z"
   },
   "kayjannongit/brumenx": {
-   "checked": "2026-11-23",
-   "pushed_at": "2026-11-23T22:16:42Z"
+   "checked": "2026-12-19",
+   "pushed_at": "2026-12-19T20:50:49Z"
   },
   "kazar-root/nxnow": {
    "candidate": "| [kazar-root/NxNow](https://github.com/kazar-root/NxNow) | 14 | v0.3.1 | 2026-12-14 | FFmpeg-e932809b8f-source.tar.gz, NxNow-Android.apk, NxNow-iOS.ipa, NxNow-Knulli.zip, NxNow-Switch2.nro, NxNow.nro, SHA25 |",
@@ -9328,7 +9328,7 @@
   },
   "mohamedsaid5363-star/miiverse-archipelago": {
    "checked": "2026-12-19",
-   "pushed_at": "2026-12-19T15:45:48Z"
+   "pushed_at": "2026-12-19T19:40:34Z"
   },
   "mohit2096/yuzu-emulator-toolkit": {
    "checked": "2026-11-23",
@@ -9624,6 +9624,10 @@
   "qbylive/unity-nx-porter": {
    "checked": "2026-12-13",
    "pushed_at": "2026-12-13T12:37:07Z"
+  },
+  "quatr3ll/gtav-nx-save-converter": {
+   "checked": "2026-12-19",
+   "pushed_at": "2026-12-19T21:16:25Z"
   },
   "r4ytendo/crash_bit_nx": {
    "candidate": "| [R4ytendo/crash_bit_nx](https://github.com/R4ytendo/crash_bit_nx) | 0 | v1.0.0 | 2026-10-17 | crash_bit_nx.nro |",
@@ -9942,11 +9946,11 @@
   "starboard-nx/sm3dl-switch": {
    "candidate": "| [starboard-nx/sm3dl-switch](https://github.com/starboard-nx/sm3dl-switch) | 13 | v0.3.0 | 2026-12-19 | sm3dl-switch-0.3.0-linux-x64.zip, sm3dl-switch-0.3.0-macos-arm64.zip, sm3dl-switch-0.3.0-macos-x64.zip, sm3dl-switch-0.3 |",
    "checked": "2026-12-19",
-   "pushed_at": "2026-12-19T16:34:50Z"
+   "pushed_at": "2026-12-19T19:42:52Z"
   },
   "starboard-nx/starboard-ctr": {
    "checked": "2026-12-19",
-   "pushed_at": "2026-12-19T13:57:22Z"
+   "pushed_at": "2026-12-19T19:55:32Z"
   },
   "stardustcfw/linkuser": {
    "checked": "2026-12-12",
@@ -10074,7 +10078,7 @@
   },
   "thaolia/fzerogx-nx": {
    "checked": "2026-12-19",
-   "pushed_at": "2026-12-19T16:38:29Z"
+   "pushed_at": "2026-12-19T20:14:55Z"
   },
   "the-4n/hacbrewpack": {
    "checked": "2026-12-19",
