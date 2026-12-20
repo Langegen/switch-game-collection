@@ -1,6 +1,6 @@
 # Кандидаты в магазин хоумбрю
 
-Обновлено: 2026-12-19. Чтобы добавить проект, впишите его в `homebrew-sources.json` (раздел `packages`).
+Обновлено: 2026-12-20. Чтобы добавить проект, впишите его в `homebrew-sources.json` (раздел `packages`).
 
 ## Нужна проверка
 
@@ -16,7 +16,7 @@
 | [Antman2023/UURemote-ns](https://github.com/Antman2023/UURemote-ns) | 17 | v0.1.11 | 2026-11-26 | SHA256SUMS, UURemote-ns-0.1.11-switch.zip, UURemote-ns.nro |
 | [ArakiW/switch-dsh-client](https://github.com/ArakiW/switch-dsh-client) | 0 | v0.1.0 | 2026-08-18 | switch-dsh-client.nro |
 | [AshrafHanyy/maxpayne2_nx](https://github.com/AshrafHanyy/maxpayne2_nx) | 0 | v0.1.0 | 2026-10-28 | maxpayne.nro |
-| [B-loom/YOUlauncher](https://github.com/B-loom/YOUlauncher) | 4 | v1.0.3 | 2026-12-15 | YOUlauncher-Horizon-1.0.2.nro, YOUlauncher-portable-1.0.3.zip, YOUlauncher-setup-1.0.3.exe |
+| [B-loom/YOUlauncher](https://github.com/B-loom/YOUlauncher) | 5 | v1.0.4 | 2026-12-19 | YOUlauncher-Android-1.0.0.apk, YOUlauncher-Horizon-1.0.3.nro, YOUlauncher-portable-1.0.4.zip, YOUlauncher-setup-1.0.4.ex |
 | [BanhMi93P/asura-nx](https://github.com/BanhMi93P/asura-nx) | 22 | v1.0.2 | 2026-11-23 | asura-nx-v1.0.2.zip |
 | [BanhMi93P/deadpool-nx](https://github.com/BanhMi93P/deadpool-nx) | 30 | v1.0.3 | 2026-12-02 | deadpool-nx-v1.0.3.zip |
 | [BanhMi93P/sleeping-dogs-nx](https://github.com/BanhMi93P/sleeping-dogs-nx) | 19 | v1.0.6 | 2026-12-02 | sleeping-dogs-nx-v1.0.6.zip |
@@ -37,7 +37,7 @@
 | [Dimasick-git/Ryazha-Status-Monitor](https://github.com/Dimasick-git/Ryazha-Status-Monitor) | 3 | 1.5.6-sys-quick | 2026-12-12 | Ryazha-Status-Monitor.ovl, Ryazha-Status-Monitor.zip |
 | [Dimasick-git/RyazhaTune](https://github.com/Dimasick-git/RyazhaTune) | 4 | 5.6.6-sys-quick | 2026-12-12 | RyazhTune-Overlay.ovl, RyazhTune.zip |
 | [Dimasick-git/Ryazhahand-Overlay](https://github.com/Dimasick-git/Ryazhahand-Overlay) | 3 | v2.6.0 | 2026-12-12 | sdout.zip |
-| [Dimasick-git/Sys-clk](https://github.com/Dimasick-git/Sys-clk) | 2 | v3.7.0 | 2026-12-12 | Ryazha-clk-3.7.0-AMS-1.11.2.zip, Ryazha-clk-3.7.0-AMS-1.12.0.zip, Ryazha-clk-3.7.0-AMS-1.12.1.zip, Ryazha-clk-3.7.0-AMS- |
+| [Dimasick-git/Sys-clk](https://github.com/Dimasick-git/Sys-clk) | 2 | v3.7.1 | 2026-12-20 | Ryazha-clk-3.7.1-AMS-1.11.2.zip, Ryazha-clk-3.7.1-AMS-1.12.0.zip, Ryazha-clk-3.7.1-AMS-1.12.1.zip, Ryazha-clk-3.7.1-AMS- |
 | [Dimasick-git/nx-ovlloader](https://github.com/Dimasick-git/nx-ovlloader) | 2 | 2.0.4-deko3d | 2026-12-12 | nx-ovlloader.zip |
 | [Dimasick-git/ovlSysmodules](https://github.com/Dimasick-git/ovlSysmodules) | 2 | 1.5.5-sys-quick | 2026-12-12 | ovlSysmodules.zip |
 | [DomazinUS/Switify](https://github.com/DomazinUS/Switify) | 32 | v0.8.0 | 2026-11-27 | SHA256SUMS.txt, Switify-0.8.0.zip, Switify-Overlay-0.6.0.zip, Switify-source-0.8.0.zip |
@@ -131,7 +131,7 @@
 | [byrilo/PhonePadNX](https://github.com/byrilo/PhonePadNX) | 0 | v0.3.3 | 2026-11-20 | PhonePadNX-0.3.3.zip |
 | [byvoid/opencc](https://github.com/byvoid/opencc) | ? | ver.1.4.2 | 2026-08-22 | opencc-1.4.2-1-deb-amd64.zip, opencc-1.4.2-1-deb-arm64.zip, opencc-1.4.2-bazel-src.tar.gz, opencc-1.4.2-bazel-src.tar.xz |
 | [carcaschoi/rcmloader-package](https://github.com/carcaschoi/rcmloader-package) | ? | v1.1.0 | 2021-09-30 | rcmloader.package.zip |
-| [catcheritgf/nx-venom](https://github.com/catcheritgf/nx-venom) | ? | 16.0.0 | 2026-11-12 | NXVenom.zip |
+| [catcheritgf/nx-venom](https://github.com/catcheritgf/nx-venom) | ? | 17.0.0 | 2026-12-14 | NXVenom.zip |
 | [cathery/sys-con](https://github.com/cathery/sys-con) | ? | v0.6.5 | 2024-11-06 | sys-con-0.6.5.zip |
 | [cbreezy210/ACNH-Save-Editor](https://github.com/cbreezy210/ACNH-Save-Editor) | 11 | v.1.4.0 | 2026-08-26 | ACNH-Save-Editor-DBI-v1.4.0.zip, acnh_editor_v1.4.0.zip |
 | [centollOS/SwitchWakerHD](https://github.com/centollOS/SwitchWakerHD) | 253 | v1.3.0 | 2026-11-12 | pgo-profile-EU.zip, pgo-profile-EU.zip.sha256, pgo-profile-USA.zip, pgo-profile-USA.zip.sha256, shader-template.sealed,  |
@@ -220,6 +220,8 @@
 | [mzy1996/nova_nx](https://github.com/mzy1996/nova_nx) | 0 | v1.0.0 | 2026-12-03 | nova_nx-1.0.0.zip |
 | [neverlless/tsto-nx](https://github.com/neverlless/tsto-nx) | 0 | v0.1.0 | 2026-11-21 | tsto-nx-0.1.0.zip, tsto-nx.nro |
 | [nicoboss/nsz](https://github.com/nicoboss/nsz) | ? | 5.0.0 | 2026-08-02 | nsz-cli-linux-arm64, nsz-cli-linux-x64, nsz-cli-macos-arm64, nsz-cli-windows-arm64.exe, nsz-cli-windows-x64.exe, nsz-gui |
+| [nicoleroux35/OOTR2NX](https://github.com/nicoleroux35/OOTR2NX) | 0 | v1.0.0 | 2026-12-19 | OOTR2NX-Portable-Linux-v1.0.0.tar.gz, OOTR2NX-Portable-Windows-v1.0.0.zip, SHA256SUMS.txt |
+| [niufox/SwitchPluginManager](https://github.com/niufox/SwitchPluginManager) | 0 | v3.2.0 | 2026-12-20 | PluginManager.nro, PluginManager.nro.sha256 |
 | [nixentric/rpynx](https://github.com/nixentric/rpynx) | 11 | v0.1.0 | 2026-10-25 | ffmpeg-7.1.tar.xz, renpy-loader.nro, renpy-runtime.nro, rpynx-importer-macos-arm64.dmg, rpynx-importer-python.zip, rpynx |
 | [nlohmann/json](https://github.com/nlohmann/json) | ? | v3.12.0 | 2025-04-11 | include.zip, include.zip.asc, json.hpp, json.hpp.asc, json.tar.xz, json.tar.xz.asc, json_fwd.hpp, json_fwd.hpp.asc |
 | [notnotme/osp](https://github.com/notnotme/osp) | ? | 0.4.5 | 2020-10-19 | osp.zip |
@@ -262,7 +264,7 @@
 | [sorrovvs/switch-tram-display](https://github.com/sorrovvs/switch-tram-display) | 1 | v1.0 | 2026-12-04 | vienna-oeffis.nro |
 | [spacecraft-nx/firmware](https://github.com/spacecraft-nx/firmware) | ? | 0.2.0 | 2021-10-14 | release_0.2.0.zip |
 | [spacemeowx2/ldn_mitm](https://github.com/spacemeowx2/ldn_mitm) | ? | v1.25.1 | 2026-04-08 | ldn_mitm_v1.25.1.zip |
-| [starboard-nx/sm3dl-switch](https://github.com/starboard-nx/sm3dl-switch) | 13 | v0.3.0 | 2026-12-19 | sm3dl-switch-0.3.0-linux-x64.zip, sm3dl-switch-0.3.0-macos-arm64.zip, sm3dl-switch-0.3.0-macos-x64.zip, sm3dl-switch-0.3 |
+| [starboard-nx/sm3dl-switch](https://github.com/starboard-nx/sm3dl-switch) | 13 | v0.3.1 | 2026-12-19 | sm3dl-switch-0.3.1-linux-x64.zip, sm3dl-switch-0.3.1-macos-arm64.zip, sm3dl-switch-0.3.1-macos-x64.zip, sm3dl-switch-0.3 |
 | [sthetix/fusecheck](https://github.com/sthetix/fusecheck) | ? | 1.0.5 | 2026-09-27 | FuseCheck-1.0.5.zip |
 | [sthetix/lockpick_rcm_pro](https://github.com/sthetix/lockpick_rcm_pro) | ? | 2.2.0 | 2026-09-17 | Lockpick_RCM_Pro-2.2.0.zip |
 | [storm21ch/emunandswitcher](https://github.com/storm21ch/emunandswitcher) | ? | 3.80_FWD | 2024-11-18 | Emunandswitcher.3.80.SD.Files.zip |
@@ -278,7 +280,7 @@
 | [tomvita/breeze-beta](https://github.com/tomvita/breeze-beta) | ? | beta108.4c | 2026-06-17 | Breeze.zip, version.txt |
 | [tomvita/noexes](https://github.com/tomvita/noexes) | ? | 1.4.157 | 2022-05-05 | 054e4f4558454000.zip, 054e4f4558454000_18.zip, JNoexsClient.jar |
 | [tomvita/nxcheatcode](https://github.com/tomvita/nxcheatcode) | ? | 12062026 | 2026-12-06 | titles.zip, version.txt |
-| [traumzip/Ounce2NX](https://github.com/traumzip/Ounce2NX) | 795 | v0.1.6.2 | 2026-12-19 | hacbrewpack-source-1a5f378c1b57.zip, ounce2nx-toolkit-linux-x86_64.zip, Ounce2NX-x86_64.AppImage, SHA256SUMS |
+| [traumzip/Ounce2NX](https://github.com/traumzip/Ounce2NX) | 807 | v0.1.6.3 | 2026-12-19 | hacbrewpack-source-1a5f378c1b57.zip, ounce2nx-toolkit-linux-x86_64.zip, Ounce2NX-x86_64.AppImage, SHA256SUMS |
 | [tukwk/switchcloud](https://github.com/tukwk/switchcloud) | 0 | v0.1.0 | 2026-11-23 | README.md, README.ru.md, scswitch.nro |
 | [werwolv/edizon](https://github.com/werwolv/edizon) | ? | v3.1.0 | 2022-01-16 | EdiZon.nro, ovlEdiZon.ovl |
 | [willv678/WarpPoint](https://github.com/willv678/WarpPoint) | 0 | v1.12.1 | 2026-11-26 | SHA256SUMS.txt, WarpPoint-1.12.1.dmg, WarpPoint-Switch-1.12.1.zip |
