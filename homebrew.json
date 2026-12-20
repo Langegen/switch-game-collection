@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-20T12:20:40Z",
+ "generated": "2026-12-20T21:39:06Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -3639,18 +3639,18 @@
    "name": "ModKitNX",
    "title": "ModKitNX",
    "author": "qret",
-   "version": "1.1.6",
+   "version": "1.1.7",
    "category": "game",
    "description": "Nintendo Switch homebrew that makes games built for a newer firmware run on yours: unpacks ZBIC, swaps the game's sdk, adds a module that fills in missing functions and grants the needed permissions — one button, one button back. Also loads mods without LayeredFS.",
-   "changelog": "ModKitNX: games built with a newer SDK that destroy a play report (such as Zelda: Tears of the Kingdom 1.4.3) no longer crash, the SDK check also covers the game's loader, and the console passport shows whether SaltyNX is installed.\n\n---\nsha256 (ModKitNX.nro): `440e9954ea054cd76249665f5b2c09c1f5edad4aca8cb9ec931708753b5ec2e6`",
+   "changelog": "ModKitNX: games with ZBIC compression (such as The Invincible) are now unpacked on firmware 22 as well when Atmosphère is older than 1.12.0, instead of being reported as ready to run, and Reinstall is offered if the module is already installed but the game is still compressed.\n\n---\nsha256 (ModKitNX.nro): `995d3dafc2077c682e5ca73e80851ee605f9b6ffcad2e65ac56dcb18f83e7a26`",
    "url": "https://github.com/qret/modkitnx",
    "repo": "qret/modkitnx",
-   "updated": "2026-12-06",
-   "download_url": "https://github.com/qret/ModKitNX/releases/download/v1.1.6/ModKitNX.nro",
+   "updated": "2026-12-20",
+   "download_url": "https://github.com/qret/ModKitNX/releases/download/v1.1.7/ModKitNX.nro",
    "download_type": "file",
-   "sha256": "440e9954ea054cd76249665f5b2c09c1f5edad4aca8cb9ec931708753b5ec2e6",
-   "filesize": 11682195,
-   "extracted": 11682195,
+   "sha256": "995d3dafc2077c682e5ca73e80851ee605f9b6ffcad2e65ac56dcb18f83e7a26",
+   "filesize": 11682419,
+   "extracted": 11682419,
    "files": [
     "U: switch/ModKitNX/ModKitNX.nro"
    ],

@@ -55,8 +55,9 @@
 | [Hellsing/yugiohfmr-nx](https://github.com/Hellsing/yugiohfmr-nx) | 1 | v0.3.1.2 | 2026-12-17 | yugiohfmr-nx-v0.3.1.2-switch.nro, yugiohfmr-nx-v0.3.1.2-switch.nro.sha256, yugiohfmr-nx-v0.3.1.2-switch.size.json, yugio |
 | [Herbrax/Chiral-FTP](https://github.com/Herbrax/Chiral-FTP) | 16 | v1.3 | 2026-12-07 | chiral-ftp-1.3-aarch64.AppImage, chiral-ftp-1.3-android.apk, chiral-ftp-1.3-windows-x64.exe, chiral-ftp-1.3-x86_64.AppIm |
 | [HolyJoey/buckshot-roulette-nx](https://github.com/HolyJoey/buckshot-roulette-nx) | 4 | v1.0.1 | 2026-12-13 | BuckshotRouletteNX-1.0.1.zip, BuckshotRouletteNX-crossplay-mod-1.0.1.zip |
-| [Horizon-OC/Horizon-OC](https://github.com/Horizon-OC/Horizon-OC) | 304 | 2.6.2 | 2026-12-13 | dist.zip, dist_ext.zip |
+| [Horizon-OC/Horizon-OC](https://github.com/Horizon-OC/Horizon-OC) | 310 | 2.6.2 | 2026-12-13 | dist.zip, dist_ext.zip |
 | [ImYourBoyRoy/switch-sd-mgr](https://github.com/ImYourBoyRoy/switch-sd-mgr) | 3 | v7.0.0 | 2026-05-31 | Switch-SD-Manager_Windows_Portable.zip, Switch.SD.Updater_7.0.0_amd64.AppImage, Switch.SD.Updater_7.0.0_amd64.deb, Switc |
+| [Imp3r1us/TrophyNX](https://github.com/Imp3r1us/TrophyNX) | 24 | v0.40.0 | 2026-12-20 | sys-trophynx-toolbox.json, sys-trophynx.nsp, TrophyNX-sd.zip, TrophyNX.nro, TrophyNX.ovl, version.json |
 | [Insektaure/CheatShelf](https://github.com/Insektaure/CheatShelf) | 1 | 0.1.2 | 2026-10-23 | cheatshelf.ovl |
 | [Izaak88/MissionControl-Wii-Guitar](https://github.com/Izaak88/MissionControl-Wii-Guitar) | 0 | 0.16.1 | 2026-12-16 | MissionControl-0.16.1-wii-guitar-.47e5d82.FUNCIONAL.zip |
 | [J0taEme/SwitchLogger](https://github.com/J0taEme/SwitchLogger) | 0 | v1.0.0 | 2026-12-17 | switchlogger.nro |
@@ -95,8 +96,9 @@
 | [Slushi-Github/HaxeNXCompiler](https://github.com/Slushi-Github/HaxeNXCompiler) | 17 | 4.0.0 | 2026-11-20 | Linux64_HaxeNXCompiler.zip, Mac64_HaxeNXCompiler.zip, Win64_HaxeNXCompiler.zip |
 | [Steklorez/SwitchAgent](https://github.com/Steklorez/SwitchAgent) | 7 | v1.0.27 | 2026-11-22 | SHA256SUMS.txt, SwitchAgent-Portable-x64.zip, SwitchAgent-Setup-x64.exe |
 | [Strrationalism/CPyMO](https://github.com/Strrationalism/CPyMO) | 153 | v1.1.9 | 2023-08-14 | CPyMO.ASCII.Art.for.Linux.zip, CPyMO.ASCII.Art.for.macOS.zip, CPyMO.ASCII.Art.for.Windows.zip, CPyMO.for.Android.Accessi |
-| [Sven-Dawitz/DualCFW-NX](https://github.com/Sven-Dawitz/DualCFW-NX) | 2 | v0.3.6 | 2026-12-02 | DualCFW-NX.v0.3.6.zip |
+| [Sven-Dawitz/DualCFW-NX](https://github.com/Sven-Dawitz/DualCFW-NX) | 4 | v0.3.7 | 2026-12-20 | DualCFW-NX.v0.3.7.zip |
 | [Team-Failure/TF-OS](https://github.com/Team-Failure/TF-OS) | 6 | 3.6 | 2026-03-15 | TF_OS_3.6.zip |
+| [TemudjinBR/switch-file-manager](https://github.com/TemudjinBR/switch-file-manager) | 0 | v0.11.0 | 2026-12-20 | SwitchFileManager-v0.11.0.zip, SwitchFileManager.nro |
 | [TestPilotX-Dev/Nexus-TPX](https://github.com/TestPilotX-Dev/Nexus-TPX) | 0 | v1.12.3-tpx.4 | 2026-12-13 | BUILDINFO, fusee.bin, nexus-tpx-1.12.3-tpx.4.zip, SHA256SUMS |
 | [Tobias103435/mkwii-switch-builder](https://github.com/Tobias103435/mkwii-switch-builder) | 1 | v1 | 2026-11-03 | MarioKartWii-Switch-builder.zip, mkw-render-deko3d-13abc3bc-f8c9eef0-20261102.tar.xz, mkw-render-deko3d-13abc3bc-f8c9eef |
 | [Trinalord777/DK64Recomp-NX](https://github.com/Trinalord777/DK64Recomp-NX) | 7 | v1.1.2 | 2026-10-11 | DK64Recomp-NX-v1.1.2.zip |
@@ -111,7 +113,7 @@
 | [Ynwateam/LiteView](https://github.com/Ynwateam/LiteView) | 6 | v1.2.1 | 2026-12-11 | LiteView-v1.2.1-macOS-arm64.dmg, LiteView-v1.2.1-Switch-SD.zip, SHA256SUMS.txt |
 | [aarvsn/gta3-nx](https://github.com/aarvsn/gta3-nx) | 1 | v1.0.0 | 2026-07-31 | gta3-nx.nacp, gta3-nx.nro |
 | [aarvsn/hl2-nx](https://github.com/aarvsn/hl2-nx) | 0 | v1.1.0 | 2026-07-29 | hl2_nx-v1.1.0.zip, hl2_nx.nro |
-| [aks796/Vista](https://github.com/aks796/Vista) | 215 | v1.0.0-rc13 | 2026-12-17 | vista-1.0-rc13.zip, vista.nro, vista.nro.sig |
+| [aks796/Vista](https://github.com/aks796/Vista) | 217 | v1.0.0-rc13 | 2026-12-17 | vista-1.0-rc13.zip, vista.nro, vista.nro.sig |
 | [aks796/xenosphere](https://github.com/aks796/xenosphere) | 19 | 1.12.2 | 2026-11-29 | CHANGELOG.md, xenosphere-1.12.2-40mb.zip, xenosphere-1.12.2-hoc-2.6.1-40mb.zip, xenosphere-1.12.2-hoc-2.6.1-tinfoil.zip, |
 | [alexislours/tomo_photofix](https://github.com/alexislours/tomo_photofix) | 1 | v1.1.1 | 2026-06-03 | tomo_photofix-emulator-v1.1.1.zip, tomo_photofix-v1.1.1.zip |
 | [alexislours/tomo_starterfree](https://github.com/alexislours/tomo_starterfree) | 0 | v1.1.0 | 2026-06-05 | tomo_starterfree-strict-v1.1.0.zip, tomo_starterfree-v1.1.0.zip |
@@ -194,7 +196,7 @@
 | [jorgebelmar/switch-zcci-compressor](https://github.com/jorgebelmar/switch-zcci-compressor) | 0 | v1.1.4 | 2026-07-23 | 3ds_to_zcci_compressor_v1.1.4.nro |
 | [jschoreels/anki](https://github.com/jschoreels/anki) | ? | 26.11b1+fsrs7.build.126 | 2026-12-17 | anki-26.11b1+fsrs7.build.126-linux-aarch64.tar.zst, anki-26.11b1+fsrs7.build.126-linux-x86_64.tar.zst, anki-26.11b1+fsrs |
 | [jshsakura/oc-cookingfoil-client](https://github.com/jshsakura/oc-cookingfoil-client) | 0 | v0.5.1 | 2026-10-24 | cookingfoil-v0.5.1.zip, cookingfoil.nro |
-| [kazar-root/NxNow](https://github.com/kazar-root/NxNow) | 14 | v0.3.1 | 2026-12-14 | FFmpeg-e932809b8f-source.tar.gz, NxNow-Android.apk, NxNow-iOS.ipa, NxNow-Knulli.zip, NxNow-Switch2.nro, NxNow.nro, SHA25 |
+| [kazar-root/NxNow](https://github.com/kazar-root/NxNow) | 15 | v0.3.2 | 2026-12-20 | FFmpeg-e932809b8f-source.tar.gz, NxNow-Android.apk, NxNow-iOS.ipa, NxNow-Knulli.zip, NxNow-Switch2.nro, NxNow.nro, SHA25 |
 | [kkozhelin/turbo-switch-vulkan](https://github.com/kkozhelin/turbo-switch-vulkan) | 6 | v2.0 | 2026-12-05 | SHA256SUMS.txt, turbo-switch-vulkan-v2.0-redirect-alloc.zip, turbo-switch-vulkan-v2.0-standard.zip |
 | [kuvwa/NX-Stach](https://github.com/kuvwa/NX-Stach) | 0 | v1.0 | 2026-11-16 | NX-Stach-1.0.zip |
 | [lehoaian/se-hub](https://github.com/lehoaian/se-hub) | 0 | v1.0.1 | 2026-12-16 | se-hub.nro, se-hub.nro.sig |
@@ -202,7 +204,7 @@
 | [libsdl-org/sdl](https://github.com/libsdl-org/sdl) | ? | release-3.4.22 | 2026-12-01 | SDL3-3.4.22-win32-arm64.zip, SDL3-3.4.22-win32-x64.zip, SDL3-3.4.22-win32-x86.zip, SDL3-3.4.22.dmg, SDL3-3.4.22.tar.gz,  |
 | [lord-akkrand/skyrim-nx-toolkit](https://github.com/lord-akkrand/skyrim-nx-toolkit) | ? | v2.7.0 | 2019-11-10 | Skyrim-NX-Toolkit.v2.7.0.zip |
 | [lozp1/07z](https://github.com/lozp1/07z) | 0 | v1.0.2 | 2026-10-13 | 07z-base-interfaz.zip, 07z-completo.zip, 07z-instalador.nsp, autorun-loader-ams1.11.2-5388824b.kip, autorun-loader-ams1. |
-| [lswtcs-nx/lswtcs-nx](https://github.com/lswtcs-nx/lswtcs-nx) | 9 | v0.6.0 | 2026-12-10 | lswtcs-v0.6.0.zip, lswtcs.nro, SHA256SUMS.txt |
+| [lswtcs-nx/lswtcs-nx](https://github.com/lswtcs-nx/lswtcs-nx) | 10 | v0.6.0 | 2026-12-10 | lswtcs-v0.6.0.zip, lswtcs.nro, SHA256SUMS.txt |
 | [lucarchives/CybercardsNX-2077](https://github.com/lucarchives/CybercardsNX-2077) | 0 | v1.0.25 | 2026-12-12 | cybercardsnx-2077-1.0.25-bundle.zip, cybercardsnx-2077-1.0.25.zip |
 | [m4l3vich/vkpcnx](https://github.com/m4l3vich/vkpcnx) | 2 | v1.1.0 | 2026-10-15 | vkpcnx-debug.nro, vkpcnx-switch-debug-symbols.zip, vkpcnx-switch-symbols.zip, vkpcnx.nro |
 | [maiaramon/cnx-installer-macos](https://github.com/maiaramon/cnx-installer-macos) | 2 | v1.4 | 2026-06-18 | CNX_Installer.app.zip |
@@ -221,8 +223,8 @@
 | [neverlless/tsto-nx](https://github.com/neverlless/tsto-nx) | 0 | v0.1.0 | 2026-11-21 | tsto-nx-0.1.0.zip, tsto-nx.nro |
 | [nicoboss/nsz](https://github.com/nicoboss/nsz) | ? | 5.0.0 | 2026-08-02 | nsz-cli-linux-arm64, nsz-cli-linux-x64, nsz-cli-macos-arm64, nsz-cli-windows-arm64.exe, nsz-cli-windows-x64.exe, nsz-gui |
 | [nicoleroux35/OOTR2NX](https://github.com/nicoleroux35/OOTR2NX) | 0 | v1.0.0 | 2026-12-19 | OOTR2NX-Portable-Linux-v1.0.0.tar.gz, OOTR2NX-Portable-Windows-v1.0.0.zip, SHA256SUMS.txt |
-| [niufox/SwitchPluginManager](https://github.com/niufox/SwitchPluginManager) | 0 | v3.2.0 | 2026-12-20 | PluginManager.nro, PluginManager.nro.sha256 |
-| [nixentric/rpynx](https://github.com/nixentric/rpynx) | 11 | v0.1.0 | 2026-10-25 | ffmpeg-7.1.tar.xz, renpy-loader.nro, renpy-runtime.nro, rpynx-importer-macos-arm64.dmg, rpynx-importer-python.zip, rpynx |
+| [niufox/SwitchPluginManager](https://github.com/niufox/SwitchPluginManager) | 0 | v3.4.0 | 2026-12-20 | PluginManager.nro, PluginManager.nro.sha256 |
+| [nixentric/rpynx](https://github.com/nixentric/rpynx) | 10 | v0.2.0 | 2026-12-20 | renpy-7.8.7.nro, renpy-loader.nro, renpy-runtime.nro |
 | [nlohmann/json](https://github.com/nlohmann/json) | ? | v3.12.0 | 2025-04-11 | include.zip, include.zip.asc, json.hpp, json.hpp.asc, json.tar.xz, json.tar.xz.asc, json_fwd.hpp, json_fwd.hpp.asc |
 | [notnotme/osp](https://github.com/notnotme/osp) | ? | 0.4.5 | 2020-10-19 | osp.zip |
 | [penettrator/prototype2-nx](https://github.com/penettrator/prototype2-nx) | 21 | v1.1 | 2026-12-05 | Prototype2-forwarder.nsp, Prototype2-NX.zip |
@@ -240,7 +242,7 @@
 | [rajkosto/nx-hbloader](https://github.com/rajkosto/nx-hbloader) | ? | v1.1 | 2018-07-30 | nx-hbloader_with_debug.zip |
 | [rajkosto/sys-ftpd](https://github.com/rajkosto/sys-ftpd) | ? | b2 | 2018-08-14 | sys-ftpd.zip |
 | [ramonDias07/Budokai3-nx](https://github.com/ramonDias07/Budokai3-nx) | 7 | v0.1.62-installer | 2026-11-26 | B3deko-0.1.62.zip |
-| [ramonDias07/LP3-nx](https://github.com/ramonDias07/LP3-nx) | 7 | v0.4 | 2026-12-13 | lp3-nx-chinese-v0.4.zip, lp3-nx-v0.4.zip |
+| [ramonDias07/LP3-nx](https://github.com/ramonDias07/LP3-nx) | 8 | v0.5 | 2026-12-20 | lp3-nx-chinese-v0.5.zip, lp3-nx-installer-v0.4.zip, lp3-nx-v0.5.zip |
 | [ramonDias07/XMOW-nx](https://github.com/ramonDias07/XMOW-nx) | 12 | v1.0 | 2026-12-01 | XMOW-nx-installer-v0.1.34s.zip, XMOW-nx-v1.0-chinese.zip, XMOW-nx-v1.0.zip |
 | [rashevskyv/4ifir](https://github.com/rashevskyv/4ifir) | ? | 25.07.27.11 | 2025-07-27 | 4IFIR-Wizard-update-25.07.27.11.zip |
 | [rashevskyv/dbi](https://github.com/rashevskyv/dbi) | ? | 912ru | 2026-09-18 | dbi.config, DBI.nro, dbibackend-qt.exe, dbibackend.exe, dbibackend.tar.xz, latest.zip |
