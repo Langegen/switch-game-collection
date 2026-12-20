@@ -435,8 +435,8 @@
     },
     {
         "title": "Grand Theft Auto V (移植版 GTA 5 c X360) [NSZ][RUS/Multi12]",
-        "size": "14.51 GB",
-        "magnet": "magnet:?xt=urn:btih:FD518A78ADD27FB209467A25D96B22DD244376CE&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "size": "14.6 GB",
+        "magnet": "magnet:?xt=urn:btih:41258FE296332906B0FD1ED4778F4F0B4FB3E305&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6947003",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6947003",
         "year": "2013",
@@ -459,7 +459,7 @@
         ],
         "description": "Grand Theft Auto V（简称 GTA V 或 GTA 5）是一款由 Rockstar North 开发、Rockstar Games 发行的开放世界动作冒险电脑游戏。它是侠盗猎车手系列的第十五款游戏，也是继 2008 年发布的侠盗猎车手 IV 后的下一款主要游戏。 [9] 《侠盗猎车手 V》最初于 2013 年针对 PlayStation 3 和 Xbox 360 游戏机发布，于 2014 年针对 PlayStation 4 和 Xbox One 重新发布，于 2015 年针对 Windows 重新发布，并于 2022 年针对 PlayStation 5 和 Xbox Series X/S 重新发布。在俄罗斯和独联体国家，Grand Theft Auto V 的发行商是 1C-SoftClub 公司。\n游戏发生在虚构的圣安地列斯州，以南加州为背景。单人游戏的故事情节围绕三名强盗的冒险展开，他们进行了越来越大胆的抢劫，并对抗有组织犯罪和执法机构。游戏过程中，玩家以第一人称或第三人称模式控制所选角色；角色可以在广阔的游戏世界中自由移动，可以步行、乘坐汽车和其他交通工具。 Grand Theft Auto V 与该系列其他游戏的不同之处在于，无论在任务期间还是任务之外，都可以随时切换角色。游戏中的许多任务都涉及抢劫和汽车盗窃；同时，游戏角色可以参与枪战和追逐。 Grand Theft Auto Online 具有内置在线多人游戏功能，最多支持 30 名玩家同时进行，提供合作任务和竞争任务。",
         "title_id": null,
-        "version": "1.0.1"
+        "version": "0.1.2"
     },
     {
         "title": "Star Vaders (Starvaders) + 2 DLC [NSZ][RUS/Multi10]",
@@ -674,7 +674,7 @@
     {
         "title": "Forza Horizon (自制程序) [NRO][RUS/ENG]",
         "size": "7.51 GB",
-        "magnet": "magnet:?xt=urn:btih:B70114ABB3DF07124A0577481ABF5258148EA642&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "magnet": "magnet:?xt=urn:btih:36200E1BF337FA775FA3DF78A7A190C70774F6F0&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945685",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
         "year": "2012",
@@ -694,7 +694,7 @@
         ],
         "description": "热门街机竞赛《极限竞速：地平线》从 Xbox 360 到 Nintendo Switch 的非官方本机端口 (FH1-nx)，通过使用自己的图形渲染器进行静态重新编译而创建。\n这场比赛在科罗拉多州盛大的地平线汽车节期间举行。玩家必须从排名垫底一路奋战，获得节日冠军的称号，参加街头比赛、对抗飞机和直升机的表演赛，并探索一个拥有动态变化的时间和大量车辆的开放世界。",
         "title_id": null,
-        "version": "0.2.0"
+        "version": "0.2.1"
     },
     {
         "title": "The Wolf Among Us Remastered [NSP][ENG]",

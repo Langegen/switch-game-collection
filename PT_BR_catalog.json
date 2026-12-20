@@ -435,8 +435,8 @@
     },
     {
         "title": "Grand Theft Auto V (port GTA 5 c X360) [NSZ][RUS/Multi12]",
-        "size": "14.51 GB",
-        "magnet": "magnet:?xt=urn:btih:FD518A78ADD27FB209467A25D96B22DD244376CE&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "size": "14.6 GB",
+        "magnet": "magnet:?xt=urn:btih:41258FE296332906B0FD1ED4778F4F0B4FB3E305&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6947003",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6947003",
         "year": "2013",
@@ -459,7 +459,7 @@
         ],
         "description": "Grand Theft Auto V (abreviado como GTA V ou GTA 5) é um jogo de computador de ação e aventura de mundo aberto desenvolvido pela Rockstar North e publicado pela Rockstar Games. É o décimo quinto jogo da série Grand Theft Auto e o próximo grande jogo depois de Grand Theft Auto IV, lançado em 2008.[9] Grand Theft Auto V foi originalmente lançado para os consoles de jogos PlayStation 3 e Xbox 360 em 2013, relançado em 2014 para PlayStation 4 e Xbox One, em 2015 para Windows e em 2022 para PlayStation 5 e Xbox Series X/S. Na Rússia e na CEI, a editora de Grand Theft Auto V foi a empresa 1C-SoftClub.\nO jogo se passa no estado fictício de San Andreas, baseado no sul da Califórnia. O enredo para um jogador gira em torno das aventuras de três ladrões que encenam assaltos cada vez mais ousados ​​e enfrentam o crime organizado e as agências de aplicação da lei. Durante o jogo, o jogador controla o personagem selecionado no modo primeira ou terceira pessoa; O personagem pode circular livremente pelo vasto mundo do jogo, tanto a pé quanto em carros e outros meios de transporte. O que diferencia Grand Theft Auto V de outros jogos da série é a capacidade de alternar entre personagens a qualquer momento, durante e fora das missões. Muitas das missões do jogo envolvem roubos e furtos de carros; ao mesmo tempo, o personagem do jogo pode participar de tiroteios e perseguições. Grand Theft Auto Online apresenta multijogador online integrado que suporta até 30 jogadores simultâneos, oferecendo missões cooperativas e competitivas.",
         "title_id": null,
-        "version": "1.0.1"
+        "version": "0.1.2"
     },
     {
         "title": "Star Vaders (Starvaders) + 2 DLC [NSZ][RUS/Multi10]",
@@ -674,7 +674,7 @@
     {
         "title": "Forza Horizon (homebrew) [NRO][RUS/ENG]",
         "size": "7.51 GB",
-        "magnet": "magnet:?xt=urn:btih:B70114ABB3DF07124A0577481ABF5258148EA642&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "magnet": "magnet:?xt=urn:btih:36200E1BF337FA775FA3DF78A7A190C70774F6F0&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945685",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
         "year": "2012",
@@ -694,7 +694,7 @@
         ],
         "description": "Uma porta nativa não oficial (FH1-nx) da corrida de arcade cult Forza Horizon do Xbox 360 para o Nintendo Switch, criada por recompilação estática com seu próprio renderizador gráfico.\nO jogo se passa no Colorado durante o enorme festival de carros Horizon. O jogador terá que lutar desde o último lugar do ranking até o título de campeão do festival, participando de corridas de rua, corridas de demonstração contra aviões e helicópteros, além de explorar um mundo aberto com mudança dinâmica de horário e uma extensa frota de veículos.",
         "title_id": null,
-        "version": "0.2.0"
+        "version": "0.2.1"
     },
     {
         "title": "The Wolf Among Us Remastered [NSP][ENG]",
