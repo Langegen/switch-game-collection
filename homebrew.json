@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-21T05:43:41Z",
+ "generated": "2026-12-21T15:26:43Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -2736,18 +2736,18 @@
    "name": "aw-nx",
    "title": "Call of Duty: Advanced Warfare",
    "author": "aw-nx",
-   "version": "0.3.3",
+   "version": "0.3.5",
    "category": "tool",
    "description": "Call of Duty: Advanced Warfare on the Nintendo Switch: a native static recompilation built from your own discs (campaign, multiplayer, title update 17, Exo Zombies, crossplay with Android)",
-   "changelog": "## 0.3.3\n\nFaster play at the console's own clocks in the campaign: Induction's street\nabout one to three frames a second faster (it varies between runs; Performance\nmode 37 to 40), the same picture.\n\n- **The game's script interpreter runs about five times faster.** The\n  bytecode interpreter of the game's scripts (what moves the squad, the\n  enemies and the objectives) was 38% of the Server thread's time in the\n  street, and a compiler fault made it slow: the function is one loop of\n  14,000 instructions whose every opcode jumps back to one place, and the\n  compiler moved all of the guest's registers from one stack slot to another\n  at each jump, 300 of the 330 instructions run before every bytecode. A\n  compile-time hint at the two places it comes back to (`switch/tune_ppc.sh`,\n  run by `switch/build.sh` and `switch/recomp.sh`) takes the function to\n  11,000 instructions with 29 slot moves, the arithmetic of every opcode\n  unchanged. On the console its share of the Server thread went from 23%\n  to 4% (sampling, `MW2_PROFILE`), which leaves the processor to the rest of\n  the game (every core is at 99% in the street). Needs the campaign's\n  recompiled code built again (`switch/build_ppc.sh` compiles one of its\n  files).\n- **Signed vertex fields cost fewer instructions on the chip.** A model's\n  signed 16-bit positions and 2_10_10_10 normals were taken apart with a\n  mask, a sign test and a select for every component; one signed bit-field\n  extract does the same for every value (`tests/shader_vertex_test.cpp`\n  checks all of them). The graphics chip's time a frame at the street went\n  from 28.8 to 25.2 ms and at Atlas's funeral from 19.3 to 18.3, with the\n  same picture. The first start after the update makes the changed shaders\n  again, about ten seconds longer, and the pipelines of the first minutes of\n  play are made as they were on a first visit.\n\n\n**To update**, build the three programs again from your discs, as before\n(`git pull` and `switch/setup.sh` on a PC, o",
+   "changelog": "- **Setup on a fresh clone gets past the recompiler's build again.** Since\n  0.3.4, `switch/setup.sh` on a new clone stopped seconds into its first\n  program with `ninja: error: unknown target 'XenAnalyse', did you mean\n  'XenonAnalyse'?`: `switch/recomp.sh` asked XenonRecomp's build for a target\n  under a misspelt name, on a line that runs only when the recompiler has to\n  be built: on a new clone, or after an unpatched `XenonRecomp/` folder has\n  just been patched. Running setup again stopped at the same place; a tree in\n  which 0.3.3 or earlier had built the recompiler never saw it. The name is\n  right again. The clone,\n  patch and build of the recompiler are now in `switch/build_recompiler.sh`,\n  which `recomp.sh` uses and the `Switch` workflow runs on a clean machine at\n  every push, so a wrong word there fails the checks and not a player's first\n  build. The Windows builder (`switch/windows/build.ps1`) has its own line\n  with the right name and was not affected.\n- **Game code from an older release is recompiled, not relinked.**\n  `switch/build.sh` skipped the recompile whenever the `ppc_*` folder was\n  there, so updating a v0.3.3 tree by `git pull` plus the same `setup.sh`\n  linked the old game code again: its clock read was still the raw\n  `mrs cntvct_el0` the recompiler's patch exists to replace, and the\n  Switch's homebrew context traps on it, so `awmp17.nro` died at its start.\n  Every recompiled folder now carries a `.recomp-stamp` of the tools that\n  made it (`switch/ppc_stamp.sh`), and a missing or older stamp recompiles\n  first (about five minutes); the linked program is checked for raw counter\n  reads before it ships (`switch/check_timebase.sh`). The Windows builder\n  (`switch/windows/build.ps1`) makes the same two checks.\n- **The recompile stamp names the recompiler that ran.** `.recomp-stamp` recorded\n  the commit pinned in `build.sh`, not the commit of the `XenonRecomp/` checkout\n  that did the work, so after a later bump of the pin an old checkout ",
    "url": "https://github.com/yassinsolim/aw-nx",
    "repo": "yassinsolim/aw-nx",
-   "updated": "2026-12-11",
-   "download_url": "https://github.com/yassinsolim/aw-nx/releases/download/v0.3.3/aw-nx.nro",
+   "updated": "2026-12-21",
+   "download_url": "https://github.com/yassinsolim/aw-nx/releases/download/v0.3.5/aw-nx.nro",
    "download_type": "file",
-   "sha256": "a0724b7178604b28da11953d8a65fac7eea61083ce6fea07fc9ae642332d695d",
-   "filesize": 502750,
-   "extracted": 502750,
+   "sha256": "b4758d1ab3cc76a20db0e90e9d83f2ebba57d87331ed29920e68cac99e0ec34e",
+   "filesize": 506846,
+   "extracted": 506846,
    "files": [
     "U: switch/aw-nx/aw-nx.nro"
    ],
@@ -2948,13 +2948,13 @@
    "version": "921",
    "category": "tool",
    "description": "",
-   "changelog": "### 🌍 DBI Multilingual Localization (v0.0.123)\r\n![DBI.nro downloads](https://img.shields.io/github/downloads/rashevskyv/DBIPatcher/921/DBI.nro)\r\n\r\n> [!WARNING]\r\n> 🔄 **Release updated on 2026-12-09 20:32 (Kyiv time) (v0.0.123).** Please redownload both `DBI.nro` and `translation_<lang>.bin` for your language.\r\n\r\n\r\nThis release provides translations for **DBI version 921**.\r\n\r\n> [!IMPORTANT]\r\n> Use the `DBI.nro` and the `translation_XX.bin` files **from this release together**. The translation tables now carry a lookup index that older patched `DBI.nro` builds do not read.\r\n\r\n### 🩹 What is new in this update\r\n- **Thai (TH)** translation added (thanks to @supakiat2018, issue #38), with a 16x16 Thai font supplied by the same author. `translation_th.bin` carries the font and the patched `DBI.nro` loads it, so vowel and tone marks are drawn over the consonant. Thai works with DBI 921 only.\r\n- **Arabic (AR)** translation added (thanks to @isloome, PR #37).\r\n- **Hungarian (HU)** translation added (thanks to @oldman63, PR #36).\r\n- **Activity log:** a translated column header wider than its column (for example the Hungarian `Munkamenetek`) no longer fails with `basic_string::_M_create`. The header keeps all its letters and is centred over its column (issue #35).\r\n- **Font:** the Hungarian letters `ő Ő ű Ű` are redrawn bold, like the rest of the font.\r\n\r\n### 🆕 What changed in DBI 921 (compared with 920)\r\n- **FTP:** a serious bug in the FTP server is fixed (from the DBI author). No other user-visible changes were found in the 921 binary.\r\n- **Translations:** the patch now supports DBI 921; the red `[ERROR]` status (e.g. after \"Waiting for interface to come up:\" in MTP) is translated; the USB \"connect your console to the PC\" prompt fits on one line in Ukrainian, Belarusian, German, French, Lithuanian and Turkish; Ukrainian \"Запустити HTTP сервер...\" matches the FTP item.\r\n- **Activity log:** the column headers (Player / Sessions / Time), the tabs, the month names, the \"[All play",
+   "changelog": "### 🌍 DBI Multilingual Localization (v0.0.124)\r\n![DBI.nro downloads](https://img.shields.io/github/downloads/rashevskyv/DBIPatcher/921/DBI.nro)\r\n\r\n> [!WARNING]\r\n> 🔄 **Release updated on 2026-12-21 13:22 (Kyiv time) (v0.0.124).** Please redownload both `DBI.nro` and `translation_<lang>.bin` for your language.\r\n\r\n\r\nThis release provides translations for **DBI version 921**.\r\n\r\n> [!IMPORTANT]\r\n> Use the `DBI.nro` and the `translation_XX.bin` files **from this release together**. The translation tables now carry a lookup index that older patched `DBI.nro` builds do not read.\r\n\r\n### 🩹 What is new in this update\r\n- **Thai (TH)** translation added (thanks to @supakiat2018, issue #38), with a 16x16 Thai font supplied by the same author. `translation_th.bin` carries the font and the patched `DBI.nro` loads it, so vowel and tone marks are drawn over the consonant. Thai works with DBI 921 only.\r\n- **Arabic (AR)** translation added (thanks to @isloome, PR #37).\r\n- **Hungarian (HU)** translation added (thanks to @oldman63, PR #36).\r\n- **Activity log:** a translated column header wider than its column (for example the Hungarian `Munkamenetek`) no longer fails with `basic_string::_M_create`. The header keeps all its letters and is centred over its column (issue #35).\r\n- **Font:** the Hungarian letters `ő Ő ű Ű` are redrawn bold, like the rest of the font.\r\n\r\n### 🆕 What changed in DBI 921 (compared with 920)\r\n- **FTP:** a serious bug in the FTP server is fixed (from the DBI author). No other user-visible changes were found in the 921 binary.\r\n- **Translations:** the patch now supports DBI 921; the red `[ERROR]` status (e.g. after \"Waiting for interface to come up:\" in MTP) is translated; the USB \"connect your console to the PC\" prompt fits on one line in Ukrainian, Belarusian, German, French, Lithuanian and Turkish; Ukrainian \"Запустити HTTP сервер...\" matches the FTP item.\r\n- **Activity log:** the column headers (Player / Sessions / Time), the tabs, the month names, the \"[All play",
    "url": "https://github.com/rashevskyv/dbipatcher",
    "repo": "rashevskyv/dbipatcher",
    "updated": "2026-10-23",
    "download_url": "https://github.com/rashevskyv/DBIPatcher/releases/download/921/DBI.nro",
    "download_type": "file",
-   "sha256": "4c53bfb61b32f129abd5e1d1ac9c5e72533feef41017b8113c93286bd59b8932",
+   "sha256": "c600be16cc4835129ed28d441e2cfc56a5dbdbe208f2117c4254dd07a041a3ae",
    "filesize": 16637485,
    "extracted": 16637485,
    "files": [
@@ -4002,6 +4002,30 @@
    "description_i18n": {
     "zh-Hans": "Switch 上的非官方 Spotify Connect 客户端。"
    }
+  },
+  {
+   "name": "OrpheusPlayer",
+   "title": "Orpheus",
+   "author": "Orpheus",
+   "version": "1.3.0",
+   "category": "tool",
+   "description": "Orpheus  — Clean-room open-source handheld music player (.nro / libnx) with iPod Click Wheel × Material You UI, auto-rotating portrait mode, bilingual lyrics & lossless FLAC/WAV/AIFF decoding (plus desktop companion builds).",
+   "changelog": "**Orpheus v1.3.0** — Clean-room open-source multi-format media & lossless audio player redesigned in **Onyx Chapters** for **Windows x64** (`Orpheus-v1.3.0-Windows-x64.exe`) and **Nintendo Switch** (`Orpheus-v1.3.0-Switch.nro`).\n\n### What's New in v1.3.0\n- **Onyx Chapters Design System (`DESIGN.md` · `src/onyx_tokens.h`)**:\n  - Unified true-black `#000000` canvas, `#17171A` raised sheets, `#2E2E31` discs & rounded-square keys, `#3D3C41` tracks, pure white `#FFFFFF` as the sole chrome accent, segmented **Notched Rail**, tactile **Dotted Slider**, 16:9 posters & **Hue Card**;\n  - Dedicated Nintendo Switch `1280×720` landscape dual-column redesign (Short Hue Card + `UP NEXT · QUEUE` peek + Click Wheel) alongside `720×1280` portrait iPod mode and Onyx Dark / Onyx Light themes.\n- **Multi-Format Video Playback & True Fullscreen (Desktop + Nintendo Switch)**:\n  - **Desktop (`Windows x64`)**: Hardware Media Foundation + FFmpeg fallback for 19 video formats (`.mp4/.mkv/.mov/.avi/.webm/.flv/.wmv/.ts`…), true OS borderless monitor fullscreen (double-click video, `F`, or `⤢` expand key; auto-hiding HUD), `.srt`/`.vtt` subtitles, `0.5×–2.0×` speed, and drag-and-drop / multi-file import;\n  - **Nintendo Switch (`Orpheus.nro` with `switch-ffmpeg`)**: Static `libavformat/libavcodec/libswscale/libswresample` decoding for `.mp4/.mkv/.mov/.avi/.webm/.flv/.ts/.wmv` + `.m4a/.aac/.opus/.wma/.ape/.wv` directly from `sdmc:/video/` or `sdmc:/music/`, with automatic **`1280×720` edge-to-edge Cinema Fullscreen**, `.srt`/`.vtt` subtitles, auto-hiding Onyx HUD, and full Joy-Con / touch controls.\n- **Pure Foreground Audio Engine**:\n  - Dedicated high-priority (`0x2B`) `libnx` `audout` thread (`4 × 4096` page-aligned buffers) with zero background sysmodule requirements.\n\n> **Independent Clean-Room Notice**: Built with open-source `devkitA64`, `libnx`, `switch-ffmpeg`, `dr_libs`, `stb`, and `Lua 5.4`. Contains no proprietary vendor SDKs, keys, or copyrighted media (see `DISCLAIMER.md`).",
+   "url": "https://github.com/leon-ning-san/orpheusplayer",
+   "repo": "leon-ning-san/orpheusplayer",
+   "updated": "2026-12-01",
+   "download_url": "https://github.com/Leon-Ning-san/OrpheusPlayer/releases/download/v1.3.0/Orpheus-v1.3.0-Switch.nro",
+   "download_type": "file",
+   "sha256": "ddb87f96df6837cab81f9650a162fb834a3e17540e8a7b4090e5de0e8b6a934c",
+   "filesize": 26893553,
+   "extracted": 26893553,
+   "files": [
+    "U: switch/OrpheusPlayer/OrpheusPlayer.nro"
+   ],
+   "icon_url": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/homebrew/icons/OrpheusPlayer.jpg",
+   "license": "MIT",
+   "auto": true,
+   "first_seen": "2026-12-21"
   },
   {
    "name": "ovlSysmodule",
