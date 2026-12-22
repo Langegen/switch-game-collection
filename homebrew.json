@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-22T14:05:32Z",
+ "generated": "2026-12-22T23:09:53Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -4103,6 +4103,30 @@
    "description_i18n": {
     "zh-Hans": "互联网电台播放器，支持收听不同地区的网络广播。"
    }
+  },
+  {
+   "name": "re_tasm-nx",
+   "title": "The Amazing Spider-Man",
+   "author": "DnD",
+   "version": "1.0.0",
+   "category": "game",
+   "description": "Unofficial Nintendo Switch port of The Amazing Spider-Man (Xbox 360), made by static recompilation (ReXGlue) with the reNut deko3d renderer. Bring your own copy of the game: no game files are included.",
+   "changelog": "First public release of the unofficial Nintendo Switch port of The Amazing Spider-Man (Xbox 360).\r\n\r\n**You need your own copy of the game.** The download holds the game's translated program and shaders and title update 2, but not the game's data: copy your disc's files (and any DLC) beside it. See [Installation](https://github.com/daitama/re_tasm-nx#installation).\r\n\r\n### Install\r\n1. **Recommended:** open the [web installer](https://daitama.github.io/re_tasm-nx-installer/) in Chrome or Edge on a PC, choose your game (`.iso` or extracted folder), press **Create re_tasm-nx.zip**, and copy the zip's `switch/` folder to the SD card. It adds the NRO by itself and compiles the shaders ahead of time for much less stutter. It took about 15 minutes on a 12-thread PC, and nothing is uploaded.\r\n   **Or by hand:** download `re_tasm-nx.nro` below and copy it to `sdmc:/switch/re_tasm-nx/`. The first visit to each area then stutters more.\r\n2. If the zip did not include them, copy your disc's files to `sdmc:/switch/re_tasm-nx/game_root/`.\r\n3. Open the NRO once from the Album and press **A** to install its HOME Menu icon, then start the game from that icon. (Sphaira's \"Install Forwarder\" works too.)\r\n\r\n### Good to know\r\n- Controllers: every connected controller plays as player 1, so you can switch between them at any time.\r\n- Settings: in the start menu, or hold **A+B+X+Y+L+R** in game.\r\n- Known issues are in the [README](https://github.com/daitama/re_tasm-nx#known-issues).\r\n\r\nSHA-256 of `re_tasm-nx.nro`: `99e5ab646d28318017962ff56c841701ee6494cf19e45e50c59d4ec7e2fd67d4`",
+   "url": "https://github.com/daitama/re_tasm-nx",
+   "repo": "daitama/re_tasm-nx",
+   "updated": "2026-12-22",
+   "download_url": "https://github.com/daitama/re_tasm-nx/releases/download/v1.0.0/re_tasm-nx.nro",
+   "download_type": "file",
+   "sha256": "99e5ab646d28318017962ff56c841701ee6494cf19e45e50c59d4ec7e2fd67d4",
+   "filesize": 180545881,
+   "extracted": 180545881,
+   "files": [
+    "U: switch/re_tasm-nx/re_tasm-nx.nro"
+   ],
+   "icon_url": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/homebrew/icons/re_tasm-nx.jpg",
+   "license": "GPL-3.0",
+   "auto": true,
+   "first_seen": "2026-12-22"
   },
   {
    "name": "readernx",
