@@ -1,6 +1,6 @@
 # Кандидаты в магазин хоумбрю
 
-Обновлено: 2026-12-21. Чтобы добавить проект, впишите его в `homebrew-sources.json` (раздел `packages`).
+Обновлено: 2026-12-22. Чтобы добавить проект, впишите его в `homebrew-sources.json` (раздел `packages`).
 
 ## Нужна проверка
 
@@ -156,7 +156,7 @@
 | [denpingus/NXCloud](https://github.com/denpingus/NXCloud) | 7 | v0.5.1-beta | 2026-10-23 | nxcloud.nro, nxstream.nro |
 | [deviroyrus/gatefold-foobar2000](https://github.com/deviroyrus/gatefold-foobar2000) | ? | v2.6.3 | 2026-12-16 | foo_gatefold-2.6.3.fb2k-component, Gatefold-Setup-2.6.3.exe, gatefold-theme-2.6.3.zip, SHA256SUMS.txt |
 | [devkitPro/3ds-hbmenu](https://github.com/devkitPro/3ds-hbmenu) | ? | v2.4.4 | 2026-11-01 | 3ds-hbmenu-v2.4.4.zip |
-| [dmhol/onyxshell](https://github.com/dmhol/onyxshell) | 1 | v1.0.381 | 2026-12-19 | onyxcore.nsp, onyxloader.nsp, onyxoverlay.nsp, onyxshell-1.0.381.zip, onyxshell-switcher.nro, onyxshell.nro |
+| [dmhol/onyxshell](https://github.com/dmhol/onyxshell) | 1 | v1.0.382 | 2026-12-21 | onyxcore.nsp, onyxloader.nsp, onyxoverlay.nsp, onyxshell-1.0.382.zip, onyxshell-switcher.nro, onyxshell.nro |
 | [do-kiss/OmniRec](https://github.com/do-kiss/OmniRec) | 1 | v0.9.29 | 2026-12-21 | OmniRec-0.9.29.zip |
 | [dpadninja/realdrift_nx](https://github.com/dpadninja/realdrift_nx) | 1 | v1.5.3 | 2026-11-04 | realdrift_nx-v1.5.3.zip |
 | [drakkan/sftpgo](https://github.com/drakkan/sftpgo) | ? | v2.8.0 | 2026-12-08 | sftpgo-2.8.0-1.aarch64.rpm, sftpgo-2.8.0-1.armv7hl.rpm, sftpgo-2.8.0-1.ppc64le.rpm, sftpgo-2.8.0-1.x86_64.rpm, sftpgo_2. |
