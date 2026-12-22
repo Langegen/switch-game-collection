@@ -1,5 +1,33 @@
 [
     {
+        "title": "Mewgenics (порт на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
+        "size": "5.14 GB",
+        "magnet": "magnet:?xt=urn:btih:F974DEB4A90716D0F326FF77D9C688A886E617EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6954287",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6954287",
+        "year": "2026",
+        "genre": "• Strategy, Roguelike, Tactical RPG",
+        "developer": "• Edmund McMillen, Tyler Glaiel",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "Multi [MULTI]",
+        "voice_lang": "Английская",
+        "performance": "Да",
+        "multiplayer": "Нет",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6954287.jpg",
+        "screenshots": [
+            "https://i8.imageban.ru/thumbs/2026.12.22/988efe27a431fe6af10e4b6f919fdf8c.jpg",
+            "https://i2.imageban.ru/thumbs/2026.12.22/c42e766a070ad8b058e9178c7e5357a7.jpg",
+            "https://i3.imageban.ru/thumbs/2026.12.22/8e4442325f3826e2bdd1c2b8653700fb.jpg",
+            "https://i6.imageban.ru/thumbs/2026.12.22/d10f280845aa920b09ec265993989ec9.jpg",
+            "https://i3.imageban.ru/thumbs/2026.12.22/9cc5d236631877c877a923e5b1b27191.jpg",
+            "https://i5.imageban.ru/thumbs/2026.12.22/02ebc2d824ac668f02dbeca640b80519.jpg"
+        ],
+        "description": "Ультимативный пошаговый селекционный кошачий тактический роуглайт! Новое детище Эдмунда МакМиллена (The Binding of Isaac, Super Meat Boy) и Тайлера Глаэля (Closure, The End Is Nigh) — глубокий тактический легаси-роуглайт. Что, если вывести целую армию усатых воинов и послать их в тактические приключения на поиски еды, денег и прочих несметных богатств?\nДобро пожаловать в Захолустье, где в собственном доме вы каждый божий день будете собирать команду котиков из вечно множащегося помёта и надевать на них классовые ошейники (боец, танк, маг и прочие). А затем отсылать эту мурчащую ораву мутантов прорываться через битвы, полные пошаговой тактики, мощных комбо и реактивного окружения. Каждый забег — это загадка, которую можно разгадать при помощи более 1000 уникальных способностей (по 75 на класс), 900 предметов и множества взаимодействий с окружением. Ваши пушные друзья возвращаются домой с боевыми шрамами и опытом (а иногда и парой новых голов!). Развивайте странные навыки и мутации, химичьте с родословной, играйте в генную лотерею и выводите ещё более необычных и мощных кошачьих для ваших новых похождений.\nРелиз основан на дампе Исходный дамп Mewgenics",
+        "title_id": null,
+        "version": "1.1.21220"
+    },
+    {
         "title": "Angry Birds Trilogy [NRO][ENG]",
         "size": "1.27 GB",
         "magnet": "magnet:?xt=urn:btih:706F7FDDE09B00A07DDD76D9DC999C9C73735615&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
