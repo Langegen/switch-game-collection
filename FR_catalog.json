@@ -1,5 +1,32 @@
 [
     {
+        "title": "Angry Birds Trilogy [NRO][ENG]",
+        "size": "1.27 GB",
+        "magnet": "magnet:?xt=urn:btih:706F7FDDE09B00A07DDD76D9DC999C9C73735615&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6956003",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6956003",
+        "year": "2012",
+        "genre": "Puzzle, Homebrew",
+        "developer": "Rovio Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Anglais [ENG]",
+        "voice_lang": "Unknown",
+        "performance": "Oui (sur 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "Non",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6956003.jpg",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1222/a9/a1b8bc743f945e3f4ed3c98162608fa9.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1222/19/9699fc1fd098e28e5624848b1f6d3719.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1222/1e/0117f96e7dda20711cf43d855a90461e.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1222/40/8dbea7319d0d5b88d805105e741ff040.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1222/4f/37929645cd04efd954b212785f0f794f.jpeg"
+        ],
+        "description": "Angry Birds Trilogy est une collection de jeux informatiques de réflexion physique développés par Rovio Entertainment et publiés par Activision en 2012. La collection comprend trois jeux de la série - Angry Birds, Angry Birds Seasons et Angry Birds Rio. L'édition propose des graphismes améliorés, des niveaux supplémentaires et des commandes adaptées aux consoles de jeux. La base du gameplay consiste à lancer des oiseaux avec une fronde pour détruire diverses structures et détruire les adversaires.",
+        "title_id": null,
+        "version": "1.0"
+    },
+    {
         "title": "Project Gotham Racing 4 (portage Project Gotham c X360) [NSP][RUS/Multi12]",
         "size": "5.21 GB",
         "magnet": "magnet:?xt=urn:btih:B942114BC06C6E01434AB10BCE08F1F17A0FC9BA&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
@@ -12,14 +39,14 @@
         "image_format": "NSP",
         "interface_lang": "Russe [RUS]",
         "voice_lang": "Russe",
-        "performance": "Мультиплеер: Нет",
+        "performance": "Multijoueur : Non",
         "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6953935.jpg",
         "screenshots": [
             "https://i7.imageban.ru/thumbs/2026.11.17/81adb8d0576d271823e7c2f84f6b8d33.jpg",
             "https://i3.imageban.ru/thumbs/2026.11.17/4d40bfeccb5963580a02cb40ad66d4e5.jpg"
         ],
-        "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
+        "description": "Les courses sont créées pour ceux qui n'ont pas peur de prendre des risques et sont prêts à voler face au vent à une vitesse incroyable. Si vous faites partie de ces casse-cou, alors le nouveau volet de la célèbre série Project Gotham Racing est votre choix. La prochaine étape dans l'évolution des courses du célèbre studio Bizarre Creations amène le genre des courses à un nouveau niveau. Plaisir, admiration, vitesses exorbitantes, sentiment de danger, excitation de la compétition et goût enivrant de la victoire - tout cela est mélangé dans le cocktail pétillant de PGR 4. Les conditions météorologiques en constante évolution vous font serrer le volant jusqu'à ce que vos articulations vous fassent mal, et les virages serrés provoquent des surcharges cosmiques. Êtes-vous prêt à vous précipiter dans les rues sous le grondement assourdissant du tonnerre, les éclairs et les jets d’eau jaillissant du ciel ?",
         "title_id": null
     },
     {
@@ -696,8 +723,8 @@
     },
     {
         "title": "Forza Horizon (homebrew) [NRO][RUS/ENG]",
-        "size": "7.51 GB",
-        "magnet": "magnet:?xt=urn:btih:36200E1BF337FA775FA3DF78A7A190C70774F6F0&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "size": "7.53 GB",
+        "magnet": "magnet:?xt=urn:btih:6CEE73B4871BA0D3675A277BA7B61C63209F2AF5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945685",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
         "year": "2012",
@@ -717,7 +744,7 @@
         ],
         "description": "Un port natif non officiel (FH1-nx) de la course d'arcade culte Forza Horizon de Xbox 360 à Nintendo Switch, créé par recompilation statique avec son propre moteur de rendu graphique.\nLe jeu se déroule dans le Colorado lors du grand festival automobile Horizon. Le joueur devra se frayer un chemin depuis le bas du classement jusqu'au titre de champion du festival, en participant à des courses de rue, des courses de démonstration contre des avions et des hélicoptères, ainsi qu'en explorant un monde ouvert avec un changement d'heure dynamique et une vaste flotte de véhicules.",
         "title_id": null,
-        "version": "0.2.1"
+        "version": "0.3.0"
     },
     {
         "title": "The Wolf Among Us Remastered [NSP][ENG]",

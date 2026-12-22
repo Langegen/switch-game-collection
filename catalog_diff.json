@@ -1,10 +1,62 @@
 {
   "version": 1,
-  "generated_at": 1797882544,
+  "generated_at": 1797909338,
   "window_hours": 72,
   "deleted_topic_ids": [],
   "added_or_updated": {
     "ru": [
+      {
+        "title": "Angry Birds Trilogy [NRO][ENG]",
+        "size": "1.27 GB",
+        "magnet": "magnet:?xt=urn:btih:706F7FDDE09B00A07DDD76D9DC999C9C73735615&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6956003",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6956003",
+        "year": "2012",
+        "genre": "Puzzle, Homebrew",
+        "developer": "Rovio Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Английский [ENG]",
+        "voice_lang": "Unknown",
+        "performance": "Да (на 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "Нет",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6956003.jpg",
+        "screenshots": [
+          "https://i129.fastpic.org/thumb/2026/1222/a9/a1b8bc743f945e3f4ed3c98162608fa9.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/19/9699fc1fd098e28e5624848b1f6d3719.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/1e/0117f96e7dda20711cf43d855a90461e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/40/8dbea7319d0d5b88d805105e741ff040.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/4f/37929645cd04efd954b212785f0f794f.jpeg"
+        ],
+        "description": "Angry Birds Trilogy — сборник компьютерных игр в жанре физической головоломки, разработанный Rovio Entertainment и выпущенный компанией Activision в 2012 году. В состав сборника входят три игры серии — Angry Birds, Angry Birds Seasons и Angry Birds Rio. Издание отличается улучшенной графикой, дополнительными уровнями и адаптированным для игровых консолей управлением. Основу игрового процесса составляет запуск птиц из рогатки для разрушения различных конструкций и уничтожения противников.",
+        "title_id": null,
+        "version": "1.0"
+      },
+      {
+        "title": "Forza Horizon (хоумбрю) [NRO][RUS/ENG]",
+        "size": "7.53 GB",
+        "magnet": "magnet:?xt=urn:btih:6CEE73B4871BA0D3675A277BA7B61C63209F2AF5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6945685",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
+        "year": "2012",
+        "genre": "Racing, Arcade, Homebrew",
+        "developer": "Playground Games, Turn 10 Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Русский (официальный лицензионный перевод Microsoft), Английский [RUS/ENG]",
+        "voice_lang": "русская (официальный дубляж Microsoft), английская",
+        "performance": "Да (на 19.0.1, ultra 2.7)",
+        "multiplayer": "нет",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
+        "screenshots": [
+          "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
+          "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
+          "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
+        ],
+        "description": "Неофициальный нативный порт (FH1-nx) культовой аркадной гонки Forza Horizon с Xbox 360 на Nintendo Switch, созданный методом статической рекомпиляции с собственным графическим рендерером.\nДействие игры разворачивается в штате Колорадо во время масштабного автомобильного фестиваля Horizon. Игроку предстоит пробиться с самого низа рейтинга до звания чемпиона фестиваля, участвуя в уличных гонках, показательных заездах против самолетов и вертолетов, а также исследуя открытый мир с динамической сменой времени суток и обширным автопарком.",
+        "title_id": null,
+        "version": "0.3.0"
+      },
       {
         "title": "Project Gotham Racing 4 (порт Project Gotham с X360) [NSP][RUS/Multi12]",
         "size": "5.21 GB",
@@ -55,11 +107,40 @@
         "description": "Grand Theft Auto V (сокр. — GTA V или GTA 5) — компьютерная игра в жанре приключенческого экшена с открытым миром, разработанная компанией Rockstar North и изданная Rockstar Games. Является пятнадцатой по счёту игрой серии Grand Theft Auto и следующей крупной игрой после Grand Theft Auto IV, выпущенной в 2008 году[9]. Изначально Grand Theft Auto V была выпущена для игровых консолей PlayStation 3 и Xbox 360 в 2013 году, в 2014 году переиздана для PlayStation 4 и Xbox One, в 2015 году для Windows и в 2022 году для PlayStation 5 и Xbox Series X/S. В России и СНГ издателем Grand Theft Auto V выступила компания «1С-СофтКлаб».\nДействие игры происходит в вымышленном штате Сан-Андреас, прообразом которого послужила Южная Калифорния. Сюжет в однопользовательском режиме строится вокруг приключений троих грабителей, устраивающих всё более дерзкие ограбления и противостоящих как организованной преступности, так и правоохранительным ведомствам. В процессе игры игрок управляет выбранным персонажем в режиме от первого или от третьего лица; персонаж может свободно передвигаться по обширному миру игры как пешком, так и на автомобилях и других видах транспорта. Особенностью Grand Theft Auto V по сравнению с другими играми серии является возможность переключаться между персонажами в любой момент, как во время выполнения заданий, так и вне их. Многие задания игры связаны с ограблениями и угоном автомобилей; при этом игровой персонаж может участвовать в перестрелках и погонях. Grand Theft Auto Online представляет собой встроенный многопользовательский онлайн-режим, поддерживающий до 30 игроков одновременно — для них предлагаются как кооперативные, так и соревновательные задания.",
         "title_id": null,
         "version": "0.1.2"
+      }
+    ],
+    "en": [
+      {
+        "title": "Angry Birds Trilogy [NRO][ENG]",
+        "size": "1.27 GB",
+        "magnet": "magnet:?xt=urn:btih:706F7FDDE09B00A07DDD76D9DC999C9C73735615&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6956003",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6956003",
+        "year": "2012",
+        "genre": "Puzzle, Homebrew",
+        "developer": "Rovio Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "English [ENG]",
+        "voice_lang": "Unknown",
+        "performance": "Yes (on 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6956003.jpg",
+        "screenshots": [
+          "https://i129.fastpic.org/thumb/2026/1222/a9/a1b8bc743f945e3f4ed3c98162608fa9.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/19/9699fc1fd098e28e5624848b1f6d3719.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/1e/0117f96e7dda20711cf43d855a90461e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/40/8dbea7319d0d5b88d805105e741ff040.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/4f/37929645cd04efd954b212785f0f794f.jpeg"
+        ],
+        "description": "Angry Birds Trilogy is a collection of physics puzzle computer games developed by Rovio Entertainment and published by Activision in 2012. The collection includes three games in the series - Angry Birds, Angry Birds Seasons and Angry Birds Rio. The edition features improved graphics, additional levels and controls adapted for game consoles. The basis of the gameplay is launching birds from a slingshot to destroy various structures and destroy opponents.",
+        "title_id": null,
+        "version": "1.0"
       },
       {
-        "title": "Forza Horizon (хоумбрю) [NRO][RUS/ENG]",
-        "size": "7.51 GB",
-        "magnet": "magnet:?xt=urn:btih:36200E1BF337FA775FA3DF78A7A190C70774F6F0&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "title": "Forza Horizon (homebrew) [NRO][RUS/ENG]",
+        "size": "7.53 GB",
+        "magnet": "magnet:?xt=urn:btih:6CEE73B4871BA0D3675A277BA7B61C63209F2AF5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945685",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
         "year": "2012",
@@ -67,22 +148,20 @@
         "developer": "Playground Games, Turn 10 Studios",
         "publisher": "Unknown",
         "image_format": "NRO",
-        "interface_lang": "Русский (официальный лицензионный перевод Microsoft), Английский [RUS/ENG]",
-        "voice_lang": "русская (официальный дубляж Microsoft), английская",
-        "performance": "Да (на 19.0.1, ultra 2.7)",
-        "multiplayer": "нет",
+        "interface_lang": "Russian (official licensed translation by Microsoft), English [RUS/ENG]",
+        "voice_lang": "Russian (official Microsoft dubbing), English",
+        "performance": "Yes (on 19.0.1, ultra 2.7)",
+        "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
         "screenshots": [
           "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
           "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
           "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
         ],
-        "description": "Неофициальный нативный порт (FH1-nx) культовой аркадной гонки Forza Horizon с Xbox 360 на Nintendo Switch, созданный методом статической рекомпиляции с собственным графическим рендерером.\nДействие игры разворачивается в штате Колорадо во время масштабного автомобильного фестиваля Horizon. Игроку предстоит пробиться с самого низа рейтинга до звания чемпиона фестиваля, участвуя в уличных гонках, показательных заездах против самолетов и вертолетов, а также исследуя открытый мир с динамической сменой времени суток и обширным автопарком.",
+        "description": "An unofficial native port (FH1-nx) of the cult arcade race Forza Horizon from Xbox 360 to Nintendo Switch, created by static recompilation with its own graphics renderer.\nThe game takes place in Colorado during the massive Horizon car festival. The player will have to fight his way from the very bottom of the rankings to the title of festival champion, participating in street races, demonstration races against airplanes and helicopters, as well as exploring an open world with a dynamic change of time of day and an extensive fleet of vehicles.",
         "title_id": null,
-        "version": "0.2.1"
-      }
-    ],
-    "en": [
+        "version": "0.3.0"
+      },
       {
         "title": "Project Gotham Racing 4 (port Project Gotham c X360) [NSP][RUS/Multi12]",
         "size": "5.21 GB",
@@ -133,11 +212,40 @@
         "description": "Grand Theft Auto V (abbreviated as GTA V or GTA 5) is an open-world action-adventure computer game developed by Rockstar North and published by Rockstar Games. It is the fifteenth game in the Grand Theft Auto series and the next major game after Grand Theft Auto IV, released in 2008.[9] Grand Theft Auto V was originally released for the PlayStation 3 and Xbox 360 game consoles in 2013, re-released in 2014 for the PlayStation 4 and Xbox One, in 2015 for Windows, and in 2022 for the PlayStation 5 and Xbox Series X/S. In Russia and the CIS, the publisher of Grand Theft Auto V was the company 1C-SoftClub.\nThe game takes place in the fictional state of San Andreas, based on Southern California. The single-player storyline revolves around the adventures of three robbers who stage increasingly daring heists and confront both organized crime and law enforcement agencies. During the game, the player controls the selected character in first or third person mode; The character can move freely throughout the vast world of the game, both on foot and in cars and other modes of transport. What sets Grand Theft Auto V apart from other games in the series is the ability to switch between characters at any time, both during and outside of missions. Many of the game's missions involve robberies and car thefts; at the same time, the game character can participate in shootouts and chases. Grand Theft Auto Online features built-in online multiplayer that supports up to 30 simultaneous players, offering both co-op and competitive missions.",
         "title_id": null,
         "version": "0.1.2"
+      }
+    ],
+    "es": [
+      {
+        "title": "Angry Birds Trilogy [NRO][ENG]",
+        "size": "1.27 GB",
+        "magnet": "magnet:?xt=urn:btih:706F7FDDE09B00A07DDD76D9DC999C9C73735615&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6956003",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6956003",
+        "year": "2012",
+        "genre": "Puzzle, Homebrew",
+        "developer": "Rovio Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Inglés [ENG]",
+        "voice_lang": "Unknown",
+        "performance": "Sí (en 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6956003.jpg",
+        "screenshots": [
+          "https://i129.fastpic.org/thumb/2026/1222/a9/a1b8bc743f945e3f4ed3c98162608fa9.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/19/9699fc1fd098e28e5624848b1f6d3719.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/1e/0117f96e7dda20711cf43d855a90461e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/40/8dbea7319d0d5b88d805105e741ff040.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/4f/37929645cd04efd954b212785f0f794f.jpeg"
+        ],
+        "description": "Angry Birds Trilogy es una colección de juegos de computadora de rompecabezas de física desarrollados por Rovio Entertainment y publicados por Activision en 2012. La colección incluye tres juegos de la serie: Angry Birds, Angry Birds Seasons y Angry Birds Rio. La edición presenta gráficos mejorados, niveles adicionales y controles adaptados para consolas de juegos. La base del juego es lanzar pájaros con una honda para destruir varias estructuras y destruir a los oponentes.",
+        "title_id": null,
+        "version": "1.0"
       },
       {
         "title": "Forza Horizon (homebrew) [NRO][RUS/ENG]",
-        "size": "7.51 GB",
-        "magnet": "magnet:?xt=urn:btih:36200E1BF337FA775FA3DF78A7A190C70774F6F0&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "size": "7.53 GB",
+        "magnet": "magnet:?xt=urn:btih:6CEE73B4871BA0D3675A277BA7B61C63209F2AF5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945685",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
         "year": "2012",
@@ -145,9 +253,9 @@
         "developer": "Playground Games, Turn 10 Studios",
         "publisher": "Unknown",
         "image_format": "NRO",
-        "interface_lang": "Russian (official licensed translation by Microsoft), English [RUS/ENG]",
-        "voice_lang": "Russian (official Microsoft dubbing), English",
-        "performance": "Yes (on 19.0.1, ultra 2.7)",
+        "interface_lang": "Ruso (traducción oficial con licencia de Microsoft), Inglés [RUS/ENG]",
+        "voice_lang": "Ruso (doblaje oficial de Microsoft), Inglés",
+        "performance": "Sí (en 19.0.1, ultra 2.7)",
         "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
         "screenshots": [
@@ -155,12 +263,10 @@
           "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
           "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
         ],
-        "description": "An unofficial native port (FH1-nx) of the cult arcade race Forza Horizon from Xbox 360 to Nintendo Switch, created by static recompilation with its own graphics renderer.\nThe game takes place in Colorado during the massive Horizon car festival. The player will have to fight his way from the very bottom of the rankings to the title of festival champion, participating in street races, demonstration races against airplanes and helicopters, as well as exploring an open world with a dynamic change of time of day and an extensive fleet of vehicles.",
+        "description": "Un port nativo no oficial (FH1-nx) de la carrera arcade de culto Forza Horizon de Xbox 360 a Nintendo Switch, creado mediante recompilación estática con su propio renderizador de gráficos.\nEl juego tiene lugar en Colorado durante el enorme festival de coches Horizon. El jugador tendrá que abrirse camino desde lo más bajo de la clasificación hasta el título de campeón del festival, participando en carreras callejeras, carreras de demostración contra aviones y helicópteros, además de explorar un mundo abierto con un cambio dinámico de hora del día y una extensa flota de vehículos.",
         "title_id": null,
-        "version": "0.2.1"
-      }
-    ],
-    "es": [
+        "version": "0.3.0"
+      },
       {
         "title": "Project Gotham Racing 4 (port Project Gotham c X360) [NSP][RUS/Multi12]",
         "size": "5.21 GB",
@@ -211,11 +317,40 @@
         "description": "Grand Theft Auto V (abreviado como GTA V o GTA 5) es un juego de computadora de acción y aventuras de mundo abierto desarrollado por Rockstar North y publicado por Rockstar Games. Es el decimoquinto juego de la serie Grand Theft Auto y el siguiente juego importante después de Grand Theft Auto IV, lanzado en 2008.[9] Grand Theft Auto V se lanzó originalmente para las consolas de juegos PlayStation 3 y Xbox 360 en 2013, se relanzó en 2014 para PlayStation 4 y Xbox One, en 2015 para Windows y en 2022 para PlayStation 5 y Xbox Series X/S. En Rusia y la CEI, el editor de Grand Theft Auto V fue la empresa 1C-SoftClub.\nEl juego tiene lugar en el estado ficticio de San Andreas, basado en el sur de California. La historia para un jugador gira en torno a las aventuras de tres ladrones que organizan atracos cada vez más atrevidos y se enfrentan tanto al crimen organizado como a las fuerzas del orden. Durante el juego, el jugador controla al personaje seleccionado en modo de primera o tercera persona; El personaje puede moverse libremente por el vasto mundo del juego, tanto a pie como en coches y otros medios de transporte. Lo que diferencia a Grand Theft Auto V de otros juegos de la serie es la capacidad de cambiar de personaje en cualquier momento, tanto durante como fuera de las misiones. Muchas de las misiones del juego implican robos y robos de coches; Al mismo tiempo, el personaje del juego puede participar en tiroteos y persecuciones. Grand Theft Auto Online presenta un modo multijugador en línea integrado que admite hasta 30 jugadores simultáneos y ofrece misiones tanto cooperativas como competitivas.",
         "title_id": null,
         "version": "0.1.2"
+      }
+    ],
+    "fr": [
+      {
+        "title": "Angry Birds Trilogy [NRO][ENG]",
+        "size": "1.27 GB",
+        "magnet": "magnet:?xt=urn:btih:706F7FDDE09B00A07DDD76D9DC999C9C73735615&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6956003",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6956003",
+        "year": "2012",
+        "genre": "Puzzle, Homebrew",
+        "developer": "Rovio Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Anglais [ENG]",
+        "voice_lang": "Unknown",
+        "performance": "Oui (sur 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "Non",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6956003.jpg",
+        "screenshots": [
+          "https://i129.fastpic.org/thumb/2026/1222/a9/a1b8bc743f945e3f4ed3c98162608fa9.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/19/9699fc1fd098e28e5624848b1f6d3719.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/1e/0117f96e7dda20711cf43d855a90461e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/40/8dbea7319d0d5b88d805105e741ff040.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/4f/37929645cd04efd954b212785f0f794f.jpeg"
+        ],
+        "description": "Angry Birds Trilogy est une collection de jeux informatiques de réflexion physique développés par Rovio Entertainment et publiés par Activision en 2012. La collection comprend trois jeux de la série - Angry Birds, Angry Birds Seasons et Angry Birds Rio. L'édition propose des graphismes améliorés, des niveaux supplémentaires et des commandes adaptées aux consoles de jeux. La base du gameplay consiste à lancer des oiseaux avec une fronde pour détruire diverses structures et détruire les adversaires.",
+        "title_id": null,
+        "version": "1.0"
       },
       {
         "title": "Forza Horizon (homebrew) [NRO][RUS/ENG]",
-        "size": "7.51 GB",
-        "magnet": "magnet:?xt=urn:btih:36200E1BF337FA775FA3DF78A7A190C70774F6F0&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "size": "7.53 GB",
+        "magnet": "magnet:?xt=urn:btih:6CEE73B4871BA0D3675A277BA7B61C63209F2AF5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945685",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
         "year": "2012",
@@ -223,22 +358,20 @@
         "developer": "Playground Games, Turn 10 Studios",
         "publisher": "Unknown",
         "image_format": "NRO",
-        "interface_lang": "Ruso (traducción oficial con licencia de Microsoft), Inglés [RUS/ENG]",
-        "voice_lang": "Ruso (doblaje oficial de Microsoft), Inglés",
-        "performance": "Sí (en 19.0.1, ultra 2.7)",
-        "multiplayer": "No",
+        "interface_lang": "Russe (traduction officielle sous licence par Microsoft), Anglais [RUS/ENG]",
+        "voice_lang": "Russe (doublage officiel de Microsoft), Anglais",
+        "performance": "Oui (sur 19.0.1, ultra 2.7)",
+        "multiplayer": "Non",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
         "screenshots": [
           "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
           "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
           "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
         ],
-        "description": "Un port nativo no oficial (FH1-nx) de la carrera arcade de culto Forza Horizon de Xbox 360 a Nintendo Switch, creado mediante recompilación estática con su propio renderizador de gráficos.\nEl juego tiene lugar en Colorado durante el enorme festival de coches Horizon. El jugador tendrá que abrirse camino desde lo más bajo de la clasificación hasta el título de campeón del festival, participando en carreras callejeras, carreras de demostración contra aviones y helicópteros, además de explorar un mundo abierto con un cambio dinámico de hora del día y una extensa flota de vehículos.",
+        "description": "Un port natif non officiel (FH1-nx) de la course d'arcade culte Forza Horizon de Xbox 360 à Nintendo Switch, créé par recompilation statique avec son propre moteur de rendu graphique.\nLe jeu se déroule dans le Colorado lors du grand festival automobile Horizon. Le joueur devra se frayer un chemin depuis le bas du classement jusqu'au titre de champion du festival, en participant à des courses de rue, des courses de démonstration contre des avions et des hélicoptères, ainsi qu'en explorant un monde ouvert avec un changement d'heure dynamique et une vaste flotte de véhicules.",
         "title_id": null,
-        "version": "0.2.1"
-      }
-    ],
-    "fr": [
+        "version": "0.3.0"
+      },
       {
         "title": "Project Gotham Racing 4 (portage Project Gotham c X360) [NSP][RUS/Multi12]",
         "size": "5.21 GB",
@@ -289,11 +422,40 @@
         "description": "Grand Theft Auto V (en abrégé GTA V ou GTA 5) est un jeu informatique d'action-aventure en monde ouvert développé par Rockstar North et publié par Rockstar Games. Il s'agit du quinzième jeu de la série Grand Theft Auto et du prochain jeu majeur après Grand Theft Auto IV, sorti en 2008.[9] Grand Theft Auto V est initialement sorti sur les consoles de jeu PlayStation 3 et Xbox 360 en 2013, réédité en 2014 pour la PlayStation 4 et la Xbox One, en 2015 pour Windows et en 2022 pour la PlayStation 5 et la Xbox Series X/S. En Russie et dans la CEI, l'éditeur de Grand Theft Auto V était la société 1C-SoftClub.\nLe jeu se déroule dans l'État fictif de San Andreas, basé en Californie du Sud. Le scénario solo tourne autour des aventures de trois voleurs qui organisent des braquages ​​​​de plus en plus audacieux et affrontent à la fois le crime organisé et les forces de l'ordre. Pendant le jeu, le joueur contrôle le personnage sélectionné en mode première ou troisième personne ; Le personnage peut se déplacer librement dans le vaste monde du jeu, aussi bien à pied qu'en voiture et autres modes de transport. Ce qui distingue Grand Theft Auto V des autres jeux de la série, c'est la possibilité de basculer entre les personnages à tout moment, pendant et en dehors des missions. De nombreuses missions du jeu impliquent des vols et des vols de voitures ; en même temps, le personnage du jeu peut participer à des fusillades et à des poursuites. Grand Theft Auto Online propose un mode multijoueur en ligne intégré prenant en charge jusqu'à 30 joueurs simultanés, proposant des missions coopératives et compétitives.",
         "title_id": null,
         "version": "0.1.2"
+      }
+    ],
+    "de": [
+      {
+        "title": "Angry Birds Trilogy [NRO][ENG]",
+        "size": "1.27 GB",
+        "magnet": "magnet:?xt=urn:btih:706F7FDDE09B00A07DDD76D9DC999C9C73735615&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6956003",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6956003",
+        "year": "2012",
+        "genre": "Puzzle, Homebrew",
+        "developer": "Rovio Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Englisch [ENG]",
+        "voice_lang": "Unknown",
+        "performance": "Ja (auf 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "Nein",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6956003.jpg",
+        "screenshots": [
+          "https://i129.fastpic.org/thumb/2026/1222/a9/a1b8bc743f945e3f4ed3c98162608fa9.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/19/9699fc1fd098e28e5624848b1f6d3719.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/1e/0117f96e7dda20711cf43d855a90461e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/40/8dbea7319d0d5b88d805105e741ff040.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/4f/37929645cd04efd954b212785f0f794f.jpeg"
+        ],
+        "description": "Angry Birds Trilogy ist eine Sammlung physikalischer Puzzle-Computerspiele, die von Rovio Entertainment entwickelt und 2012 von Activision veröffentlicht wurde. Die Sammlung umfasst drei Spiele der Serie – Angry Birds, Angry Birds Seasons und Angry Birds Rio. Die Edition bietet verbesserte Grafiken, zusätzliche Level und eine für Spielekonsolen angepasste Steuerung. Die Grundlage des Spiels besteht darin, Vögel mit einer Schleuder abzufeuern, um verschiedene Strukturen zu zerstören und Gegner zu vernichten.",
+        "title_id": null,
+        "version": "1.0"
       },
       {
-        "title": "Forza Horizon (homebrew) [NRO][RUS/ENG]",
-        "size": "7.51 GB",
-        "magnet": "magnet:?xt=urn:btih:36200E1BF337FA775FA3DF78A7A190C70774F6F0&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "title": "Forza Horizon (Homebrew) [NRO][RUS/ENG]",
+        "size": "7.53 GB",
+        "magnet": "magnet:?xt=urn:btih:6CEE73B4871BA0D3675A277BA7B61C63209F2AF5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945685",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
         "year": "2012",
@@ -301,22 +463,20 @@
         "developer": "Playground Games, Turn 10 Studios",
         "publisher": "Unknown",
         "image_format": "NRO",
-        "interface_lang": "Russe (traduction officielle sous licence par Microsoft), Anglais [RUS/ENG]",
-        "voice_lang": "Russe (doublage officiel de Microsoft), Anglais",
-        "performance": "Oui (sur 19.0.1, ultra 2.7)",
-        "multiplayer": "Non",
+        "interface_lang": "Russisch (offizielle lizenzierte Übersetzung von Microsoft), Englisch [RUS/ENG]",
+        "voice_lang": "Russisch (offizieller Microsoft-Dub), Englisch",
+        "performance": "Ja (auf 19.0.1, ultra 2.7)",
+        "multiplayer": "Nein",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
         "screenshots": [
           "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
           "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
           "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
         ],
-        "description": "Un port natif non officiel (FH1-nx) de la course d'arcade culte Forza Horizon de Xbox 360 à Nintendo Switch, créé par recompilation statique avec son propre moteur de rendu graphique.\nLe jeu se déroule dans le Colorado lors du grand festival automobile Horizon. Le joueur devra se frayer un chemin depuis le bas du classement jusqu'au titre de champion du festival, en participant à des courses de rue, des courses de démonstration contre des avions et des hélicoptères, ainsi qu'en explorant un monde ouvert avec un changement d'heure dynamique et une vaste flotte de véhicules.",
+        "description": "Eine inoffizielle native Portierung (FH1-nx) des Kult-Arcade-Rennens Forza Horizon von Xbox 360 auf Nintendo Switch, erstellt durch statische Neukompilierung mit einem eigenen Grafik-Renderer.\nDas Spiel findet in Colorado während des großen Horizon-Autofestivals statt. Der Spieler muss sich von ganz unten in der Rangliste bis zum Titel des Festivalmeisters kämpfen, indem er an Straßenrennen, Demonstrationsrennen gegen Flugzeuge und Hubschrauber teilnimmt und eine offene Welt mit einem dynamischen Wechsel der Tageszeit und einer umfangreichen Fahrzeugflotte erkundet.",
         "title_id": null,
-        "version": "0.2.1"
-      }
-    ],
-    "de": [
+        "version": "0.3.0"
+      },
       {
         "title": "Project Gotham Racing 4 (Port Project Gotham c X360) [NSP][RUS/Multi12]",
         "size": "5.21 GB",
@@ -367,11 +527,40 @@
         "description": "Grand Theft Auto V (abgekürzt als GTA V oder GTA 5) ist ein Open-World-Action-Adventure-Computerspiel, das von Rockstar North entwickelt und von Rockstar Games veröffentlicht wurde. Es ist das fünfzehnte Spiel der Grand Theft Auto-Reihe und das nächste große Spiel nach Grand Theft Auto IV, das 2008 veröffentlicht wurde.[9] Grand Theft Auto V wurde ursprünglich 2013 für die Spielekonsolen PlayStation 3 und Xbox 360 veröffentlicht, 2014 für PlayStation 4 und Xbox One, 2015 für Windows und 2022 für PlayStation 5 und Xbox Series X/S erneut veröffentlicht. In Russland und der GUS war 1C-SoftClub der Herausgeber von Grand Theft Auto V.\nDas Spiel findet im fiktiven Bundesstaat San Andreas statt, der an Südkalifornien angelehnt ist. Die Einzelspieler-Story dreht sich um die Abenteuer dreier Räuber, die immer gewagtere Raubüberfälle verüben und sich sowohl der organisierten Kriminalität als auch den Strafverfolgungsbehörden stellen. Während des Spiels steuert der Spieler den ausgewählten Charakter im Ego- oder Third-Person-Modus; Der Charakter kann sich frei in der riesigen Welt des Spiels bewegen, sowohl zu Fuß als auch in Autos und anderen Transportmitteln. Was Grand Theft Auto V von anderen Spielen der Serie unterscheidet, ist die Möglichkeit, jederzeit zwischen den Charakteren zu wechseln, sowohl während als auch außerhalb von Missionen. Viele Missionen des Spiels beinhalten Raubüberfälle und Autodiebstähle. Gleichzeitig kann der Spielcharakter an Schießereien und Verfolgungsjagden teilnehmen. Grand Theft Auto Online verfügt über einen integrierten Online-Mehrspielermodus, der bis zu 30 gleichzeitige Spieler unterstützt und sowohl Koop- als auch Wettbewerbsmissionen bietet.",
         "title_id": null,
         "version": "0.1.2"
+      }
+    ],
+    "it": [
+      {
+        "title": "Angry Birds Trilogy [NRO][ENG]",
+        "size": "1.27 GB",
+        "magnet": "magnet:?xt=urn:btih:706F7FDDE09B00A07DDD76D9DC999C9C73735615&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6956003",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6956003",
+        "year": "2012",
+        "genre": "Puzzle, Homebrew",
+        "developer": "Rovio Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Inglese [ENG]",
+        "voice_lang": "Unknown",
+        "performance": "Sì (su 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6956003.jpg",
+        "screenshots": [
+          "https://i129.fastpic.org/thumb/2026/1222/a9/a1b8bc743f945e3f4ed3c98162608fa9.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/19/9699fc1fd098e28e5624848b1f6d3719.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/1e/0117f96e7dda20711cf43d855a90461e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/40/8dbea7319d0d5b88d805105e741ff040.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/4f/37929645cd04efd954b212785f0f794f.jpeg"
+        ],
+        "description": "Angry Birds Trilogy è una raccolta di giochi per computer puzzle di fisica sviluppati da Rovio Entertainment e pubblicati da Activision nel 2012. La raccolta comprende tre giochi della serie: Angry Birds, Angry Birds Seasons e Angry Birds Rio. L'edizione presenta una grafica migliorata, livelli aggiuntivi e controlli adattati per le console di gioco. La base del gioco è lanciare uccelli con una fionda per distruggere varie strutture e annientare gli avversari.",
+        "title_id": null,
+        "version": "1.0"
       },
       {
-        "title": "Forza Horizon (Homebrew) [NRO][RUS/ENG]",
-        "size": "7.51 GB",
-        "magnet": "magnet:?xt=urn:btih:36200E1BF337FA775FA3DF78A7A190C70774F6F0&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "title": "Forza Horizon (homebrew) [NRO][RUS/ENG]",
+        "size": "7.53 GB",
+        "magnet": "magnet:?xt=urn:btih:6CEE73B4871BA0D3675A277BA7B61C63209F2AF5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945685",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
         "year": "2012",
@@ -379,22 +568,20 @@
         "developer": "Playground Games, Turn 10 Studios",
         "publisher": "Unknown",
         "image_format": "NRO",
-        "interface_lang": "Russisch (offizielle lizenzierte Übersetzung von Microsoft), Englisch [RUS/ENG]",
-        "voice_lang": "Russisch (offizieller Microsoft-Dub), Englisch",
-        "performance": "Ja (auf 19.0.1, ultra 2.7)",
-        "multiplayer": "Nein",
+        "interface_lang": "Russo (traduzione ufficiale con licenza Microsoft), Inglese [RUS/ENG]",
+        "voice_lang": "Russo (doppiaggio ufficiale Microsoft), Inglese",
+        "performance": "Sì (su 19.0.1, ultra 2.7)",
+        "multiplayer": "No",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
         "screenshots": [
           "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
           "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
           "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
         ],
-        "description": "Eine inoffizielle native Portierung (FH1-nx) des Kult-Arcade-Rennens Forza Horizon von Xbox 360 auf Nintendo Switch, erstellt durch statische Neukompilierung mit einem eigenen Grafik-Renderer.\nDas Spiel findet in Colorado während des großen Horizon-Autofestivals statt. Der Spieler muss sich von ganz unten in der Rangliste bis zum Titel des Festivalmeisters kämpfen, indem er an Straßenrennen, Demonstrationsrennen gegen Flugzeuge und Hubschrauber teilnimmt und eine offene Welt mit einem dynamischen Wechsel der Tageszeit und einer umfangreichen Fahrzeugflotte erkundet.",
+        "description": "Un port nativo non ufficiale (FH1-nx) della corsa arcade cult Forza Horizon da Xbox 360 a Nintendo Switch, creato mediante ricompilazione statica con il proprio renderer grafico.\nIl gioco è ambientato in Colorado durante il grande festival automobilistico Horizon. Il giocatore dovrà farsi strada dal fondo della classifica fino al titolo di campione del festival, partecipando a gare su strada, gare dimostrative contro aerei ed elicotteri, oltre ad esplorare un mondo aperto con un cambio dinamico dell'ora del giorno e una vasta flotta di veicoli.",
         "title_id": null,
-        "version": "0.2.1"
-      }
-    ],
-    "it": [
+        "version": "0.3.0"
+      },
       {
         "title": "Project Gotham Racing 4 (port Project Gotham c X360) [NSP][RUS/Multi12]",
         "size": "5.21 GB",
@@ -445,11 +632,40 @@
         "description": "Grand Theft Auto V (abbreviato in GTA V o GTA 5) è un gioco per computer di azione e avventura a mondo aperto sviluppato da Rockstar North e pubblicato da Rockstar Games. È il quindicesimo gioco della serie Grand Theft Auto e il successivo gioco importante dopo Grand Theft Auto IV, pubblicato nel 2008.[9] Grand Theft Auto V è stato originariamente rilasciato per le console di gioco PlayStation 3 e Xbox 360 nel 2013, ripubblicato nel 2014 per PlayStation 4 e Xbox One, nel 2015 per Windows e nel 2022 per PlayStation 5 e Xbox Series X/S. In Russia e nella CSI, l'editore di Grand Theft Auto V era la società 1C-SoftClub.\nIl gioco è ambientato nello stato immaginario di San Andreas, basato sulla California meridionale. La trama per giocatore singolo ruota attorno alle avventure di tre rapinatori che organizzano rapine sempre più audaci e affrontano sia la criminalità organizzata che le forze dell'ordine. Durante il gioco, il giocatore controlla il personaggio selezionato in modalità prima o terza persona; Il personaggio può muoversi liberamente nel vasto mondo del gioco, sia a piedi che in auto e altri mezzi di trasporto. Ciò che distingue Grand Theft Auto V dagli altri giochi della serie è la possibilità di passare da un personaggio all'altro in qualsiasi momento, sia durante che al di fuori delle missioni. Molte delle missioni del gioco riguardano rapine e furti d'auto; allo stesso tempo, il personaggio del gioco può partecipare a sparatorie e inseguimenti. Grand Theft Auto Online è dotato di multiplayer online integrato che supporta fino a 30 giocatori simultanei, offrendo missioni sia cooperative che competitive.",
         "title_id": null,
         "version": "0.1.2"
+      }
+    ],
+    "pt_br": [
+      {
+        "title": "Angry Birds Trilogy [NRO][ENG]",
+        "size": "1.27 GB",
+        "magnet": "magnet:?xt=urn:btih:706F7FDDE09B00A07DDD76D9DC999C9C73735615&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6956003",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6956003",
+        "year": "2012",
+        "genre": "Puzzle, Homebrew",
+        "developer": "Rovio Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Inglês [ENG]",
+        "voice_lang": "Unknown",
+        "performance": "Sim (no 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "Não",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6956003.jpg",
+        "screenshots": [
+          "https://i129.fastpic.org/thumb/2026/1222/a9/a1b8bc743f945e3f4ed3c98162608fa9.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/19/9699fc1fd098e28e5624848b1f6d3719.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/1e/0117f96e7dda20711cf43d855a90461e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/40/8dbea7319d0d5b88d805105e741ff040.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/4f/37929645cd04efd954b212785f0f794f.jpeg"
+        ],
+        "description": "Angry Birds Trilogy é uma coleção de jogos de quebra-cabeça de física desenvolvidos pela Rovio Entertainment e publicados pela Activision em 2012. A coleção inclui três jogos da série - Angry Birds, Angry Birds Seasons e Angry Birds Rio. A edição apresenta gráficos melhorados, níveis adicionais e controles adaptados para consoles de jogos. A base da jogabilidade é lançar pássaros com um estilingue para destruir várias estruturas e destruir oponentes.",
+        "title_id": null,
+        "version": "1.0"
       },
       {
         "title": "Forza Horizon (homebrew) [NRO][RUS/ENG]",
-        "size": "7.51 GB",
-        "magnet": "magnet:?xt=urn:btih:36200E1BF337FA775FA3DF78A7A190C70774F6F0&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "size": "7.53 GB",
+        "magnet": "magnet:?xt=urn:btih:6CEE73B4871BA0D3675A277BA7B61C63209F2AF5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945685",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
         "year": "2012",
@@ -457,22 +673,20 @@
         "developer": "Playground Games, Turn 10 Studios",
         "publisher": "Unknown",
         "image_format": "NRO",
-        "interface_lang": "Russo (traduzione ufficiale con licenza Microsoft), Inglese [RUS/ENG]",
-        "voice_lang": "Russo (doppiaggio ufficiale Microsoft), Inglese",
-        "performance": "Sì (su 19.0.1, ultra 2.7)",
-        "multiplayer": "No",
+        "interface_lang": "Russo (tradução oficial licenciada Microsoft), Inglês [RUS/ENG]",
+        "voice_lang": "Russo (dublagem oficial da Microsoft), Inglês",
+        "performance": "Sim (no 19.0.1, ultra 2.7)",
+        "multiplayer": "Não",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
         "screenshots": [
           "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
           "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
           "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
         ],
-        "description": "Un port nativo non ufficiale (FH1-nx) della corsa arcade cult Forza Horizon da Xbox 360 a Nintendo Switch, creato mediante ricompilazione statica con il proprio renderer grafico.\nIl gioco è ambientato in Colorado durante il grande festival automobilistico Horizon. Il giocatore dovrà farsi strada dal fondo della classifica fino al titolo di campione del festival, partecipando a gare su strada, gare dimostrative contro aerei ed elicotteri, oltre ad esplorare un mondo aperto con un cambio dinamico dell'ora del giorno e una vasta flotta di veicoli.",
+        "description": "Uma porta nativa não oficial (FH1-nx) da corrida de arcade cult Forza Horizon do Xbox 360 para o Nintendo Switch, criada por recompilação estática com seu próprio renderizador gráfico.\nO jogo se passa no Colorado durante o enorme festival de carros Horizon. O jogador terá que lutar desde o último lugar do ranking até o título de campeão do festival, participando de corridas de rua, corridas de demonstração contra aviões e helicópteros, além de explorar um mundo aberto com mudança dinâmica de horário e uma extensa frota de veículos.",
         "title_id": null,
-        "version": "0.2.1"
-      }
-    ],
-    "pt_br": [
+        "version": "0.3.0"
+      },
       {
         "title": "Project Gotham Racing 4 (port Project Gotham c X360) [NSP][RUS/Multi12]",
         "size": "5.21 GB",
@@ -523,11 +737,40 @@
         "description": "Grand Theft Auto V (abreviado como GTA V ou GTA 5) é um jogo de computador de ação e aventura de mundo aberto desenvolvido pela Rockstar North e publicado pela Rockstar Games. É o décimo quinto jogo da série Grand Theft Auto e o próximo grande jogo depois de Grand Theft Auto IV, lançado em 2008.[9] Grand Theft Auto V foi originalmente lançado para os consoles de jogos PlayStation 3 e Xbox 360 em 2013, relançado em 2014 para PlayStation 4 e Xbox One, em 2015 para Windows e em 2022 para PlayStation 5 e Xbox Series X/S. Na Rússia e na CEI, a editora de Grand Theft Auto V foi a empresa 1C-SoftClub.\nO jogo se passa no estado fictício de San Andreas, baseado no sul da Califórnia. O enredo para um jogador gira em torno das aventuras de três ladrões que encenam assaltos cada vez mais ousados ​​e enfrentam o crime organizado e as agências de aplicação da lei. Durante o jogo, o jogador controla o personagem selecionado no modo primeira ou terceira pessoa; O personagem pode circular livremente pelo vasto mundo do jogo, tanto a pé quanto em carros e outros meios de transporte. O que diferencia Grand Theft Auto V de outros jogos da série é a capacidade de alternar entre personagens a qualquer momento, durante e fora das missões. Muitas das missões do jogo envolvem roubos e furtos de carros; ao mesmo tempo, o personagem do jogo pode participar de tiroteios e perseguições. Grand Theft Auto Online apresenta multijogador online integrado que suporta até 30 jogadores simultâneos, oferecendo missões cooperativas e competitivas.",
         "title_id": null,
         "version": "0.1.2"
+      }
+    ],
+    "zh_hans": [
+      {
+        "title": "Angry Birds Trilogy [NRO][ENG]",
+        "size": "1.27 GB",
+        "magnet": "magnet:?xt=urn:btih:706F7FDDE09B00A07DDD76D9DC999C9C73735615&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6956003",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6956003",
+        "year": "2012",
+        "genre": "Puzzle, Homebrew",
+        "developer": "Rovio Entertainment",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "英语 [ENG]",
+        "voice_lang": "Unknown",
+        "performance": "是 (在 23.5.0, Atmosphere 1.12.2)",
+        "multiplayer": "无",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6956003.jpg",
+        "screenshots": [
+          "https://i129.fastpic.org/thumb/2026/1222/a9/a1b8bc743f945e3f4ed3c98162608fa9.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/19/9699fc1fd098e28e5624848b1f6d3719.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/1e/0117f96e7dda20711cf43d855a90461e.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/40/8dbea7319d0d5b88d805105e741ff040.jpeg",
+          "https://i129.fastpic.org/thumb/2026/1222/4f/37929645cd04efd954b212785f0f794f.jpeg"
+        ],
+        "description": "愤怒的小鸟三部曲是由 Rovio Entertainment 开发并由动视于 2012 年发行的物理益智电脑游戏合集。该合集包括该系列中的三款游戏：《愤怒的小鸟》、《愤怒的小鸟季节》和《愤怒的小鸟里约》。该版本具有改进的图形、额外的关卡和适合游戏机的控件。游戏玩法的基础是用弹弓发射小鸟来摧毁各种建筑物并消灭对手。",
+        "title_id": null,
+        "version": "1.0"
       },
       {
-        "title": "Forza Horizon (homebrew) [NRO][RUS/ENG]",
-        "size": "7.51 GB",
-        "magnet": "magnet:?xt=urn:btih:36200E1BF337FA775FA3DF78A7A190C70774F6F0&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "title": "Forza Horizon (自制程序) [NRO][RUS/ENG]",
+        "size": "7.53 GB",
+        "magnet": "magnet:?xt=urn:btih:6CEE73B4871BA0D3675A277BA7B61C63209F2AF5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945685",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
         "year": "2012",
@@ -535,22 +778,20 @@
         "developer": "Playground Games, Turn 10 Studios",
         "publisher": "Unknown",
         "image_format": "NRO",
-        "interface_lang": "Russo (tradução oficial licenciada Microsoft), Inglês [RUS/ENG]",
-        "voice_lang": "Russo (dublagem oficial da Microsoft), Inglês",
-        "performance": "Sim (no 19.0.1, ultra 2.7)",
-        "multiplayer": "Não",
+        "interface_lang": "俄语 (официальный лицензионный 翻译 Microsoft), 英语 [RUS/ENG]",
+        "voice_lang": "俄语 (официальный дубляж Microsoft), 英语",
+        "performance": "是 (在 19.0.1, ultra 2.7)",
+        "multiplayer": "无",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
         "screenshots": [
           "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
           "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
           "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
         ],
-        "description": "Uma porta nativa não oficial (FH1-nx) da corrida de arcade cult Forza Horizon do Xbox 360 para o Nintendo Switch, criada por recompilação estática com seu próprio renderizador gráfico.\nO jogo se passa no Colorado durante o enorme festival de carros Horizon. O jogador terá que lutar desde o último lugar do ranking até o título de campeão do festival, participando de corridas de rua, corridas de demonstração contra aviões e helicópteros, além de explorar um mundo aberto com mudança dinâmica de horário e uma extensa frota de veículos.",
+        "description": "热门街机竞赛《极限竞速：地平线》从 Xbox 360 到 Nintendo Switch 的非官方本机端口 (FH1-nx)，通过使用自己的图形渲染器进行静态重新编译而创建。\n这场比赛在科罗拉多州盛大的地平线汽车节期间举行。玩家必须从排名垫底一路奋战，获得节日冠军的称号，参加街头比赛、对抗飞机和直升机的表演赛，并探索一个拥有动态变化的时间和大量车辆的开放世界。",
         "title_id": null,
-        "version": "0.2.1"
-      }
-    ],
-    "zh_hans": [
+        "version": "0.3.0"
+      },
       {
         "title": "Project Gotham Racing 4 (移植版 Project Gotham c X360) [NSP][RUS/Multi12]",
         "size": "5.21 GB",
@@ -601,31 +842,6 @@
         "description": "Grand Theft Auto V（简称 GTA V 或 GTA 5）是一款由 Rockstar North 开发、Rockstar Games 发行的开放世界动作冒险电脑游戏。它是侠盗猎车手系列的第十五款游戏，也是继 2008 年发布的侠盗猎车手 IV 后的下一款主要游戏。 [9] 《侠盗猎车手 V》最初于 2013 年针对 PlayStation 3 和 Xbox 360 游戏机发布，于 2014 年针对 PlayStation 4 和 Xbox One 重新发布，于 2015 年针对 Windows 重新发布，并于 2022 年针对 PlayStation 5 和 Xbox Series X/S 重新发布。在俄罗斯和独联体国家，Grand Theft Auto V 的发行商是 1C-SoftClub 公司。\n游戏发生在虚构的圣安地列斯州，以南加州为背景。单人游戏的故事情节围绕三名强盗的冒险展开，他们进行了越来越大胆的抢劫，并对抗有组织犯罪和执法机构。游戏过程中，玩家以第一人称或第三人称模式控制所选角色；角色可以在广阔的游戏世界中自由移动，可以步行、乘坐汽车和其他交通工具。 Grand Theft Auto V 与该系列其他游戏的不同之处在于，无论在任务期间还是任务之外，都可以随时切换角色。游戏中的许多任务都涉及抢劫和汽车盗窃；同时，游戏角色可以参与枪战和追逐。 Grand Theft Auto Online 具有内置在线多人游戏功能，最多支持 30 名玩家同时进行，提供合作任务和竞争任务。",
         "title_id": null,
         "version": "0.1.2"
-      },
-      {
-        "title": "Forza Horizon (自制程序) [NRO][RUS/ENG]",
-        "size": "7.51 GB",
-        "magnet": "magnet:?xt=urn:btih:36200E1BF337FA775FA3DF78A7A190C70774F6F0&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6945685",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
-        "year": "2012",
-        "genre": "Racing, Arcade, Homebrew",
-        "developer": "Playground Games, Turn 10 Studios",
-        "publisher": "Unknown",
-        "image_format": "NRO",
-        "interface_lang": "俄语 (официальный лицензионный 翻译 Microsoft), 英语 [RUS/ENG]",
-        "voice_lang": "俄语 (официальный дубляж Microsoft), 英语",
-        "performance": "是 (在 19.0.1, ultra 2.7)",
-        "multiplayer": "无",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
-        "screenshots": [
-          "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
-          "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
-          "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
-        ],
-        "description": "热门街机竞赛《极限竞速：地平线》从 Xbox 360 到 Nintendo Switch 的非官方本机端口 (FH1-nx)，通过使用自己的图形渲染器进行静态重新编译而创建。\n这场比赛在科罗拉多州盛大的地平线汽车节期间举行。玩家必须从排名垫底一路奋战，获得节日冠军的称号，参加街头比赛、对抗飞机和直升机的表演赛，并探索一个拥有动态变化的时间和大量车辆的开放世界。",
-        "title_id": null,
-        "version": "0.2.1"
       }
     ]
   }
