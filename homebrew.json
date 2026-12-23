@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-23T06:04:05Z",
+ "generated": "2026-12-23T13:52:39Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -4393,18 +4393,18 @@
    "name": "switch-playtime-tracker",
    "title": "gowithme.club",
    "author": "gowithme.club",
-   "version": "1.6.0",
+   "version": "1.7.0",
    "category": "game",
    "description": "Nintendo Switch playtime tracker for modded consoles running Atmosphere CFW: hours played and sessions in each game, synced to your gowithme.club profile. No Nintendo Switch Online required.",
-   "changelog": "- Added the latest sessions sent from the console to the app's screen.\n- Added a message when Wi-Fi is off or the console has no internet.\n- Added a question at linking on a console with several users: which one is yours.\n- Added settings with a switch for the notification after a game.\n- Added Send a report to Help: support sees the tracker's logs from a five-character code.\n- Fixed the tracker stopping by itself while it uploads a long play history.\n- Fixed homebrew and forwarders in a long history reaching the site without their names.\n\n**Install:** see the [README](https://github.com/gowithme-club/switch-playtime-tracker#install).\n\nTo update, put the new file in the `switch` folder and open it: it updates the module, keeps the console linked and deletes the old file.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.6.0.nro` | `23cbec6f12dd6a64159536089b86e73bc4e1fcc4688a0f3eec4ba92a6c0e222b` |",
+   "changelog": "- Changed the history upload: years of play now load in about a minute.\n- Fixed play sessions landing days, months or years too early.\n- Fixed a long play history stopping halfway on its way to the site.\n- Fixed some play sessions never reaching the site.\n- Added relinking for a console that was removed on the site.\n- Changed the tracker to take less of the console's memory.\n\n**Install:** see the [README](https://github.com/gowithme-club/switch-playtime-tracker#install).\n\nTo update, put the new file in the `switch` folder and open it: it updates the module, keeps the console linked and deletes the old file.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.7.0.nro` | `f85155e42fbcd2312f94aa52e3f08097dbab0b18bf38d2d50a16b5d2ef0593a8` |",
    "url": "https://github.com/gowithme-club/switch-playtime-tracker",
    "repo": "gowithme-club/switch-playtime-tracker",
-   "updated": "2026-12-11",
-   "download_url": "https://github.com/gowithme-club/switch-playtime-tracker/releases/download/v1.6.0/gowithme.club_v1.6.0.nro",
+   "updated": "2026-12-23",
+   "download_url": "https://github.com/gowithme-club/switch-playtime-tracker/releases/download/v1.7.0/gowithme.club_v1.7.0.nro",
    "download_type": "file",
-   "sha256": "23cbec6f12dd6a64159536089b86e73bc4e1fcc4688a0f3eec4ba92a6c0e222b",
-   "filesize": 2155604,
-   "extracted": 2155604,
+   "sha256": "f85155e42fbcd2312f94aa52e3f08097dbab0b18bf38d2d50a16b5d2ef0593a8",
+   "filesize": 2184568,
+   "extracted": 2184568,
    "files": [
     "U: switch/switch-playtime-tracker/switch-playtime-tracker.nro"
    ],

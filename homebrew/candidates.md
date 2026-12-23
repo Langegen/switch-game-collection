@@ -97,6 +97,7 @@
 | [SPIN0ZAi/nup-extractor](https://github.com/SPIN0ZAi/nup-extractor) | 89 | v1.0.15 | 2026-12-15 | NUP_Extractor-linux-x64, NUP_Extractor-v1.0.15-linux-x64.zip, NUP_Extractor-windows-x64.zip, NUP_Extractor.exe, SHA256SU |
 | [SamsWebs/storm-engine-v2](https://github.com/SamsWebs/storm-engine-v2) | 4 | v2.8.0 | 2026-10-06 | libstormenginev2_2.8.0_amd64.deb, libstormenginev2_2.8.0_arm64.deb, stormengine2-2.8.0-win64.zip |
 | [Shupian0510/Ludonimbus-NX](https://github.com/Shupian0510/Ludonimbus-NX) | 0 | v0.4.1 | 2026-12-03 | ludonimbus.nro |
+| [SixSilica/quake3-switch](https://github.com/SixSilica/quake3-switch) | 0 | v0.4.4 | 2026-12-23 | forwarder.icon.jpg, ioquake3nx.nro |
 | [Slushi-Github/HaxeNXCompiler](https://github.com/Slushi-Github/HaxeNXCompiler) | 17 | 4.0.0 | 2026-11-20 | Linux64_HaxeNXCompiler.zip, Mac64_HaxeNXCompiler.zip, Win64_HaxeNXCompiler.zip |
 | [Solari0225/OpenNFS-HighStakes-Switch](https://github.com/Solari0225/OpenNFS-HighStakes-Switch) | 0 | v1.0.0 | 2026-12-21 | OpenNFS-HighStakes-Switch-BuilderKit-v1.0.0.zip, OpenNFS-HighStakes-Switch-Changes.diff, SHA256SUMS.txt |
 | [Steklorez/SwitchAgent](https://github.com/Steklorez/SwitchAgent) | 7 | v1.0.27 | 2026-11-22 | SHA256SUMS.txt, SwitchAgent-Portable-x64.zip, SwitchAgent-Setup-x64.exe |
@@ -137,7 +138,7 @@
 | [brendongl/supermariowar-nx](https://github.com/brendongl/supermariowar-nx) | 2 | v1.0.0 | 2026-10-22 | SHA256SUMS.txt, smw.nro, SuperMarioWar-NX-v1.0.0-forwarder.nsp, SuperMarioWar-NX-v1.0.0.zip |
 | [byrilo/PhonePadNX](https://github.com/byrilo/PhonePadNX) | 0 | v0.3.3 | 2026-11-20 | PhonePadNX-0.3.3.zip |
 | [byvoid/opencc](https://github.com/byvoid/opencc) | ? | ver.1.4.2 | 2026-08-22 | opencc-1.4.2-1-deb-amd64.zip, opencc-1.4.2-1-deb-arm64.zip, opencc-1.4.2-bazel-src.tar.gz, opencc-1.4.2-bazel-src.tar.xz |
-| [capibawa/nx2-imgui](https://github.com/capibawa/nx2-imgui) | 0 | v0.1.0 | 2026-12-23 | licenses.txt, nx2-imgui-demo.nro, nx2-imgui-demo.nso, nx2-imgui-fps.nso |
+| [capibawa/nx2-imgui](https://github.com/capibawa/nx2-imgui) | 0 | v0.3.0 | 2026-12-23 | licenses.txt, nx2-imgui-cheats.nso, nx2-imgui-demo.nro, nx2-imgui-demo.nso, nx2-imgui-fps.nso, nx2-imgui.nso |
 | [carcaschoi/rcmloader-package](https://github.com/carcaschoi/rcmloader-package) | ? | v1.1.0 | 2021-09-30 | rcmloader.package.zip |
 | [catcheritgf/nx-venom](https://github.com/catcheritgf/nx-venom) | ? | 17.0.0 | 2026-12-14 | NXVenom.zip |
 | [cathery/sys-con](https://github.com/cathery/sys-con) | ? | v0.6.5 | 2024-11-06 | sys-con-0.6.5.zip |
@@ -267,6 +268,7 @@
 | [sap6/s2dock](https://github.com/sap6/s2dock) | 0 | v0.1.0 | 2026-12-07 | s2dock-v0.1.0.zip, SHA256SUMS.txt |
 | [schuler-ph/nsmbw-switch](https://github.com/schuler-ph/nsmbw-switch) | 25 | v0.4.2 | 2026-12-03 | NsmbwSwitchBuilder-0.4.2-linux-x64.tar.gz, NsmbwSwitchBuilder-0.4.2-macos-arm64.zip, NsmbwSwitchBuilder-0.4.2-macos-x64. |
 | [sciresm/hactool](https://github.com/sciresm/hactool) | ? | 1.4.0 | 2020-06-02 | hactool-1.4.0-win.zip |
+| [sd5212146/MuMuTv](https://github.com/sd5212146/MuMuTv) | 0 | v0.2.11a | 2026-12-23 | MuMuTv-v0.2.11a.nro, MuMuTv-v0.2.11a.zip |
 | [set2223/4R-Tune](https://github.com/set2223/4R-Tune) | 0 | v2.4.5-4R | 2026-12-14 | 4R-Tune-v2.4.5-4R-sd.zip |
 | [shodowlo/NX-torrent-player](https://github.com/shodowlo/NX-torrent-player) | 37 | v0.6.0 | 2026-11-18 | NX-torrent-player.nro, NX2-torrent-player.nro |
 | [sodasoba1/salamander_nx](https://github.com/sodasoba1/salamander_nx) | 1 | v0.0.2 | 2026-12-13 | salamander_nx.zip |
@@ -274,9 +276,9 @@
 | [sorrovvs/switch-tram-display](https://github.com/sorrovvs/switch-tram-display) | 1 | v1.0 | 2026-12-04 | vienna-oeffis.nro |
 | [spacecraft-nx/firmware](https://github.com/spacecraft-nx/firmware) | ? | 0.2.0 | 2021-10-14 | release_0.2.0.zip |
 | [spacemeowx2/ldn_mitm](https://github.com/spacemeowx2/ldn_mitm) | ? | v1.25.1 | 2026-04-08 | ldn_mitm_v1.25.1.zip |
-| [spetrosyan94/nx-pilot](https://github.com/spetrosyan94/nx-pilot) | 0 | 0.7.1 | 2026-12-23 | NX-Pilot-Mac.zip, NX-Pilot-Windows.zip, NX-Pilot.AppImage, SHA256SUMS |
-| [starboard-nx/albw-switch](https://github.com/starboard-nx/albw-switch) | 29 | v0.1.0 | 2026-12-21 | albw-switch-0.1.0-linux-x64.zip, albw-switch-0.1.0-macos-arm64.zip, albw-switch-0.1.0-macos-x64.zip, albw-switch-0.1.0-w |
-| [starboard-nx/sm3dl-switch](https://github.com/starboard-nx/sm3dl-switch) | 19 | v0.3.1 | 2026-12-19 | sm3dl-switch-0.3.1-linux-x64.zip, sm3dl-switch-0.3.1-macos-arm64.zip, sm3dl-switch-0.3.1-macos-x64.zip, sm3dl-switch-0.3 |
+| [spetrosyan94/nx-pilot](https://github.com/spetrosyan94/nx-pilot) | 0 | 0.7.3 | 2026-12-23 | NX-Pilot-Mac.zip, NX-Pilot-Windows.zip, NX-Pilot.AppImage, SHA256SUMS |
+| [starboard-nx/albw-switch](https://github.com/starboard-nx/albw-switch) | 31 | v0.1.0 | 2026-12-21 | albw-switch-0.1.0-linux-x64.zip, albw-switch-0.1.0-macos-arm64.zip, albw-switch-0.1.0-macos-x64.zip, albw-switch-0.1.0-w |
+| [starboard-nx/sm3dl-switch](https://github.com/starboard-nx/sm3dl-switch) | 20 | v0.3.1 | 2026-12-19 | sm3dl-switch-0.3.1-linux-x64.zip, sm3dl-switch-0.3.1-macos-arm64.zip, sm3dl-switch-0.3.1-macos-x64.zip, sm3dl-switch-0.3 |
 | [sthetix/fusecheck](https://github.com/sthetix/fusecheck) | ? | 1.0.5 | 2026-09-27 | FuseCheck-1.0.5.zip |
 | [sthetix/lockpick_rcm_pro](https://github.com/sthetix/lockpick_rcm_pro) | ? | 2.2.0 | 2026-09-17 | Lockpick_RCM_Pro-2.2.0.zip |
 | [storm21ch/emunandswitcher](https://github.com/storm21ch/emunandswitcher) | ? | 3.80_FWD | 2024-11-18 | Emunandswitcher.3.80.SD.Files.zip |
