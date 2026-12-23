@@ -6,8 +6,8 @@
         "topic_id": "6954287",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6954287",
         "year": "2026",
-        "genre": "• Strategy, Roguelike, Tactical RPG",
-        "developer": "• Edmund McMillen, Tyler Glaiel",
+        "genre": "Strategy, Roguelike, Tactical RPG",
+        "developer": "Edmund McMillen, Tyler Glaiel",
         "publisher": "Unknown",
         "image_format": "NRO",
         "interface_lang": "Russian, English [RUS / ENG / Multi 10]",
@@ -23,7 +23,7 @@
             "https://i3.imageban.ru/thumbs/2026.12.22/9cc5d236631877c877a923e5b1b27191.jpg",
             "https://i5.imageban.ru/thumbs/2026.12.22/02ebc2d824ac668f02dbeca640b80519.jpg"
         ],
-        "description": "Ультимативный пошаговый селекционный кошачий тактический роуглайт! Новое детище Эдмунда МакМиллена (The Binding of Isaac, Super Meat Boy) и Тайлера Глаэля (Closure, The End Is Nigh) — глубокий тактический легаси-роуглайт. Что, если вывести целую армию усатых воинов и послать их в тактические приключения на поиски еды, денег и прочих несметных богатств?\nДобро пожаловать в Захолустье, где в собственном доме вы каждый божий день будете собирать команду котиков из вечно множащегося помёта и надевать на них классовые ошейники (боец, танк, маг и прочие). А затем отсылать эту мурчащую ораву мутантов прорываться через битвы, полные пошаговой тактики, мощных комбо и реактивного окружения. Каждый забег — это загадка, которую можно разгадать при помощи более 1000 уникальных способностей (по 75 на класс), 900 предметов и множества взаимодействий с окружением. Ваши пушные друзья возвращаются домой с боевыми шрамами и опытом (а иногда и парой новых голов!). Развивайте странные навыки и мутации, химичьте с родословной, играйте в генную лотерею и выводите ещё более необычных и мощных кошачьих для ваших новых похождений.\nРелиз основан на дампе Исходный дамп Mewgenics",
+        "description": "The ultimate step-by-step breeding cat tactical roguelight! The new brainchild of Edmund McMillen (The Binding of Isaac, Super Meat Boy) and Tyler Glael (Closure, The End Is Nigh) is a deep tactical legacy roguelight. What if you brought out an entire army of mustachioed warriors and sent them on tactical adventures in search of food, money and other untold riches?\nWelcome to the Outback, where, in your own home, every single day you will assemble a team of cats from an ever-growing litter and put class collars on them (fighter, tank, mage, and others). And then send this purring horde of mutants to tear through battles full of turn-based tactics, powerful combos and reactive environments. Each run is a mystery that can be solved using over 1,000 unique abilities (75 per class), 900 items, and multiple interactions with the environment. Your fur friends return home with battle scars and experience (and sometimes a new head or two!). Develop strange skills and mutations, tinker with your bloodline, play the gene lottery and breed even more unusual and powerful felines for your new adventures.\nRelease based on dump Original Mewgenics dump",
         "title_id": null,
         "version": "1.1.21220"
     },

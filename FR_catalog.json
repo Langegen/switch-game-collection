@@ -1,13 +1,13 @@
 [
     {
-        "title": "Mewgenics (portage на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
+        "title": "Mewgenics (portage sur Switch 1 c Ounce2NX) [NRO][RUS/Multi10]",
         "size": "5.14 GB",
         "magnet": "magnet:?xt=urn:btih:F974DEB4A90716D0F326FF77D9C688A886E617EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6954287",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6954287",
         "year": "2026",
-        "genre": "• Strategy, Roguelike, Tactical RPG",
-        "developer": "• Edmund McMillen, Tyler Glaiel",
+        "genre": "Strategy, Roguelike, Tactical RPG",
+        "developer": "Edmund McMillen, Tyler Glaiel",
         "publisher": "Unknown",
         "image_format": "NRO",
         "interface_lang": "Russe, Anglais [RUS / ENG / Multi 10]",
@@ -23,7 +23,7 @@
             "https://i3.imageban.ru/thumbs/2026.12.22/9cc5d236631877c877a923e5b1b27191.jpg",
             "https://i5.imageban.ru/thumbs/2026.12.22/02ebc2d824ac668f02dbeca640b80519.jpg"
         ],
-        "description": "Ультимативный пошаговый селекционный кошачий тактический роуглайт! Новое детище Эдмунда МакМиллена (The Binding of Isaac, Super Meat Boy) и Тайлера Глаэля (Closure, The End Is Nigh) — глубокий тактический легаси-роуглайт. Что, если вывести целую армию усатых воинов и послать их в тактические приключения на поиски еды, денег и прочих несметных богатств?\nДобро пожаловать в Захолустье, где в собственном доме вы каждый божий день будете собирать команду котиков из вечно множащегося помёта и надевать на них классовые ошейники (боец, танк, маг и прочие). А затем отсылать эту мурчащую ораву мутантов прорываться через битвы, полные пошаговой тактики, мощных комбо и реактивного окружения. Каждый забег — это загадка, которую можно разгадать при помощи более 1000 уникальных способностей (по 75 на класс), 900 предметов и множества взаимодействий с окружением. Ваши пушные друзья возвращаются домой с боевыми шрамами и опытом (а иногда и парой новых голов!). Развивайте странные навыки и мутации, химичьте с родословной, играйте в генную лотерею и выводите ещё более необычных и мощных кошачьих для ваших новых похождений.\nРелиз основан на дампе Исходный дамп Mewgenics",
+        "description": "Le roguelight tactique ultime pour les chats d'élevage, étape par étape ! La nouvelle idée d'Edmund McMillen (The Binding of Isaac, Super Meat Boy) et de Tyler Glael (Closure, The End Is Nigh) est un héritage tactique profond de Roguelight. Et si vous faisiez venir une armée entière de guerriers moustachus et les envoyiez dans des aventures tactiques à la recherche de nourriture, d'argent et d'autres richesses incalculables ?\nBienvenue dans l'Outback, où, dans votre propre maison, vous rassemblerez chaque jour une équipe de chats issus d'une portée toujours croissante et leur mettrez des colliers de classe (combattant, tank, mage et autres). Et puis envoyez cette horde ronronnante de mutants se lancer dans des batailles pleines de tactiques au tour par tour, de combos puissants et d'environnements réactifs. Chaque partie est un mystère qui peut être résolu en utilisant plus de 1 000 capacités uniques (75 par classe), 900 objets et de multiples interactions avec l'environnement. Vos amis à fourrure rentrent chez eux avec des cicatrices de combat et de l'expérience (et parfois une ou deux nouvelles têtes !). Développez d'étranges compétences et mutations, bricolez votre lignée, jouez à la loterie génétique et élevez des félins encore plus inhabituels et puissants pour vos nouvelles aventures.\nVersion basée sur le dump Dump original de Mewgenics",
         "title_id": null,
         "version": "1.1.21220"
     },
