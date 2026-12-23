@@ -1561,7 +1561,7 @@
   "azselim/localsend-nx": {
    "description": "Unofficial LocalSend client for Nintendo Switch homebrew. \"Airdrop\" files and text between your Switch and phones or computers over Wi-Fi.",
    "full_name": "azselim/localsend-nx",
-   "stargazers_count": 71,
+   "stargazers_count": 72,
    "topics": [
     "airdrop-alternative",
     "cpp",
@@ -7832,6 +7832,11 @@
    "checked": "2026-12-22",
    "pushed_at": ""
   },
+  "aifadetri/flopanx": {
+   "candidate": "| [aifadetri/flopaNX](https://github.com/aifadetri/flopaNX) | 0 | v0.17 | 2026-12-23 | catalog.nx, flopanx-0.17.nx, NOTICES.zip, SHA256SUMS, SHA256SUMS.sig |",
+   "checked": "2026-12-23",
+   "pushed_at": "2026-12-23T16:25:32Z"
+  },
   "akheron/jansson": {
    "checked": "2026-12-21",
    "pushed_at": ""
@@ -8111,16 +8116,16 @@
   "boreale-labs/boreale-ha": {
    "candidate": "| [boreale-labs/boreale-ha](https://github.com/boreale-labs/boreale-ha) | 1 | v0.10.0 | 2026-10-31 | boreale.zip, SHA256SUMS.txt |",
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T13:30:12Z"
+   "pushed_at": "2026-12-23T22:58:12Z"
   },
   "boreale-labs/boreale-kit": {
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T13:10:35Z"
+   "pushed_at": "2026-12-23T22:55:30Z"
   },
   "boreale-labs/boreale-link": {
    "candidate": "| [boreale-labs/boreale-link](https://github.com/boreale-labs/boreale-link) | 0 | v0.3.0 | 2026-12-15 | boreale-link.json, boreale-link.nsp, boreale-link.zip, SHA256SUMS.txt |",
-   "checked": "2026-12-22",
-   "pushed_at": "2026-12-22T17:24:26Z"
+   "checked": "2026-12-23",
+   "pushed_at": "2026-12-23T22:57:42Z"
   },
   "boreale-labs/playshelf": {
    "checked": "2026-12-22",
@@ -8128,7 +8133,7 @@
   },
   "boreale-labs/pulka": {
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T13:46:57Z"
+   "pushed_at": "2026-12-23T22:52:30Z"
   },
   "boreale-labs/sillage": {
    "checked": "2026-12-14",
@@ -8147,6 +8152,10 @@
    "candidate": "| [brendongl/supermariowar-nx](https://github.com/brendongl/supermariowar-nx) | 2 | v1.0.0 | 2026-10-22 | SHA256SUMS.txt, smw.nro, SuperMarioWar-NX-v1.0.0-forwarder.nsp, SuperMarioWar-NX-v1.0.0.zip |",
    "checked": "2026-11-09",
    "pushed_at": "2026-10-26T08:15:58Z"
+  },
+  "bulatreznik/opentestdriveunlimited-switch": {
+   "checked": "2026-12-23",
+   "pushed_at": "2026-12-23T14:08:36Z"
   },
   "byrilo/phonepadnx": {
    "candidate": "| [byrilo/PhonePadNX](https://github.com/byrilo/PhonePadNX) | 0 | v0.3.3 | 2026-11-20 | PhonePadNX-0.3.3.zip |",
@@ -8170,7 +8179,7 @@
   "capibawa/nx2-imgui": {
    "candidate": "| [capibawa/nx2-imgui](https://github.com/capibawa/nx2-imgui) | 0 | v0.3.0 | 2026-12-23 | licenses.txt, nx2-imgui-cheats.nso, nx2-imgui-demo.nro, nx2-imgui-demo.nso, nx2-imgui-fps.nso, nx2-imgui.nso |",
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T13:31:59Z"
+   "pushed_at": "2026-12-23T19:48:33Z"
   },
   "carafe-nx/carafe-runtime": {
    "checked": "2026-12-13",
@@ -8285,7 +8294,7 @@
   },
   "componentlion/nintendo-game-emulator-hub": {
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T11:10:43Z"
+   "pushed_at": "2026-12-23T18:40:36Z"
   },
   "compsciorbust/arriba": {
    "checked": "2026-12-19",
@@ -8393,9 +8402,9 @@
    "pushed_at": ""
   },
   "delfus77/nxdock": {
-   "candidate": "| [DeLFuS77/NXDock](https://github.com/DeLFuS77/NXDock) | 11 | 1.0.8 | 2026-12-21 | NXDock-1.0.8-sd.zip, NXDock-1.0.8.intoto.jsonl, NXDock.nro, SHA256SUMS.txt, SHA256SUMS.txt.minisig |",
-   "checked": "2026-12-21",
-   "pushed_at": "2026-12-21T11:29:30Z"
+   "candidate": "| [DeLFuS77/NXDock](https://github.com/DeLFuS77/NXDock) | 11 | 1.0.9 | 2026-12-23 | NXDock-1.0.9-sd.zip, NXDock-1.0.9.intoto.jsonl, NXDock.nro, SHA256SUMS.txt, SHA256SUMS.txt.minisig |",
+   "checked": "2026-12-23",
+   "pushed_at": "2026-12-23T17:52:28Z"
   },
   "denpingus/nxcloud": {
    "candidate": "| [denpingus/NXCloud](https://github.com/denpingus/NXCloud) | 7 | v0.5.1-beta | 2026-10-23 | nxcloud.nro, nxstream.nro |",
@@ -8457,22 +8466,22 @@
   },
   "dimasick-git/edizon": {
    "candidate": "| [Dimasick-git/EdiZon](https://github.com/Dimasick-git/EdiZon) | 3 | 1.0.19-sys-quick | 2026-12-22 | EdiZon-Overlay.zip |",
-   "checked": "2026-12-22",
-   "pushed_at": "2026-12-22T18:40:29Z"
+   "checked": "2026-12-23",
+   "pushed_at": "2026-12-23T19:38:23Z"
   },
   "dimasick-git/fizeau": {
    "candidate": "| [Dimasick-git/Fizeau](https://github.com/Dimasick-git/Fizeau) | 2 | 2.9.5-sys-quick | 2026-12-12 | Fizeau.zip |",
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T06:22:31Z"
+   "pushed_at": "2026-12-23T19:37:55Z"
   },
   "dimasick-git/fpslocker": {
    "candidate": "| [Dimasick-git/FPSLocker](https://github.com/Dimasick-git/FPSLocker) | 2 | 3.5.3-sys-quick | 2026-12-22 | FPSLocker.zip |",
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T06:23:21Z"
+   "pushed_at": "2026-12-23T19:37:44Z"
   },
   "dimasick-git/libryazhahand-deko": {
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T13:43:49Z"
+   "pushed_at": "2026-12-23T19:34:43Z"
   },
   "dimasick-git/nx-ovlloader": {
    "candidate": "| [Dimasick-git/nx-ovlloader](https://github.com/Dimasick-git/nx-ovlloader) | 2 | 2.0.4-deko3d | 2026-12-12 | nx-ovlloader.zip |",
@@ -8482,27 +8491,27 @@
   "dimasick-git/ovlsysmodules": {
    "candidate": "| [Dimasick-git/ovlSysmodules](https://github.com/Dimasick-git/ovlSysmodules) | 2 | 1.5.5-sys-quick | 2026-12-12 | ovlSysmodules.zip |",
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T06:16:27Z"
+   "pushed_at": "2026-12-23T19:37:50Z"
   },
   "dimasick-git/reversenx-rt": {
    "candidate": "| [Dimasick-git/ReverseNX-RT](https://github.com/Dimasick-git/ReverseNX-RT) | 2 | 2.2.4-sys-quick | 2026-12-12 | ReverseNX-RT.zip |",
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T06:31:49Z"
+   "pushed_at": "2026-12-23T19:38:14Z"
   },
   "dimasick-git/ryazha-status-monitor": {
    "candidate": "| [Dimasick-git/Ryazha-Status-Monitor](https://github.com/Dimasick-git/Ryazha-Status-Monitor) | 3 | 1.5.7-sys-quick | 2026-12-21 | Ryazha-Status-Monitor.ovl, Ryazha-Status-Monitor.zip |",
-   "checked": "2026-12-22",
-   "pushed_at": "2026-12-22T13:40:50Z"
+   "checked": "2026-12-23",
+   "pushed_at": "2026-12-23T19:36:27Z"
   },
   "dimasick-git/ryazhahand-overlay": {
    "candidate": "| [Dimasick-git/Ryazhahand-Overlay](https://github.com/Dimasick-git/Ryazhahand-Overlay) | 3 | v2.6.1 | 2026-12-21 | sdout.zip |",
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T13:44:12Z"
+   "pushed_at": "2026-12-23T19:36:09Z"
   },
   "dimasick-git/ryazhatune": {
    "candidate": "| [Dimasick-git/RyazhaTune](https://github.com/Dimasick-git/RyazhaTune) | 4 | 5.6.7-sys-quick | 2026-12-22 | RyazhTune-Overlay.ovl, RyazhTune.zip |",
-   "checked": "2026-12-22",
-   "pushed_at": "2026-12-22T18:23:15Z"
+   "checked": "2026-12-23",
+   "pushed_at": "2026-12-23T19:38:28Z"
   },
   "dimasick-git/sys-clk": {
    "candidate": "| [Dimasick-git/Sys-clk](https://github.com/Dimasick-git/Sys-clk) | 2 | v3.7.1 | 2026-12-20 | Ryazha-clk-3.7.1-AMS-1.11.2.zip, Ryazha-clk-3.7.1-AMS-1.12.0.zip, Ryazha-clk-3.7.1-AMS-1.12.1.zip, Ryazha-clk-3.7.1-AMS- |",
@@ -8514,9 +8523,9 @@
    "pushed_at": ""
   },
   "dmhol/onyxshell": {
-   "candidate": "| [dmhol/onyxshell](https://github.com/dmhol/onyxshell) | 1 | v1.0.383 | 2026-12-22 | onyxcore.nsp, onyxloader.nsp, onyxoverlay.nsp, onyxshell-1.0.383.zip, onyxshell-switcher.nro, onyxshell.nro |",
-   "checked": "2026-12-22",
-   "pushed_at": "2026-12-22T03:33:53Z"
+   "candidate": "| [dmhol/onyxshell](https://github.com/dmhol/onyxshell) | 1 | v1.0.384 | 2026-12-23 | onyxcore.nsp, onyxloader.nsp, onyxoverlay.nsp, onyxshell-1.0.384.zip, onyxshell-switcher.nro, onyxshell.nro |",
+   "checked": "2026-12-23",
+   "pushed_at": "2026-12-23T22:56:31Z"
   },
   "do-kiss/omnirec": {
    "candidate": "| [do-kiss/OmniRec](https://github.com/do-kiss/OmniRec) | 1 | v0.9.29 | 2026-12-21 | OmniRec-0.9.29.zip |",
@@ -8561,7 +8570,7 @@
   },
   "dreadlord025/stardewmapi-nx": {
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T11:17:34Z"
+   "pushed_at": "2026-12-23T21:11:22Z"
   },
   "dream-cypher/strahlocalization": {
    "candidate": "| [Dream-Cypher/STRAHLocalization](https://github.com/Dream-Cypher/STRAHLocalization) | 0 | v0.14 | 2026-11-01 | STRAH_en_patch_switch_0.14.zip |",
@@ -8598,7 +8607,7 @@
   },
   "eduquisehuayra-collab/yuzu-switch-emulator-tutorial": {
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T06:47:51Z"
+   "pushed_at": "2026-12-23T20:21:53Z"
   },
   "elijahxb/switch-playlogtool": {
    "checked": "2026-11-09",
@@ -8707,6 +8716,10 @@
    "candidate": "| [devkitPro/3ds-hbmenu](https://github.com/devkitPro/3ds-hbmenu) | ? | v2.4.4 | 2026-11-01 | 3ds-hbmenu-v2.4.4.zip |",
    "checked": "2026-12-19",
    "pushed_at": ""
+  },
+  "fjpolo/nxtegrax1baremetal": {
+   "checked": "2026-12-23",
+   "pushed_at": "2026-12-23T18:07:50Z"
   },
   "flagbrew/memecrypto": {
    "checked": "2026-12-21",
@@ -8931,9 +8944,9 @@
    "pushed_at": ""
   },
   "horizon-oc/horizon-oc": {
-   "candidate": "| [Horizon-OC/Horizon-OC](https://github.com/Horizon-OC/Horizon-OC) | 310 | 2.6.2 | 2026-12-13 | dist.zip, dist_ext.zip |",
-   "checked": "2026-12-20",
-   "pushed_at": "2026-12-20T16:59:36Z"
+   "candidate": "| [Horizon-OC/Horizon-OC](https://github.com/Horizon-OC/Horizon-OC) | 314 | 2.6.2 | 2026-12-13 | dist.zip, dist_ext.zip |",
+   "checked": "2026-12-23",
+   "pushed_at": "2026-12-23T19:10:43Z"
   },
   "hotshotz79/nx-romget": {
    "candidate": "| [hotshotz79/nx-romget](https://github.com/hotshotz79/nx-romget) | ? | 0.1 | 2020-04-20 | main.py, NX-RomGet.zip |",
@@ -8983,9 +8996,9 @@
    "pushed_at": ""
   },
   "imp3r1us/trophynx": {
-   "candidate": "| [Imp3r1us/TrophyNX](https://github.com/Imp3r1us/TrophyNX) | 24 | v0.50.1 | 2026-12-22 | sys-trophynx-toolbox.json, sys-trophynx.nsp, TrophyNX-sd.zip, TrophyNX.nro, TrophyNX.ovl, version.json |",
-   "checked": "2026-12-22",
-   "pushed_at": "2026-12-22T19:16:29Z"
+   "candidate": "| [Imp3r1us/TrophyNX](https://github.com/Imp3r1us/TrophyNX) | 26 | v0.52.1 | 2026-12-23 | sys-trophynx-toolbox.json, sys-trophynx.nsp, TrophyNX-sd.zip, TrophyNX.nro, TrophyNX.ovl, version.json |",
+   "checked": "2026-12-23",
+   "pushed_at": "2026-12-23T22:40:09Z"
   },
   "imyourboyroy/switch-sd-mgr": {
    "candidate": "| [ImYourBoyRoy/switch-sd-mgr](https://github.com/ImYourBoyRoy/switch-sd-mgr) | 3 | v7.0.0 | 2026-05-31 | Switch-SD-Manager_Windows_Portable.zip, Switch.SD.Updater_7.0.0_amd64.AppImage, Switch.SD.Updater_7.0.0_amd64.deb, Switc |",
@@ -9091,7 +9104,7 @@
   "jhondydario/greeny": {
    "candidate": "| [JhondyDario/Greeny](https://github.com/JhondyDario/Greeny) | 20 | v1.0.6 | 2026-12-18 | greeny-1.0.6.zip, greeny-overlay-source-1.0.6.zip, greeny.nro |",
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T13:50:12Z"
+   "pushed_at": "2026-12-23T22:11:08Z"
   },
   "jigsawfr/boreale-ha": {
    "candidate": "| [JigSawFr/boreale-ha](https://github.com/JigSawFr/boreale-ha) | 0 | v0.10.0 | 2026-10-31 | boreale.zip, SHA256SUMS.txt |",
@@ -9121,8 +9134,8 @@
    "pushed_at": "2026-12-08T03:35:38Z"
   },
   "joaodavi-201000/lossantos-nx": {
-   "checked": "2026-12-22",
-   "pushed_at": "2026-12-22T21:00:15Z"
+   "checked": "2026-12-23",
+   "pushed_at": "2026-12-23T20:40:58Z"
   },
   "joaodavi-201000/tube-jumpers-expanded": {
    "candidate": "| [JoaoDavi-201000/Tube-Jumpers-Expanded](https://github.com/JoaoDavi-201000/Tube-Jumpers-Expanded) | 1 | 1.0.0 | 2026-12-02 | TubeJumpers_Expanded_1.0.0_Android.zip, TubeJumpers_Expanded_1.0.0_Linux.zip, TubeJumpers_Expanded_1.0.0_Mobile_Source.z |",
@@ -9148,8 +9161,8 @@
    "pushed_at": "2026-11-01T14:57:42Z"
   },
   "jose-guilherme93/megaton": {
-   "checked": "2026-12-22",
-   "pushed_at": "2026-12-21T15:33:40Z"
+   "checked": "2026-12-23",
+   "pushed_at": "2026-12-23T16:09:49Z"
   },
   "joseang54x/ex677895432-r3sh0p": {
    "checked": "2026-11-09",
@@ -9184,7 +9197,7 @@
   },
   "kauesantosofc/olympusport": {
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T02:44:31Z"
+   "pushed_at": "2026-12-23T21:29:24Z"
   },
   "kayjannongit/brumenx": {
    "checked": "2026-12-20",
@@ -9242,7 +9255,7 @@
   "lapht/faina": {
    "candidate": "| [lapht/faina](https://github.com/lapht/faina) | 0 | v0.1.1 | 2026-12-22 | faina-sd.zip, faina.nro, SHA256SUMS |",
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T10:27:42Z"
+   "pushed_at": "2026-12-23T17:36:16Z"
   },
   "lazzarov/colony-nx": {
    "candidate": "| [Lazzarov/Colony-NX](https://github.com/Lazzarov/Colony-NX) | 10 | v0.20.26-beta.5 | 2026-12-22 | Colony-NX-CLI-linux-arm64.tar.gz, Colony-NX-CLI-linux-x64.tar.gz, Colony-NX-CLI-osx-arm64.tar.gz, Colony-NX-CLI-osx-x64. |",
@@ -9441,7 +9454,7 @@
   },
   "mohamedsaid5363-star/miiverse-archipelago": {
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T06:59:41Z"
+   "pushed_at": "2026-12-23T20:31:04Z"
   },
   "mohit2096/yuzu-emulator-toolkit": {
    "checked": "2026-11-23",
@@ -9464,6 +9477,11 @@
    "candidate": "| [mrdude2478/tinwoo-release](https://github.com/mrdude2478/tinwoo-release) | ? | 1.0.28 | 2024-08-21 | Tinwoo-Installer.zip |",
    "checked": "2026-12-22",
    "pushed_at": ""
+  },
+  "mulkatz/nut-mac": {
+   "candidate": "| [mulkatz/nut-mac](https://github.com/mulkatz/nut-mac) | 0 | v0.2.0 | 2026-12-23 | NutMac-0.2.0.dmg, NutMac-0.2.0.sha256, NutMac-0.2.0.zip |",
+   "checked": "2026-12-23",
+   "pushed_at": "2026-12-23T20:07:40Z"
   },
   "muratkrdl/systoggle": {
    "candidate": "| [muratkrdl/SysToggle](https://github.com/muratkrdl/SysToggle) | 1 | v1.0.0 | 2026-11-15 | SysToggle.nro |",
@@ -10026,7 +10044,7 @@
   "sixsilica/quake3-switch": {
    "candidate": "| [SixSilica/quake3-switch](https://github.com/SixSilica/quake3-switch) | 0 | v0.4.4 | 2026-12-23 | forwarder.icon.jpg, ioquake3nx.nro |",
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T12:09:30Z"
+   "pushed_at": "2026-12-23T20:36:23Z"
   },
   "sky1xs/nx-stickguard": {
    "candidate": "| [SKY1XS/nx-stickguard](https://github.com/SKY1XS/nx-stickguard) | 0 | v1.0.1 | 2026-12-07 | xmb-remastered-stickguard.zip |",
@@ -10082,9 +10100,9 @@
    "pushed_at": ""
   },
   "spetrosyan94/nx-pilot": {
-   "candidate": "| [spetrosyan94/nx-pilot](https://github.com/spetrosyan94/nx-pilot) | 0 | 0.7.3 | 2026-12-23 | NX-Pilot-Mac.zip, NX-Pilot-Windows.zip, NX-Pilot.AppImage, SHA256SUMS |",
+   "candidate": "| [spetrosyan94/nx-pilot](https://github.com/spetrosyan94/nx-pilot) | 0 | 0.9.2 | 2026-12-23 | NX-Pilot-Mac.zip, NX-Pilot-Windows.zip, NX-Pilot.AppImage, SHA256SUMS |",
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T08:13:18Z"
+   "pushed_at": "2026-12-23T21:35:43Z"
   },
   "spin0zai/nup-extractor": {
    "candidate": "| [SPIN0ZAi/nup-extractor](https://github.com/SPIN0ZAi/nup-extractor) | 89 | v1.0.15 | 2026-12-15 | NUP_Extractor-linux-x64, NUP_Extractor-v1.0.15-linux-x64.zip, NUP_Extractor-windows-x64.zip, NUP_Extractor.exe, SHA256SU |",
@@ -10096,18 +10114,18 @@
    "pushed_at": ""
   },
   "starboard-nx/albw-switch": {
-   "candidate": "| [starboard-nx/albw-switch](https://github.com/starboard-nx/albw-switch) | 31 | v0.1.0 | 2026-12-21 | albw-switch-0.1.0-linux-x64.zip, albw-switch-0.1.0-macos-arm64.zip, albw-switch-0.1.0-macos-x64.zip, albw-switch-0.1.0-w |",
+   "candidate": "| [starboard-nx/albw-switch](https://github.com/starboard-nx/albw-switch) | 34 | v0.2.0 | 2026-12-23 | albw-switch-0.2.0-linux-x64.zip, albw-switch-0.2.0-macos-arm64.zip, albw-switch-0.2.0-macos-x64.zip, albw-switch-0.2.0-w |",
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T10:41:04Z"
+   "pushed_at": "2026-12-23T19:59:54Z"
   },
   "starboard-nx/sm3dl-switch": {
-   "candidate": "| [starboard-nx/sm3dl-switch](https://github.com/starboard-nx/sm3dl-switch) | 20 | v0.3.1 | 2026-12-19 | sm3dl-switch-0.3.1-linux-x64.zip, sm3dl-switch-0.3.1-macos-arm64.zip, sm3dl-switch-0.3.1-macos-x64.zip, sm3dl-switch-0.3 |",
+   "candidate": "| [starboard-nx/sm3dl-switch](https://github.com/starboard-nx/sm3dl-switch) | 20 | v0.4.0 | 2026-12-23 | sm3dl-switch-0.4.0-linux-x64.zip, sm3dl-switch-0.4.0-macos-arm64.zip, sm3dl-switch-0.4.0-macos-x64.zip, sm3dl-switch-0.4 |",
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T10:23:10Z"
+   "pushed_at": "2026-12-23T19:59:51Z"
   },
   "starboard-nx/starboard-ctr": {
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T10:23:07Z"
+   "pushed_at": "2026-12-23T19:25:41Z"
   },
   "stardustcfw/linkuser": {
    "checked": "2026-12-20",
@@ -10240,7 +10258,11 @@
   },
   "thaolia/fzerogx-nx": {
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T00:48:17Z"
+   "pushed_at": "2026-12-23T20:45:58Z"
+  },
+  "thcolin/frwl-nx": {
+   "checked": "2026-12-23",
+   "pushed_at": "2026-12-23T17:05:16Z"
   },
   "thcolin/nightfire-nx": {
    "checked": "2026-12-23",
@@ -10391,7 +10413,7 @@
   },
   "unkgns/fauxmod": {
    "checked": "2026-12-23",
-   "pushed_at": "2026-12-23T10:06:26Z"
+   "pushed_at": "2026-12-23T19:20:03Z"
   },
   "uraorfieldjade/respocket-yuzu-emulator-reworked-v2": {
    "checked": "2026-11-23",
@@ -10415,8 +10437,8 @@
    "pushed_at": "2026-12-04T07:27:36Z"
   },
   "vibeporter/palaven": {
-   "checked": "2026-12-22",
-   "pushed_at": "2026-12-22T20:52:23Z"
+   "checked": "2026-12-23",
+   "pushed_at": "2026-12-23T21:03:48Z"
   },
   "viggoeklund/robdevhomebrew": {
    "checked": "2026-12-19",
