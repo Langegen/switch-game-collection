@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": 1797991590,
+  "generated_at": 1798033023,
   "window_hours": 72,
   "deleted_topic_ids": [],
   "added_or_updated": {
@@ -107,34 +107,6 @@
         ],
         "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
         "title_id": null
-      },
-      {
-        "title": "Grand Theft Auto V (порт GTA 5 с X360) [NSZ][RUS/Multi12]",
-        "size": "14.6 GB",
-        "magnet": "magnet:?xt=urn:btih:41258FE296332906B0FD1ED4778F4F0B4FB3E305&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6947003",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6947003",
-        "year": "2013",
-        "genre": "Action, Adventure, Homebrew",
-        "developer": "Rockstar North",
-        "publisher": "Unknown",
-        "image_format": "NSZ, 15.42 GB",
-        "interface_lang": "Русский, Английский [RUS / ENG / Multi 12]",
-        "voice_lang": "английская",
-        "performance": "Да (23.5.0, Atmosphere 1.12.2, 4R 2.7 4VRR+FRG)",
-        "multiplayer": "Нет",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947003.jpg",
-        "screenshots": [
-          "https://i129.fastpic.org/thumb/2026/1205/ff/4c45228b283a38816baf9c48796f5aff.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/63/65e54780aeee0a1120890f62cccb3963.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/75/23709511dffdfd4834e11e3d1c7d7675.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/92/274fddd1fa86891ea151893339669692.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/88/04a701364d7f8bbedb8842fef489cb88.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/e0/6a375da0df35fca5484ea81debb5aee0.jpeg"
-        ],
-        "description": "Grand Theft Auto V (сокр. — GTA V или GTA 5) — компьютерная игра в жанре приключенческого экшена с открытым миром, разработанная компанией Rockstar North и изданная Rockstar Games. Является пятнадцатой по счёту игрой серии Grand Theft Auto и следующей крупной игрой после Grand Theft Auto IV, выпущенной в 2008 году[9]. Изначально Grand Theft Auto V была выпущена для игровых консолей PlayStation 3 и Xbox 360 в 2013 году, в 2014 году переиздана для PlayStation 4 и Xbox One, в 2015 году для Windows и в 2022 году для PlayStation 5 и Xbox Series X/S. В России и СНГ издателем Grand Theft Auto V выступила компания «1С-СофтКлаб».\nДействие игры происходит в вымышленном штате Сан-Андреас, прообразом которого послужила Южная Калифорния. Сюжет в однопользовательском режиме строится вокруг приключений троих грабителей, устраивающих всё более дерзкие ограбления и противостоящих как организованной преступности, так и правоохранительным ведомствам. В процессе игры игрок управляет выбранным персонажем в режиме от первого или от третьего лица; персонаж может свободно передвигаться по обширному миру игры как пешком, так и на автомобилях и других видах транспорта. Особенностью Grand Theft Auto V по сравнению с другими играми серии является возможность переключаться между персонажами в любой момент, как во время выполнения заданий, так и вне их. Многие задания игры связаны с ограблениями и угоном автомобилей; при этом игровой персонаж может участвовать в перестрелках и погонях. Grand Theft Auto Online представляет собой встроенный многопользовательский онлайн-режим, поддерживающий до 30 игроков одновременно — для них предлагаются как кооперативные, так и соревновательные задания.",
-        "title_id": null,
-        "version": "0.1.2"
       }
     ],
     "en": [
@@ -240,34 +212,6 @@
         ],
         "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
         "title_id": null
-      },
-      {
-        "title": "Grand Theft Auto V (port GTA 5 c X360) [NSZ][RUS/Multi12]",
-        "size": "14.6 GB",
-        "magnet": "magnet:?xt=urn:btih:41258FE296332906B0FD1ED4778F4F0B4FB3E305&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6947003",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6947003",
-        "year": "2013",
-        "genre": "Action, Adventure, Homebrew",
-        "developer": "Rockstar North",
-        "publisher": "Unknown",
-        "image_format": "NSZ, 15.42 GB",
-        "interface_lang": "Russian, English [RUS / ENG / Multi 12]",
-        "voice_lang": "English",
-        "performance": "Yes (23.5.0, Atmosphere 1.12.2, 4R 2.7 4VRR+FRG)",
-        "multiplayer": "No",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947003.jpg",
-        "screenshots": [
-          "https://i129.fastpic.org/thumb/2026/1205/ff/4c45228b283a38816baf9c48796f5aff.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/63/65e54780aeee0a1120890f62cccb3963.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/75/23709511dffdfd4834e11e3d1c7d7675.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/92/274fddd1fa86891ea151893339669692.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/88/04a701364d7f8bbedb8842fef489cb88.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/e0/6a375da0df35fca5484ea81debb5aee0.jpeg"
-        ],
-        "description": "Grand Theft Auto V (abbreviated as GTA V or GTA 5) is an open-world action-adventure computer game developed by Rockstar North and published by Rockstar Games. It is the fifteenth game in the Grand Theft Auto series and the next major game after Grand Theft Auto IV, released in 2008.[9] Grand Theft Auto V was originally released for the PlayStation 3 and Xbox 360 game consoles in 2013, re-released in 2014 for the PlayStation 4 and Xbox One, in 2015 for Windows, and in 2022 for the PlayStation 5 and Xbox Series X/S. In Russia and the CIS, the publisher of Grand Theft Auto V was the company 1C-SoftClub.\nThe game takes place in the fictional state of San Andreas, based on Southern California. The single-player storyline revolves around the adventures of three robbers who stage increasingly daring heists and confront both organized crime and law enforcement agencies. During the game, the player controls the selected character in first or third person mode; The character can move freely throughout the vast world of the game, both on foot and in cars and other modes of transport. What sets Grand Theft Auto V apart from other games in the series is the ability to switch between characters at any time, both during and outside of missions. Many of the game's missions involve robberies and car thefts; at the same time, the game character can participate in shootouts and chases. Grand Theft Auto Online features built-in online multiplayer that supports up to 30 simultaneous players, offering both co-op and competitive missions.",
-        "title_id": null,
-        "version": "0.1.2"
       }
     ],
     "es": [
@@ -373,34 +317,6 @@
         ],
         "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
         "title_id": null
-      },
-      {
-        "title": "Grand Theft Auto V (port GTA 5 c X360) [NSZ][RUS/Multi12]",
-        "size": "14.6 GB",
-        "magnet": "magnet:?xt=urn:btih:41258FE296332906B0FD1ED4778F4F0B4FB3E305&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6947003",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6947003",
-        "year": "2013",
-        "genre": "Action, Adventure, Homebrew",
-        "developer": "Rockstar North",
-        "publisher": "Unknown",
-        "image_format": "NSZ, 15.42 GB",
-        "interface_lang": "Ruso, Inglés [RUS / ENG / Multi 12]",
-        "voice_lang": "Inglés",
-        "performance": "Sí (23.5.0, Atmosphere 1.12.2, 4R 2.7 4VRR+FRG)",
-        "multiplayer": "No",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947003.jpg",
-        "screenshots": [
-          "https://i129.fastpic.org/thumb/2026/1205/ff/4c45228b283a38816baf9c48796f5aff.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/63/65e54780aeee0a1120890f62cccb3963.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/75/23709511dffdfd4834e11e3d1c7d7675.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/92/274fddd1fa86891ea151893339669692.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/88/04a701364d7f8bbedb8842fef489cb88.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/e0/6a375da0df35fca5484ea81debb5aee0.jpeg"
-        ],
-        "description": "Grand Theft Auto V (abreviado como GTA V o GTA 5) es un juego de computadora de acción y aventuras de mundo abierto desarrollado por Rockstar North y publicado por Rockstar Games. Es el decimoquinto juego de la serie Grand Theft Auto y el siguiente juego importante después de Grand Theft Auto IV, lanzado en 2008.[9] Grand Theft Auto V se lanzó originalmente para las consolas de juegos PlayStation 3 y Xbox 360 en 2013, se relanzó en 2014 para PlayStation 4 y Xbox One, en 2015 para Windows y en 2022 para PlayStation 5 y Xbox Series X/S. En Rusia y la CEI, el editor de Grand Theft Auto V fue la empresa 1C-SoftClub.\nEl juego tiene lugar en el estado ficticio de San Andreas, basado en el sur de California. La historia para un jugador gira en torno a las aventuras de tres ladrones que organizan atracos cada vez más atrevidos y se enfrentan tanto al crimen organizado como a las fuerzas del orden. Durante el juego, el jugador controla al personaje seleccionado en modo de primera o tercera persona; El personaje puede moverse libremente por el vasto mundo del juego, tanto a pie como en coches y otros medios de transporte. Lo que diferencia a Grand Theft Auto V de otros juegos de la serie es la capacidad de cambiar de personaje en cualquier momento, tanto durante como fuera de las misiones. Muchas de las misiones del juego implican robos y robos de coches; Al mismo tiempo, el personaje del juego puede participar en tiroteos y persecuciones. Grand Theft Auto Online presenta un modo multijugador en línea integrado que admite hasta 30 jugadores simultáneos y ofrece misiones tanto cooperativas como competitivas.",
-        "title_id": null,
-        "version": "0.1.2"
       }
     ],
     "fr": [
@@ -506,34 +422,6 @@
         ],
         "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
         "title_id": null
-      },
-      {
-        "title": "Grand Theft Auto V (portage GTA 5 c X360) [NSZ][RUS/Multi12]",
-        "size": "14.6 GB",
-        "magnet": "magnet:?xt=urn:btih:41258FE296332906B0FD1ED4778F4F0B4FB3E305&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6947003",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6947003",
-        "year": "2013",
-        "genre": "Action, Adventure, Homebrew",
-        "developer": "Rockstar North",
-        "publisher": "Unknown",
-        "image_format": "NSZ, 15.42 GB",
-        "interface_lang": "Russe, Anglais [RUS / ENG / Multi 12]",
-        "voice_lang": "Anglais",
-        "performance": "Oui (23.5.0, Atmosphere 1.12.2, 4R 2.7 4VRR+FRG)",
-        "multiplayer": "Non",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947003.jpg",
-        "screenshots": [
-          "https://i129.fastpic.org/thumb/2026/1205/ff/4c45228b283a38816baf9c48796f5aff.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/63/65e54780aeee0a1120890f62cccb3963.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/75/23709511dffdfd4834e11e3d1c7d7675.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/92/274fddd1fa86891ea151893339669692.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/88/04a701364d7f8bbedb8842fef489cb88.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/e0/6a375da0df35fca5484ea81debb5aee0.jpeg"
-        ],
-        "description": "Grand Theft Auto V (en abrégé GTA V ou GTA 5) est un jeu informatique d'action-aventure en monde ouvert développé par Rockstar North et publié par Rockstar Games. Il s'agit du quinzième jeu de la série Grand Theft Auto et du prochain jeu majeur après Grand Theft Auto IV, sorti en 2008.[9] Grand Theft Auto V est initialement sorti sur les consoles de jeu PlayStation 3 et Xbox 360 en 2013, réédité en 2014 pour la PlayStation 4 et la Xbox One, en 2015 pour Windows et en 2022 pour la PlayStation 5 et la Xbox Series X/S. En Russie et dans la CEI, l'éditeur de Grand Theft Auto V était la société 1C-SoftClub.\nLe jeu se déroule dans l'État fictif de San Andreas, basé en Californie du Sud. Le scénario solo tourne autour des aventures de trois voleurs qui organisent des braquages ​​​​de plus en plus audacieux et affrontent à la fois le crime organisé et les forces de l'ordre. Pendant le jeu, le joueur contrôle le personnage sélectionné en mode première ou troisième personne ; Le personnage peut se déplacer librement dans le vaste monde du jeu, aussi bien à pied qu'en voiture et autres modes de transport. Ce qui distingue Grand Theft Auto V des autres jeux de la série, c'est la possibilité de basculer entre les personnages à tout moment, pendant et en dehors des missions. De nombreuses missions du jeu impliquent des vols et des vols de voitures ; en même temps, le personnage du jeu peut participer à des fusillades et à des poursuites. Grand Theft Auto Online propose un mode multijoueur en ligne intégré prenant en charge jusqu'à 30 joueurs simultanés, proposant des missions coopératives et compétitives.",
-        "title_id": null,
-        "version": "0.1.2"
       }
     ],
     "de": [
@@ -639,34 +527,6 @@
         ],
         "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
         "title_id": null
-      },
-      {
-        "title": "Grand Theft Auto V (Port GTA 5 c X360) [NSZ][RUS/Multi12]",
-        "size": "14.6 GB",
-        "magnet": "magnet:?xt=urn:btih:41258FE296332906B0FD1ED4778F4F0B4FB3E305&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6947003",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6947003",
-        "year": "2013",
-        "genre": "Action, Adventure, Homebrew",
-        "developer": "Rockstar North",
-        "publisher": "Unknown",
-        "image_format": "NSZ, 15.42 GB",
-        "interface_lang": "Russisch, Englisch [RUS / ENG / Multi 12]",
-        "voice_lang": "Englisch",
-        "performance": "Ja (23.5.0, Atmosphere 1.12.2, 4R 2.7 4VRR+FRG)",
-        "multiplayer": "Nein",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947003.jpg",
-        "screenshots": [
-          "https://i129.fastpic.org/thumb/2026/1205/ff/4c45228b283a38816baf9c48796f5aff.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/63/65e54780aeee0a1120890f62cccb3963.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/75/23709511dffdfd4834e11e3d1c7d7675.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/92/274fddd1fa86891ea151893339669692.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/88/04a701364d7f8bbedb8842fef489cb88.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/e0/6a375da0df35fca5484ea81debb5aee0.jpeg"
-        ],
-        "description": "Grand Theft Auto V (abgekürzt als GTA V oder GTA 5) ist ein Open-World-Action-Adventure-Computerspiel, das von Rockstar North entwickelt und von Rockstar Games veröffentlicht wurde. Es ist das fünfzehnte Spiel der Grand Theft Auto-Reihe und das nächste große Spiel nach Grand Theft Auto IV, das 2008 veröffentlicht wurde.[9] Grand Theft Auto V wurde ursprünglich 2013 für die Spielekonsolen PlayStation 3 und Xbox 360 veröffentlicht, 2014 für PlayStation 4 und Xbox One, 2015 für Windows und 2022 für PlayStation 5 und Xbox Series X/S erneut veröffentlicht. In Russland und der GUS war 1C-SoftClub der Herausgeber von Grand Theft Auto V.\nDas Spiel findet im fiktiven Bundesstaat San Andreas statt, der an Südkalifornien angelehnt ist. Die Einzelspieler-Story dreht sich um die Abenteuer dreier Räuber, die immer gewagtere Raubüberfälle verüben und sich sowohl der organisierten Kriminalität als auch den Strafverfolgungsbehörden stellen. Während des Spiels steuert der Spieler den ausgewählten Charakter im Ego- oder Third-Person-Modus; Der Charakter kann sich frei in der riesigen Welt des Spiels bewegen, sowohl zu Fuß als auch in Autos und anderen Transportmitteln. Was Grand Theft Auto V von anderen Spielen der Serie unterscheidet, ist die Möglichkeit, jederzeit zwischen den Charakteren zu wechseln, sowohl während als auch außerhalb von Missionen. Viele Missionen des Spiels beinhalten Raubüberfälle und Autodiebstähle. Gleichzeitig kann der Spielcharakter an Schießereien und Verfolgungsjagden teilnehmen. Grand Theft Auto Online verfügt über einen integrierten Online-Mehrspielermodus, der bis zu 30 gleichzeitige Spieler unterstützt und sowohl Koop- als auch Wettbewerbsmissionen bietet.",
-        "title_id": null,
-        "version": "0.1.2"
       }
     ],
     "it": [
@@ -772,34 +632,6 @@
         ],
         "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
         "title_id": null
-      },
-      {
-        "title": "Grand Theft Auto V (port GTA 5 c X360) [NSZ][RUS/Multi12]",
-        "size": "14.6 GB",
-        "magnet": "magnet:?xt=urn:btih:41258FE296332906B0FD1ED4778F4F0B4FB3E305&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6947003",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6947003",
-        "year": "2013",
-        "genre": "Action, Adventure, Homebrew",
-        "developer": "Rockstar North",
-        "publisher": "Unknown",
-        "image_format": "NSZ, 15.42 GB",
-        "interface_lang": "Russo, Inglese [RUS / ENG / Multi 12]",
-        "voice_lang": "Inglese",
-        "performance": "Sì (23.5.0, Atmosphere 1.12.2, 4R 2.7 4VRR+FRG)",
-        "multiplayer": "No",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947003.jpg",
-        "screenshots": [
-          "https://i129.fastpic.org/thumb/2026/1205/ff/4c45228b283a38816baf9c48796f5aff.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/63/65e54780aeee0a1120890f62cccb3963.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/75/23709511dffdfd4834e11e3d1c7d7675.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/92/274fddd1fa86891ea151893339669692.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/88/04a701364d7f8bbedb8842fef489cb88.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/e0/6a375da0df35fca5484ea81debb5aee0.jpeg"
-        ],
-        "description": "Grand Theft Auto V (abbreviato in GTA V o GTA 5) è un gioco per computer di azione e avventura a mondo aperto sviluppato da Rockstar North e pubblicato da Rockstar Games. È il quindicesimo gioco della serie Grand Theft Auto e il successivo gioco importante dopo Grand Theft Auto IV, pubblicato nel 2008.[9] Grand Theft Auto V è stato originariamente rilasciato per le console di gioco PlayStation 3 e Xbox 360 nel 2013, ripubblicato nel 2014 per PlayStation 4 e Xbox One, nel 2015 per Windows e nel 2022 per PlayStation 5 e Xbox Series X/S. In Russia e nella CSI, l'editore di Grand Theft Auto V era la società 1C-SoftClub.\nIl gioco è ambientato nello stato immaginario di San Andreas, basato sulla California meridionale. La trama per giocatore singolo ruota attorno alle avventure di tre rapinatori che organizzano rapine sempre più audaci e affrontano sia la criminalità organizzata che le forze dell'ordine. Durante il gioco, il giocatore controlla il personaggio selezionato in modalità prima o terza persona; Il personaggio può muoversi liberamente nel vasto mondo del gioco, sia a piedi che in auto e altri mezzi di trasporto. Ciò che distingue Grand Theft Auto V dagli altri giochi della serie è la possibilità di passare da un personaggio all'altro in qualsiasi momento, sia durante che al di fuori delle missioni. Molte delle missioni del gioco riguardano rapine e furti d'auto; allo stesso tempo, il personaggio del gioco può partecipare a sparatorie e inseguimenti. Grand Theft Auto Online è dotato di multiplayer online integrato che supporta fino a 30 giocatori simultanei, offrendo missioni sia cooperative che competitive.",
-        "title_id": null,
-        "version": "0.1.2"
       }
     ],
     "pt_br": [
@@ -905,34 +737,6 @@
         ],
         "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
         "title_id": null
-      },
-      {
-        "title": "Grand Theft Auto V (port GTA 5 c X360) [NSZ][RUS/Multi12]",
-        "size": "14.6 GB",
-        "magnet": "magnet:?xt=urn:btih:41258FE296332906B0FD1ED4778F4F0B4FB3E305&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6947003",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6947003",
-        "year": "2013",
-        "genre": "Action, Adventure, Homebrew",
-        "developer": "Rockstar North",
-        "publisher": "Unknown",
-        "image_format": "NSZ, 15.42 GB",
-        "interface_lang": "Russo, Inglês [RUS / ENG / Multi 12]",
-        "voice_lang": "Inglês",
-        "performance": "Sim (23.5.0, Atmosphere 1.12.2, 4R 2.7 4VRR+FRG)",
-        "multiplayer": "Não",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947003.jpg",
-        "screenshots": [
-          "https://i129.fastpic.org/thumb/2026/1205/ff/4c45228b283a38816baf9c48796f5aff.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/63/65e54780aeee0a1120890f62cccb3963.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/75/23709511dffdfd4834e11e3d1c7d7675.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/92/274fddd1fa86891ea151893339669692.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/88/04a701364d7f8bbedb8842fef489cb88.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/e0/6a375da0df35fca5484ea81debb5aee0.jpeg"
-        ],
-        "description": "Grand Theft Auto V (abreviado como GTA V ou GTA 5) é um jogo de computador de ação e aventura de mundo aberto desenvolvido pela Rockstar North e publicado pela Rockstar Games. É o décimo quinto jogo da série Grand Theft Auto e o próximo grande jogo depois de Grand Theft Auto IV, lançado em 2008.[9] Grand Theft Auto V foi originalmente lançado para os consoles de jogos PlayStation 3 e Xbox 360 em 2013, relançado em 2014 para PlayStation 4 e Xbox One, em 2015 para Windows e em 2022 para PlayStation 5 e Xbox Series X/S. Na Rússia e na CEI, a editora de Grand Theft Auto V foi a empresa 1C-SoftClub.\nO jogo se passa no estado fictício de San Andreas, baseado no sul da Califórnia. O enredo para um jogador gira em torno das aventuras de três ladrões que encenam assaltos cada vez mais ousados ​​e enfrentam o crime organizado e as agências de aplicação da lei. Durante o jogo, o jogador controla o personagem selecionado no modo primeira ou terceira pessoa; O personagem pode circular livremente pelo vasto mundo do jogo, tanto a pé quanto em carros e outros meios de transporte. O que diferencia Grand Theft Auto V de outros jogos da série é a capacidade de alternar entre personagens a qualquer momento, durante e fora das missões. Muitas das missões do jogo envolvem roubos e furtos de carros; ao mesmo tempo, o personagem do jogo pode participar de tiroteios e perseguições. Grand Theft Auto Online apresenta multijogador online integrado que suporta até 30 jogadores simultâneos, oferecendo missões cooperativas e competitivas.",
-        "title_id": null,
-        "version": "0.1.2"
       }
     ],
     "zh_hans": [
@@ -1038,34 +842,6 @@
         ],
         "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
         "title_id": null
-      },
-      {
-        "title": "Grand Theft Auto V (移植版 GTA 5 c X360) [NSZ][RUS/Multi12]",
-        "size": "14.6 GB",
-        "magnet": "magnet:?xt=urn:btih:41258FE296332906B0FD1ED4778F4F0B4FB3E305&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6947003",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6947003",
-        "year": "2013",
-        "genre": "Action, Adventure, Homebrew",
-        "developer": "Rockstar North",
-        "publisher": "Unknown",
-        "image_format": "NSZ, 15.42 GB",
-        "interface_lang": "俄语, 英语 [RUS / ENG / Multi 12]",
-        "voice_lang": "英语",
-        "performance": "是 (23.5.0, Atmosphere 1.12.2, 4R 2.7 4VRR+FRG)",
-        "multiplayer": "无",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6947003.jpg",
-        "screenshots": [
-          "https://i129.fastpic.org/thumb/2026/1205/ff/4c45228b283a38816baf9c48796f5aff.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/63/65e54780aeee0a1120890f62cccb3963.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/75/23709511dffdfd4834e11e3d1c7d7675.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/92/274fddd1fa86891ea151893339669692.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/88/04a701364d7f8bbedb8842fef489cb88.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1205/e0/6a375da0df35fca5484ea81debb5aee0.jpeg"
-        ],
-        "description": "Grand Theft Auto V（简称 GTA V 或 GTA 5）是一款由 Rockstar North 开发、Rockstar Games 发行的开放世界动作冒险电脑游戏。它是侠盗猎车手系列的第十五款游戏，也是继 2008 年发布的侠盗猎车手 IV 后的下一款主要游戏。 [9] 《侠盗猎车手 V》最初于 2013 年针对 PlayStation 3 和 Xbox 360 游戏机发布，于 2014 年针对 PlayStation 4 和 Xbox One 重新发布，于 2015 年针对 Windows 重新发布，并于 2022 年针对 PlayStation 5 和 Xbox Series X/S 重新发布。在俄罗斯和独联体国家，Grand Theft Auto V 的发行商是 1C-SoftClub 公司。\n游戏发生在虚构的圣安地列斯州，以南加州为背景。单人游戏的故事情节围绕三名强盗的冒险展开，他们进行了越来越大胆的抢劫，并对抗有组织犯罪和执法机构。游戏过程中，玩家以第一人称或第三人称模式控制所选角色；角色可以在广阔的游戏世界中自由移动，可以步行、乘坐汽车和其他交通工具。 Grand Theft Auto V 与该系列其他游戏的不同之处在于，无论在任务期间还是任务之外，都可以随时切换角色。游戏中的许多任务都涉及抢劫和汽车盗窃；同时，游戏角色可以参与枪战和追逐。 Grand Theft Auto Online 具有内置在线多人游戏功能，最多支持 30 名玩家同时进行，提供合作任务和竞争任务。",
-        "title_id": null,
-        "version": "0.1.2"
       }
     ]
   }
