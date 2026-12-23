@@ -1,6 +1,6 @@
 # Кандидаты в магазин хоумбрю
 
-Обновлено: 2026-12-22. Чтобы добавить проект, впишите его в `homebrew-sources.json` (раздел `packages`).
+Обновлено: 2026-12-23. Чтобы добавить проект, впишите его в `homebrew-sources.json` (раздел `packages`).
 
 ## Нужна проверка
 
@@ -11,7 +11,7 @@
 | [7some/Loquat](https://github.com/7some/Loquat) | 5 | 4.0.0 | 2026-12-19 | orchid-v4.0.0-linux-aarch64-pgo.AppImage, orchid-v4.0.0-linux-aarch64-pgo.tar.gz, orchid-v4.0.0-linux-aarch64.AppImage,  |
 | [AlvaroEPena/bo2-360-nx](https://github.com/AlvaroEPena/bo2-360-nx) | 20 | Release-1.1.0 | 2026-11-04 | bo2-360-nx-gamefiles-shader-extractor.zip, bo2-360-nx-release-1.1.0-switch+windows-build-kit.zip, bo2-360-nx-switch-PGO- |
 | [AndryTheBeast/Songate](https://github.com/AndryTheBeast/Songate) | 12 | v2.2.1 | 2026-11-24 | songate-manifest.json, SongateAND-2.2.1.apk, SongateNX-2.2.1.zip, SongateWIN-2.2.1.exe |
-| [Angle-Brackets/UprisingRecompiled](https://github.com/Angle-Brackets/UprisingRecompiled) | 184 | v0.4.2 | 2026-12-18 | uprising-recompiled-android-arm64-v8a.apk, uprising-recompiled-linux-x64.tar.gz, uprising-recompiled-macos-arm64.dmg, up |
+| [Angle-Brackets/UprisingRecompiled](https://github.com/Angle-Brackets/UprisingRecompiled) | 190 | v0.4.2 | 2026-12-18 | uprising-recompiled-android-arm64-v8a.apk, uprising-recompiled-linux-x64.tar.gz, uprising-recompiled-macos-arm64.dmg, up |
 | [Angle-Brackets/kickstand](https://github.com/Angle-Brackets/kickstand) | 0 | v0.1.2 | 2026-11-13 | kickstand-0.1.2-aarch64-apple-darwin.tar.gz, kickstand-0.1.2-x86_64-apple-darwin.tar.gz, kickstand-0.1.2-x86_64-pc-windo |
 | [Antman2023/UURemote-ns](https://github.com/Antman2023/UURemote-ns) | 17 | v0.1.11 | 2026-11-26 | SHA256SUMS, UURemote-ns-0.1.11-switch.zip, UURemote-ns.nro |
 | [ArakiW/switch-dsh-client](https://github.com/ArakiW/switch-dsh-client) | 0 | v0.1.0 | 2026-08-18 | switch-dsh-client.nro |
@@ -137,6 +137,7 @@
 | [brendongl/supermariowar-nx](https://github.com/brendongl/supermariowar-nx) | 2 | v1.0.0 | 2026-10-22 | SHA256SUMS.txt, smw.nro, SuperMarioWar-NX-v1.0.0-forwarder.nsp, SuperMarioWar-NX-v1.0.0.zip |
 | [byrilo/PhonePadNX](https://github.com/byrilo/PhonePadNX) | 0 | v0.3.3 | 2026-11-20 | PhonePadNX-0.3.3.zip |
 | [byvoid/opencc](https://github.com/byvoid/opencc) | ? | ver.1.4.2 | 2026-08-22 | opencc-1.4.2-1-deb-amd64.zip, opencc-1.4.2-1-deb-arm64.zip, opencc-1.4.2-bazel-src.tar.gz, opencc-1.4.2-bazel-src.tar.xz |
+| [capibawa/nx2-imgui](https://github.com/capibawa/nx2-imgui) | 0 | v0.1.0 | 2026-12-23 | licenses.txt, nx2-imgui-demo.nro, nx2-imgui-demo.nso, nx2-imgui-fps.nso |
 | [carcaschoi/rcmloader-package](https://github.com/carcaschoi/rcmloader-package) | ? | v1.1.0 | 2021-09-30 | rcmloader.package.zip |
 | [catcheritgf/nx-venom](https://github.com/catcheritgf/nx-venom) | ? | 17.0.0 | 2026-12-14 | NXVenom.zip |
 | [cathery/sys-con](https://github.com/cathery/sys-con) | ? | v0.6.5 | 2024-11-06 | sys-con-0.6.5.zip |
@@ -256,7 +257,7 @@
 | [realTimexo/Switch-Toolbox-2](https://github.com/realTimexo/Switch-Toolbox-2) | 4 | v2.1.3 | 2026-11-06 | SwitchToolbox2-2.1.3.zip |
 | [reisyukaku/reinx](https://github.com/reisyukaku/reinx) | ? | v3.0 | 2020-05-05 | ReiNX_3.0_hotfix.zip |
 | [reisyukaku/reinxtoolkit](https://github.com/reisyukaku/reinxtoolkit) | ? | v1.3 | 2019-03-20 | ReiNXToolkit.zip |
-| [rickz0rz/twinlead](https://github.com/rickz0rz/twinlead) | 2 | v1.4.0 | 2026-12-22 | twinlead-macos-arm64.zip, twinlead-x86_64.AppImage, twinlead.nro, twinlead.zip |
+| [rickz0rz/twinlead](https://github.com/rickz0rz/twinlead) | 2 | v1.5.0 | 2026-12-23 | twinlead-macos-arm64.zip, twinlead-x86_64.AppImage, twinlead.nro, twinlead.zip |
 | [roccodev/xcnx-file-loader](https://github.com/roccodev/xcnx-file-loader) | 19 | 2.0.3 | 2026-12-01 | test-all.zip, xcnx-file-loader-torna.zip, xcnx-file-loader-xc2-jp.zip, xcnx-file-loader-xc2-ww.zip, xcnx-file-loader-xc3 |
 | [rock88/moonlight-libretro](https://github.com/rock88/moonlight-libretro) | ? | 1.0.3 | 2020-05-15 | moonlight_libretro.zip, moonlight_libretro_latest_ffmpeg.zip |
 | [s3340326706-tech/deepstream-ns-qqmusic](https://github.com/s3340326706-tech/deepstream-ns-qqmusic) | 0 | v0.9.6 | 2026-10-21 | Deepstream_v0.9.6_Switch.zip |
@@ -273,9 +274,9 @@
 | [sorrovvs/switch-tram-display](https://github.com/sorrovvs/switch-tram-display) | 1 | v1.0 | 2026-12-04 | vienna-oeffis.nro |
 | [spacecraft-nx/firmware](https://github.com/spacecraft-nx/firmware) | ? | 0.2.0 | 2021-10-14 | release_0.2.0.zip |
 | [spacemeowx2/ldn_mitm](https://github.com/spacemeowx2/ldn_mitm) | ? | v1.25.1 | 2026-04-08 | ldn_mitm_v1.25.1.zip |
-| [spetrosyan94/nx-pilot](https://github.com/spetrosyan94/nx-pilot) | 0 | 0.6.9 | 2026-12-22 | NX-Pilot-Mac.zip, NX-Pilot-Windows.zip, NX-Pilot.AppImage, SHA256SUMS |
-| [starboard-nx/albw-switch](https://github.com/starboard-nx/albw-switch) | 0 | v0.1.0 | 2026-12-21 | albw-switch-0.1.0-linux-x64.zip, albw-switch-0.1.0-macos-arm64.zip, albw-switch-0.1.0-macos-x64.zip, albw-switch-0.1.0-w |
-| [starboard-nx/sm3dl-switch](https://github.com/starboard-nx/sm3dl-switch) | 16 | v0.3.1 | 2026-12-19 | sm3dl-switch-0.3.1-linux-x64.zip, sm3dl-switch-0.3.1-macos-arm64.zip, sm3dl-switch-0.3.1-macos-x64.zip, sm3dl-switch-0.3 |
+| [spetrosyan94/nx-pilot](https://github.com/spetrosyan94/nx-pilot) | 0 | 0.7.1 | 2026-12-23 | NX-Pilot-Mac.zip, NX-Pilot-Windows.zip, NX-Pilot.AppImage, SHA256SUMS |
+| [starboard-nx/albw-switch](https://github.com/starboard-nx/albw-switch) | 29 | v0.1.0 | 2026-12-21 | albw-switch-0.1.0-linux-x64.zip, albw-switch-0.1.0-macos-arm64.zip, albw-switch-0.1.0-macos-x64.zip, albw-switch-0.1.0-w |
+| [starboard-nx/sm3dl-switch](https://github.com/starboard-nx/sm3dl-switch) | 19 | v0.3.1 | 2026-12-19 | sm3dl-switch-0.3.1-linux-x64.zip, sm3dl-switch-0.3.1-macos-arm64.zip, sm3dl-switch-0.3.1-macos-x64.zip, sm3dl-switch-0.3 |
 | [sthetix/fusecheck](https://github.com/sthetix/fusecheck) | ? | 1.0.5 | 2026-09-27 | FuseCheck-1.0.5.zip |
 | [sthetix/lockpick_rcm_pro](https://github.com/sthetix/lockpick_rcm_pro) | ? | 2.2.0 | 2026-09-17 | Lockpick_RCM_Pro-2.2.0.zip |
 | [storm21ch/emunandswitcher](https://github.com/storm21ch/emunandswitcher) | ? | 3.80_FWD | 2024-11-18 | Emunandswitcher.3.80.SD.Files.zip |

@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-22T23:09:53Z",
+ "generated": "2026-12-23T06:04:05Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -2687,18 +2687,18 @@
    "name": "ankinx",
    "title": "AnkiNX",
    "author": "Lucas H",
-   "version": "0.12.11",
+   "version": "0.12.12",
    "category": "tool",
    "description": "",
-   "changelog": "New scenery for the forest, and study heatmaps that match it.\n\n### Forest\n\n- **New scenery: Chalkboard.** The forest in coloured chalk on a green blackboard, by a sandy bay, from Memory Forest 1.9. Pick it in **Settings › Background**.\n- **Frozen river market stays until December 31**, instead of the 25th.\n- **Heatmap tiles that match the scenery.** The study heatmap has each scenery's own tiles: brushstrokes in Starry night, ice in Frozen river market, chalk in Chalkboard and more. They were plain squares.\n\n### How to update\n\nAnkiNX 0.12.9 and later download this version by themselves and install it when you exit. You can also open **Settings › About › Updates**, or copy `AnkiNX.nro` to `/switch/` on the SD card, replacing the previous one.",
+   "changelog": "Deck options, redone for the controller: everything in sections, help on X, and no typing for numbers and steps.\n\n### Deck options\n\n- **Sections.** The options are grouped on the left, as in Settings, so there is no long list to scroll through. The scheduler comes first, with the settings that depend on it right below.\n- **Help on X.** Press **X** on an option to read what it does, in Anki's own words, and in your language where Anki has a translation.\n- **Numbers without the keyboard.** Left and right change a number, up and down change it faster, and it stays within the allowed range. **Y** types it. Custom study has this too.\n- **Learning steps without the keyboard.** Choose a step with left and right, change it with up and down, and add or remove steps with **+** and **X**.\n- **Daily limits for one deck or for today.** Set new cards and maximum reviews for the preset, for this deck, or for today only, as in Anki. \"New cards ignore review limit\" and \"Limits start from top\" are here too.\n- **Which decks a change affects.** Several decks can share a preset. The top of the screen now says how many decks a change affects. The first time you change a shared preset, AnkiNX asks whether to change all its decks or only this one, which then gets its own copy.\n- **Easy Days at a glance.** The seven days are side by side.\n\n### Easier to read\n\n- **Clearer names.** \"Don't play audio automatically\" is now \"Play audio automatically\" (your choice is kept), and card scripts are called \"Interactive cards\".\n- **Profiles.** Each profile's account is next to its name.\n- **Values that are off** are easier to see in the dark theme.\n\n### Fixes\n\n- **Old \"Today only\" limits stay off.** Changing a deck option could bring back a limit set for an earlier day, for example in Anki desktop.\n- **One press, one row.** In long lists, a single press could skip a row partly hidden at the edge of the screen.\n\n### How to update\n\nAnkiNX 0.12.9 and later download this version by themselves and install i",
    "url": "https://github.com/lukasheber/ankinx",
    "repo": "lukasheber/ankinx",
-   "updated": "2026-12-22",
-   "download_url": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.11/AnkiNX.nro",
+   "updated": "2026-12-23",
+   "download_url": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.12/AnkiNX.nro",
    "download_type": "file",
-   "sha256": "bddfae491374292f12644a684fd74c3fb4a2d7c7b1cd11ba33009a08859770d6",
-   "filesize": 93431138,
-   "extracted": 93431138,
+   "sha256": "22cf9d8dc116240dfd030dbc2ee9c202b03463b3ea418377917f220acfe0831a",
+   "filesize": 93529378,
+   "extracted": 93529378,
    "files": [
     "U: switch/ankinx/ankinx.nro"
    ],
