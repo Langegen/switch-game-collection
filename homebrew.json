@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-24T13:56:59Z",
+ "generated": "2026-12-24T22:58:13Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -2687,18 +2687,18 @@
    "name": "ankinx",
    "title": "AnkiNX",
    "author": "Lucas H",
-   "version": "0.12.12",
+   "version": "0.12.13",
    "category": "tool",
    "description": "",
-   "changelog": "Deck options, redone for the controller: everything in sections, help on X, and no typing for numbers and steps.\n\n### Deck options\n\n- **Sections.** The options are grouped on the left, as in Settings, so there is no long list to scroll through. The scheduler comes first, with the settings that depend on it right below.\n- **Help on X.** Press **X** on an option to read what it does, in Anki's own words, and in your language where Anki has a translation.\n- **Numbers without the keyboard.** Left and right change a number, up and down change it faster, and it stays within the allowed range. **Y** types it. Custom study has this too.\n- **Learning steps without the keyboard.** Choose a step with left and right, change it with up and down, and add or remove steps with **+** and **X**.\n- **Daily limits for one deck or for today.** Set new cards and maximum reviews for the preset, for this deck, or for today only, as in Anki. \"New cards ignore review limit\" and \"Limits start from top\" are here too.\n- **Which decks a change affects.** Several decks can share a preset. The top of the screen now says how many decks a change affects. The first time you change a shared preset, AnkiNX asks whether to change all its decks or only this one, which then gets its own copy.\n- **Easy Days at a glance.** The seven days are side by side.\n\n### Easier to read\n\n- **Clearer names.** \"Don't play audio automatically\" is now \"Play audio automatically\" (your choice is kept), and card scripts are called \"Interactive cards\".\n- **Profiles.** Each profile's account is next to its name.\n- **Values that are off** are easier to see in the dark theme.\n\n### Fixes\n\n- **Old \"Today only\" limits stay off.** Changing a deck option could bring back a limit set for an earlier day, for example in Anki desktop.\n- **One press, one row.** In long lists, a single press could skip a row partly hidden at the edge of the screen.\n\n### How to update\n\nAnkiNX 0.12.9 and later download this version by themselves and install i",
+   "changelog": "A large round of fixes, found by testing AnkiNX harder and comparing it with Anki on popular shared decks (AnKing, Lapis, Senren, JP Mining Note, Kaishi, Prettify and others).\n\n### Studying\n\n- **Many more formulas.** Dozens of common LaTeX commands, colours, tables, arrows with text, your own commands (`\\def`) and more of `\\ce` chemistry now work. Formulas sit on the line and take the colour of the text.\n- **Photos.** Pictures taken with a phone are no longer sideways, large ones use much less memory, and the big logo of note types such as AnKing's no longer slows down every answer.\n- **Touch.** Long cards follow the finger when you scroll, and **A** answers right after a touch.\n- **Emoji and every script.** Emoji are drawn instead of boxes, in the colour of the text. Deck names in Thai, Hindi, Vietnamese, Arabic, Hebrew and Japanese look right in the menus.\n- **Leeches are announced every time** one is suspended, as in Anki.\n- **Auto advance waits for you** while the card menu, the keyboard or a card's information is open.\n\n### How cards look\n\n- **Modern templates.** Newer CSS that many shared decks use now works, such as nested rules, variables, layers and container queries. Most of the templates we compared look the same as in Anki.\n- **Layout.** Centred boxes, columns, grids, tables and lists are placed as in Anki, long words no longer run off the card, and list letters and numbers are right.\n- **Night mode.** The colours a template chooses for night mode are respected.\n- **Foldable sections** (`<details>`) open with a tap.\n\n### Interactive cards\n\n- **Faster and more compatible.** Large templates open much faster, scripts behave as they do in Anki in many more cases, and more buttons on cards work.\n- **Browser preview.** It runs a card's scripts, opens hint fields and shows image occlusion masks.\n\n### Your data\n\n- **Safe through a power cut.** Settings, your login and profiles are kept if the console turns off while saving, and an interrupted download or restore",
    "url": "https://github.com/lukasheber/ankinx",
    "repo": "lukasheber/ankinx",
-   "updated": "2026-12-23",
-   "download_url": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.12/AnkiNX.nro",
+   "updated": "2026-12-24",
+   "download_url": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.13/AnkiNX.nro",
    "download_type": "file",
-   "sha256": "22cf9d8dc116240dfd030dbc2ee9c202b03463b3ea418377917f220acfe0831a",
-   "filesize": 93529378,
-   "extracted": 93529378,
+   "sha256": "9b69ce9f41499ae44990be1a765d51a7f7734e2ea27071c092ce8c9492d6e140",
+   "filesize": 94958426,
+   "extracted": 94958426,
    "files": [
     "U: switch/ankinx/ankinx.nro"
    ],
@@ -3346,6 +3346,30 @@
     "ru": "Перезагрузка в Hekate и переключение системных модулей",
     "zh-Hans": "Hekate 维护工具，支持选择重启配置及管理系统模块。"
    }
+  },
+  {
+   "name": "HolyLauncher",
+   "title": "HolyLauncher",
+   "author": "HolyJoey",
+   "version": "0.9.9",
+   "category": "game",
+   "description": "A lightweight launcher for Nintendo Switch that puts your games' own artwork first",
+   "changelog": "**New: NSP Installer.** Install your own games, updates and DLC without leaving the launcher. It is in Quick settings (R), next to MTP.\n\n- Over Wi-Fi: scan the code or type the address, and drop your files on the page, from a phone or a PC\n- With a USB cable: copy your files to the drive \"Install NSP here\" on your PC\n- NSP and NSZ, as many as you like, one after another\n- To the SD card or the console's memory\n- Every part is checked. What is damaged or stopped halfway is removed again, and an old update stays until the new one is in place\n- Only on your own network, and only while its page is open\n\nInstalling has been tested on a PC, but not on a real Switch yet. Try something small first. If the console refuses a file, the screen shows a code: please report it with Settings > Launcher > \"Report a problem\".\n\nGame card images (XCI) are not supported.\n\n**Changed**\n\n- \"Connect to PC\" is now called MTP\n\n## Install\n\nPut `HolyLauncher.nro` in `/switch/HolyLauncher/` on the SD card. If you have 0.9.0 or newer: Settings > Updates installs it for you.\n\nSomething wrong? Use \"Report a problem\" in Settings > Launcher.",
+   "url": "https://github.com/holyjoey/holylauncher",
+   "repo": "holyjoey/holylauncher",
+   "updated": "2026-12-24",
+   "download_url": "https://github.com/HolyJoey/HolyLauncher/releases/download/v0.9.9/HolyLauncher.nro",
+   "download_type": "file",
+   "sha256": "aea46f83769b2d75d1a6fc529647bc30aeb1158f9051a6a3ef9762d475619b97",
+   "filesize": 3191063,
+   "extracted": 3191063,
+   "files": [
+    "U: switch/HolyLauncher/HolyLauncher.nro"
+   ],
+   "icon_url": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/homebrew/icons/HolyLauncher.jpg",
+   "license": "GPL-3.0",
+   "auto": true,
+   "first_seen": "2026-12-24"
   },
   {
    "name": "HomeTile-switch",
