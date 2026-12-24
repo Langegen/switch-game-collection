@@ -1,10 +1,36 @@
 {
   "version": 1,
-  "generated_at": 1798079188,
+  "generated_at": 1798119833,
   "window_hours": 72,
   "deleted_topic_ids": [],
   "added_or_updated": {
     "ru": [
+      {
+        "title": "Harry Potter and the Philosopher's Stone (Гарри Поттер и философский камень, порт) [NRO][RUS]",
+        "size": "872.6 MB",
+        "magnet": "magnet:?xt=urn:btih:92E15CB18665D7E2F6111442001F854272DD5810&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6951720",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6951720",
+        "year": "2001",
+        "genre": "Action, Adventure, Homebrew",
+        "developer": "Argonaut Games",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "Русский [RUS] от Megera Studio, Paradox, Лисы, EN, FR, ES",
+        "voice_lang": "русская",
+        "performance": "Да",
+        "multiplayer": "нет",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6951720.jpg",
+        "screenshots": [
+          "https://i8.imageban.ru/thumbs/2026.12.13/0ba1c97487bd9c14f96fd9974df592fe.jpg",
+          "https://i7.imageban.ru/thumbs/2026.12.13/4c53c67ccb80525a3058db09cbeea99e.jpg",
+          "https://i1.imageban.ru/thumbs/2026.12.13/0e35f4fb6021d39ab3314be6eecefb83.jpg"
+        ],
+        "description": "Сюжет игры, аналогично сюжету одноимённой книги или фильма, повествует о том, как одиннадцатилетний мальчик по имени Гарри Поттер попал в школу чародейства и волшебства Хогвартс.\nЛегендарная игра с PSone теперь нативно на Switch.",
+        "title_id": "01004850314E0000",
+        "version": "1.0.0",
+        "titles": "01004850314E0000::"
+      },
       {
         "title": "Mewgenics (порт на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
         "size": "5.14 GB",
@@ -111,6 +137,32 @@
     ],
     "en": [
       {
+        "title": "Harry Potter and the Philosopher's Stone [NRO][RUS]",
+        "size": "872.6 MB",
+        "magnet": "magnet:?xt=urn:btih:92E15CB18665D7E2F6111442001F854272DD5810&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6951720",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6951720",
+        "year": "2001",
+        "genre": "Action, Adventure, Homebrew",
+        "developer": "Argonaut Games",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "Russian [RUS] by Megera Studio, Paradox, Лисы, EN, FR, ES",
+        "voice_lang": "Russian",
+        "performance": "Yes",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6951720.jpg",
+        "screenshots": [
+          "https://i8.imageban.ru/thumbs/2026.12.13/0ba1c97487bd9c14f96fd9974df592fe.jpg",
+          "https://i7.imageban.ru/thumbs/2026.12.13/4c53c67ccb80525a3058db09cbeea99e.jpg",
+          "https://i1.imageban.ru/thumbs/2026.12.13/0e35f4fb6021d39ab3314be6eecefb83.jpg"
+        ],
+        "description": "The plot of the game, similar to the plot of the book or film of the same name, tells the story of how an eleven-year-old boy named Harry Potter ended up at Hogwarts School of Witchcraft and Wizardry.\nThe legendary PSone game is now native to Switch.",
+        "title_id": "01004850314E0000",
+        "version": "1.0.0",
+        "titles": "01004850314E0000::"
+      },
+      {
         "title": "Mewgenics (port на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
         "size": "5.14 GB",
         "magnet": "magnet:?xt=urn:btih:F974DEB4A90716D0F326FF77D9C688A886E617EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
@@ -215,6 +267,32 @@
       }
     ],
     "es": [
+      {
+        "title": "Harry Potter and the Philosopher's Stone [NRO][RUS]",
+        "size": "872.6 MB",
+        "magnet": "magnet:?xt=urn:btih:92E15CB18665D7E2F6111442001F854272DD5810&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6951720",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6951720",
+        "year": "2001",
+        "genre": "Action, Adventure, Homebrew",
+        "developer": "Argonaut Games",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "Ruso [RUS] de Megera Studio, Paradox, Лисы, EN, FR, ES",
+        "voice_lang": "Ruso",
+        "performance": "Sí",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6951720.jpg",
+        "screenshots": [
+          "https://i8.imageban.ru/thumbs/2026.12.13/0ba1c97487bd9c14f96fd9974df592fe.jpg",
+          "https://i7.imageban.ru/thumbs/2026.12.13/4c53c67ccb80525a3058db09cbeea99e.jpg",
+          "https://i1.imageban.ru/thumbs/2026.12.13/0e35f4fb6021d39ab3314be6eecefb83.jpg"
+        ],
+        "description": "La trama del juego, similar a la trama del libro o película del mismo nombre, cuenta la historia de cómo un niño de once años llamado Harry Potter terminó en el Colegio Hogwarts de Magia y Hechicería.\nEl legendario juego de PSone ahora es nativo de Switch.",
+        "title_id": "01004850314E0000",
+        "version": "1.0.0",
+        "titles": "01004850314E0000::"
+      },
       {
         "title": "Mewgenics (port на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
         "size": "5.14 GB",
@@ -321,6 +399,32 @@
     ],
     "fr": [
       {
+        "title": "Harry Potter and the Philosopher's Stone [NRO][RUS]",
+        "size": "872.6 MB",
+        "magnet": "magnet:?xt=urn:btih:92E15CB18665D7E2F6111442001F854272DD5810&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6951720",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6951720",
+        "year": "2001",
+        "genre": "Action, Adventure, Homebrew",
+        "developer": "Argonaut Games",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "Russe [RUS] par Megera Studio, Paradox, Лисы, EN, FR, ES",
+        "voice_lang": "Russe",
+        "performance": "Oui",
+        "multiplayer": "Non",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6951720.jpg",
+        "screenshots": [
+          "https://i8.imageban.ru/thumbs/2026.12.13/0ba1c97487bd9c14f96fd9974df592fe.jpg",
+          "https://i7.imageban.ru/thumbs/2026.12.13/4c53c67ccb80525a3058db09cbeea99e.jpg",
+          "https://i1.imageban.ru/thumbs/2026.12.13/0e35f4fb6021d39ab3314be6eecefb83.jpg"
+        ],
+        "description": "L'intrigue du jeu, similaire à celle du livre ou du film du même nom, raconte comment un garçon de onze ans nommé Harry Potter s'est retrouvé à l'école de sorcellerie et de sorcellerie de Poudlard.\nLe légendaire jeu PSone est désormais natif sur Switch.",
+        "title_id": "01004850314E0000",
+        "version": "1.0.0",
+        "titles": "01004850314E0000::"
+      },
+      {
         "title": "Mewgenics (portage на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
         "size": "5.14 GB",
         "magnet": "magnet:?xt=urn:btih:F974DEB4A90716D0F326FF77D9C688A886E617EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
@@ -425,6 +529,32 @@
       }
     ],
     "de": [
+      {
+        "title": "Harry Potter and the Philosopher's Stone [NRO][RUS]",
+        "size": "872.6 MB",
+        "magnet": "magnet:?xt=urn:btih:92E15CB18665D7E2F6111442001F854272DD5810&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6951720",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6951720",
+        "year": "2001",
+        "genre": "Action, Adventure, Homebrew",
+        "developer": "Argonaut Games",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "Russisch [RUS] von Megera Studio, Paradox, Лисы, EN, FR, ES",
+        "voice_lang": "Russisch",
+        "performance": "Ja",
+        "multiplayer": "Nein",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6951720.jpg",
+        "screenshots": [
+          "https://i8.imageban.ru/thumbs/2026.12.13/0ba1c97487bd9c14f96fd9974df592fe.jpg",
+          "https://i7.imageban.ru/thumbs/2026.12.13/4c53c67ccb80525a3058db09cbeea99e.jpg",
+          "https://i1.imageban.ru/thumbs/2026.12.13/0e35f4fb6021d39ab3314be6eecefb83.jpg"
+        ],
+        "description": "Die Handlung des Spiels ähnelt der Handlung des gleichnamigen Buches oder Films und erzählt die Geschichte, wie ein elfjähriger Junge namens Harry Potter an der Hogwarts-Schule für Hexerei und Zauberei landete.\nDas legendäre PSone-Spiel ist jetzt nativ für Switch.",
+        "title_id": "01004850314E0000",
+        "version": "1.0.0",
+        "titles": "01004850314E0000::"
+      },
       {
         "title": "Mewgenics (Port на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
         "size": "5.14 GB",
@@ -531,6 +661,32 @@
     ],
     "it": [
       {
+        "title": "Harry Potter and the Philosopher's Stone [NRO][RUS]",
+        "size": "872.6 MB",
+        "magnet": "magnet:?xt=urn:btih:92E15CB18665D7E2F6111442001F854272DD5810&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6951720",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6951720",
+        "year": "2001",
+        "genre": "Action, Adventure, Homebrew",
+        "developer": "Argonaut Games",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "Russian [RUS] di Megera Studio, Paradox, Лисы, EN, FR, ES",
+        "voice_lang": "Russo",
+        "performance": "Sì",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6951720.jpg",
+        "screenshots": [
+          "https://i8.imageban.ru/thumbs/2026.12.13/0ba1c97487bd9c14f96fd9974df592fe.jpg",
+          "https://i7.imageban.ru/thumbs/2026.12.13/4c53c67ccb80525a3058db09cbeea99e.jpg",
+          "https://i1.imageban.ru/thumbs/2026.12.13/0e35f4fb6021d39ab3314be6eecefb83.jpg"
+        ],
+        "description": "La trama del gioco, simile alla trama del libro o del film con lo stesso nome, racconta la storia di come un ragazzo di undici anni di nome Harry Potter finì alla Scuola di Magia e Stregoneria di Hogwarts.\nIl leggendario gioco per PSone è ora nativo per Switch.",
+        "title_id": "01004850314E0000",
+        "version": "1.0.0",
+        "titles": "01004850314E0000::"
+      },
+      {
         "title": "Mewgenics (port на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
         "size": "5.14 GB",
         "magnet": "magnet:?xt=urn:btih:F974DEB4A90716D0F326FF77D9C688A886E617EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
@@ -636,6 +792,32 @@
     ],
     "pt_br": [
       {
+        "title": "Harry Potter and the Philosopher's Stone [NRO][RUS]",
+        "size": "872.6 MB",
+        "magnet": "magnet:?xt=urn:btih:92E15CB18665D7E2F6111442001F854272DD5810&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6951720",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6951720",
+        "year": "2001",
+        "genre": "Action, Adventure, Homebrew",
+        "developer": "Argonaut Games",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "Russo [RUS] por Megera Studio, Paradox, Lisa, EN, FR, ES",
+        "voice_lang": "Russo",
+        "performance": "Sim",
+        "multiplayer": "Não",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6951720.jpg",
+        "screenshots": [
+          "https://i8.imageban.ru/thumbs/2026.12.13/0ba1c97487bd9c14f96fd9974df592fe.jpg",
+          "https://i7.imageban.ru/thumbs/2026.12.13/4c53c67ccb80525a3058db09cbeea99e.jpg",
+          "https://i1.imageban.ru/thumbs/2026.12.13/0e35f4fb6021d39ab3314be6eecefb83.jpg"
+        ],
+        "description": "O enredo do jogo, semelhante ao enredo do livro ou filme de mesmo nome, conta a história de como um menino de onze anos chamado Harry Potter foi parar na Escola de Magia e Bruxaria de Hogwarts.\nO lendário jogo PSone agora é nativo do Switch.",
+        "title_id": "01004850314E0000",
+        "version": "1.0.0",
+        "titles": "01004850314E0000::"
+      },
+      {
         "title": "Mewgenics (port на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
         "size": "5.14 GB",
         "magnet": "magnet:?xt=urn:btih:F974DEB4A90716D0F326FF77D9C688A886E617EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
@@ -740,6 +922,32 @@
       }
     ],
     "zh_hans": [
+      {
+        "title": "Harry Potter and the Philosopher's Stone [NRO][RUS]",
+        "size": "872.6 MB",
+        "magnet": "magnet:?xt=urn:btih:92E15CB18665D7E2F6111442001F854272DD5810&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6951720",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6951720",
+        "year": "2001",
+        "genre": "Action, Adventure, Homebrew",
+        "developer": "Argonaut Games",
+        "publisher": "Unknown",
+        "image_format": "NSP",
+        "interface_lang": "俄语 [RUS] 来自 Megera Studio, Paradox, Лисы, EN, FR, ES",
+        "voice_lang": "俄语",
+        "performance": "是",
+        "multiplayer": "无",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6951720.jpg",
+        "screenshots": [
+          "https://i8.imageban.ru/thumbs/2026.12.13/0ba1c97487bd9c14f96fd9974df592fe.jpg",
+          "https://i7.imageban.ru/thumbs/2026.12.13/4c53c67ccb80525a3058db09cbeea99e.jpg",
+          "https://i1.imageban.ru/thumbs/2026.12.13/0e35f4fb6021d39ab3314be6eecefb83.jpg"
+        ],
+        "description": "游戏的剧情与同名书籍或电影的情节类似，讲述了一个名叫哈利·波特的十一岁男孩如何最终进入霍格沃茨魔法学校的故事。\n传奇的 PSone 游戏现已登陆 Switch。",
+        "title_id": "01004850314E0000",
+        "version": "1.0.0",
+        "titles": "01004850314E0000::"
+      },
       {
         "title": "Mewgenics (移植版 на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
         "size": "5.14 GB",
