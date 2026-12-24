@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": 1798119833,
+  "generated_at": 1798142270,
   "window_hours": 72,
   "deleted_topic_ids": [],
   "added_or_updated": {
@@ -110,29 +110,6 @@
         "description": "Неофициальный нативный порт (FH1-nx) культовой аркадной гонки Forza Horizon с Xbox 360 на Nintendo Switch, созданный методом статической рекомпиляции с собственным графическим рендерером.\nДействие игры разворачивается в штате Колорадо во время масштабного автомобильного фестиваля Horizon. Игроку предстоит пробиться с самого низа рейтинга до звания чемпиона фестиваля, участвуя в уличных гонках, показательных заездах против самолетов и вертолетов, а также исследуя открытый мир с динамической сменой времени суток и обширным автопарком.",
         "title_id": null,
         "version": "0.3.0"
-      },
-      {
-        "title": "Project Gotham Racing 4 (порт Project Gotham с X360) [NSP][RUS/Multi12]",
-        "size": "5.21 GB",
-        "magnet": "magnet:?xt=urn:btih:B942114BC06C6E01434AB10BCE08F1F17A0FC9BA&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6953935",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6953935",
-        "year": "2007",
-        "genre": "Racing",
-        "developer": "Bizarre Creations",
-        "publisher": "Unknown",
-        "image_format": "NSP",
-        "interface_lang": "Русский [RUS]",
-        "voice_lang": "Русская",
-        "performance": "Мультиплеер: Нет",
-        "multiplayer": "Нет",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6953935.jpg",
-        "screenshots": [
-          "https://i7.imageban.ru/thumbs/2026.11.17/81adb8d0576d271823e7c2f84f6b8d33.jpg",
-          "https://i3.imageban.ru/thumbs/2026.11.17/4d40bfeccb5963580a02cb40ad66d4e5.jpg"
-        ],
-        "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
-        "title_id": null
       }
     ],
     "en": [
@@ -241,29 +218,6 @@
         "description": "An unofficial native port (FH1-nx) of the cult arcade race Forza Horizon from Xbox 360 to Nintendo Switch, created by static recompilation with its own graphics renderer.\nThe game takes place in Colorado during the massive Horizon car festival. The player will have to fight his way from the very bottom of the rankings to the title of festival champion, participating in street races, demonstration races against airplanes and helicopters, as well as exploring an open world with a dynamic change of time of day and an extensive fleet of vehicles.",
         "title_id": null,
         "version": "0.3.0"
-      },
-      {
-        "title": "Project Gotham Racing 4 (port Project Gotham c X360) [NSP][RUS/Multi12]",
-        "size": "5.21 GB",
-        "magnet": "magnet:?xt=urn:btih:B942114BC06C6E01434AB10BCE08F1F17A0FC9BA&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6953935",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6953935",
-        "year": "2007",
-        "genre": "Racing",
-        "developer": "Bizarre Creations",
-        "publisher": "Unknown",
-        "image_format": "NSP",
-        "interface_lang": "Russian [RUS]",
-        "voice_lang": "Russian",
-        "performance": "Мультиплеер: Нет",
-        "multiplayer": "No",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6953935.jpg",
-        "screenshots": [
-          "https://i7.imageban.ru/thumbs/2026.11.17/81adb8d0576d271823e7c2f84f6b8d33.jpg",
-          "https://i3.imageban.ru/thumbs/2026.11.17/4d40bfeccb5963580a02cb40ad66d4e5.jpg"
-        ],
-        "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
-        "title_id": null
       }
     ],
     "es": [
@@ -372,29 +326,6 @@
         "description": "Un port nativo no oficial (FH1-nx) de la carrera arcade de culto Forza Horizon de Xbox 360 a Nintendo Switch, creado mediante recompilación estática con su propio renderizador de gráficos.\nEl juego tiene lugar en Colorado durante el enorme festival de coches Horizon. El jugador tendrá que abrirse camino desde lo más bajo de la clasificación hasta el título de campeón del festival, participando en carreras callejeras, carreras de demostración contra aviones y helicópteros, además de explorar un mundo abierto con un cambio dinámico de hora del día y una extensa flota de vehículos.",
         "title_id": null,
         "version": "0.3.0"
-      },
-      {
-        "title": "Project Gotham Racing 4 (port Project Gotham c X360) [NSP][RUS/Multi12]",
-        "size": "5.21 GB",
-        "magnet": "magnet:?xt=urn:btih:B942114BC06C6E01434AB10BCE08F1F17A0FC9BA&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6953935",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6953935",
-        "year": "2007",
-        "genre": "Racing",
-        "developer": "Bizarre Creations",
-        "publisher": "Unknown",
-        "image_format": "NSP",
-        "interface_lang": "Ruso [RUS]",
-        "voice_lang": "Ruso",
-        "performance": "Мультиплеер: Нет",
-        "multiplayer": "No",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6953935.jpg",
-        "screenshots": [
-          "https://i7.imageban.ru/thumbs/2026.11.17/81adb8d0576d271823e7c2f84f6b8d33.jpg",
-          "https://i3.imageban.ru/thumbs/2026.11.17/4d40bfeccb5963580a02cb40ad66d4e5.jpg"
-        ],
-        "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
-        "title_id": null
       }
     ],
     "fr": [
@@ -503,29 +434,6 @@
         "description": "Un port natif non officiel (FH1-nx) de la course d'arcade culte Forza Horizon de Xbox 360 à Nintendo Switch, créé par recompilation statique avec son propre moteur de rendu graphique.\nLe jeu se déroule dans le Colorado lors du grand festival automobile Horizon. Le joueur devra se frayer un chemin depuis le bas du classement jusqu'au titre de champion du festival, en participant à des courses de rue, des courses de démonstration contre des avions et des hélicoptères, ainsi qu'en explorant un monde ouvert avec un changement d'heure dynamique et une vaste flotte de véhicules.",
         "title_id": null,
         "version": "0.3.0"
-      },
-      {
-        "title": "Project Gotham Racing 4 (portage Project Gotham c X360) [NSP][RUS/Multi12]",
-        "size": "5.21 GB",
-        "magnet": "magnet:?xt=urn:btih:B942114BC06C6E01434AB10BCE08F1F17A0FC9BA&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6953935",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6953935",
-        "year": "2007",
-        "genre": "Racing",
-        "developer": "Bizarre Creations",
-        "publisher": "Unknown",
-        "image_format": "NSP",
-        "interface_lang": "Russe [RUS]",
-        "voice_lang": "Russe",
-        "performance": "Мультиплеер: Нет",
-        "multiplayer": "Non",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6953935.jpg",
-        "screenshots": [
-          "https://i7.imageban.ru/thumbs/2026.11.17/81adb8d0576d271823e7c2f84f6b8d33.jpg",
-          "https://i3.imageban.ru/thumbs/2026.11.17/4d40bfeccb5963580a02cb40ad66d4e5.jpg"
-        ],
-        "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
-        "title_id": null
       }
     ],
     "de": [
@@ -634,29 +542,6 @@
         "description": "Eine inoffizielle native Portierung (FH1-nx) des Kult-Arcade-Rennens Forza Horizon von Xbox 360 auf Nintendo Switch, erstellt durch statische Neukompilierung mit einem eigenen Grafik-Renderer.\nDas Spiel findet in Colorado während des großen Horizon-Autofestivals statt. Der Spieler muss sich von ganz unten in der Rangliste bis zum Titel des Festivalmeisters kämpfen, indem er an Straßenrennen, Demonstrationsrennen gegen Flugzeuge und Hubschrauber teilnimmt und eine offene Welt mit einem dynamischen Wechsel der Tageszeit und einer umfangreichen Fahrzeugflotte erkundet.",
         "title_id": null,
         "version": "0.3.0"
-      },
-      {
-        "title": "Project Gotham Racing 4 (Port Project Gotham c X360) [NSP][RUS/Multi12]",
-        "size": "5.21 GB",
-        "magnet": "magnet:?xt=urn:btih:B942114BC06C6E01434AB10BCE08F1F17A0FC9BA&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6953935",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6953935",
-        "year": "2007",
-        "genre": "Racing",
-        "developer": "Bizarre Creations",
-        "publisher": "Unknown",
-        "image_format": "NSP",
-        "interface_lang": "Russisch [RUS]",
-        "voice_lang": "Russisch",
-        "performance": "Мультиплеер: Нет",
-        "multiplayer": "Nein",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6953935.jpg",
-        "screenshots": [
-          "https://i7.imageban.ru/thumbs/2026.11.17/81adb8d0576d271823e7c2f84f6b8d33.jpg",
-          "https://i3.imageban.ru/thumbs/2026.11.17/4d40bfeccb5963580a02cb40ad66d4e5.jpg"
-        ],
-        "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
-        "title_id": null
       }
     ],
     "it": [
@@ -765,29 +650,6 @@
         "description": "Un port nativo non ufficiale (FH1-nx) della corsa arcade cult Forza Horizon da Xbox 360 a Nintendo Switch, creato mediante ricompilazione statica con il proprio renderer grafico.\nIl gioco è ambientato in Colorado durante il grande festival automobilistico Horizon. Il giocatore dovrà farsi strada dal fondo della classifica fino al titolo di campione del festival, partecipando a gare su strada, gare dimostrative contro aerei ed elicotteri, oltre ad esplorare un mondo aperto con un cambio dinamico dell'ora del giorno e una vasta flotta di veicoli.",
         "title_id": null,
         "version": "0.3.0"
-      },
-      {
-        "title": "Project Gotham Racing 4 (port Project Gotham c X360) [NSP][RUS/Multi12]",
-        "size": "5.21 GB",
-        "magnet": "magnet:?xt=urn:btih:B942114BC06C6E01434AB10BCE08F1F17A0FC9BA&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6953935",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6953935",
-        "year": "2007",
-        "genre": "Racing",
-        "developer": "Bizarre Creations",
-        "publisher": "Unknown",
-        "image_format": "NSP",
-        "interface_lang": "Russo [RUS]",
-        "voice_lang": "Russo",
-        "performance": "Мультиплеер: Нет",
-        "multiplayer": "No",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6953935.jpg",
-        "screenshots": [
-          "https://i7.imageban.ru/thumbs/2026.11.17/81adb8d0576d271823e7c2f84f6b8d33.jpg",
-          "https://i3.imageban.ru/thumbs/2026.11.17/4d40bfeccb5963580a02cb40ad66d4e5.jpg"
-        ],
-        "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
-        "title_id": null
       }
     ],
     "pt_br": [
@@ -896,29 +758,6 @@
         "description": "Uma porta nativa não oficial (FH1-nx) da corrida de arcade cult Forza Horizon do Xbox 360 para o Nintendo Switch, criada por recompilação estática com seu próprio renderizador gráfico.\nO jogo se passa no Colorado durante o enorme festival de carros Horizon. O jogador terá que lutar desde o último lugar do ranking até o título de campeão do festival, participando de corridas de rua, corridas de demonstração contra aviões e helicópteros, além de explorar um mundo aberto com mudança dinâmica de horário e uma extensa frota de veículos.",
         "title_id": null,
         "version": "0.3.0"
-      },
-      {
-        "title": "Project Gotham Racing 4 (port Project Gotham c X360) [NSP][RUS/Multi12]",
-        "size": "5.21 GB",
-        "magnet": "magnet:?xt=urn:btih:B942114BC06C6E01434AB10BCE08F1F17A0FC9BA&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6953935",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6953935",
-        "year": "2007",
-        "genre": "Racing",
-        "developer": "Bizarre Creations",
-        "publisher": "Unknown",
-        "image_format": "NSP",
-        "interface_lang": "Russo [RUS]",
-        "voice_lang": "Russo",
-        "performance": "Мультиплеер: Нет",
-        "multiplayer": "Não",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6953935.jpg",
-        "screenshots": [
-          "https://i7.imageban.ru/thumbs/2026.11.17/81adb8d0576d271823e7c2f84f6b8d33.jpg",
-          "https://i3.imageban.ru/thumbs/2026.11.17/4d40bfeccb5963580a02cb40ad66d4e5.jpg"
-        ],
-        "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
-        "title_id": null
       }
     ],
     "zh_hans": [
@@ -1027,29 +866,6 @@
         "description": "热门街机竞赛《极限竞速：地平线》从 Xbox 360 到 Nintendo Switch 的非官方本机端口 (FH1-nx)，通过使用自己的图形渲染器进行静态重新编译而创建。\n这场比赛在科罗拉多州盛大的地平线汽车节期间举行。玩家必须从排名垫底一路奋战，获得节日冠军的称号，参加街头比赛、对抗飞机和直升机的表演赛，并探索一个拥有动态变化的时间和大量车辆的开放世界。",
         "title_id": null,
         "version": "0.3.0"
-      },
-      {
-        "title": "Project Gotham Racing 4 (移植版 Project Gotham c X360) [NSP][RUS/Multi12]",
-        "size": "5.21 GB",
-        "magnet": "magnet:?xt=urn:btih:B942114BC06C6E01434AB10BCE08F1F17A0FC9BA&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6953935",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6953935",
-        "year": "2007",
-        "genre": "Racing",
-        "developer": "Bizarre Creations",
-        "publisher": "Unknown",
-        "image_format": "NSP",
-        "interface_lang": "俄语 [RUS]",
-        "voice_lang": "俄语",
-        "performance": "Мультиплеер: Нет",
-        "multiplayer": "无",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6953935.jpg",
-        "screenshots": [
-          "https://i7.imageban.ru/thumbs/2026.11.17/81adb8d0576d271823e7c2f84f6b8d33.jpg",
-          "https://i3.imageban.ru/thumbs/2026.11.17/4d40bfeccb5963580a02cb40ad66d4e5.jpg"
-        ],
-        "description": "Гонки созданы для тех, кто не боится рисковать и готов лететь навстречу ветру с немыслимой скоростью. Если вы один из этих смельчаков, то новая часть знаменитого сериала Project Gotham Racing — ваш выбор. Очередная ступень эволюции гонок от именитой студии Bizarre Creations выводит гоночный жанр на новый уровень. Восторг, восхищение, запредельные скорости, чувство опасности, азарт соревнования и пьянящий вкус победы — все это смешалось в искрометном коктейле PGR 4. Постоянно меняющиеся погодные условия заставляют до боли в костяшках сжимать руль, а крутые виражи вызывают космические перегрузки. Вы готовы пронестись по улицам под оглушительный грохот грома, всполохи молний и хлещущие с неба потоки воды?",
-        "title_id": null
       }
     ]
   }
