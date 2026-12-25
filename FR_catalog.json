@@ -24,12 +24,12 @@
             "https://i129.fastpic.org/thumb/2026/1224/e7/c5e1c160e45440f779f4656309806ee7.jpeg",
             "https://i129.fastpic.org/thumb/2026/1224/09/09aaf53785ccc669e173ec3a379bcb09.jpeg"
         ],
-        "description": "«Batman: Arkham Origins» – третий выпуск знаменитой серии Batman: Arkham. Вам вновь предстоит отправиться в мрачный Готэм. Однако на этот раз вы сможете принять участие в событиях, предвосхитивших Batman: Arkham Asylum и «Batman: Arkham City». Действие игры разворачивается за несколько лет до печально известного бунта. Бэтмен только начинает карьеру тайного борца с преступностью, он молод и неопытен, и ему лишь предстоит стать тем Темным Рыцарем, которого мы знаем.",
+        "description": "\"Batman : Arkham Origins\" est le troisième volet de la célèbre série Batman : Arkham. Vous devez à nouveau vous rendre dans le sombre Gotham. Cependant, vous pourrez cette fois-ci participer à des événements qui préfigurent Batman : Arkham Asylum et Batman : Arkham City. Le jeu se déroule plusieurs années avant la fameuse émeute. Batman vient tout juste de commencer sa carrière de combattant du crime secret. Il est jeune et inexpérimenté et n'est pas encore devenu le chevalier noir que nous connaissons.",
         "title_id": null,
         "version": "beta 0.5 от 23.12.26"
     },
     {
-        "title": "Fallout New Vegas (Xbox 360 порт) Rus",
+        "title": "Fallout New Vegas (port Xbox 360) Russie",
         "size": "6.76 GB",
         "magnet": "magnet:?xt=urn:btih:BD122BB7AFC30A1F7EF5148388AA375F8D54E190&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6955374",
@@ -38,7 +38,7 @@
         "genre": "Action/RPG",
         "developer": "Obsidian Entertainment",
         "publisher": "Unknown",
-        "image_format": "Версия игры:",
+        "image_format": "Version du jeu :",
         "interface_lang": "Russe [RUS]",
         "voice_lang": "Anglais",
         "performance": "Oui",
@@ -49,11 +49,11 @@
             "https://i1.imageban.ru/thumbs/2026.12.20/aa8075c2284c8bf15163c8067c1183bf.jpg",
             "https://i3.imageban.ru/thumbs/2026.12.20/802c6a6acbc0395076dc4a729504222c.jpg"
         ],
-        "description": "Неофициальный нативный порт (FNV-NX v 1.3.) Fallout: New Vegas с Xbox 360 на Nintendo Switch, созданный методом статической рекомпиляции с собственным графическим рендерером.",
+        "description": "Port natif non officiel (FNV-NX v 1.3.) de Fallout : New Vegas de Xbox 360 vers Nintendo Switch, créé par recompilation statique avec son propre moteur de rendu graphique.",
         "title_id": null
     },
     {
-        "title": "The Amazing Spider-Man (хоумбрю re tasm-nx) [NRO][RUS]",
+        "title": "The Amazing Spider-Man (homebrew re tasm-nx) [NRO][RUS]",
         "size": "6.56 GB",
         "magnet": "magnet:?xt=urn:btih:ABD800F67FF3133223E52CF49AF666FD136224CF&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6956787",
@@ -75,7 +75,7 @@
             "https://i1.imageban.ru/thumbs/2026.12.23/551ba00f4b4aad3e8ce29d9d9ab7b035.jpg",
             "https://i4.imageban.ru/thumbs/2026.12.23/f26569d69678f942579421f66368a702.jpg"
         ],
-        "description": "Спустя месяцы после событий фильма в лаборатории «Оскорпа» вырываются генетические гибриды, и Манхэттен охватывает вирус: Человеку-пауку нужно спасти Гвен и остановить эпидемию.",
+        "description": "Des mois après les événements du film, des hybrides génétiques éclatent dans le laboratoire d'Oscorp et Manhattan est englouti par un virus : Spider-Man doit sauver Gwen et stopper l'épidémie.",
         "title_id": null,
         "version": "1.0.0"
     },

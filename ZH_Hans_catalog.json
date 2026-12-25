@@ -10,7 +10,7 @@
         "developer": "WB Games Montreal",
         "publisher": "Unknown",
         "image_format": "NRO",
-        "interface_lang": "Русско-英语 [RUS/ENG]",
+        "interface_lang": "俄语-英语 [RUS/ENG]",
         "voice_lang": "英语",
         "performance": "是 (在 23.6.0, Atmosphere 1.12.3)",
         "multiplayer": "无",
@@ -24,12 +24,12 @@
             "https://i129.fastpic.org/thumb/2026/1224/e7/c5e1c160e45440f779f4656309806ee7.jpeg",
             "https://i129.fastpic.org/thumb/2026/1224/09/09aaf53785ccc669e173ec3a379bcb09.jpeg"
         ],
-        "description": "«Batman: Arkham Origins» – третий выпуск знаменитой серии Batman: Arkham. Вам вновь предстоит отправиться в мрачный Готэм. Однако на этот раз вы сможете принять участие в событиях, предвосхитивших Batman: Arkham Asylum и «Batman: Arkham City». Действие игры разворачивается за несколько лет до печально известного бунта. Бэтмен только начинает карьеру тайного борца с преступностью, он молод и неопытен, и ему лишь предстоит стать тем Темным Рыцарем, которого мы знаем.",
+        "description": "《蝙蝠侠：阿卡姆起源》是著名的《蝙蝠侠：阿卡姆》系列的第三部。你又得去阴暗的哥谭了。然而，这一次你将能够参加预示《蝙蝠侠：阿卡姆疯人院》和《蝙蝠侠：阿卡姆之城》的活动。这场比赛发生在臭名昭著的骚乱发生前几年。 Batman is just beginning his career as a secret crime fighter, he is young and inexperienced, and has yet to become the Dark Knight we know.",
         "title_id": null,
         "version": "beta 0.5 от 23.12.26"
     },
     {
-        "title": "Fallout New Vegas (Xbox 360 порт) Rus",
+        "title": "辐射新维加斯 (Xbox 360 порт) 俄罗斯",
         "size": "6.76 GB",
         "magnet": "magnet:?xt=urn:btih:BD122BB7AFC30A1F7EF5148388AA375F8D54E190&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6955374",
@@ -38,7 +38,7 @@
         "genre": "Action/RPG",
         "developer": "Obsidian Entertainment",
         "publisher": "Unknown",
-        "image_format": "Версия игры:",
+        "image_format": "游戏版本：",
         "interface_lang": "俄语 [RUS]",
         "voice_lang": "英语",
         "performance": "是",
@@ -49,11 +49,11 @@
             "https://i1.imageban.ru/thumbs/2026.12.20/aa8075c2284c8bf15163c8067c1183bf.jpg",
             "https://i3.imageban.ru/thumbs/2026.12.20/802c6a6acbc0395076dc4a729504222c.jpg"
         ],
-        "description": "Неофициальный нативный порт (FNV-NX v 1.3.) Fallout: New Vegas с Xbox 360 на Nintendo Switch, созданный методом статической рекомпиляции с собственным графическим рендерером.",
+        "description": "《辐射：新维加斯》从 Xbox 360 到 Nintendo Switch 的非官方本机端口（FNV-NX v 1.3.），通过使用自己的图形渲染器进行静态重新编译创建。",
         "title_id": null
     },
     {
-        "title": "The Amazing Spider-Man (хоумбрю re tasm-nx) [NRO][RUS]",
+        "title": "超凡蜘蛛侠 (自制 re tasm-nx) [NRO][RUS]",
         "size": "6.56 GB",
         "magnet": "magnet:?xt=urn:btih:ABD800F67FF3133223E52CF49AF666FD136224CF&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6956787",
@@ -75,7 +75,7 @@
             "https://i1.imageban.ru/thumbs/2026.12.23/551ba00f4b4aad3e8ce29d9d9ab7b035.jpg",
             "https://i4.imageban.ru/thumbs/2026.12.23/f26569d69678f942579421f66368a702.jpg"
         ],
-        "description": "Спустя месяцы после событий фильма в лаборатории «Оскорпа» вырываются генетические гибриды, и Манхэттен охватывает вирус: Человеку-пауку нужно спасти Гвен и остановить эпидемию.",
+        "description": "电影事件发生几个月后，基因杂交在奥斯公司的实验室中爆发，曼哈顿被病毒吞噬：蜘蛛侠必须拯救格温并阻止流行病。",
         "title_id": null,
         "version": "1.0.0"
     },
