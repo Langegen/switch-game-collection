@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-24T22:58:13Z",
+ "generated": "2026-12-25T06:03:05Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -3348,28 +3348,28 @@
    }
   },
   {
-   "name": "HolyLauncher",
-   "title": "HolyLauncher",
+   "name": "HeliumNX",
+   "title": "HeliumNX",
    "author": "HolyJoey",
-   "version": "0.9.9",
+   "version": "0.9.11",
    "category": "game",
    "description": "A lightweight launcher for Nintendo Switch that puts your games' own artwork first",
-   "changelog": "**New: NSP Installer.** Install your own games, updates and DLC without leaving the launcher. It is in Quick settings (R), next to MTP.\n\n- Over Wi-Fi: scan the code or type the address, and drop your files on the page, from a phone or a PC\n- With a USB cable: copy your files to the drive \"Install NSP here\" on your PC\n- NSP and NSZ, as many as you like, one after another\n- To the SD card or the console's memory\n- Every part is checked. What is damaged or stopped halfway is removed again, and an old update stays until the new one is in place\n- Only on your own network, and only while its page is open\n\nInstalling has been tested on a PC, but not on a real Switch yet. Try something small first. If the console refuses a file, the screen shows a code: please report it with Settings > Launcher > \"Report a problem\".\n\nGame card images (XCI) are not supported.\n\n**Changed**\n\n- \"Connect to PC\" is now called MTP\n\n## Install\n\nPut `HolyLauncher.nro` in `/switch/HolyLauncher/` on the SD card. If you have 0.9.0 or newer: Settings > Updates installs it for you.\n\nSomething wrong? Use \"Report a problem\" in Settings > Launcher.",
-   "url": "https://github.com/holyjoey/holylauncher",
-   "repo": "holyjoey/holylauncher",
-   "updated": "2026-12-24",
-   "download_url": "https://github.com/HolyJoey/HolyLauncher/releases/download/v0.9.9/HolyLauncher.nro",
+   "changelog": "A small clean-up.\n\n- Settings > Users no longer has rows for a parental controls PIN. HeliumNX has no lock of its own; if parental controls are on in the console itself, they keep working\n- The code that took over the old HolyLauncher folders is gone\n- A newer version of the part that reads the settings files, with fixes by its maker\n\n## Install\n\nNew here? Put `HeliumNX.nro` in `/switch/HeliumNX/` on the SD card and open it from your homebrew menu. Have 0.9.10 already? Settings > Updates installs it.\n\nStill on HolyLauncher? Install [0.9.10](https://github.com/HolyJoey/HeliumNX/releases/tag/v0.9.10) first and start it once: that version brings your settings along.\n\nThis is an early version, so some bugs may occur. Something wrong? Use \"Report a problem\" in Settings > Launcher.",
+   "url": "https://github.com/holyjoey/heliumnx",
+   "repo": "holyjoey/heliumnx",
+   "updated": "2026-12-25",
+   "download_url": "https://github.com/HolyJoey/HeliumNX/releases/download/v0.9.11/HeliumNX.nro",
    "download_type": "file",
-   "sha256": "aea46f83769b2d75d1a6fc529647bc30aeb1158f9051a6a3ef9762d475619b97",
-   "filesize": 3191063,
-   "extracted": 3191063,
+   "sha256": "c223ce0874b9d933fc88337eeab0e6bd0893e1e6aade9611b5e88d09cb5b395e",
+   "filesize": 3252155,
+   "extracted": 3252155,
    "files": [
-    "U: switch/HolyLauncher/HolyLauncher.nro"
+    "U: switch/HeliumNX/HeliumNX.nro"
    ],
-   "icon_url": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/homebrew/icons/HolyLauncher.jpg",
+   "icon_url": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/homebrew/icons/HeliumNX.jpg",
    "license": "GPL-3.0",
    "auto": true,
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-25"
   },
   {
    "name": "HomeTile-switch",
