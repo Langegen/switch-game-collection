@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-25T06:03:05Z",
+ "generated": "2026-12-25T13:50:14Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -3351,18 +3351,18 @@
    "name": "HeliumNX",
    "title": "HeliumNX",
    "author": "HolyJoey",
-   "version": "0.9.11",
+   "version": "0.9.13",
    "category": "game",
    "description": "A lightweight launcher for Nintendo Switch that puts your games' own artwork first",
-   "changelog": "A small clean-up.\n\n- Settings > Users no longer has rows for a parental controls PIN. HeliumNX has no lock of its own; if parental controls are on in the console itself, they keep working\n- The code that took over the old HolyLauncher folders is gone\n- A newer version of the part that reads the settings files, with fixes by its maker\n\n## Install\n\nNew here? Put `HeliumNX.nro` in `/switch/HeliumNX/` on the SD card and open it from your homebrew menu. Have 0.9.10 already? Settings > Updates installs it.\n\nStill on HolyLauncher? Install [0.9.10](https://github.com/HolyJoey/HeliumNX/releases/tag/v0.9.10) first and start it once: that version brings your settings along.\n\nThis is an early version, so some bugs may occur. Something wrong? Use \"Report a problem\" in Settings > Launcher.",
+   "changelog": "**Skyline: bigger icons.** The games along the top are one and a half times as big.\n\nNew in 0.9.12, a little earlier today:\n\n- **Installed games have launch options too**: 4 CPU cores, another address space and arguments, kept per game or for one start. Only when HeliumNX is the HOME menu, and after you started the game once the normal way. This is new and not tried with many games yet: few games gain from it, and some may not start with other settings. Press Y to go back to the game's own settings\n- **Forwarders too**: one that does not say which homebrew it opens can be pointed at it, under Launch options\n- Starting a game as the HOME menu: its loading picture stays until the game is there\n- Options of an open game: \"Close it\" is second from the top\n\n## Install\n\nNew here? Put `HeliumNX.nro` in `/switch/HeliumNX/` on the SD card and open it from your homebrew menu. Have an older HeliumNX already? Settings > Updates installs it.\n\nThis is an early version, so some bugs may occur. Something wrong? Use \"Report a problem\" in Settings > Launcher.",
    "url": "https://github.com/holyjoey/heliumnx",
    "repo": "holyjoey/heliumnx",
    "updated": "2026-12-25",
-   "download_url": "https://github.com/HolyJoey/HeliumNX/releases/download/v0.9.11/HeliumNX.nro",
+   "download_url": "https://github.com/HolyJoey/HeliumNX/releases/download/v0.9.13/HeliumNX.nro",
    "download_type": "file",
-   "sha256": "c223ce0874b9d933fc88337eeab0e6bd0893e1e6aade9611b5e88d09cb5b395e",
-   "filesize": 3252155,
-   "extracted": 3252155,
+   "sha256": "310ac0eb0b6771eec7b1c1127a94b809a60cc07fb10b39a2666d5b3d2f9211a6",
+   "filesize": 3284923,
+   "extracted": 3284923,
    "files": [
     "U: switch/HeliumNX/HeliumNX.nro"
    ],
