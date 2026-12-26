@@ -1,6 +1,6 @@
 # Кандидаты в магазин хоумбрю
 
-Обновлено: 2026-12-25. Чтобы добавить проект, впишите его в `homebrew-sources.json` (раздел `packages`).
+Обновлено: 2026-12-26. Чтобы добавить проект, впишите его в `homebrew-sources.json` (раздел `packages`).
 
 ## Нужна проверка
 
@@ -18,7 +18,7 @@
 | [B-loom/Voidcord](https://github.com/B-loom/Voidcord) | 2 | switch-2.0.0 | 2026-12-24 | Voidcord-switch-source.zip, Voidcord-switch.zip, Voidcord.nro |
 | [B-loom/YOUlauncher](https://github.com/B-loom/YOUlauncher) | 5 | v1.0.4 | 2026-12-19 | YOUlauncher-Android-1.0.0.apk, YOUlauncher-Horizon-1.0.3.nro, YOUlauncher-portable-1.0.4.zip, YOUlauncher-setup-1.0.4.ex |
 | [BanhMi93P/asura-nx](https://github.com/BanhMi93P/asura-nx) | 22 | v1.0.2 | 2026-11-23 | asura-nx-v1.0.2.zip |
-| [BanhMi93P/deadpool-nx](https://github.com/BanhMi93P/deadpool-nx) | 30 | v1.0.3 | 2026-12-02 | deadpool-nx-v1.0.3.zip |
+| [BanhMi93P/deadpool-nx](https://github.com/BanhMi93P/deadpool-nx) | 38 | v1.0.4 | 2026-12-26 | deadpool-nx-v1.0.4.zip |
 | [BanhMi93P/sleeping-dogs-nx](https://github.com/BanhMi93P/sleeping-dogs-nx) | 39 | v1.0.7 | 2026-12-25 | sleeping-dogs-nx-v1.0.7.zip |
 | [Berny23/slingshot-animals-recomp](https://github.com/Berny23/slingshot-animals-recomp) | 68 | v1.3.7 | 2026-12-08 | slingshot-builder-linux-x86_64.tar.xz, slingshot-builder-macos-universal.zip, slingshot-builder-windows-x86_64.exe, slin |
 | [Bium23/Arcane](https://github.com/Bium23/Arcane) | 239 | v0.3.0.1 | 2026-11-30 | NXLibrary-0.3.0.1.dmg, NXLibrary-0.3.0.1.zip |
@@ -38,7 +38,7 @@
 | [Dimasick-git/Ryazha-Status-Monitor](https://github.com/Dimasick-git/Ryazha-Status-Monitor) | 3 | 1.5.8 | 2026-12-24 | Ryazha-Status-Monitor.ovl, Ryazha-Status-Monitor.zip |
 | [Dimasick-git/RyazhaTune](https://github.com/Dimasick-git/RyazhaTune) | 4 | 5.6.8 | 2026-12-24 | RyazhTune-Overlay.ovl, RyazhTune.zip |
 | [Dimasick-git/Ryazhahand-Overlay](https://github.com/Dimasick-git/Ryazhahand-Overlay) | 3 | v2.6.2 | 2026-12-24 | sdout.zip |
-| [Dimasick-git/Sys-clk](https://github.com/Dimasick-git/Sys-clk) | 2 | v3.7.1 | 2026-12-20 | Ryazha-clk-3.7.1-AMS-1.11.2.zip, Ryazha-clk-3.7.1-AMS-1.12.0.zip, Ryazha-clk-3.7.1-AMS-1.12.1.zip, Ryazha-clk-3.7.1-AMS- |
+| [Dimasick-git/Sys-clk](https://github.com/Dimasick-git/Sys-clk) | 2 | v3.7.2 | 2026-12-26 | Ryazha-clk-3.7.2-AMS-1.11.2.zip, Ryazha-clk-3.7.2-AMS-1.12.0.zip, Ryazha-clk-3.7.2-AMS-1.12.1.zip, Ryazha-clk-3.7.2-AMS- |
 | [Dimasick-git/nx-ovlloader](https://github.com/Dimasick-git/nx-ovlloader) | 2 | 2.0.4-deko3d | 2026-12-12 | nx-ovlloader.zip |
 | [Dimasick-git/ovlSysmodules](https://github.com/Dimasick-git/ovlSysmodules) | 2 | 1.5.6 | 2026-12-24 | ovlSysmodules.zip |
 | [DomazinUS/Switify](https://github.com/DomazinUS/Switify) | 32 | v0.8.0 | 2026-11-27 | SHA256SUMS.txt, Switify-0.8.0.zip, Switify-Overlay-0.6.0.zip, Switify-source-0.8.0.zip |
@@ -123,7 +123,7 @@
 | [Yarkis01/Aethra](https://github.com/Yarkis01/Aethra) | 0 | v0.2.0 | 2026-12-06 | aethra.nro |
 | [Yirr777/PartyBoard-NX](https://github.com/Yirr777/PartyBoard-NX) | 1 | v0.2.0-preview | 2026-11-07 | PartyBoard-forwarder.nsp, partyboard-switch.zip, SHA256SUMS |
 | [Ynwateam/LiteView](https://github.com/Ynwateam/LiteView) | 6 | v1.2.1 | 2026-12-11 | LiteView-v1.2.1-macOS-arm64.dmg, LiteView-v1.2.1-Switch-SD.zip, SHA256SUMS.txt |
-| [ZallaxDev/new-pokepinball](https://github.com/ZallaxDev/new-pokepinball) | 0 | v1.0.0 | 2026-12-24 | new-pokepinball-android.apk, new-pokepinball-import.nro, new-pokepinball-linux-x86_64.AppImage, new-pokepinball-windows. |
+| [ZallaxDev/new-pokepinball](https://github.com/ZallaxDev/new-pokepinball) | 5 | v2.0.0 | 2026-12-26 | new-pokepinball-android.apk, new-pokepinball-import.nro, new-pokepinball-linux-x86_64.AppImage, new-pokepinball-windows. |
 | [aarvsn/gta3-nx](https://github.com/aarvsn/gta3-nx) | 1 | v1.0.0 | 2026-07-31 | gta3-nx.nacp, gta3-nx.nro |
 | [aarvsn/hl2-nx](https://github.com/aarvsn/hl2-nx) | 0 | v1.1.0 | 2026-07-29 | hl2_nx-v1.1.0.zip, hl2_nx.nro |
 | [aifadetri/flopaNX](https://github.com/aifadetri/flopaNX) | 8 | v0.18.2 | 2026-12-25 | catalog.nx, flopanx-0.18.2.nx, NOTICES.zip, SHA256SUMS, SHA256SUMS.sig |
@@ -146,7 +146,7 @@
 | [brendongl/supermariowar-nx](https://github.com/brendongl/supermariowar-nx) | 2 | v1.0.0 | 2026-10-22 | SHA256SUMS.txt, smw.nro, SuperMarioWar-NX-v1.0.0-forwarder.nsp, SuperMarioWar-NX-v1.0.0.zip |
 | [byrilo/PhonePadNX](https://github.com/byrilo/PhonePadNX) | 0 | v0.3.3 | 2026-11-20 | PhonePadNX-0.3.3.zip |
 | [byvoid/opencc](https://github.com/byvoid/opencc) | ? | ver.1.4.2 | 2026-08-22 | opencc-1.4.2-1-deb-amd64.zip, opencc-1.4.2-1-deb-arm64.zip, opencc-1.4.2-bazel-src.tar.gz, opencc-1.4.2-bazel-src.tar.xz |
-| [capibawa/nx2-imgui](https://github.com/capibawa/nx2-imgui) | 0 | v0.6.0 | 2026-12-25 | nx2-imgui-v0.6.0.zip |
+| [capibawa/nx2-imgui](https://github.com/capibawa/nx2-imgui) | 2 | v0.8.0 | 2026-12-26 | nx2-imgui-v0.8.0.zip |
 | [carcaschoi/rcmloader-package](https://github.com/carcaschoi/rcmloader-package) | ? | v1.1.0 | 2021-09-30 | rcmloader.package.zip |
 | [catcheritgf/nx-venom](https://github.com/catcheritgf/nx-venom) | ? | 17.0.0 | 2026-12-14 | NXVenom.zip |
 | [cathery/sys-con](https://github.com/cathery/sys-con) | ? | v0.6.5 | 2024-11-06 | sys-con-0.6.5.zip |
@@ -171,7 +171,7 @@
 | [deviroyrus/gatefold-foobar2000](https://github.com/deviroyrus/gatefold-foobar2000) | ? | v2.7.1 | 2026-12-23 | foo_gatefold-2.7.1.fb2k-component, Gatefold-Setup-2.7.1.exe, gatefold-theme-2.7.1.zip, SHA256SUMS.txt |
 | [devkitPro/3ds-hbmenu](https://github.com/devkitPro/3ds-hbmenu) | ? | v2.4.4 | 2026-11-01 | 3ds-hbmenu-v2.4.4.zip |
 | [dmhol/onyxshell](https://github.com/dmhol/onyxshell) | 1 | v1.0.386 | 2026-12-24 | onyxcore.nsp, onyxloader.nsp, onyxoverlay.nsp, onyxshell-1.0.386.zip, onyxshell-switcher.nro, onyxshell.nro |
-| [do-kiss/OmniRec](https://github.com/do-kiss/OmniRec) | 1 | v0.9.29 | 2026-12-21 | OmniRec-0.9.29.zip |
+| [do-kiss/OmniRec](https://github.com/do-kiss/OmniRec) | 1 | v0.9.44 | 2026-12-26 | OmniRec-0.9.44.zip |
 | [dpadninja/realdrift_nx](https://github.com/dpadninja/realdrift_nx) | 1 | v1.5.3 | 2026-11-04 | realdrift_nx-v1.5.3.zip |
 | [drakkan/sftpgo](https://github.com/drakkan/sftpgo) | ? | v2.8.0 | 2026-12-08 | sftpgo-2.8.0-1.aarch64.rpm, sftpgo-2.8.0-1.armv7hl.rpm, sftpgo-2.8.0-1.ppc64le.rpm, sftpgo-2.8.0-1.x86_64.rpm, sftpgo_2. |
 | [duino-coin/duino-coin](https://github.com/duino-coin/duino-coin) | ? | 4.3 | 2025-02-22 | Duino-Coin_4.3_linux.zip, Duino-Coin_4.3_windows.zip |
@@ -201,7 +201,7 @@
 | [huangqian8/SwitchScript](https://github.com/huangqian8/SwitchScript) | 324 | 20261225 | 2026-12-25 | description-ldn_mitm.txt, description-roomcircuit.txt, SwitchSD-ldn_mitm.zip, SwitchSD-roomcircuit.zip, SwitchSD.sha256 |
 | [huntereb/awoo-installer](https://github.com/huntereb/awoo-installer) | ? | 1.3.6 | 2025-11-15 | Awoo-Installer.zip |
 | [hwfly-nx/firmware](https://github.com/hwfly-nx/firmware) | ? | 0.7.2 | 2023-01-08 | release_072.zip |
-| [i3sey/pipensx](https://github.com/i3sey/pipensx) | 367 | 2.0.1 | 2026-12-25 | pipensx.nro, pipensx.nro.sha256, SDOut.zip |
+| [i3sey/pipensx](https://github.com/i3sey/pipensx) | 370 | 2.0.1 | 2026-12-25 | pipensx.nro, pipensx.nro.sha256, SDOut.zip |
 | [incuryou/PiJava](https://github.com/incuryou/PiJava) | 11 | v0.2.130-R53-fix | 2026-11-29 | PiJava-0.2.130-R53-fix-Public-Source.zip, PiJava-0.2.130-R53-fix-Switch-GPU.nro, PiJava-0.2.130-R53-fix-Switch-GPU.nsp |
 | [ipungsx/SwitchSaber](https://github.com/ipungsx/SwitchSaber) | 0 | v3.0.1 | 2026-12-03 | SwitchSaber.nro, SwitchSaber.nro.sha256 |
 | [istador/ojds-nx](https://github.com/istador/ojds-nx) | ? | v1.0.8 | 2022-10-20 | OJDS-NX-v1.0.8.zip |
@@ -242,7 +242,7 @@
 | [nicoboss/nsz](https://github.com/nicoboss/nsz) | ? | 5.0.0 | 2026-08-02 | nsz-cli-linux-arm64, nsz-cli-linux-x64, nsz-cli-macos-arm64, nsz-cli-windows-arm64.exe, nsz-cli-windows-x64.exe, nsz-gui |
 | [nicoleroux35/OOTR2NX](https://github.com/nicoleroux35/OOTR2NX) | 0 | v1.0.0 | 2026-12-19 | OOTR2NX-Portable-Linux-v1.0.0.tar.gz, OOTR2NX-Portable-Windows-v1.0.0.zip, SHA256SUMS.txt |
 | [niltwill/AudioRoute](https://github.com/niltwill/AudioRoute) | 1 | v1.0.0 | 2026-12-24 | AudioRoute_v1.0.0.zip |
-| [niufox/SwitchPluginManager](https://github.com/niufox/SwitchPluginManager) | 1 | v3.5.2 | 2026-12-21 | PluginManager.nro, PluginManager.nro.sha256 |
+| [niufox/SwitchPluginManager](https://github.com/niufox/SwitchPluginManager) | 1 | v3.7.3 | 2026-12-26 | PluginManager.nro, PluginManager.nro.sha256 |
 | [nixentric/rpynx](https://github.com/nixentric/rpynx) | 10 | v0.2.0 | 2026-12-20 | renpy-7.8.7.nro, renpy-loader.nro, renpy-runtime.nro |
 | [nlohmann/json](https://github.com/nlohmann/json) | ? | v3.12.0 | 2025-04-11 | include.zip, include.zip.asc, json.hpp, json.hpp.asc, json.tar.xz, json.tar.xz.asc, json_fwd.hpp, json_fwd.hpp.asc |
 | [notnotme/osp](https://github.com/notnotme/osp) | ? | 0.4.5 | 2020-10-19 | osp.zip |
@@ -288,8 +288,8 @@
 | [spacecraft-nx/firmware](https://github.com/spacecraft-nx/firmware) | ? | 0.2.0 | 2021-10-14 | release_0.2.0.zip |
 | [spacemeowx2/ldn_mitm](https://github.com/spacemeowx2/ldn_mitm) | ? | v1.25.1 | 2026-04-08 | ldn_mitm_v1.25.1.zip |
 | [spetrosyan94/nx-pilot](https://github.com/spetrosyan94/nx-pilot) | 0 | 0.9.5 | 2026-12-24 | NX-Pilot-Mac.zip, NX-Pilot-Windows.zip, NX-Pilot.AppImage, SHA256SUMS |
-| [starboard-nx/albw-switch](https://github.com/starboard-nx/albw-switch) | 45 | v0.2.0 | 2026-12-23 | albw-switch-0.2.0-linux-x64.zip, albw-switch-0.2.0-macos-arm64.zip, albw-switch-0.2.0-macos-x64.zip, albw-switch-0.2.0-w |
-| [starboard-nx/sm3dl-switch](https://github.com/starboard-nx/sm3dl-switch) | 26 | v0.4.2 | 2026-12-25 | sm3dl-switch-0.4.2-linux-x64.zip, sm3dl-switch-0.4.2-macos-arm64.zip, sm3dl-switch-0.4.2-macos-x64.zip, sm3dl-switch-0.4 |
+| [starboard-nx/albw-switch](https://github.com/starboard-nx/albw-switch) | 48 | v0.2.0 | 2026-12-23 | albw-switch-0.2.0-linux-x64.zip, albw-switch-0.2.0-macos-arm64.zip, albw-switch-0.2.0-macos-x64.zip, albw-switch-0.2.0-w |
+| [starboard-nx/sm3dl-switch](https://github.com/starboard-nx/sm3dl-switch) | 27 | v0.4.2 | 2026-12-25 | sm3dl-switch-0.4.2-linux-x64.zip, sm3dl-switch-0.4.2-macos-arm64.zip, sm3dl-switch-0.4.2-macos-x64.zip, sm3dl-switch-0.4 |
 | [sthetix/fusecheck](https://github.com/sthetix/fusecheck) | ? | 1.0.5 | 2026-09-27 | FuseCheck-1.0.5.zip |
 | [sthetix/lockpick_rcm_pro](https://github.com/sthetix/lockpick_rcm_pro) | ? | 2.2.0 | 2026-09-17 | Lockpick_RCM_Pro-2.2.0.zip |
 | [storm21ch/emunandswitcher](https://github.com/storm21ch/emunandswitcher) | ? | 3.80_FWD | 2024-11-18 | Emunandswitcher.3.80.SD.Files.zip |
