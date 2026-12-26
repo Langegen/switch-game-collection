@@ -831,8 +831,8 @@
     },
     {
         "title": "Forza Horizon (自制程序) [NRO][RUS/ENG]",
-        "size": "7.53 GB",
-        "magnet": "magnet:?xt=urn:btih:6CEE73B4871BA0D3675A277BA7B61C63209F2AF5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "size": "9.38 GB",
+        "magnet": "magnet:?xt=urn:btih:EEC1FB7EC94148A852A237791AAB156127F0BAF9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945685",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
         "year": "2012",
@@ -843,7 +843,7 @@
         "interface_lang": "俄语 (официальный лицензионный 翻译 Microsoft), 英语 [RUS/ENG]",
         "voice_lang": "俄语 (официальный дубляж Microsoft), 英语",
         "performance": "是 (在 19.0.1, ultra 2.7)",
-        "multiplayer": "无",
+        "multiplayer": "支持",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
         "screenshots": [
             "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
@@ -852,7 +852,7 @@
         ],
         "description": "热门街机竞赛《极限竞速：地平线》从 Xbox 360 到 Nintendo Switch 的非官方本机端口 (FH1-nx)，通过使用自己的图形渲染器进行静态重新编译而创建。\n这场比赛在科罗拉多州盛大的地平线汽车节期间举行。玩家必须从排名垫底一路奋战，获得节日冠军的称号，参加街头比赛、对抗飞机和直升机的表演赛，并探索一个拥有动态变化的时间和大量车辆的开放世界。",
         "title_id": null,
-        "version": "0.3.0"
+        "version": "1.0.0"
     },
     {
         "title": "The Wolf Among Us Remastered [NSP][ENG]",

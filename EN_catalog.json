@@ -831,8 +831,8 @@
     },
     {
         "title": "Forza Horizon (homebrew) [NRO][RUS/ENG]",
-        "size": "7.53 GB",
-        "magnet": "magnet:?xt=urn:btih:6CEE73B4871BA0D3675A277BA7B61C63209F2AF5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "size": "9.38 GB",
+        "magnet": "magnet:?xt=urn:btih:EEC1FB7EC94148A852A237791AAB156127F0BAF9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945685",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
         "year": "2012",
@@ -843,7 +843,7 @@
         "interface_lang": "Russian (official licensed translation by Microsoft), English [RUS/ENG]",
         "voice_lang": "Russian (official Microsoft dubbing), English",
         "performance": "Yes (on 19.0.1, ultra 2.7)",
-        "multiplayer": "No",
+        "multiplayer": "Yes",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
         "screenshots": [
             "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
@@ -852,7 +852,7 @@
         ],
         "description": "An unofficial native port (FH1-nx) of the cult arcade race Forza Horizon from Xbox 360 to Nintendo Switch, created by static recompilation with its own graphics renderer.\nThe game takes place in Colorado during the massive Horizon car festival. The player will have to fight his way from the very bottom of the rankings to the title of festival champion, participating in street races, demonstration races against airplanes and helicopters, as well as exploring an open world with a dynamic change of time of day and an extensive fleet of vehicles.",
         "title_id": null,
-        "version": "0.3.0"
+        "version": "1.0.0"
     },
     {
         "title": "The Wolf Among Us Remastered [NSP][ENG]",

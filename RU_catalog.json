@@ -831,8 +831,8 @@
     },
     {
         "title": "Forza Horizon (хоумбрю) [NRO][RUS/ENG]",
-        "size": "7.53 GB",
-        "magnet": "magnet:?xt=urn:btih:6CEE73B4871BA0D3675A277BA7B61C63209F2AF5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "size": "9.38 GB",
+        "magnet": "magnet:?xt=urn:btih:EEC1FB7EC94148A852A237791AAB156127F0BAF9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6945685",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
         "year": "2012",
@@ -843,7 +843,7 @@
         "interface_lang": "Русский (официальный лицензионный перевод Microsoft), Английский [RUS/ENG]",
         "voice_lang": "русская (официальный дубляж Microsoft), английская",
         "performance": "Да (на 19.0.1, ultra 2.7)",
-        "multiplayer": "нет",
+        "multiplayer": "да",
         "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
         "screenshots": [
             "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
@@ -852,7 +852,7 @@
         ],
         "description": "Неофициальный нативный порт (FH1-nx) культовой аркадной гонки Forza Horizon с Xbox 360 на Nintendo Switch, созданный методом статической рекомпиляции с собственным графическим рендерером.\nДействие игры разворачивается в штате Колорадо во время масштабного автомобильного фестиваля Horizon. Игроку предстоит пробиться с самого низа рейтинга до звания чемпиона фестиваля, участвуя в уличных гонках, показательных заездах против самолетов и вертолетов, а также исследуя открытый мир с динамической сменой времени суток и обширным автопарком.",
         "title_id": null,
-        "version": "0.3.0"
+        "version": "1.0.0"
     },
     {
         "title": "The Wolf Among Us Remastered [NSP][ENG]",

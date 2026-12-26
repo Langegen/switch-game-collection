@@ -1,10 +1,35 @@
 {
   "version": 1,
-  "generated_at": 1798205597,
+  "generated_at": 1798251190,
   "window_hours": 72,
   "deleted_topic_ids": [],
   "added_or_updated": {
     "ru": [
+      {
+        "title": "Forza Horizon (хоумбрю) [NRO][RUS/ENG]",
+        "size": "9.38 GB",
+        "magnet": "magnet:?xt=urn:btih:EEC1FB7EC94148A852A237791AAB156127F0BAF9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6945685",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
+        "year": "2012",
+        "genre": "Racing, Arcade, Homebrew",
+        "developer": "Playground Games, Turn 10 Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Русский (официальный лицензионный перевод Microsoft), Английский [RUS/ENG]",
+        "voice_lang": "русская (официальный дубляж Microsoft), английская",
+        "performance": "Да (на 19.0.1, ultra 2.7)",
+        "multiplayer": "да",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
+        "screenshots": [
+          "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
+          "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
+          "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
+        ],
+        "description": "Неофициальный нативный порт (FH1-nx) культовой аркадной гонки Forza Horizon с Xbox 360 на Nintendo Switch, созданный методом статической рекомпиляции с собственным графическим рендерером.\nДействие игры разворачивается в штате Колорадо во время масштабного автомобильного фестиваля Horizon. Игроку предстоит пробиться с самого низа рейтинга до звания чемпиона фестиваля, участвуя в уличных гонках, показательных заездах против самолетов и вертолетов, а также исследуя открытый мир с динамической сменой времени суток и обширным автопарком.",
+        "title_id": null,
+        "version": "1.0.0"
+      },
       {
         "title": "Batman: Arkham Origins (порт) [NRO][RUS/ENG]",
         "size": "8.34 GB",
@@ -110,37 +135,34 @@
         "title_id": "01004850314E0000",
         "version": "1.0.0",
         "titles": "01004850314E0000::"
-      },
-      {
-        "title": "Mewgenics (порт на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
-        "size": "5.14 GB",
-        "magnet": "magnet:?xt=urn:btih:F974DEB4A90716D0F326FF77D9C688A886E617EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6954287",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6954287",
-        "year": "2026",
-        "genre": "• Strategy, Roguelike, Tactical RPG",
-        "developer": "• Edmund McMillen, Tyler Glaiel",
-        "publisher": "Unknown",
-        "image_format": "NSP",
-        "interface_lang": "Multi [MULTI]",
-        "voice_lang": "Английская",
-        "performance": "Да",
-        "multiplayer": "Нет",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6954287.jpg",
-        "screenshots": [
-          "https://i8.imageban.ru/thumbs/2026.12.22/988efe27a431fe6af10e4b6f919fdf8c.jpg",
-          "https://i2.imageban.ru/thumbs/2026.12.22/c42e766a070ad8b058e9178c7e5357a7.jpg",
-          "https://i3.imageban.ru/thumbs/2026.12.22/8e4442325f3826e2bdd1c2b8653700fb.jpg",
-          "https://i6.imageban.ru/thumbs/2026.12.22/d10f280845aa920b09ec265993989ec9.jpg",
-          "https://i3.imageban.ru/thumbs/2026.12.22/9cc5d236631877c877a923e5b1b27191.jpg",
-          "https://i5.imageban.ru/thumbs/2026.12.22/02ebc2d824ac668f02dbeca640b80519.jpg"
-        ],
-        "description": "Ультимативный пошаговый селекционный кошачий тактический роуглайт! Новое детище Эдмунда МакМиллена (The Binding of Isaac, Super Meat Boy) и Тайлера Глаэля (Closure, The End Is Nigh) — глубокий тактический легаси-роуглайт. Что, если вывести целую армию усатых воинов и послать их в тактические приключения на поиски еды, денег и прочих несметных богатств?\nДобро пожаловать в Захолустье, где в собственном доме вы каждый божий день будете собирать команду котиков из вечно множащегося помёта и надевать на них классовые ошейники (боец, танк, маг и прочие). А затем отсылать эту мурчащую ораву мутантов прорываться через битвы, полные пошаговой тактики, мощных комбо и реактивного окружения. Каждый забег — это загадка, которую можно разгадать при помощи более 1000 уникальных способностей (по 75 на класс), 900 предметов и множества взаимодействий с окружением. Ваши пушные друзья возвращаются домой с боевыми шрамами и опытом (а иногда и парой новых голов!). Развивайте странные навыки и мутации, химичьте с родословной, играйте в генную лотерею и выводите ещё более необычных и мощных кошачьих для ваших новых похождений.\nРелиз основан на дампе Исходный дамп Mewgenics",
-        "title_id": null,
-        "version": "1.1.21220"
       }
     ],
     "en": [
+      {
+        "title": "Forza Horizon (homebrew) [NRO][RUS/ENG]",
+        "size": "9.38 GB",
+        "magnet": "magnet:?xt=urn:btih:EEC1FB7EC94148A852A237791AAB156127F0BAF9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6945685",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
+        "year": "2012",
+        "genre": "Racing, Arcade, Homebrew",
+        "developer": "Playground Games, Turn 10 Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Russian (official licensed translation by Microsoft), English [RUS/ENG]",
+        "voice_lang": "Russian (official Microsoft dubbing), English",
+        "performance": "Yes (on 19.0.1, ultra 2.7)",
+        "multiplayer": "Yes",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
+        "screenshots": [
+          "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
+          "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
+          "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
+        ],
+        "description": "An unofficial native port (FH1-nx) of the cult arcade race Forza Horizon from Xbox 360 to Nintendo Switch, created by static recompilation with its own graphics renderer.\nThe game takes place in Colorado during the massive Horizon car festival. The player will have to fight his way from the very bottom of the rankings to the title of festival champion, participating in street races, demonstration races against airplanes and helicopters, as well as exploring an open world with a dynamic change of time of day and an extensive fleet of vehicles.",
+        "title_id": null,
+        "version": "1.0.0"
+      },
       {
         "title": "Batman: Arkham Origins (port ) [NRO][RUS/ENG]",
         "size": "8.34 GB",
@@ -246,37 +268,34 @@
         "title_id": "01004850314E0000",
         "version": "1.0.0",
         "titles": "01004850314E0000::"
-      },
-      {
-        "title": "Mewgenics (port на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
-        "size": "5.14 GB",
-        "magnet": "magnet:?xt=urn:btih:F974DEB4A90716D0F326FF77D9C688A886E617EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6954287",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6954287",
-        "year": "2026",
-        "genre": "• Strategy, Roguelike, Tactical RPG",
-        "developer": "• Edmund McMillen, Tyler Glaiel",
-        "publisher": "Unknown",
-        "image_format": "NSP",
-        "interface_lang": "Multi [MULTI]",
-        "voice_lang": "English",
-        "performance": "Yes",
-        "multiplayer": "No",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6954287.jpg",
-        "screenshots": [
-          "https://i8.imageban.ru/thumbs/2026.12.22/988efe27a431fe6af10e4b6f919fdf8c.jpg",
-          "https://i2.imageban.ru/thumbs/2026.12.22/c42e766a070ad8b058e9178c7e5357a7.jpg",
-          "https://i3.imageban.ru/thumbs/2026.12.22/8e4442325f3826e2bdd1c2b8653700fb.jpg",
-          "https://i6.imageban.ru/thumbs/2026.12.22/d10f280845aa920b09ec265993989ec9.jpg",
-          "https://i3.imageban.ru/thumbs/2026.12.22/9cc5d236631877c877a923e5b1b27191.jpg",
-          "https://i5.imageban.ru/thumbs/2026.12.22/02ebc2d824ac668f02dbeca640b80519.jpg"
-        ],
-        "description": "Ультимативный пошаговый селекционный кошачий тактический роуглайт! Новое детище Эдмунда МакМиллена (The Binding of Isaac, Super Meat Boy) и Тайлера Глаэля (Closure, The End Is Nigh) — глубокий тактический легаси-роуглайт. Что, если вывести целую армию усатых воинов и послать их в тактические приключения на поиски еды, денег и прочих несметных богатств?\nДобро пожаловать в Захолустье, где в собственном доме вы каждый божий день будете собирать команду котиков из вечно множащегося помёта и надевать на них классовые ошейники (боец, танк, маг и прочие). А затем отсылать эту мурчащую ораву мутантов прорываться через битвы, полные пошаговой тактики, мощных комбо и реактивного окружения. Каждый забег — это загадка, которую можно разгадать при помощи более 1000 уникальных способностей (по 75 на класс), 900 предметов и множества взаимодействий с окружением. Ваши пушные друзья возвращаются домой с боевыми шрамами и опытом (а иногда и парой новых голов!). Развивайте странные навыки и мутации, химичьте с родословной, играйте в генную лотерею и выводите ещё более необычных и мощных кошачьих для ваших новых похождений.\nРелиз основан на дампе Исходный дамп Mewgenics",
-        "title_id": null,
-        "version": "1.1.21220"
       }
     ],
     "es": [
+      {
+        "title": "Forza Horizon (homebrew) [NRO][RUS/ENG]",
+        "size": "9.38 GB",
+        "magnet": "magnet:?xt=urn:btih:EEC1FB7EC94148A852A237791AAB156127F0BAF9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6945685",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
+        "year": "2012",
+        "genre": "Racing, Arcade, Homebrew",
+        "developer": "Playground Games, Turn 10 Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Ruso (traducción oficial con licencia de Microsoft), Inglés [RUS/ENG]",
+        "voice_lang": "Ruso (doblaje oficial de Microsoft), Inglés",
+        "performance": "Sí (en 19.0.1, ultra 2.7)",
+        "multiplayer": "Sí",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
+        "screenshots": [
+          "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
+          "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
+          "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
+        ],
+        "description": "Un port nativo no oficial (FH1-nx) de la carrera arcade de culto Forza Horizon de Xbox 360 a Nintendo Switch, creado mediante recompilación estática con su propio renderizador de gráficos.\nEl juego tiene lugar en Colorado durante el enorme festival de coches Horizon. El jugador tendrá que abrirse camino desde lo más bajo de la clasificación hasta el título de campeón del festival, participando en carreras callejeras, carreras de demostración contra aviones y helicópteros, además de explorar un mundo abierto con un cambio dinámico de hora del día y una extensa flota de vehículos.",
+        "title_id": null,
+        "version": "1.0.0"
+      },
       {
         "title": "Batman: Arkham Origins (port ) [NRO][RUS/ENG]",
         "size": "8.34 GB",
@@ -382,37 +401,34 @@
         "title_id": "01004850314E0000",
         "version": "1.0.0",
         "titles": "01004850314E0000::"
-      },
-      {
-        "title": "Mewgenics (port на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
-        "size": "5.14 GB",
-        "magnet": "magnet:?xt=urn:btih:F974DEB4A90716D0F326FF77D9C688A886E617EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6954287",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6954287",
-        "year": "2026",
-        "genre": "• Strategy, Roguelike, Tactical RPG",
-        "developer": "• Edmund McMillen, Tyler Glaiel",
-        "publisher": "Unknown",
-        "image_format": "NSP",
-        "interface_lang": "Multi [MULTI]",
-        "voice_lang": "Inglés",
-        "performance": "Sí",
-        "multiplayer": "No",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6954287.jpg",
-        "screenshots": [
-          "https://i8.imageban.ru/thumbs/2026.12.22/988efe27a431fe6af10e4b6f919fdf8c.jpg",
-          "https://i2.imageban.ru/thumbs/2026.12.22/c42e766a070ad8b058e9178c7e5357a7.jpg",
-          "https://i3.imageban.ru/thumbs/2026.12.22/8e4442325f3826e2bdd1c2b8653700fb.jpg",
-          "https://i6.imageban.ru/thumbs/2026.12.22/d10f280845aa920b09ec265993989ec9.jpg",
-          "https://i3.imageban.ru/thumbs/2026.12.22/9cc5d236631877c877a923e5b1b27191.jpg",
-          "https://i5.imageban.ru/thumbs/2026.12.22/02ebc2d824ac668f02dbeca640b80519.jpg"
-        ],
-        "description": "Ультимативный пошаговый селекционный кошачий тактический роуглайт! Новое детище Эдмунда МакМиллена (The Binding of Isaac, Super Meat Boy) и Тайлера Глаэля (Closure, The End Is Nigh) — глубокий тактический легаси-роуглайт. Что, если вывести целую армию усатых воинов и послать их в тактические приключения на поиски еды, денег и прочих несметных богатств?\nДобро пожаловать в Захолустье, где в собственном доме вы каждый божий день будете собирать команду котиков из вечно множащегося помёта и надевать на них классовые ошейники (боец, танк, маг и прочие). А затем отсылать эту мурчащую ораву мутантов прорываться через битвы, полные пошаговой тактики, мощных комбо и реактивного окружения. Каждый забег — это загадка, которую можно разгадать при помощи более 1000 уникальных способностей (по 75 на класс), 900 предметов и множества взаимодействий с окружением. Ваши пушные друзья возвращаются домой с боевыми шрамами и опытом (а иногда и парой новых голов!). Развивайте странные навыки и мутации, химичьте с родословной, играйте в генную лотерею и выводите ещё более необычных и мощных кошачьих для ваших новых похождений.\nРелиз основан на дампе Исходный дамп Mewgenics",
-        "title_id": null,
-        "version": "1.1.21220"
       }
     ],
     "fr": [
+      {
+        "title": "Forza Horizon (homebrew) [NRO][RUS/ENG]",
+        "size": "9.38 GB",
+        "magnet": "magnet:?xt=urn:btih:EEC1FB7EC94148A852A237791AAB156127F0BAF9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6945685",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
+        "year": "2012",
+        "genre": "Racing, Arcade, Homebrew",
+        "developer": "Playground Games, Turn 10 Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Russe (traduction officielle sous licence par Microsoft), Anglais [RUS/ENG]",
+        "voice_lang": "Russe (doublage officiel de Microsoft), Anglais",
+        "performance": "Oui (sur 19.0.1, ultra 2.7)",
+        "multiplayer": "Oui",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
+        "screenshots": [
+          "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
+          "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
+          "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
+        ],
+        "description": "Un port natif non officiel (FH1-nx) de la course d'arcade culte Forza Horizon de Xbox 360 à Nintendo Switch, créé par recompilation statique avec son propre moteur de rendu graphique.\nLe jeu se déroule dans le Colorado lors du grand festival automobile Horizon. Le joueur devra se frayer un chemin depuis le bas du classement jusqu'au titre de champion du festival, en participant à des courses de rue, des courses de démonstration contre des avions et des hélicoptères, ainsi qu'en explorant un monde ouvert avec un changement d'heure dynamique et une vaste flotte de véhicules.",
+        "title_id": null,
+        "version": "1.0.0"
+      },
       {
         "title": "Batman: Arkham Origins (portage ) [NRO][RUS/ENG]",
         "size": "8.34 GB",
@@ -518,37 +534,34 @@
         "title_id": "01004850314E0000",
         "version": "1.0.0",
         "titles": "01004850314E0000::"
-      },
-      {
-        "title": "Mewgenics (portage на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
-        "size": "5.14 GB",
-        "magnet": "magnet:?xt=urn:btih:F974DEB4A90716D0F326FF77D9C688A886E617EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6954287",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6954287",
-        "year": "2026",
-        "genre": "• Strategy, Roguelike, Tactical RPG",
-        "developer": "• Edmund McMillen, Tyler Glaiel",
-        "publisher": "Unknown",
-        "image_format": "NSP",
-        "interface_lang": "Multi [MULTI]",
-        "voice_lang": "Anglais",
-        "performance": "Oui",
-        "multiplayer": "Non",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6954287.jpg",
-        "screenshots": [
-          "https://i8.imageban.ru/thumbs/2026.12.22/988efe27a431fe6af10e4b6f919fdf8c.jpg",
-          "https://i2.imageban.ru/thumbs/2026.12.22/c42e766a070ad8b058e9178c7e5357a7.jpg",
-          "https://i3.imageban.ru/thumbs/2026.12.22/8e4442325f3826e2bdd1c2b8653700fb.jpg",
-          "https://i6.imageban.ru/thumbs/2026.12.22/d10f280845aa920b09ec265993989ec9.jpg",
-          "https://i3.imageban.ru/thumbs/2026.12.22/9cc5d236631877c877a923e5b1b27191.jpg",
-          "https://i5.imageban.ru/thumbs/2026.12.22/02ebc2d824ac668f02dbeca640b80519.jpg"
-        ],
-        "description": "Ультимативный пошаговый селекционный кошачий тактический роуглайт! Новое детище Эдмунда МакМиллена (The Binding of Isaac, Super Meat Boy) и Тайлера Глаэля (Closure, The End Is Nigh) — глубокий тактический легаси-роуглайт. Что, если вывести целую армию усатых воинов и послать их в тактические приключения на поиски еды, денег и прочих несметных богатств?\nДобро пожаловать в Захолустье, где в собственном доме вы каждый божий день будете собирать команду котиков из вечно множащегося помёта и надевать на них классовые ошейники (боец, танк, маг и прочие). А затем отсылать эту мурчащую ораву мутантов прорываться через битвы, полные пошаговой тактики, мощных комбо и реактивного окружения. Каждый забег — это загадка, которую можно разгадать при помощи более 1000 уникальных способностей (по 75 на класс), 900 предметов и множества взаимодействий с окружением. Ваши пушные друзья возвращаются домой с боевыми шрамами и опытом (а иногда и парой новых голов!). Развивайте странные навыки и мутации, химичьте с родословной, играйте в генную лотерею и выводите ещё более необычных и мощных кошачьих для ваших новых похождений.\nРелиз основан на дампе Исходный дамп Mewgenics",
-        "title_id": null,
-        "version": "1.1.21220"
       }
     ],
     "de": [
+      {
+        "title": "Forza Horizon (Homebrew) [NRO][RUS/ENG]",
+        "size": "9.38 GB",
+        "magnet": "magnet:?xt=urn:btih:EEC1FB7EC94148A852A237791AAB156127F0BAF9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6945685",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
+        "year": "2012",
+        "genre": "Racing, Arcade, Homebrew",
+        "developer": "Playground Games, Turn 10 Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Russisch (offizielle lizenzierte Übersetzung von Microsoft), Englisch [RUS/ENG]",
+        "voice_lang": "Russisch (offizieller Microsoft-Dub), Englisch",
+        "performance": "Ja (auf 19.0.1, ultra 2.7)",
+        "multiplayer": "Ja",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
+        "screenshots": [
+          "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
+          "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
+          "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
+        ],
+        "description": "Eine inoffizielle native Portierung (FH1-nx) des Kult-Arcade-Rennens Forza Horizon von Xbox 360 auf Nintendo Switch, erstellt durch statische Neukompilierung mit einem eigenen Grafik-Renderer.\nDas Spiel findet in Colorado während des großen Horizon-Autofestivals statt. Der Spieler muss sich von ganz unten in der Rangliste bis zum Titel des Festivalmeisters kämpfen, indem er an Straßenrennen, Demonstrationsrennen gegen Flugzeuge und Hubschrauber teilnimmt und eine offene Welt mit einem dynamischen Wechsel der Tageszeit und einer umfangreichen Fahrzeugflotte erkundet.",
+        "title_id": null,
+        "version": "1.0.0"
+      },
       {
         "title": "Batman: Arkham Origins (Port ) [NRO][RUS/ENG]",
         "size": "8.34 GB",
@@ -654,37 +667,34 @@
         "title_id": "01004850314E0000",
         "version": "1.0.0",
         "titles": "01004850314E0000::"
-      },
-      {
-        "title": "Mewgenics (Port на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
-        "size": "5.14 GB",
-        "magnet": "magnet:?xt=urn:btih:F974DEB4A90716D0F326FF77D9C688A886E617EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6954287",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6954287",
-        "year": "2026",
-        "genre": "• Strategy, Roguelike, Tactical RPG",
-        "developer": "• Edmund McMillen, Tyler Glaiel",
-        "publisher": "Unknown",
-        "image_format": "NSP",
-        "interface_lang": "Multi [MULTI]",
-        "voice_lang": "Englisch",
-        "performance": "Ja",
-        "multiplayer": "Nein",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6954287.jpg",
-        "screenshots": [
-          "https://i8.imageban.ru/thumbs/2026.12.22/988efe27a431fe6af10e4b6f919fdf8c.jpg",
-          "https://i2.imageban.ru/thumbs/2026.12.22/c42e766a070ad8b058e9178c7e5357a7.jpg",
-          "https://i3.imageban.ru/thumbs/2026.12.22/8e4442325f3826e2bdd1c2b8653700fb.jpg",
-          "https://i6.imageban.ru/thumbs/2026.12.22/d10f280845aa920b09ec265993989ec9.jpg",
-          "https://i3.imageban.ru/thumbs/2026.12.22/9cc5d236631877c877a923e5b1b27191.jpg",
-          "https://i5.imageban.ru/thumbs/2026.12.22/02ebc2d824ac668f02dbeca640b80519.jpg"
-        ],
-        "description": "Ультимативный пошаговый селекционный кошачий тактический роуглайт! Новое детище Эдмунда МакМиллена (The Binding of Isaac, Super Meat Boy) и Тайлера Глаэля (Closure, The End Is Nigh) — глубокий тактический легаси-роуглайт. Что, если вывести целую армию усатых воинов и послать их в тактические приключения на поиски еды, денег и прочих несметных богатств?\nДобро пожаловать в Захолустье, где в собственном доме вы каждый божий день будете собирать команду котиков из вечно множащегося помёта и надевать на них классовые ошейники (боец, танк, маг и прочие). А затем отсылать эту мурчащую ораву мутантов прорываться через битвы, полные пошаговой тактики, мощных комбо и реактивного окружения. Каждый забег — это загадка, которую можно разгадать при помощи более 1000 уникальных способностей (по 75 на класс), 900 предметов и множества взаимодействий с окружением. Ваши пушные друзья возвращаются домой с боевыми шрамами и опытом (а иногда и парой новых голов!). Развивайте странные навыки и мутации, химичьте с родословной, играйте в генную лотерею и выводите ещё более необычных и мощных кошачьих для ваших новых похождений.\nРелиз основан на дампе Исходный дамп Mewgenics",
-        "title_id": null,
-        "version": "1.1.21220"
       }
     ],
     "it": [
+      {
+        "title": "Forza Horizon (homebrew) [NRO][RUS/ENG]",
+        "size": "9.38 GB",
+        "magnet": "magnet:?xt=urn:btih:EEC1FB7EC94148A852A237791AAB156127F0BAF9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6945685",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
+        "year": "2012",
+        "genre": "Racing, Arcade, Homebrew",
+        "developer": "Playground Games, Turn 10 Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Russo (traduzione ufficiale con licenza Microsoft), Inglese [RUS/ENG]",
+        "voice_lang": "Russo (doppiaggio ufficiale Microsoft), Inglese",
+        "performance": "Sì (su 19.0.1, ultra 2.7)",
+        "multiplayer": "Sì",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
+        "screenshots": [
+          "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
+          "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
+          "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
+        ],
+        "description": "Un port nativo non ufficiale (FH1-nx) della corsa arcade cult Forza Horizon da Xbox 360 a Nintendo Switch, creato mediante ricompilazione statica con il proprio renderer grafico.\nIl gioco è ambientato in Colorado durante il grande festival automobilistico Horizon. Il giocatore dovrà farsi strada dal fondo della classifica fino al titolo di campione del festival, partecipando a gare su strada, gare dimostrative contro aerei ed elicotteri, oltre ad esplorare un mondo aperto con un cambio dinamico dell'ora del giorno e una vasta flotta di veicoli.",
+        "title_id": null,
+        "version": "1.0.0"
+      },
       {
         "title": "Batman: Arkham Origins (port ) [NRO][RUS/ENG]",
         "size": "8.34 GB",
@@ -790,37 +800,34 @@
         "title_id": "01004850314E0000",
         "version": "1.0.0",
         "titles": "01004850314E0000::"
-      },
-      {
-        "title": "Mewgenics (port на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
-        "size": "5.14 GB",
-        "magnet": "magnet:?xt=urn:btih:F974DEB4A90716D0F326FF77D9C688A886E617EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6954287",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6954287",
-        "year": "2026",
-        "genre": "• Strategy, Roguelike, Tactical RPG",
-        "developer": "• Edmund McMillen, Tyler Glaiel",
-        "publisher": "Unknown",
-        "image_format": "NSP",
-        "interface_lang": "Multi [MULTI]",
-        "voice_lang": "Inglese",
-        "performance": "Sì",
-        "multiplayer": "No",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6954287.jpg",
-        "screenshots": [
-          "https://i8.imageban.ru/thumbs/2026.12.22/988efe27a431fe6af10e4b6f919fdf8c.jpg",
-          "https://i2.imageban.ru/thumbs/2026.12.22/c42e766a070ad8b058e9178c7e5357a7.jpg",
-          "https://i3.imageban.ru/thumbs/2026.12.22/8e4442325f3826e2bdd1c2b8653700fb.jpg",
-          "https://i6.imageban.ru/thumbs/2026.12.22/d10f280845aa920b09ec265993989ec9.jpg",
-          "https://i3.imageban.ru/thumbs/2026.12.22/9cc5d236631877c877a923e5b1b27191.jpg",
-          "https://i5.imageban.ru/thumbs/2026.12.22/02ebc2d824ac668f02dbeca640b80519.jpg"
-        ],
-        "description": "Ультимативный пошаговый селекционный кошачий тактический роуглайт! Новое детище Эдмунда МакМиллена (The Binding of Isaac, Super Meat Boy) и Тайлера Глаэля (Closure, The End Is Nigh) — глубокий тактический легаси-роуглайт. Что, если вывести целую армию усатых воинов и послать их в тактические приключения на поиски еды, денег и прочих несметных богатств?\nДобро пожаловать в Захолустье, где в собственном доме вы каждый божий день будете собирать команду котиков из вечно множащегося помёта и надевать на них классовые ошейники (боец, танк, маг и прочие). А затем отсылать эту мурчащую ораву мутантов прорываться через битвы, полные пошаговой тактики, мощных комбо и реактивного окружения. Каждый забег — это загадка, которую можно разгадать при помощи более 1000 уникальных способностей (по 75 на класс), 900 предметов и множества взаимодействий с окружением. Ваши пушные друзья возвращаются домой с боевыми шрамами и опытом (а иногда и парой новых голов!). Развивайте странные навыки и мутации, химичьте с родословной, играйте в генную лотерею и выводите ещё более необычных и мощных кошачьих для ваших новых похождений.\nРелиз основан на дампе Исходный дамп Mewgenics",
-        "title_id": null,
-        "version": "1.1.21220"
       }
     ],
     "pt_br": [
+      {
+        "title": "Forza Horizon (homebrew) [NRO][RUS/ENG]",
+        "size": "9.38 GB",
+        "magnet": "magnet:?xt=urn:btih:EEC1FB7EC94148A852A237791AAB156127F0BAF9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6945685",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
+        "year": "2012",
+        "genre": "Racing, Arcade, Homebrew",
+        "developer": "Playground Games, Turn 10 Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Russo (tradução oficial licenciada Microsoft), Inglês [RUS/ENG]",
+        "voice_lang": "Russo (dublagem oficial da Microsoft), Inglês",
+        "performance": "Sim (no 19.0.1, ultra 2.7)",
+        "multiplayer": "Sim",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
+        "screenshots": [
+          "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
+          "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
+          "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
+        ],
+        "description": "Uma porta nativa não oficial (FH1-nx) da corrida de arcade cult Forza Horizon do Xbox 360 para o Nintendo Switch, criada por recompilação estática com seu próprio renderizador gráfico.\nO jogo se passa no Colorado durante o enorme festival de carros Horizon. O jogador terá que lutar desde o último lugar do ranking até o título de campeão do festival, participando de corridas de rua, corridas de demonstração contra aviões e helicópteros, além de explorar um mundo aberto com mudança dinâmica de horário e uma extensa frota de veículos.",
+        "title_id": null,
+        "version": "1.0.0"
+      },
       {
         "title": "Batman: Arkham Origins (port ) [NRO][RUS/ENG]",
         "size": "8.34 GB",
@@ -926,37 +933,34 @@
         "title_id": "01004850314E0000",
         "version": "1.0.0",
         "titles": "01004850314E0000::"
-      },
-      {
-        "title": "Mewgenics (port на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
-        "size": "5.14 GB",
-        "magnet": "magnet:?xt=urn:btih:F974DEB4A90716D0F326FF77D9C688A886E617EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6954287",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6954287",
-        "year": "2026",
-        "genre": "• Strategy, Roguelike, Tactical RPG",
-        "developer": "• Edmund McMillen, Tyler Glaiel",
-        "publisher": "Unknown",
-        "image_format": "NSP",
-        "interface_lang": "Multi [MULTI]",
-        "voice_lang": "Inglês",
-        "performance": "Sim",
-        "multiplayer": "Não",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6954287.jpg",
-        "screenshots": [
-          "https://i8.imageban.ru/thumbs/2026.12.22/988efe27a431fe6af10e4b6f919fdf8c.jpg",
-          "https://i2.imageban.ru/thumbs/2026.12.22/c42e766a070ad8b058e9178c7e5357a7.jpg",
-          "https://i3.imageban.ru/thumbs/2026.12.22/8e4442325f3826e2bdd1c2b8653700fb.jpg",
-          "https://i6.imageban.ru/thumbs/2026.12.22/d10f280845aa920b09ec265993989ec9.jpg",
-          "https://i3.imageban.ru/thumbs/2026.12.22/9cc5d236631877c877a923e5b1b27191.jpg",
-          "https://i5.imageban.ru/thumbs/2026.12.22/02ebc2d824ac668f02dbeca640b80519.jpg"
-        ],
-        "description": "Ультимативный пошаговый селекционный кошачий тактический роуглайт! Новое детище Эдмунда МакМиллена (The Binding of Isaac, Super Meat Boy) и Тайлера Глаэля (Closure, The End Is Nigh) — глубокий тактический легаси-роуглайт. Что, если вывести целую армию усатых воинов и послать их в тактические приключения на поиски еды, денег и прочих несметных богатств?\nДобро пожаловать в Захолустье, где в собственном доме вы каждый божий день будете собирать команду котиков из вечно множащегося помёта и надевать на них классовые ошейники (боец, танк, маг и прочие). А затем отсылать эту мурчащую ораву мутантов прорываться через битвы, полные пошаговой тактики, мощных комбо и реактивного окружения. Каждый забег — это загадка, которую можно разгадать при помощи более 1000 уникальных способностей (по 75 на класс), 900 предметов и множества взаимодействий с окружением. Ваши пушные друзья возвращаются домой с боевыми шрамами и опытом (а иногда и парой новых голов!). Развивайте странные навыки и мутации, химичьте с родословной, играйте в генную лотерею и выводите ещё более необычных и мощных кошачьих для ваших новых похождений.\nРелиз основан на дампе Исходный дамп Mewgenics",
-        "title_id": null,
-        "version": "1.1.21220"
       }
     ],
     "zh_hans": [
+      {
+        "title": "Forza Horizon (自制程序) [NRO][RUS/ENG]",
+        "size": "9.38 GB",
+        "magnet": "magnet:?xt=urn:btih:EEC1FB7EC94148A852A237791AAB156127F0BAF9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6945685",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6945685",
+        "year": "2012",
+        "genre": "Racing, Arcade, Homebrew",
+        "developer": "Playground Games, Turn 10 Studios",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "俄语 (официальный лицензионный 翻译 Microsoft), 英语 [RUS/ENG]",
+        "voice_lang": "俄语 (официальный дубляж Microsoft), 英语",
+        "performance": "是 (在 19.0.1, ultra 2.7)",
+        "multiplayer": "支持",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6945685.jpg",
+        "screenshots": [
+          "https://i5.imageban.ru/thumbs/2026.12.01/b43a27ba39658e5845f1fed96656b918.jpg",
+          "https://i8.imageban.ru/thumbs/2026.12.01/7427f5b302e4c9c44ecf707683534d07.jpg",
+          "https://i5.imageban.ru/thumbs/2026.12.01/cac8aefaf468164d044df66ea0344374.jpg"
+        ],
+        "description": "热门街机竞赛《极限竞速：地平线》从 Xbox 360 到 Nintendo Switch 的非官方本机端口 (FH1-nx)，通过使用自己的图形渲染器进行静态重新编译而创建。\n这场比赛在科罗拉多州盛大的地平线汽车节期间举行。玩家必须从排名垫底一路奋战，获得节日冠军的称号，参加街头比赛、对抗飞机和直升机的表演赛，并探索一个拥有动态变化的时间和大量车辆的开放世界。",
+        "title_id": null,
+        "version": "1.0.0"
+      },
       {
         "title": "Batman: Arkham Origins (移植版 ) [NRO][RUS/ENG]",
         "size": "8.34 GB",
@@ -1062,34 +1066,6 @@
         "title_id": "01004850314E0000",
         "version": "1.0.0",
         "titles": "01004850314E0000::"
-      },
-      {
-        "title": "Mewgenics (移植版 на Switch 1 с Ounce2NX) [NRO][RUS/Multi10]",
-        "size": "5.14 GB",
-        "magnet": "magnet:?xt=urn:btih:F974DEB4A90716D0F326FF77D9C688A886E617EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6954287",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6954287",
-        "year": "2026",
-        "genre": "• Strategy, Roguelike, Tactical RPG",
-        "developer": "• Edmund McMillen, Tyler Glaiel",
-        "publisher": "Unknown",
-        "image_format": "NSP",
-        "interface_lang": "Multi [MULTI]",
-        "voice_lang": "英语",
-        "performance": "是",
-        "multiplayer": "无",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6954287.jpg",
-        "screenshots": [
-          "https://i8.imageban.ru/thumbs/2026.12.22/988efe27a431fe6af10e4b6f919fdf8c.jpg",
-          "https://i2.imageban.ru/thumbs/2026.12.22/c42e766a070ad8b058e9178c7e5357a7.jpg",
-          "https://i3.imageban.ru/thumbs/2026.12.22/8e4442325f3826e2bdd1c2b8653700fb.jpg",
-          "https://i6.imageban.ru/thumbs/2026.12.22/d10f280845aa920b09ec265993989ec9.jpg",
-          "https://i3.imageban.ru/thumbs/2026.12.22/9cc5d236631877c877a923e5b1b27191.jpg",
-          "https://i5.imageban.ru/thumbs/2026.12.22/02ebc2d824ac668f02dbeca640b80519.jpg"
-        ],
-        "description": "Ультимативный пошаговый селекционный кошачий тактический роуглайт! Новое детище Эдмунда МакМиллена (The Binding of Isaac, Super Meat Boy) и Тайлера Глаэля (Closure, The End Is Nigh) — глубокий тактический легаси-роуглайт. Что, если вывести целую армию усатых воинов и послать их в тактические приключения на поиски еды, денег и прочих несметных богатств?\nДобро пожаловать в Захолустье, где в собственном доме вы каждый божий день будете собирать команду котиков из вечно множащегося помёта и надевать на них классовые ошейники (боец, танк, маг и прочие). А затем отсылать эту мурчащую ораву мутантов прорываться через битвы, полные пошаговой тактики, мощных комбо и реактивного окружения. Каждый забег — это загадка, которую можно разгадать при помощи более 1000 уникальных способностей (по 75 на класс), 900 предметов и множества взаимодействий с окружением. Ваши пушные друзья возвращаются домой с боевыми шрамами и опытом (а иногда и парой новых голов!). Развивайте странные навыки и мутации, химичьте с родословной, играйте в генную лотерею и выводите ещё более необычных и мощных кошачьих для ваших новых похождений.\nРелиз основан на дампе Исходный дамп Mewgenics",
-        "title_id": null,
-        "version": "1.1.21220"
       }
     ]
   }
