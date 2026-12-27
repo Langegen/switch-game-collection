@@ -59,6 +59,30 @@
    "description_i18n": { "ru": "Поддержка сторонних USB-геймпадов" }
   },
   {
+   "repo": "loverto/mcp-server",
+   "name": "mcpserver",
+   "title": "mcp-server",
+   "asset": "mcp-server.zip",
+   "category": "advanced",
+   "description": "MCP for screenshots and controller input. Trusted LAN only. This fork requires pairing with a Bearer token. Create /config/mcp-server/token.txt separately, then start manually.",
+   "description_i18n": {
+    "en-US": "MCP for screenshots and controller input. Trusted LAN only. This fork requires pairing with a Bearer token. Create /config/mcp-server/token.txt separately, then start manually.",
+    "zh-Hans": "通过 MCP 截图和模拟手柄输入。仅限可信局域网。此分支必须使用 Bearer 令牌配对。请单独创建 /config/mcp-server/token.txt，再手动启动模块。",
+    "zh-Hant": "透過 MCP 擷取畫面和模擬手把輸入。僅限可信任的區域網路。此分支必須使用 Bearer 權杖配對。請另行建立 /config/mcp-server/token.txt，再手動啟動模組。",
+    "ru": "Снимки экрана и управление геймпадом через MCP. Только для доверенной локальной сети. Для сопряжения в этом форке нужен токен Bearer. Отдельно создайте /config/mcp-server/token.txt и запустите модуль вручную.",
+    "ja": "MCP で画面を撮影し、コントローラーを操作できます。信頼できる LAN 内でのみ使用してください。このフォークでは Bearer トークンによるペアリングが必須です。別途 /config/mcp-server/token.txt を作成してから、手動で起動してください。",
+    "es": "Capturas de pantalla y control del mando mediante MCP. Solo en una red local de confianza. Esta variante requiere vinculación con un token Bearer. Crea /config/mcp-server/token.txt por separado e inicia el módulo manualmente.",
+    "fr": "Captures d’écran et commandes de manette via MCP. Réseau local de confiance uniquement. Cette version exige un appairage avec un jeton Bearer. Créez /config/mcp-server/token.txt séparément, puis lancez le module manuellement.",
+    "de": "Screenshots und Controller-Eingaben über MCP. Nur in einem vertrauenswürdigen LAN verwenden. Dieser Fork erfordert die Kopplung mit einem Bearer-Token. /config/mcp-server/token.txt separat anlegen und das Modul manuell starten.",
+    "it": "Cattura dello schermo e controllo del gamepad tramite MCP. Solo su una rete locale fidata. Questa versione richiede l’abbinamento con un token Bearer. Crea separatamente /config/mcp-server/token.txt e avvia il modulo manualmente.",
+    "pt-BR": "Capturas de tela e comandos do controle via MCP. Use apenas em uma rede local confiável. Esta versão exige pareamento com um token Bearer. Crie /config/mcp-server/token.txt separadamente e inicie o módulo manualmente.",
+    "hu": "Képernyőképek és kontrollervezérlés MCP-n keresztül. Csak megbízható helyi hálózaton használd. Ez a változat Bearer tokennel történő párosítást igényel. Külön hozd létre a /config/mcp-server/token.txt fájlt, majd indítsd el kézzel a modult.",
+    "ar": "التقاط الشاشة والتحكم بذراع اللعب عبر MCP. استخدمه على شبكة محلية موثوقة فقط. يتطلب هذا الإصدار الاقتران باستخدام رمز Bearer. أنشئ ملف /config/mcp-server/token.txt بشكل منفصل ثم شغّل الوحدة يدويًا.",
+    "vi": "Chụp màn hình và điều khiển tay cầm qua MCP. Chỉ dùng trong mạng LAN đáng tin cậy. Bản này bắt buộc ghép đôi bằng mã Bearer. Hãy tạo riêng tệp /config/mcp-server/token.txt rồi khởi động mô-đun thủ công.",
+    "ua": "Знімки екрана й керування геймпадом через MCP. Лише для довіреної локальної мережі. У цій версії обов’язкове сполучення за допомогою токена Bearer. Окремо створіть /config/mcp-server/token.txt і запустіть модуль вручну."
+   }
+  },
+  {
    "repo": "tallbl0nde/NX-Activity-Log",
    "description": "Play time statistics for every title",
    "description_i18n": { "ru": "Статистика времени в играх" }
