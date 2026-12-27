@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-26T21:52:42Z",
+ "generated": "2026-12-27T05:49:21Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -3351,18 +3351,18 @@
    "name": "HeliumNX",
    "title": "HeliumNX",
    "author": "HolyJoey",
-   "version": "0.9.16",
+   "version": "0.9.18",
    "category": "game",
    "description": "A lightweight launcher for Nintendo Switch that puts your games' own artwork first",
-   "changelog": "**New sounds, and a background of its own for the lock screen.**\n\n## New\n\n- **New sound effects**, made for the speakers of the Switch by [alessandromrc](https://github.com/alessandromrc)\n- **The lock screen can have its own background**: the same as the home screen, the artwork of the game or your own picture, blurred or not. Settings > Look\n- Send a picture from your phone straight to the lock screen\n\n## Fixed\n\n- Switch Frame Tap now also plays the sounds of the home screen\n- After sending a picture, the page on your phone keeps showing it\n\n## Install\n\nNew here? Put `HeliumNX.nro` in `/switch/HeliumNX/` on the SD card and open it from your homebrew menu. Have an older HeliumNX already? Settings > Updates installs it.\n\nThis is an early version, so some bugs may occur. Something wrong? Use \"Report a problem\" in Settings > Launcher.",
+   "changelog": "**Blur that really turns off, and a third sound style: 8-bit.**\n\n## New\n\n- **Sound style: 8-bit**, by [alessandromrc](https://github.com/alessandromrc). Settings > Launcher > Sound style, next to Default and DnB\n- **\"Blur the lock screen\"** can now also be turned off when the lock screen has the same background as the home screen\n\n## Fixed\n\n- **Blur off is now really off.** Games without artwork stayed blurred whatever you picked. They now get a plain colour from their icon\n- **A new SteamGridDB key works without a restart**, also when you replace the file with it from a PC\n- The Blur button in quick settings now shows what you see on the home screen\n\n## Install\n\nNew here? Put `HeliumNX.nro` in `/switch/HeliumNX/` on the SD card and open it from your homebrew menu. Have an older HeliumNX already? Settings > Updates installs it.\n\nThis is an early version, so some bugs may occur. Something wrong? Use \"Report a problem\" in Settings > Launcher.",
    "url": "https://github.com/holyjoey/heliumnx",
    "repo": "holyjoey/heliumnx",
    "updated": "2026-12-26",
-   "download_url": "https://github.com/HolyJoey/HeliumNX/releases/download/v0.9.16/HeliumNX.nro",
+   "download_url": "https://github.com/HolyJoey/HeliumNX/releases/download/v0.9.18/HeliumNX.nro",
    "download_type": "file",
-   "sha256": "4767cee5ca13a7e8c315fd6af9c2f170247db746e43455ff0d872901d3cc4d26",
-   "filesize": 3024363,
-   "extracted": 3024363,
+   "sha256": "eb2275fdb2d2a05b1be4c7546af7c581a98072e23e1e9f5adc775cd96155ea6a",
+   "filesize": 3688579,
+   "extracted": 3688579,
    "files": [
     "U: switch/HeliumNX/HeliumNX.nro"
    ],
