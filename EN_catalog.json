@@ -1,5 +1,36 @@
 [
     {
+        "title": "Mafia II (2) (port ) [NRO][RUS]",
+        "size": "8.03 GB",
+        "magnet": "magnet:?xt=urn:btih:99C563A60E594BE4B0FD370B4AE6862122F7E296&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+        "topic_id": "6959485",
+        "url": "https://rutracker.org/forum/viewtopic.php?t=6959485",
+        "year": "2010",
+        "genre": "Action, Homebrew",
+        "developer": "2K Czech",
+        "publisher": "Unknown",
+        "image_format": "NRO",
+        "interface_lang": "Russian [RUS]",
+        "voice_lang": "Russian [RUS]",
+        "performance": "Yes (on 23.6.0, Atmosphere 1.12.3)",
+        "multiplayer": "No",
+        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6959485.jpg",
+        "screenshots": [
+            "https://i129.fastpic.org/thumb/2026/1228/0e/058e018b29bca67b219d15a3a08d030e.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/4a/00770491edb4aaf3ee53c0ecec578f4a.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/5a/690e93fc8bba394427bfd5ffbf9be55a.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/2c/781c9b6e56e9cb44454d9d1cfffd1e2c.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/e3/3a89f7a69cdf81526dceca0d62ee26e3.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/70/1cc8f67838d62badb9e55556f82d6c70.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/d8/952360e3f10fe54cd307fdff3b2cbdd8.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/68/2cd16bfa0b6a2c9660d6ebadd4a42068.jpeg",
+            "https://i129.fastpic.org/thumb/2026/1228/1b/5849f7b980e523a76c468375104ccf1b.jpeg"
+        ],
+        "description": "“Mafia” is immortal: the long-awaited continuation of the famous gangster saga from the creators of the original game - a new immersion in a merciless and intriguing world that promises many thrills. The main character of the new story is Vito, the son of an Italian immigrant, who grew up in poverty and lawlessness. From childhood, he learned that the mafia is the only path to wealth and respect for a man of his position, and, not wanting to drag out a miserable existence full of hardships, like his father’s, he decided to become a gangster. The criminal career of Vito and his bosom friend Joe begins with petty thefts and car theft, but quite quickly they rise to higher levels of the criminal ladder. This is where it turns out that the real life of tough guys is not as cloudless as it seemed in boyish dreams.",
+        "title_id": null,
+        "version": "0.2.0"
+    },
+    {
         "title": "The Last of Us Remastered (homebrew) [NRO][RUS/Multi3]",
         "size": "20.09 GB",
         "magnet": "magnet:?xt=urn:btih:9F0188269A523ED8D470C49371A851D457FE92EE&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
@@ -25,7 +56,7 @@
             "https://i129.fastpic.org/thumb/2026/1228/a5/79b4d34ef2b8751a57222f67886a7da5.jpeg",
             "https://i129.fastpic.org/thumb/2026/1228/22/7751c21db86db785739d1597f6e59e22.jpeg"
         ],
-        "description": "The Last of Us Remastered (рус. «Одни из нас. Обновлённая версия») — компьютерная игра в жанре приключенческого боевика с элементами survival horror, разработанная студией Naughty Dog и выпущенная Sony Computer Entertainment в 2014 году. Представляет собой обновлённую версию оригинальной игры 2013 года с улучшенной графикой, повышенной частотой кадров и дополнительным контентом, включая сюжетное дополнение Left Behind (Оставшиеся Позади). Действие игры разворачивается в постапокалиптических США, где контрабандист Джоэл должен сопроводить девочку Элли через страну, охваченную эпидемией грибковой инфекции.",
+        "description": "The Last of Us Remastered (Russian: “The Last of Us. Updated version”) is an action-adventure computer game with survival horror elements, developed by Naughty Dog and published by Sony Computer Entertainment in 2014. It is an updated version of the original 2013 game with improved graphics, increased frame rates and additional content, including the Left Behind story add-on. The game takes place in a post-apocalyptic USA, where smuggler Joel must escort a girl, Ellie, through a country plagued by a fungal infection.",
         "title_id": null,
         "version": "1.11"
     },
@@ -1559,8 +1590,8 @@
     },
     {
         "title": "Call of Duty Black Ops I-II (port ы CoD:BO 1-2) [NRO][RUS]",
-        "size": "18.93 GB",
-        "magnet": "magnet:?xt=urn:btih:A071EE5F3EB3F4600700C71CA0A2CCAA159E747F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+        "size": "18.92 GB",
+        "magnet": "magnet:?xt=urn:btih:00B23794983B823F4EC92CC8C946D9D36FE1563A&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6939615",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6939615",
         "year": "2010-2012",
@@ -1586,7 +1617,7 @@
         ],
         "description": "Treyarch duology about the shadow side of the Cold War. In the first part, you play as CIA agent Alex Mason, who is interrogated in a mysterious room, and memories of the past are built into a plot full of betrayals and fragments of someone else's memory. The Gulf of Cuba, the Vorkuta camp, the jungles of Vietnam and secret operations around the world add up to a spy thriller. It is based on the theme of a washed consciousness, secret missions and the figure of Viktor Reznov.\nBlack Ops II takes the story into two eras at once: the events of the 1980s and 2025. There, Alex's son, David Mason, becomes the hero, and he is opposed by the charismatic Raul Menendez, one of the most memorable antagonists of the series. The game was the first in the line to provide a plot that is influenced by the player's decisions. Strike Force missions change the course of the war and have multiple endings. Futuristic weapons, drones and cyber warfare sit alongside the classic cinematic action you've come to expect from the series.\nBoth ports have a campaign, not just multiplayer.\nHow to install:",
         "title_id": null,
-        "version": "1.1.1"
+        "version": "1.2.0"
     },
     {
         "title": "Kowloon's Gate Suzaku [XCI][ENG]",
@@ -5186,7 +5217,7 @@
     {
         "title": "Prototype 1 & 2 (port ) [NRO][RUS/ENG]",
         "size": "14.29 GB",
-        "magnet": "magnet:?xt=urn:btih:6D8D14AE541A51A37762F436760722E26BA0E52A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+        "magnet": "magnet:?xt=urn:btih:89C9EC61ADA20B1F7CCFBAFA43151A2EF55D6CAD&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
         "topic_id": "6922832",
         "url": "https://rutracker.org/forum/viewtopic.php?t=6922832",
         "year": "2012",
@@ -5212,7 +5243,7 @@
         ],
         "description": "Manhattan is engulfed by a deadly virus, and the metropolis has turned into the threshold of hell. The streets have been taken over by the infected, and the military from the Black Watch are clearing the city along with the residents. New York is divided into security zones and has become a huge trap: some neighborhoods are controlled by the army, destroying any manifestation of the infection, others have turned into a “red zone” where ruthless mutants live.\nPrototype. Alex Mercer wakes up in the morgue of the Gentek corporation with no memory of the past, but with a body capable of absorbing people, taking on their appearance, memories and skills. Step by step, he collects the truth about who he is and who released the infection.\nPrototype 2. Former Sergeant James Heller seeks revenge for the family who died in the early days of the cataclysm. His target is Alex Mercer, the main culprit in the spread of the virus, hiding among the ruins of New York Zero. Hunting season is open.\nHow to install:",
         "title_id": null,
-        "version": "1.2.1"
+        "version": "1.3.0"
     },
     {
         "title": "Prey 2006 (openPrey homebrew) [NRO][ENG,RUS (Voice Mod.)]",
