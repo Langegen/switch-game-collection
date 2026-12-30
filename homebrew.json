@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-29T20:00:45Z",
+ "generated": "2026-12-30T06:32:50Z",
  "hidden": [
   "appstore",
   "appstore_survey",
@@ -4542,18 +4542,18 @@
    "name": "SwitchXMB",
    "title": "SwitchXMB",
    "author": "rainhoop",
-   "version": "1.16.6",
+   "version": "1.16.7",
    "category": "tool",
    "description": "PS3 XMB-style launcher for Nintendo Switch homebrew: animated waves, PS3 themes (.p3t), video wallpapers, music, and an optional HOME menu replacement",
-   "changelog": "- More consoles in \"Games of older consoles\": Nintendo 3DS (Dekopon), PlayStation 2 (NetherSX2, ARMSX2-NX), GameCube and Wii\n  (Dolphin, Nezumiiruka), Wii U (Cemu), and with RetroArch Mega-CD, 32X, Saturn, PC Engine, Neo Geo Pocket, WonderSwan, Virtual\n  Boy, Atari 2600, Lynx, Jaguar and arcade\n- DraStic and NooDS open Nintendo DS games, Flycast opens Dreamcast games without RetroArch\n- \"Where the games go\" lists every console with its folder, types of files and emulator\n- Homebrew started in place of a game gets as much address space as with R held, which Cemu needs\n\n\nIf SwitchXMB is your HOME menu, choose \"HOME Menu\" → \"Update\" in the settings after installing this version.",
+   "changelog": "- The HOME menu and the service behind it no longer keep the console's time service open. It has few places for all programs\n  together, and next to several sysmodules the menu could end before it began, and other homebrew with error 2345-0038\n- When the menu ends before it begins, `menu.txt` and `home.log` say why\n\n\nIf SwitchXMB is your HOME menu, choose \"HOME Menu\" → \"Update\" in the settings after installing this version.",
    "url": "https://github.com/rainhoop/switchxmb",
    "repo": "rainhoop/switchxmb",
    "updated": "2026-12-29",
-   "download_url": "https://github.com/rainhoop/SwitchXMB/releases/download/v1.16.6/SwitchXMB.nro",
+   "download_url": "https://github.com/rainhoop/SwitchXMB/releases/download/v1.16.7/SwitchXMB.nro",
    "download_type": "file",
-   "sha256": "aadf3dee47ccc2fbfa8badd822ab81e7dc2d3c617cdace4d535aa7c4c08af4d9",
-   "filesize": 41454920,
-   "extracted": 41454920,
+   "sha256": "e9d30dc5d2f7175e03506db21eaa3fc2806f192904be369d0437269673cebd4a",
+   "filesize": 41455656,
+   "extracted": 41455656,
    "files": [
     "U: switch/SwitchXMB/SwitchXMB.nro"
    ],
