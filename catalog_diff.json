@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": 1798739548,
+  "generated_at": 1798759611,
   "window_hours": 72,
   "deleted_topic_ids": [],
   "added_or_updated": {
@@ -180,36 +180,6 @@
         "description": "Манхэттен охвачен смертоносным вирусом, и мегаполис превратился в преддверие ада. Улицы захватили заражённые, а военные из «Чёрного дозора» зачищают город вместе с жителями. Нью-Йорк разделён на зоны безопасности и стал огромной ловушкой: одни кварталы контролирует армия, уничтожающая любое проявление заразы, другие превратились в «красную зону», где обитают безжалостные мутанты.\nPrototype. Алекс Мерсер приходит в себя в морге корпорации «Гентек» без памяти о прошлом, но с телом, способным поглощать людей, перенимать их облик, воспоминания и навыки. Шаг за шагом он собирает правду о том, кто он такой и кто выпустил заразу.\nPrototype 2. Бывший сержант Джеймс Хеллер жаждет отомстить за семью, погибшую в первые дни катаклизма. Его цель — Алекс Мерсер, главный виновник распространения вируса, скрывающийся среди руин Нью-Йорк Зеро. Сезон охоты открыт.\nКак установить:",
         "title_id": null,
         "version": "1.3.0"
-      },
-      {
-        "title": "The Last of Us Remastered (хоумбрю) [NRO][RUS/Multi3]",
-        "size": "20.09 GB",
-        "magnet": "magnet:?xt=urn:btih:9F0188269A523ED8D470C49371A851D457FE92EE&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6959224",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6959224",
-        "year": "2014",
-        "genre": "Survival, Action, Adventure, Homebrew",
-        "developer": "Naughty Dog",
-        "publisher": "Unknown",
-        "image_format": "NRO",
-        "interface_lang": "Русский, Английский, Польский",
-        "voice_lang": "Русский, Английский",
-        "performance": "Да (на 23.5.0, Atmosphere 1.12.2)",
-        "multiplayer": "Нет",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6959224.jpg",
-        "screenshots": [
-          "https://i129.fastpic.org/thumb/2026/1228/12/51daac919cc49ae4742be8452725f512.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/5e/2116ac3b500d1633dbf8f230b09fde5e.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/6f/9aa848c657cd31dc4213adbd495d9e6f.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/fc/58bd41c638e75562474cdb93c4ff34fc.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/b9/b225de4f55da97e6b00830c7eb37f8b9.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/4a/3a28b912e11d8a13430dc691c4518c4a.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/a5/79b4d34ef2b8751a57222f67886a7da5.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/22/7751c21db86db785739d1597f6e59e22.jpeg"
-        ],
-        "description": "The Last of Us Remastered (рус. «Одни из нас. Обновлённая версия») — компьютерная игра в жанре приключенческого боевика с элементами survival horror, разработанная студией Naughty Dog и выпущенная Sony Computer Entertainment в 2014 году. Представляет собой обновлённую версию оригинальной игры 2013 года с улучшенной графикой, повышенной частотой кадров и дополнительным контентом, включая сюжетное дополнение Left Behind (Оставшиеся Позади). Действие игры разворачивается в постапокалиптических США, где контрабандист Джоэл должен сопроводить девочку Элли через страну, охваченную эпидемией грибковой инфекции.",
-        "title_id": null,
-        "version": "1.11"
       }
     ],
     "en": [
@@ -388,36 +358,6 @@
         "description": "Manhattan is engulfed by a deadly virus, and the metropolis has turned into the threshold of hell. The streets have been taken over by the infected, and the military from the Black Watch are clearing the city along with the residents. New York is divided into security zones and has become a huge trap: some neighborhoods are controlled by the army, destroying any manifestation of the infection, others have turned into a “red zone” where ruthless mutants live.\nPrototype. Alex Mercer wakes up in the morgue of the Gentek corporation with no memory of the past, but with a body capable of absorbing people, taking on their appearance, memories and skills. Step by step, he collects the truth about who he is and who released the infection.\nPrototype 2. Former Sergeant James Heller seeks revenge for the family who died in the early days of the cataclysm. His target is Alex Mercer, the main culprit in the spread of the virus, hiding among the ruins of New York Zero. Hunting season is open.\nHow to install:",
         "title_id": null,
         "version": "1.3.0"
-      },
-      {
-        "title": "The Last of Us Remastered (homebrew) [NRO][RUS/Multi3]",
-        "size": "20.09 GB",
-        "magnet": "magnet:?xt=urn:btih:9F0188269A523ED8D470C49371A851D457FE92EE&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6959224",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6959224",
-        "year": "2014",
-        "genre": "Survival, Action, Adventure, Homebrew",
-        "developer": "Naughty Dog",
-        "publisher": "Unknown",
-        "image_format": "NRO",
-        "interface_lang": "Russian, English, Polish",
-        "voice_lang": "Russian, English",
-        "performance": "Yes (on 23.5.0, Atmosphere 1.12.2)",
-        "multiplayer": "No",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6959224.jpg",
-        "screenshots": [
-          "https://i129.fastpic.org/thumb/2026/1228/12/51daac919cc49ae4742be8452725f512.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/5e/2116ac3b500d1633dbf8f230b09fde5e.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/6f/9aa848c657cd31dc4213adbd495d9e6f.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/fc/58bd41c638e75562474cdb93c4ff34fc.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/b9/b225de4f55da97e6b00830c7eb37f8b9.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/4a/3a28b912e11d8a13430dc691c4518c4a.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/a5/79b4d34ef2b8751a57222f67886a7da5.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/22/7751c21db86db785739d1597f6e59e22.jpeg"
-        ],
-        "description": "The Last of Us Remastered (рус. «Одни из нас. Обновлённая версия») — компьютерная игра в жанре приключенческого боевика с элементами survival horror, разработанная студией Naughty Dog и выпущенная Sony Computer Entertainment в 2014 году. Представляет собой обновлённую версию оригинальной игры 2013 года с улучшенной графикой, повышенной частотой кадров и дополнительным контентом, включая сюжетное дополнение Left Behind (Оставшиеся Позади). Действие игры разворачивается в постапокалиптических США, где контрабандист Джоэл должен сопроводить девочку Элли через страну, охваченную эпидемией грибковой инфекции.",
-        "title_id": null,
-        "version": "1.11"
       }
     ],
     "es": [
@@ -596,36 +536,6 @@
         "description": "Manhattan está engullida por un virus mortal y la metrópoli se ha convertido en el umbral del infierno. Las calles han sido tomadas por los infectados y los militares de Black Watch están limpiando la ciudad junto con los residentes. Nueva York está dividida en zonas de seguridad y se ha convertido en una enorme trampa: algunos barrios están controlados por el ejército, destruyendo cualquier manifestación de la infección, otros se han convertido en una “zona roja” donde viven mutantes despiadados.\nPrototipo. Alex Mercer despierta en la morgue de la corporación Gentek sin recuerdos del pasado, pero con un cuerpo capaz de absorber a las personas, asumiendo su apariencia, recuerdos y habilidades. Paso a paso, recopila la verdad sobre quién es y quién liberó la infección.\nPrototipo 2. El ex sargento James Heller busca venganza para la familia que murió en los primeros días del cataclismo. Su objetivo es Alex Mercer, el principal culpable de la propagación del virus, escondido entre las ruinas de New York Zero. La temporada de caza está abierta.\nCómo instalar:",
         "title_id": null,
         "version": "1.3.0"
-      },
-      {
-        "title": "The Last of Us Remastered (homebrew) [NRO][RUS/Multi3]",
-        "size": "20.09 GB",
-        "magnet": "magnet:?xt=urn:btih:9F0188269A523ED8D470C49371A851D457FE92EE&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6959224",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6959224",
-        "year": "2014",
-        "genre": "Survival, Action, Adventure, Homebrew",
-        "developer": "Naughty Dog",
-        "publisher": "Unknown",
-        "image_format": "NRO",
-        "interface_lang": "Ruso, Inglés, Polaco",
-        "voice_lang": "Ruso, Inglés",
-        "performance": "Sí (en 23.5.0, Atmosphere 1.12.2)",
-        "multiplayer": "No",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6959224.jpg",
-        "screenshots": [
-          "https://i129.fastpic.org/thumb/2026/1228/12/51daac919cc49ae4742be8452725f512.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/5e/2116ac3b500d1633dbf8f230b09fde5e.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/6f/9aa848c657cd31dc4213adbd495d9e6f.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/fc/58bd41c638e75562474cdb93c4ff34fc.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/b9/b225de4f55da97e6b00830c7eb37f8b9.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/4a/3a28b912e11d8a13430dc691c4518c4a.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/a5/79b4d34ef2b8751a57222f67886a7da5.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/22/7751c21db86db785739d1597f6e59e22.jpeg"
-        ],
-        "description": "The Last of Us Remastered (рус. «Одни из нас. Обновлённая версия») — компьютерная игра в жанре приключенческого боевика с элементами survival horror, разработанная студией Naughty Dog и выпущенная Sony Computer Entertainment в 2014 году. Представляет собой обновлённую версию оригинальной игры 2013 года с улучшенной графикой, повышенной частотой кадров и дополнительным контентом, включая сюжетное дополнение Left Behind (Оставшиеся Позади). Действие игры разворачивается в постапокалиптических США, где контрабандист Джоэл должен сопроводить девочку Элли через страну, охваченную эпидемией грибковой инфекции.",
-        "title_id": null,
-        "version": "1.11"
       }
     ],
     "fr": [
@@ -804,36 +714,6 @@
         "description": "Manhattan est en proie à un virus mortel et la métropole est devenue le seuil de l'enfer. Les rues ont été envahies par les personnes infectées et les militaires du Black Watch nettoient la ville avec les habitants. New York est divisée en zones de sécurité et est devenue un immense piège : certains quartiers sont contrôlés par l’armée, détruisant toute manifestation de l’infection, d’autres se sont transformés en « zone rouge » où vivent des mutants impitoyables.\nPrototype. Alex Mercer se réveille dans la morgue de la société Gentek sans aucun souvenir du passé, mais avec un corps capable d'absorber les gens, de prendre leur apparence, leurs souvenirs et leurs compétences. Pas à pas, il découvre la vérité sur qui il est et qui a transmis l'infection.\nPrototype 2. L'ancien sergent James Heller cherche à se venger de la famille décédée au début du cataclysme. Sa cible est Alex Mercer, le principal responsable de la propagation du virus, caché parmi les ruines de New York Zero. La saison de chasse est ouverte.\nComment installer :",
         "title_id": null,
         "version": "1.3.0"
-      },
-      {
-        "title": "The Last of Us Remastered (homebrew) [NRO][RUS/Multi3]",
-        "size": "20.09 GB",
-        "magnet": "magnet:?xt=urn:btih:9F0188269A523ED8D470C49371A851D457FE92EE&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6959224",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6959224",
-        "year": "2014",
-        "genre": "Survival, Action, Adventure, Homebrew",
-        "developer": "Naughty Dog",
-        "publisher": "Unknown",
-        "image_format": "NRO",
-        "interface_lang": "Russe, Anglais, Polonais",
-        "voice_lang": "Russe, Anglais",
-        "performance": "Oui (sur 23.5.0, Atmosphere 1.12.2)",
-        "multiplayer": "Non",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6959224.jpg",
-        "screenshots": [
-          "https://i129.fastpic.org/thumb/2026/1228/12/51daac919cc49ae4742be8452725f512.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/5e/2116ac3b500d1633dbf8f230b09fde5e.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/6f/9aa848c657cd31dc4213adbd495d9e6f.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/fc/58bd41c638e75562474cdb93c4ff34fc.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/b9/b225de4f55da97e6b00830c7eb37f8b9.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/4a/3a28b912e11d8a13430dc691c4518c4a.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/a5/79b4d34ef2b8751a57222f67886a7da5.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/22/7751c21db86db785739d1597f6e59e22.jpeg"
-        ],
-        "description": "The Last of Us Remastered (рус. «Одни из нас. Обновлённая версия») — компьютерная игра в жанре приключенческого боевика с элементами survival horror, разработанная студией Naughty Dog и выпущенная Sony Computer Entertainment в 2014 году. Представляет собой обновлённую версию оригинальной игры 2013 года с улучшенной графикой, повышенной частотой кадров и дополнительным контентом, включая сюжетное дополнение Left Behind (Оставшиеся Позади). Действие игры разворачивается в постапокалиптических США, где контрабандист Джоэл должен сопроводить девочку Элли через страну, охваченную эпидемией грибковой инфекции.",
-        "title_id": null,
-        "version": "1.11"
       }
     ],
     "de": [
@@ -1012,36 +892,6 @@
         "description": "Manhattan ist von einem tödlichen Virus heimgesucht und die Metropole hat sich in die Schwelle zur Hölle verwandelt. Die Straßen sind von Infizierten besetzt und das Militär der Black Watch räumt zusammen mit den Bewohnern die Stadt. New York ist in Sicherheitszonen unterteilt und zu einer riesigen Falle geworden: Einige Viertel werden von der Armee kontrolliert und zerstören jede Manifestation der Infektion, andere haben sich in eine „rote Zone“ verwandelt, in der rücksichtslose Mutanten leben.\nPrototyp. Alex Mercer wacht im Leichenschauhaus des Gentek-Konzerns ohne Erinnerung an die Vergangenheit auf, aber mit einem Körper, der in der Lage ist, Menschen aufzunehmen und ihr Aussehen, ihre Erinnerungen und Fähigkeiten anzunehmen. Schritt für Schritt erfährt er, wer er ist und wer die Infektion ausgelöst hat.\nPrototyp 2. Der ehemalige Sergeant James Heller sinnt auf Rache für die Familie, die in den frühen Tagen der Katastrophe ums Leben kam. Sein Ziel ist Alex Mercer, der Hauptschuldige an der Verbreitung des Virus, der sich in den Ruinen von New York Zero versteckt. Die Jagdsaison ist eröffnet.\nSo installieren Sie:",
         "title_id": null,
         "version": "1.3.0"
-      },
-      {
-        "title": "The Last of Us Remastered (Homebrew) [NRO][RUS/Multi3]",
-        "size": "20.09 GB",
-        "magnet": "magnet:?xt=urn:btih:9F0188269A523ED8D470C49371A851D457FE92EE&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6959224",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6959224",
-        "year": "2014",
-        "genre": "Survival, Action, Adventure, Homebrew",
-        "developer": "Naughty Dog",
-        "publisher": "Unknown",
-        "image_format": "NRO",
-        "interface_lang": "Russisch, Englisch, Polnisch",
-        "voice_lang": "Russisch, Englisch",
-        "performance": "Ja (auf 23.5.0, Atmosphere 1.12.2)",
-        "multiplayer": "Nein",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6959224.jpg",
-        "screenshots": [
-          "https://i129.fastpic.org/thumb/2026/1228/12/51daac919cc49ae4742be8452725f512.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/5e/2116ac3b500d1633dbf8f230b09fde5e.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/6f/9aa848c657cd31dc4213adbd495d9e6f.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/fc/58bd41c638e75562474cdb93c4ff34fc.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/b9/b225de4f55da97e6b00830c7eb37f8b9.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/4a/3a28b912e11d8a13430dc691c4518c4a.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/a5/79b4d34ef2b8751a57222f67886a7da5.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/22/7751c21db86db785739d1597f6e59e22.jpeg"
-        ],
-        "description": "The Last of Us Remastered (рус. «Одни из нас. Обновлённая версия») — компьютерная игра в жанре приключенческого боевика с элементами survival horror, разработанная студией Naughty Dog и выпущенная Sony Computer Entertainment в 2014 году. Представляет собой обновлённую версию оригинальной игры 2013 года с улучшенной графикой, повышенной частотой кадров и дополнительным контентом, включая сюжетное дополнение Left Behind (Оставшиеся Позади). Действие игры разворачивается в постапокалиптических США, где контрабандист Джоэл должен сопроводить девочку Элли через страну, охваченную эпидемией грибковой инфекции.",
-        "title_id": null,
-        "version": "1.11"
       }
     ],
     "it": [
@@ -1220,36 +1070,6 @@
         "description": "Manhattan è inghiottita da un virus mortale e la metropoli si è trasformata nella soglia dell'inferno. Le strade sono state invase dagli infetti e i militari della Black Watch stanno ripulendo la città insieme ai residenti. New York è divisa in zone di sicurezza ed è diventata un’enorme trappola: alcuni quartieri sono controllati dall’esercito, distruggendo ogni manifestazione dell’infezione, altri si sono trasformati in una “zona rossa” dove vivono spietati mutanti.\nPrototipo. Alex Mercer si risveglia all'obitorio della multinazionale Gentek senza memoria del passato, ma con un corpo capace di assorbire le persone, assumendone l'aspetto, i ricordi e le competenze. Passo dopo passo, raccoglie la verità su chi è e chi ha diffuso l'infezione.\nPrototipo 2. L'ex sergente James Heller cerca vendetta per la famiglia morta nei primi giorni del cataclisma. Il suo obiettivo è Alex Mercer, il principale colpevole della diffusione del virus, che si nasconde tra le rovine di New York Zero. La stagione della caccia è aperta.\nCome installare:",
         "title_id": null,
         "version": "1.3.0"
-      },
-      {
-        "title": "The Last of Us Remastered (homebrew) [NRO][RUS/Multi3]",
-        "size": "20.09 GB",
-        "magnet": "magnet:?xt=urn:btih:9F0188269A523ED8D470C49371A851D457FE92EE&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6959224",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6959224",
-        "year": "2014",
-        "genre": "Survival, Action, Adventure, Homebrew",
-        "developer": "Naughty Dog",
-        "publisher": "Unknown",
-        "image_format": "NRO",
-        "interface_lang": "Russo, Inglese, Polacco",
-        "voice_lang": "Russo, Inglese",
-        "performance": "Sì (su 23.5.0, Atmosphere 1.12.2)",
-        "multiplayer": "No",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6959224.jpg",
-        "screenshots": [
-          "https://i129.fastpic.org/thumb/2026/1228/12/51daac919cc49ae4742be8452725f512.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/5e/2116ac3b500d1633dbf8f230b09fde5e.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/6f/9aa848c657cd31dc4213adbd495d9e6f.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/fc/58bd41c638e75562474cdb93c4ff34fc.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/b9/b225de4f55da97e6b00830c7eb37f8b9.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/4a/3a28b912e11d8a13430dc691c4518c4a.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/a5/79b4d34ef2b8751a57222f67886a7da5.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/22/7751c21db86db785739d1597f6e59e22.jpeg"
-        ],
-        "description": "The Last of Us Remastered (рус. «Одни из нас. Обновлённая версия») — компьютерная игра в жанре приключенческого боевика с элементами survival horror, разработанная студией Naughty Dog и выпущенная Sony Computer Entertainment в 2014 году. Представляет собой обновлённую версию оригинальной игры 2013 года с улучшенной графикой, повышенной частотой кадров и дополнительным контентом, включая сюжетное дополнение Left Behind (Оставшиеся Позади). Действие игры разворачивается в постапокалиптических США, где контрабандист Джоэл должен сопроводить девочку Элли через страну, охваченную эпидемией грибковой инфекции.",
-        "title_id": null,
-        "version": "1.11"
       }
     ],
     "pt_br": [
@@ -1428,36 +1248,6 @@
         "description": "Manhattan foi engolida por um vírus mortal e a metrópole se transformou no limiar do inferno. As ruas foram tomadas pelos infectados e os militares da Black Watch estão limpando a cidade junto com os moradores. Nova Iorque está dividida em zonas de segurança e tornou-se numa enorme armadilha: alguns bairros são controlados pelo exército, destruindo qualquer manifestação da infecção, outros transformaram-se numa “zona vermelha” onde vivem mutantes implacáveis.\nProtótipo. Alex Mercer acorda no necrotério da corporação Gentek sem memória do passado, mas com um corpo capaz de absorver as pessoas, assumindo sua aparência, memórias e habilidades. Passo a passo, ele vai coletando a verdade sobre quem ele é e quem liberou a infecção.\nProtótipo 2. O ex-sargento James Heller busca vingança pela família que morreu nos primeiros dias do cataclismo. Seu alvo é Alex Mercer, o principal culpado pela propagação do vírus, escondido entre as ruínas do New York Zero. A temporada de caça está aberta.\nComo instalar:",
         "title_id": null,
         "version": "1.3.0"
-      },
-      {
-        "title": "The Last of Us Remastered (homebrew) [NRO][RUS/Multi3]",
-        "size": "20.09 GB",
-        "magnet": "magnet:?xt=urn:btih:9F0188269A523ED8D470C49371A851D457FE92EE&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6959224",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6959224",
-        "year": "2014",
-        "genre": "Survival, Action, Adventure, Homebrew",
-        "developer": "Naughty Dog",
-        "publisher": "Unknown",
-        "image_format": "NRO",
-        "interface_lang": "Russo, Inglês, Polonês",
-        "voice_lang": "Russo, Inglês",
-        "performance": "Sim (no 23.5.0, Atmosphere 1.12.2)",
-        "multiplayer": "Não",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6959224.jpg",
-        "screenshots": [
-          "https://i129.fastpic.org/thumb/2026/1228/12/51daac919cc49ae4742be8452725f512.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/5e/2116ac3b500d1633dbf8f230b09fde5e.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/6f/9aa848c657cd31dc4213adbd495d9e6f.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/fc/58bd41c638e75562474cdb93c4ff34fc.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/b9/b225de4f55da97e6b00830c7eb37f8b9.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/4a/3a28b912e11d8a13430dc691c4518c4a.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/a5/79b4d34ef2b8751a57222f67886a7da5.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/22/7751c21db86db785739d1597f6e59e22.jpeg"
-        ],
-        "description": "The Last of Us Remastered (рус. «Одни из нас. Обновлённая версия») — компьютерная игра в жанре приключенческого боевика с элементами survival horror, разработанная студией Naughty Dog и выпущенная Sony Computer Entertainment в 2014 году. Представляет собой обновлённую версию оригинальной игры 2013 года с улучшенной графикой, повышенной частотой кадров и дополнительным контентом, включая сюжетное дополнение Left Behind (Оставшиеся Позади). Действие игры разворачивается в постапокалиптических США, где контрабандист Джоэл должен сопроводить девочку Элли через страну, охваченную эпидемией грибковой инфекции.",
-        "title_id": null,
-        "version": "1.11"
       }
     ],
     "zh_hans": [
@@ -1636,36 +1426,6 @@
         "description": "曼哈顿被致命病毒吞噬，这座大都市变成了地狱之门。街道已被感染者占领，黑色守卫的军队正在与居民一起清理这座城市。纽约被划分为多个安全区，并已成为一个巨大的陷阱：一些社区由军队控制，摧毁了任何感染的表现，其他社区则变成了“红色区域”，那里居住着无情的变种人。\n原型。亚历克斯·默瑟 (Alex Mercer) 在 Gentek 公司的太平间醒来，失去了过去的记忆，但他的身体能够吸收人们，并呈现出他们的外表、记忆和技能。他一步一步地收集了关于他是谁以及谁释放了感染的真相。\n原型 2：前中士詹姆斯·海勒 (James Heller) 为在灾难初期死去的家人报仇。他的目标是隐藏在纽约零号废墟中的病毒传播罪魁祸首亚历克斯·默瑟。狩猎季节开放。\n如何安装：",
         "title_id": null,
         "version": "1.3.0"
-      },
-      {
-        "title": "The Last of Us Remastered (自制程序) [NRO][RUS/Multi3]",
-        "size": "20.09 GB",
-        "magnet": "magnet:?xt=urn:btih:9F0188269A523ED8D470C49371A851D457FE92EE&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
-        "topic_id": "6959224",
-        "url": "https://rutracker.org/forum/viewtopic.php?t=6959224",
-        "year": "2014",
-        "genre": "Survival, Action, Adventure, Homebrew",
-        "developer": "Naughty Dog",
-        "publisher": "Unknown",
-        "image_format": "NRO",
-        "interface_lang": "俄语, 英语, 波兰语",
-        "voice_lang": "俄语, 英语",
-        "performance": "是 (在 23.5.0, Atmosphere 1.12.2)",
-        "multiplayer": "无",
-        "cover": "https://raw.githubusercontent.com/Langegen/switch-game-collection/main/covers/6959224.jpg",
-        "screenshots": [
-          "https://i129.fastpic.org/thumb/2026/1228/12/51daac919cc49ae4742be8452725f512.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/5e/2116ac3b500d1633dbf8f230b09fde5e.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/6f/9aa848c657cd31dc4213adbd495d9e6f.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/fc/58bd41c638e75562474cdb93c4ff34fc.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/b9/b225de4f55da97e6b00830c7eb37f8b9.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/4a/3a28b912e11d8a13430dc691c4518c4a.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/a5/79b4d34ef2b8751a57222f67886a7da5.jpeg",
-          "https://i129.fastpic.org/thumb/2026/1228/22/7751c21db86db785739d1597f6e59e22.jpeg"
-        ],
-        "description": "The Last of Us Remastered (рус. «Одни из нас. Обновлённая версия») — компьютерная игра в жанре приключенческого боевика с элементами survival horror, разработанная студией Naughty Dog и выпущенная Sony Computer Entertainment в 2014 году. Представляет собой обновлённую версию оригинальной игры 2013 года с улучшенной графикой, повышенной частотой кадров и дополнительным контентом, включая сюжетное дополнение Left Behind (Оставшиеся Позади). Действие игры разворачивается в постапокалиптических США, где контрабандист Джоэл должен сопроводить девочку Элли через страну, охваченную эпидемией грибковой инфекции.",
-        "title_id": null,
-        "version": "1.11"
       }
     ]
   }
