@@ -126,6 +126,24 @@ def get_one_paragraph(text):
     return text.strip()
 
 
+# Optional mods belong in the description, not in the release's voice_lang.
+# Key by topic, title and tested update to avoid advertising untested builds.
+RELEASE_NOTES_RU = {
+    ("6544640", "0100E0A01DD20000", 65536): (
+        "Русская озвучка устанавливается отдельно (Audio-ru.pak). "
+        "В некоторых роликах слышна и английская речь. "
+        "Инструкция и ссылка на файл — в README на github.com/Langegen/switch-game-collection."
+    ),
+}
+
+
+def release_note_ru(topic_id, title_id, update_version):
+    if not isinstance(update_version, int):
+        return None
+    key = (str(topic_id).strip(), str(title_id).strip().upper(), update_version)
+    return RELEASE_NOTES_RU.get(key)
+
+
 def entry_score(entry):
     s = 0
     if entry.get("isDemo"):
@@ -222,6 +240,11 @@ def main():
         screenshots = [proxy_image_url(s) for s in screenshots]
 
         topic_id = str(item.get("topic_id", "")).strip()
+        versions = version_fields(item)
+        note = release_note_ru(topic_id, raw_tid, versions.get("update_version"))
+        if note and note not in description:
+            description = f"{description}\n\n{note}".strip()
+
         cover_path = COVERS_DIR / f"{topic_id}.jpg"
         if cover_path.exists() and cover_path.stat().st_size > 500:
             cover = f"{COVERS_BASE_URL}/{topic_id}.jpg"
@@ -247,7 +270,7 @@ def main():
             "screenshots": screenshots,
             "description": description,
             "title_id": item.get("title_id", ""),
-            **version_fields(item),
+            **versions,
         })
 
     print(f"\nProcessing Complete!")

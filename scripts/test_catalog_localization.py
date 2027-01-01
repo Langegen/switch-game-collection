@@ -24,6 +24,17 @@ class CatalogLocalizationTests(unittest.TestCase):
         self.assertEqual(b.localized_description({"description": source}, {}, self.cfg, {source: "探索岛屿。"}), "探索岛屿。")
         self.assertTrue(b.needs_translation("Long English prose that has not been translated 中文", "zh-CN", prose=True))
 
+    def test_optional_voice_note_stays_in_tested_ru_release(self):
+        item = {"topic_id": "6544640", "title_id": "0100E0A01DD20000", "update_version": 65536}
+        note = b.release_note_ru(**item)
+        self.assertIn("Audio-ru.pak", note)
+        for key, other in (("topic_id", "1"), ("title_id", "0100000000000000"),
+                           ("update_version", 131072), ("update_version", None)):
+            self.assertIsNone(b.release_note_ru(**{**item, key: other}))
+        item["description"] = "Описание.\n\n" + note
+        self.assertEqual(b.description_source(item, {}), "Описание.")
+        self.assertEqual(b.description_source(item, {"description": "Original."}), "Original.")
+
     def test_native_description_preferred(self):
         self.assertEqual(b.localized_description(
             {"description": "English prose"}, {"description": "中文简介"},

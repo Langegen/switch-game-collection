@@ -19,6 +19,7 @@ if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 from audit_localization import audit_catalog
+from build_ru_catalog import release_note_ru
 from catalog_display_terms import apply_display_terms
 
 RU_CATALOG_FILE = str(BASE_DIR / "RU_catalog.json")
@@ -863,7 +864,12 @@ def description_source(item, tdb_entry):
     if isinstance(tdb_desc, str) and tdb_desc.strip():
         return tdb_desc.strip()
     raw_desc = item.get("description", "") if isinstance(item, dict) else ""
-    return raw_desc.strip() if isinstance(raw_desc, str) else ""
+    if not isinstance(raw_desc, str) or not raw_desc:
+        return ""
+    # RU_catalog.json is also the fallback source for the other languages.
+    note = release_note_ru(item.get("topic_id"), item.get("title_id"), item.get("update_version"))
+    text = raw_desc.strip()
+    return text.removesuffix(note).rstrip() if note else text
 
 
 def localized_description(item, tdb_entry, cfg, cache):
