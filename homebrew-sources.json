@@ -25,6 +25,18 @@
  },
  "packages": [
   {
+    "repo": "loverto/Ounce2NX",
+    "name": "ounce2nx",
+    "title": "Ounce2NX settings",
+    "asset": "Ounce2NX.nro",
+    "dest": "switch/ounce2nx/Ounce2NX.nro",
+    "category": "tool",
+    "description": "Unofficial multilingual Switch Settings app. Does not include game resources.",
+    "description_i18n": {
+      "zh-Hans": "Ounce2NX 设置工具，支持简繁中文等 12 套语言。不含游戏资源。"
+    }
+  },
+  {
    "repo": "ppkantorski/Ultrahand-Overlay",
    "asset": "sdout.zip",
    "description": "Overlay menu and package manager (Tesla menu replacement)",
