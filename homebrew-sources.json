@@ -87,11 +87,11 @@
   },
   {
    "provider": "gitlab",
-   "repo": "ismaellozanoperezserrano/hacbrewpacklz",
-   "project_id": 88310088,
+   "repo": "flydragon/hacbrewpacklz",
+   "project_id": 89624059,
    "name": "hacbrewpacklz",
-   "title": "hacBrewPackLZ",
-   "asset": "*.nro",
+   "title": "hacBrewPackLZ (i18n, unofficial)",
+   "asset": "hacBrewPackLZ.nro",
    "dest": "switch/hacbrewpacklz.nro",
    "description": "Experimental LZ4 compression utility for compatible, legally owned Switch software. Back up important data before use.",
    "description_i18n": {
