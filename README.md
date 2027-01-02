@@ -122,3 +122,28 @@
 - **База релизов & Title ID**: [`switch_games.json`](https://raw.githubusercontent.com/Langegen/switch-games/refs/heads/main/switch_games.json)
 - **Оценки Metacritic**: [`nintendolife_switch_games_with_metacritic.csv`](https://raw.githubusercontent.com/texboy/switch-games-dasboard/refs/heads/main/nintendolife_switch_games_with_metacritic.csv)
 - **Категории eShop & Описания**: [`blawar/titledb`](https://github.com/blawar/titledb) (`RU.ru.json`, `US.en.json`, `GB.en.json`, `ES.es.json`, `MX.es.json`, `FR.fr.json`, `CA.fr.json`, `DE.de.json`, `AT.de.json`, `IT.it.json`, `BR.pt.json`, `PT.pt.json`, `CN.zh.json`, `HK.zh.json`)
+
+---
+
+## Русская озвучка для Beyond Good & Evil — 20th Anniversary Edition
+
+В релизе № 6544640 есть русский текст. Для русской речи нужен отдельный мод. Проверено на Nintendo Switch с Atmosphère и обновлением 1.0.1 (v65536), Title ID `0100E0A01DD20000`. **В некоторых роликах, включая вступление, за русской речью слышен английский оригинал.**
+
+[Русскую локализацию оригинальной игры](https://gameloc.ru/games/beyond-good-evil) подготовили «Бука» и 13 Studio Records.
+
+1. Полностью закройте игру. Скачайте [Audio-ru.pak](https://pixeldrain.com/u/my69fkHD) по ссылке, которую опубликовал djandrew 4 июля 2024 года. Это тестовая версия мода.
+2. Если такой файл уже есть, сохраните его копию на ПК. Скопируйте файл без переименования по указанному ниже пути от корня microSD. При необходимости создайте папки.
+
+   ```text
+   atmosphere/contents/0100E0A01DD20000/romfs/Data/Paks/Audio-ru.pak
+   ```
+
+3. Запустите игру с русским текстом. Проверьте речь во вступительном выпуске новостей и в игровом диалоге.
+
+**Проверка копии.** Размер файла — 397 857 121 байт. При передаче по MTP размер может совпасть даже при неполной записи. Скопируйте файл с карты обратно на ПК в другую папку и сравните SHA-256 с проверенным значением.
+
+```text
+caf5b4f1e2b87faa7f113c939a95deb67e3fcba1c3a352318abbe8dc44099f2f
+```
+
+**Откат.** Закройте игру и уберите только этот `Audio-ru.pak` или верните сохранённую копию. Остальные файлы модов оставьте на месте.
